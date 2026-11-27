@@ -1,11 +1,14 @@
-# Pre-2024 data bug fixes (Nov 15, 2026)
+# Pre-2024 data bug fixes (Nov 15, 2026; updated Nov 27)
 
-Bugs that change the 2006–2022 numbers. All are committed locally on main:
+Bugs that change the 2006–2022 numbers. Sections 1–6 are committed locally on main:
 - de78291: fixes 1–3. Fix 2's skip file was first touched in fc514cf.
 - e2a29ae: fix 4 and the skip-file dedup.
 - 6b95e8d: fix 5.
+- faab40f: fix 6.
 
 These commits are NOT pushed: GitHub push is blocked from the Cowork sandbox, so JD needs to run `git push` from his own terminal. analysisHQ.Rmd and figuresHQ.ipynb need re-running.
+
+Section 10 (Nov 27) is applied to the data files but not committed.
 
 **Rule for all offices:** a candidate's minor-party (fusion) lines count toward that candidate and their major party. Where each office applies it:
 - House and Senate party tables: `calculate_state_level_party_proportions()`.
@@ -68,7 +71,187 @@ After fix 5, 48 of 3,932 House races have a stored total above the sum of candid
 
 ## 5. OH-11 2018 House rows copied from 2008 (US_House_Returns_2006_2022.xlsx)
 - 2018 Fudge 212,485 and Goldstein 36,705 were the 2008 counts (Fudge vs. Pekarek). The stored total of 250,660 was already the 2018 figure.
-- Corrected to Fudge 206,138 and Goldstein 44,486. With Bell's 36 write-ins, the rows sum to 250,660 (Ballotpedia; Ohio SOS totals). Fudge's share goes from 84.8% to 82.2%.
+- Corrected to Fudge 206,138 and Goldstein 44,486. With Bell's 36 write-ins, the rows sum to 250,660. Fudge's share goes from 84.8% to 82.2%.
 - Scanned all four federal returns files for vote counts repeated across years in the same state/district (≥1,000 votes). Only two other matches turned up:
   - TX-35, 5,236 in 2018 and 2020: a verified coincidence (Patterson 2018; Mata Sr. 2020).
-  - NJ Senate, 3,544 in 2012 and 2014: minor candidates, not checked; OTHER either way.
+  - NJ Senate, 3,544 in 2012 and 2014: both real (see verification below).
+
+## 6. Defect-catalog items checked Nov 15 (commit faab40f)
+These were items 1, 2, 3, 6 and 7 in `2024-defect-catalog-and-check-plan.md` §5.
+- **Table 12 guide RMSEs:** fixed. Stripped trailing spaces from 8 `Race` values in CES_Reported_Errors.xlsx (2008/2020 Senate, 2012/2022 Governor, 2016/2018 AG, 2016 SoS, 2020 President). Those cells had printed "--" in the Data guide row.
+- **NH 2012 Hillsborough-37 (State House, not Senate):** fixed.
+  - The two "McGuire" rows are two different people: Kevin T. McGuire (R, 6,772) and Vivian L. McGuire (D, 5,581). It is an 11-seat district with 11 D and 11 R candidates.
+  - The rows are now K. McGuire and V. McGuire, so the R votes no longer group with the Democrat.
+  - After this fix, no name appears on both D and R lines in any non-skipped state-year. The other 23 such cases are all in skipped state-years.
+- **CT 2012 HD2:** the deletion was right for 2012, but those rows are needed in 2014 (see the correction below). The 2012 race is Carter R 5,342 + I 374 vs. DeMoura 4,921, total 10,637.
+- **CT 2016 HD90:** dropped Fishbein's special-election row (6,570; total 11,322). The regular election is Fishbein 7,051 (R 6,643 + I 408) vs. Reynolds 4,860, total 11,911.
+- **Galvin AK-AL:** see the correction below.
+- **ND SoS 2022 (Ohio names):** confirmed from the CES 2022 data. 112 of 113 ND respondents shown names saw Chelsea Clark (D) and Frank LaRose (R), Ohio's candidates; ND's actual candidates were Howe (R), Powell (D-NPL) and Tuttle (independent). Still undescribed in the paper; the text belongs in Supplement C's "candidate list did not match the ballot" paragraph, with the prose going to a Sonnet subagent.
+  - Ohio respondents themselves were almost never asked SoS in 2022 (3 answers), and Ohio 2022 SoS does not appear in most_specific.xlsx.
+
+### Verifier agent 3 results (Nov 15): items 1–9 of the follow-up prompt
+- **Match official sources:**
+  - OH-11 2018 (House Clerk 2018).
+  - NY President 2008 and 2012 lines (Clerk).
+  - All Senate fusion lines in NY, CT and SC; no missing minor lines.
+  - NH McGuires: two people, with separate full-name entries in the NH Manual 2013.
+  - CT HD90 2016: two same-day elections (CT Statement of Vote, pp. 177–178).
+  - NJ 3,544 in both years (NJ official tallies).
+  - Guide RMSEs for 2006 and 2010–2022.
+- **Source conflicts, no change made:**
+  - NY 2010 Senate: ours = FEC, and equals the Clerk's combined Schumer total of 3,047,880. NY's archived original return is about 650 votes different.
+  - NY 2016 Senate: ours = NY's revised return (Mar 2017). The earlier Clerk report differs by a few votes.
+  - NJ 2012: the Clerk has Turkavage at 3,532.
+- **2008 guide RMSEs are NOT in the 2008 guide.** It reports standardized RMSEs (President 0.964, Governor 0.876, Senate 1.256), so our 2.43, 3.22 and 4.65 have no documented source there. The Senate 4.65 newly appears in Table 12 after the whitespace fix. Nov 27: JD believes they came from another source and is checking; do not blank them meanwhile.
+- Weighting note for the Table 12 text: the guides' accuracy tables use different weights across years (e.g. vvweight_post and validated voters in 2018–2022), so describe them as the guides' published weighted figures.
+
+### Corrections to the Nov 15 work
+- **Galvin AK-AL 2020.** The 2020 general ballot listed her as "Democratic Nominee" (the 2018 ballot said "Alaska Democratic Party Nominee"; her registration was undeclared/nonpartisan), while the CES showed "Independent". Nov 27 decision: no skip. Our returns and the CES both code her as Other, so the party comparison is consistent, and House is also compared at the candidate level.
+- **CT HD2:**
+  - The rows deleted from 2012 (Fay 3,287; Carter R 4,110 + I 308) are the official 2014 result.
+  - The rows labeled 2014 (Allie-Brennan vs. Duff, total 11,742) were 2016.
+  - CT 2016 was missing districts 1, 2 and 3. Districts 1–3 were shifted by a cycle in 2012–2016.
+  - Fixed Nov 27 (section 10).
+
+## 7. Agent 2 audit of 110 multi-total contests (files received Nov 15)
+Files: election_returns_audit.csv (492 rows; copy in notes/), contest_findings.csv, connecticut_hd2_2006_2022.csv. All 484 input rows match our file exactly.
+
+### What actually affects results
+- 253 DROP rows:
+  - 82 are already removed by mixed_in_special_election_candidates.xlsx.
+  - 124 are in unused state-years (odd years, skipped, or territories).
+  - **47 are live:**
+    - Oklahoma 2008: 27 rows that are 2006 results (exact duplicates of the 2006 rows). The first count of 21 was wrong; all 27 were checked on Nov 27.
+    - CT: 7 rows, shifted one cycle.
+    - Specials and recalls: CA 2018 SD29 recall "No" votes recorded as Newman; CA 2022 AD62 June special; MI 2006 HD29 and MI 2016 HD11 same-day partial-term specials; WI 2018 AD42 June special; PR (unused).
+    - Wrong district: GA 2010 Golden belongs in SD8; IA 2006 Hartsuch belongs in SD41.
+    - Two blank-vote withdrawn candidates: CT 2022 HD144, ME 2022 HD27.
+- 8 ADD rows: CT 2014 HD3 Gonzalez 2,171 and Wilson 230; MI 2006 HD29 Barr 1,110 and Shattuck 0; KY 2010 HD41 Gibson 6; plus 3 CT fusion splits.
+- 54 CHANGE rows have no effect on results: total_votes is unused; PR names; party_original changes that stay Other; a 1-vote NH change.
+  - The CT 2018/2020 fusion splits (Feehan; HD48 Smith and Shilosky) also don't change party sums, and the 2018+ CT rows store combined labels. Recommendation: skip them.
+
+### Where "DROP" is the wrong action (the rows must move instead)
+- CT HD25: the 2010 rows for Mayo 78 and Ouellette 55 belong to 2012, where the contest total of 4,862 needs them.
+- CT HD1–3 are shifted one cycle in 2012–2016:
+  - The 2012 label holds both the 2012 and the 2014 races (HD1: Ritter 3,566 and Lerman 328 are 2014; HD3: Wilson 230 is 2014).
+  - The 2014 label holds 2016 races: HD2 verified; HD3 Gonzalez 4,454 verified; HD1 Ritter 5,662 vs. Lerman 489 now confirmed by agent 4 (official contest 4810, total 6,151).
+  - 2016 is missing HD1–3.
+  - Still unconfirmed: whether HD3 2016 had any candidate besides Gonzalez.
+- CT HD1: the 2008 row Kenneth Lerman 398 (total 5,129) is 2010's (agent 2 said drop, agent 4 lists it as missing from 2010), so move it to 2010.
+- GA Golden and IA Hartsuch: keep the rows (only the district label is wrong). Statewide sums are unaffected either way.
+  - GA 2010 SS has labels 7 and 8 shifted, and label 9 is missing; all races are present and there are no duplicates.
+- Other checks: no other CT district has the same candidate and votes in two years, so the shift is confined to HD1–3 and HD25.
+
+### Effect of the full plan on state-level party shares
+- OK 2008 SH: D −0.92, R +1.07.
+- CA 2018 SS: D −0.42.
+- CT 2016 SH: D +0.36.
+- CT 2014 SH: D −0.26.
+- CA 2022 SH: D −0.23.
+- MI 2006 SH: D −0.22.
+- CT 2012 SH: D −0.10.
+- MI 2016 SH: D −0.08.
+- Everything else: under 0.05.
+
+### Decisions for JD (decided Nov 27, section 10)
+- Same-day specials for the same seat (CT 2016 HD90, MI 2006 HD29, MI 2016 HD11): exclude.
+- Non-November specials and recalls: exclude.
+
+## 8. Major-party candidates with wrong party labels in state-legislative returns
+Found by scanning for districts won by a candidate labeled non-D/R. Input for the agent: notes/party_label_audit_input.csv (1,539 rows).
+- **MI 2016 State House (severe):**
+  - Labels are swapped within districts, e.g. Rabhi, Greig, Schor, Brinks and Hoadley (all D) are labeled Green or Libertarian.
+  - The benchmark reads D 55.8 / R 29.8 / Other 14.4. Libertarians are credited with 438k votes in 25 districts.
+- **MO 2010 State House:**
+  - 24 districts are won by candidates labeled Libertarian, Constitution or Independent who are Republicans (Weter, Barnes, Lichtenegger, Leara, Schad, Haefner…).
+  - office_district is garbled ("State Republican Partyresentative"), suggesting a bad find-and-replace.
+- **GA 2012 State House:** 6 major-party winners labeled Independent (Abrams, Williams, Bennett and Smith are D; Casas and Kelley are R).
+- **ID 2006 State Senate:** Brad Little (R) is labeled Constitution; Jim Hammond (R) is labeled Independent.
+- **CT 2010 State House:** 4 Democrats (Altobello, Larson, McCrory, Edmonds-Walker) have only an Independent line. Either the D line is missing or the label is wrong.
+- **IN 2006 State House:** 4 non-D/R winners (Voegele, Thomas, Aguilar, Kelver). Not checked.
+- **SC 2012 State House:** 5 petition-candidate winners (Felder, Ridgeway, Rivers, Ryhal, Hardee). They were real petition candidates after the 2012 ballot decertifications. Decided Nov 27: exclude the chamber-year.
+- Legitimate cases, no action: NE (nonpartisan), the territories, VT Progressives, AK independents, WY Roscoe and Burt, RI Filippi.
+
+## 9. Agent 4 party-label audit results (Nov 15)
+Files: party_label_audit.csv (1,539 rows + 11 missing lines), _summary, _missing_extra, _special_cases, _failed_urls. Mismatches are counted against official sources.
+- **MI 2016 SH:** 223 wrong party labels (93 D→R, 59 R→D, 23 Lib→D, among others). It looks like a party column shifted between rows.
+  - 3 HD11 partial-term same-day rows (falls under the same-day-special decision).
+  - 6 missing lines: Beth McGrath (unaffiliated) 3,643 in HD39, plus 5 write-ins of 2–26 votes.
+- **MO 2010 SH:** 184 wrong labels (72 R→D, 53 D→R, 15 Constitution→R, among others).
+  - District 14 is missing entirely: Meadows D 4,542, Conway R 8,886.
+  - Missing named write-in: Miller (HD72) 598.
+  - Garbled district names.
+- **IN 2006 SH:** labels are all correct, but **all 175 vote counts are wrong**. Each candidate carries the previous row's votes (a one-row shift). The fix is to replace every count with the official one.
+- **GA 2012 SH:** 10 label fixes:
+  - 7 Independent → D/R (Abrams, Williams, Bennett, Smith → D; Casas, Kelley, Hopper → R).
+  - 2 stray-quote labels ('Democratic Party"').
+  - Kidd D → Independent.
+- **ID 2006 SS:** Little and Hammond → R. Missing named write-in Dan Roberts (SD34) 720.
+- **CT 2010 SH:**
+  - Altobello, Larson, McCrory and Edmonds-Walker → Democratic (their only line).
+  - Labriola (HD131) votes 2,193 → 6,652.
+  - Lerman 398 missing (the misfiled 2008 row; move it).
+  - Mayo and Ouellette are 2012 rows (move them).
+- **SC 2012 SH:** McEachern R→D, Brady D→R. Vote fixes: Putnam 12,543→12,534, Tallon 12,379→12,319, Wood 9,282→9,828.
+- **Benchmark shifts from applying the official values (statewide shares):**
+  - MI 2016: D −6.70, R +19.39, Other −12.70.
+  - MO 2010: D −2.32, R +12.92.
+  - IN 2006: D −1.86, R +6.81.
+  - ID 2006: R +4.18.
+  - GA 2012: D +2.09, R +1.05.
+  - CT 2010: D +1.21.
+  - SC 2012: D +0.52, R −0.52.
+- **SC 2012 petition candidates:** 26 were on the ballot as Petition. Official 2012 party filings show 20 R (74,864 votes, 4.71% of the statewide vote) and 6 D (24,373, 1.53%).
+  - Caveats: Steinberger's R affiliation comes from news only; Merritt filed as D but called himself an independent by October.
+  - Assigning them would cut Other from 6.9% to about 0.6%. Decided Nov 27: exclude the chamber-year instead.
+
+### Undetectable-error risk and the cross-check
+- The IN 2006 vote shift was invisible to every internal check: contest totals were recomputed from the shifted votes, and party labels were correct.
+- The MI and MO label shifts show up as cross-year party flips (24% and 21% of D/R candidates vs. ≤6.5% elsewhere). No other state-year looks like that.
+- An independent cross-check needs an external dataset: Klarner State Legislative Election Returns 1967–2022 (Harvard Dataverse), which is blocked from Cowork.
+  - Our statewide shares for every chamber-year are in notes/our_statewide_legislative_shares.csv (recomputed after the Nov 27 fixes), which goes to the agent with the comparison prompt.
+
+## 10. Fixes applied Nov 27 (NOT committed)
+JD's decisions (Nov 27):
+1. Exclude same-day same-seat specials.
+2. Include November specials in seats with no regular race that day.
+3. Exclude SC 2012 State House.
+4. No Galvin skip.
+5. On hold: JD is checking where the 2008 guide values came from; do not blank them.
+6. Build a corrections log.
+
+Backups of the pre-fix files: `_backup_2026-11-27/` beside each file. Cell-level record of everything below: `notes/benchmark_corrections_log.csv` (README `notes/benchmark_corrections_log.md`; diff script `notes/corrections_log_diff.py`). The log covers every change to the five returns files, the skip file, the special-removal list and CES_Reported_Errors.xlsx since each was first tracked (Jan 2026).
+
+### State_Legislative_and_Constitutional_Offices_2006_2023.xlsx (108,697 rows incl. header)
+- Agent-4 party labels and votes applied for MI 2016, MO 2010, GA 2012, ID 2006, CT 2010 and SC 2012. All 175 IN 2006 vote counts replaced, and IN 2006 total_votes recomputed.
+- 6 MO 2010 names restored that the old find-and-replace had damaged (Witte, Fischer, Peters-Baker, Shumake, Ragsdale, Lindemann).
+- CT rows moved to their true year: 2008 HD1 Lerman → 2010; 2010 HD25 Mayo, Ouellette → 2012; 2012 HD1 Ritter 3,566, Lerman 328 and HD3 Wilson 230 → 2014; old 2014 HD1–3 rows → 2016.
+- 18 rows added: CT 2014 HD2 (Carter R 4,110 + I 308, Fay 3,287) and HD3 Gonzalez 2,171; MI 2006 HD29 Barr 1,110 and Shattuck 0; KY 2010 HD41 Gibson 6; MI 2016 McGrath 3,643 and five write-ins; MO 2010 District 14 (Meadows 4,542, Conway 8,886) and Miller write-in 598; ID 2006 SD34 Roberts write-in 720.
+- 30 rows deleted: the 27 OK 2008 copies of 2006 rows, and withdrawn blank-vote candidates CT 2022 HD144 Boccuzzi, CT 2022 HD5 Jones and ME 2022 HD27 Vaillancourt. A duplicate CT 2014 HD3 Wilson row created by the move was also removed.
+- IA 2006 Hartsuch relabeled SD41. GA 2010 Golden left as is (no statewide effect).
+- 1,158 garbled district labels cleaned (MO 2006/2008/2010, OH 2010). About 150 candidate names elsewhere still carry pasted party words (cosmetic; not fixed).
+- Not applied: CT fusion splits, total_votes rewrites, PR names.
+
+### mixed_in_special_election_candidates.xlsx (274 → 107 rows)
+- Removed 175 November-day specials in seats with no regular race (decision 2). This includes Alaska 2020 SD-M, which the first pass missed because Alaska districts are letters.
+- Removed MA 2018 1st Suffolk Senate Collins 50,180 and Osgood 22: the regular November result, listed by mistake.
+- Added 10 specials to exclude: CA 2018 SD29 recall (Newman 66,197), CA 2022 AD62 (McKinnor, Pullen-Miles), MI 2006 HD29 (Jones), MI 2016 HD11 (Plawecki, Pope, Sosnowski), WI 2018 AD42 (Rubinstein), PR ×2.
+- 7 keys still match nothing (LA HD86 2018 ×2, MA 1st Suffolk & Middlesex 2022, PR ×4). Harmless.
+
+### skip_conditions_final.xlsx (872 → 874 rows)
+- SC 2012 ST_REP_CANDIDATE_rc and ST_REP_PARTY_rc, Skip TRUE (26 petition candidates, 6.2% of the vote).
+
+### Checks after the fixes
+- All seven agent-4 state-years match the official D/R/Other shares exactly (CT 2010 52.05/46.82/1.12; GA 2012 36.95/62.74; ID 2006 35.76/63.06; IN 2006 49.15/49.89; MI 2016 49.13/49.20/1.67; MO 2010 38.46/59.80; SC 2012 35.53/57.60).
+- CT has 151 districts every even year; no CT contest has more than one total; no removal key matches more than one row; no garbled labels are left.
+- 38 chamber-years move by ≥0.05 point (37 used in the paper). Largest: MI 2016 SH R +19.4; MO 2010 SH R +12.9; IN 2006 SH R +6.8; ID 2006 SS R +4.2; IL 2020 SS R −3.1; AK 2020 SS D −2.5; TN 2018 SS R +2.3; HI 2020 SS R +2.2.
+- Party-flip scan: MI 2018 and MO 2012 no longer flag; the highest rate left is AL 2014 House at 6.5%.
+- Third-party-winner scan: only real independents remain, except Oregon 2016 State House.
+
+### New problem: Oregon 2016 State House (pre-existing, not yet fixed)
+- Democratic winners carry wrong labels: Williamson (HD36) Libertarian, Doherty (HD35) Independent, Greenlick (HD33) Republican. Witt (D, HD31) has 2,498 votes to Miller's 11,473, which looks like shifted votes.
+- Other gets about 9% of the statewide vote. The chamber-year is used in the paper and has no skip. The cross-year flip scan did not catch it.
+- The SOS PDF is blocked from Cowork. The agent prompt is in the master checklist; its input is `notes/oregon_2016_audit_input.csv`.
+
+### Still to do
+- JD: commit (and decide whether the backup folders are committed), re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, run the Klarner and Oregon prompts, and tell Matthew and Gabriel.
