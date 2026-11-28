@@ -248,7 +248,16 @@ Backups of the pre-fix files: `_backup_2026-11-27/` beside each file. Cell-level
 - Party-flip scan: MI 2018 and MO 2012 no longer flag; the highest rate left is AL 2014 House at 6.5%.
 - Third-party-winner scan: only real independents remain, except Oregon 2016 State House.
 
-### New problem: Oregon 2016 State House (pre-existing, not yet fixed)
+### Oregon 2016 audit results (applied Nov 27, NOT committed)
+Agent output: `notes/agent_outputs/oregon_2016_audit.csv` and `_summary.md`. Source: certified SOS results PDF (votes), SOS results site (nominations). Backup: `_backup_2026-11-27_oregon/`.
+- 11 party labels fixed: Verbeek → R; Greenlick, Doherty, Williamson, Southwick, Gallia → D; Hershiser, Cousineau, De Klotz → R; Haffner → Libertarian; Langley (Independent, Republican) → R under the fusion rule.
+- 11 vote counts fixed: HD30–33 carried the count from two candidates earlier (Mason, Witt, Miller, Bobek, Boone, Verbeek, Greenlick); HD3 Wilson and Johnson held HD5's counts; McMenamin 9,199 → 9,799 and Tlustos-Arnold 18,472 → 18,742 were typos.
+- Added Bill Kennemer (R, HD39) 22,160. Fixed 15 names and the "State Senator Dsitrict 25" label.
+- Result: House D 50.49 / R 44.91 / Other 4.60 (was 46.49 / 44.23 / 9.28), equal to the official shares excluding write-ins. Senate moves under 0.05.
+- Not added: district write-in totals (9,033 House, 6,809 Senate votes). The file has no Oregon write-in rows in any year, and only 8 states have any.
+- **Open decision:** 12 candidates were nominated by both major parties (House: Olson, Sprenger, Greg Smith, Barreto, Bentz as R+D; Malstrom, Witt, Gorsek as D+R. Senate: Baertschiger, Hansell R+D; Hass, Burdick D+R). The file stores one party per candidate, so each keeps the first-listed party, as in every Oregon year. Applying "any Democratic line counts as D" literally would move House D to 56.8 and Senate D to 60.1. Recommendation: keep the first-listed party, and state the rule that way in the paper.
+
+### Oregon 2016 State House as first found (now fixed, see above)
 - Democratic winners carry wrong labels: Williamson (HD36) Libertarian, Doherty (HD35) Independent, Greenlick (HD33) Republican. Witt (D, HD31) has 2,498 votes to Miller's 11,473, which looks like shifted votes.
 - Other gets about 9% of the statewide vote. The chamber-year is used in the paper and has no skip. The cross-year flip scan did not catch it.
 - The SOS PDF is blocked from Cowork. The agent prompt is in the master checklist; its input is `notes/oregon_2016_audit_input.csv`.

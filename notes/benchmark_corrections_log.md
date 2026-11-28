@@ -1,6 +1,6 @@
 # Benchmark corrections log
 
-`benchmark_corrections_log.csv` lists every cell-level change to the benchmark input files since each was first tracked in git (Jan 2, 2026), plus the uncommitted Nov 27, 2026 fixes (commit = `WORKTREE`).
+`benchmark_corrections_log.csv` lists every cell-level change to the benchmark input files since each was first tracked in git (Jan 2, 2026), with the Nov 27, 2026 fixes in commit 906458f. Rows with commit = `WORKTREE` are not committed yet.
 
 Files covered: the five Election Returns files (State legislative/constitutional, Governor, President, US House, US Senate), `CES_Reported_Errors.xlsx`, `skip_conditions_final.xlsx`, and `mixed_in_special_election_candidates.xlsx`.
 
