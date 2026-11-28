@@ -255,7 +255,30 @@ Agent output: `notes/agent_outputs/oregon_2016_audit.csv` and `_summary.md`. Sou
 - Added Bill Kennemer (R, HD39) 22,160. Fixed 15 names and the "State Senator Dsitrict 25" label.
 - Result: House D 50.49 / R 44.91 / Other 4.60 (was 46.49 / 44.23 / 9.28), equal to the official shares excluding write-ins. Senate moves under 0.05.
 - Not added: district write-in totals (9,033 House, 6,809 Senate votes). The file has no Oregon write-in rows in any year, and only 8 states have any.
-- **Open decision:** 12 candidates were nominated by both major parties (House: Olson, Sprenger, Greg Smith, Barreto, Bentz as R+D; Malstrom, Witt, Gorsek as D+R. Senate: Baertschiger, Hansell R+D; Hass, Burdick D+R). The file stores one party per candidate, so each keeps the first-listed party, as in every Oregon year. Applying "any Democratic line counts as D" literally would move House D to 56.8 and Senate D to 60.1. Recommendation: keep the first-listed party, and state the rule that way in the paper.
+- 12 candidates were nominated by both major parties (House: Olson, Sprenger, Greg Smith, Barreto, Bentz as R+D; Malstrom, Witt, Gorsek as D+R. Senate: Baertschiger, Hansell R+D; Hass, Burdick D+R). Under the cross-nomination rule below, both Oregon 2016 chambers are excluded from the party comparison.
+
+### D+R cross-nomination rule (decided Nov 27)
+- The fusion rule covers only minor-party lines: a D candidate who is also on the Working Families or Independent line counts as D. It says nothing about a candidate nominated by both Democrats and Republicans. The earlier wording "any Democratic line counts as D" was wrong and is withdrawn (it is still how `PrimaryParty` in `make_bp_prop_table()` is coded; it only acts on chamber-years that stay in under the rule below).
+- A D+R cross-nomination that is a data error gets fixed in the returns. A real one triggers the rule.
+- Rule (state legislature, party comparison): exclude the chamber-year when D+R cross-nominees hold at least 1% of the chamber vote, or enough to flip the D−R margin. This is the test already used for NH 2006 and WA 2012/2016. Below the threshold, cross-nominees count with their registered party. State legislatures have no candidate-level comparison, so CANDIDATE skip rows are added only for consistency.
+- Excluded: NY House 2008, 2012, 2016; NY Senate 2008, 2010 (flip: 0.81% vs a 0.44-point margin), 2012, 2020, 2022; SC 2012 Senate (Tom Young, 2.26%; possibly a data error, being verified); VT House and Senate 2006, 2008, 2014, 2020, 2022; OR House and Senate 2016, 2022; NH 2006 House (unchanged).
+- Back in (were excluded for any D+R candidate): CT 2008 House (Johnston, 0.66%), NY 2006 House (Seminerio, Cymbrowitz, Hikind, 0.84%), NY 2014 House (Kearns, 0.94%), NY 2014 Senate (Diaz, 0.79%), NY 2016 and 2018 Senate (Felder, 0.92% and 0.72%). All are registered Democrats with their larger vote on the D line. Felder caucused with Senate Republicans in 2013–2018; his votes count as D.
+- 748 of 803 chamber-years are now used. Known D+R candidates: `notes/dr_cross_nominees_known.csv` (132). An inventory agent is checking for hidden cases (other Oregon years, VT 2010–2018, other states) and verifying the known list.
+- Paper text: Supplement C's exclusion count and description of the fusion/cross-nomination exclusions need updating.
+
+### D+R cross-nomination inventory applied (Nov 28; commits 545bfa1, f93112f)
+- Code (545bfa1): `make_bp_prop_table()` no longer counts any D line as D. Minor-party lines still fold into the candidate's major party. A D+R cross-nominee (separate lines, or a party_original naming both parties) gets the party in `data/misc./cross_nominee_party.xlsx`; an unassigned one in a race that is not skipped stops the run. Tested in R against the previous version: identical shares in every non-skipped state-year. The agent on main is adding `check_cross_nominee_rule()` (uncommitted when f93112f was made); the f93112f data passes all four of its checks.
+- Inventory: `notes/agent_outputs/dr_cross_nominees_inventory.csv` (350 qualifying appearances; handoff notes beside it). 349 matched to our rows; the 202 that our file showed with one party now have their official nominations in party_original.
+- 30 more chamber-years excluded under the 1% rule: PA House 2006–2018 and Senate 2008–2016; OR House 2010, 2012, 2014, 2018, 2020 and Senate 2012, 2014, 2018; VT House and Senate 2010, 2012, 2016, 2018; NH Senate 2006 and 2014. VT is now excluded in every year, PA through 2018, OR except 2006 and 2008. 719 of 803 chamber-years are used.
+- SC 2012 Senate back in: the D+R "Tom Young" rows in SD26 were Nikki Setzler (D, 21,856) and Deedee Vaughters (R, 14,246); Young ran in SD24 (R/Petition).
+- Kept cross-nominees given their registered party (all in `cross_nominee_party.xlsx`, now 24 entries): NH House 2008 Stohl R, Garrity R, Wall D; 2010 and 2012 Wall D; 2014 Wall D, Ebel D, Kidder R; 2016 Wall, Ebel, Keans D; 2018 Bergeron, Wall D; MA 2014 Calter D; PA 2020 Longietti D, Heffley R. Effects: MA 2014 House D +0.71; NH House D +0.09 to +0.74 (2008–2016).
+- PA votes fixed: Sainato 2008 24,924 → 24,294; Eichelberger 2010 33,168 → 67,457 (Blair County was missing); Longietti 2020 28,297 → 28,282; Heffley 2020 28,398 → 28,339.
+- Open: Maine 2012 Senate District 8 (D+R status unresolved; one district is about 3% of the chamber vote, so a cross-nominee there would exclude the chamber-year); NH 2020 House (count unknown; other NH House years run 0.3–0.7%). States beyond the 12 audited case by case were only screened legally.
+
+### New problem: New Hampshire 2010 House is missing five counties
+- Belknap, Carroll, Cheshire, Coos and Grafton are absent: 66 districts and 1.47M votes, versus 102 districts and 2.67M in 2008. The source_url column says "outreach". The chamber-year is used in the paper. Coulombe (D/R, Coos 4, 2,699) cannot be added until Coos is present.
+- Our 2010 rows: `notes/nh_2010_house_ours.csv`. An agent prompt for the full official returns is in the master checklist.
+- District-count scan, other flags: MO and OK 2010 Senate have lost district labels (candidates and votes present); the other low counts look like unopposed seats left off the ballot. The Klarner check compares district counts.
 
 ### Oregon 2016 State House as first found (now fixed, see above)
 - Democratic winners carry wrong labels: Williamson (HD36) Libertarian, Doherty (HD35) Independent, Greenlick (HD33) Republican. Witt (D, HD31) has 2,498 votes to Miller's 11,473, which looks like shifted votes.
@@ -263,4 +286,4 @@ Agent output: `notes/agent_outputs/oregon_2016_audit.csv` and `_summary.md`. Sou
 - The SOS PDF is blocked from Cowork. The agent prompt is in the master checklist; its input is `notes/oregon_2016_audit_input.csv`.
 
 ### Still to do
-- JD: commit (and decide whether the backup folders are committed), re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, run the Klarner and Oregon prompts, and tell Matthew and Gabriel.
+- JD: run the cross-nomination inventory and Klarner prompts, re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel. The Nov 27 work is committed without the `_backup_*` folders.
