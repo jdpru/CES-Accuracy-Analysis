@@ -248,7 +248,27 @@ assign_president_candidate_numbers <- function(returns_data) {
     relocate(cand_num, .after = party_simplified)
 }
 
-make_bp_prop_table <- function(df) {
+#' Statewide party shares for state offices (State House, State Senate, AG, SoS)
+#'
+#' Fusion rule: a candidate's minor-party lines (Working Families, Independent,
+#' Conservative, ...) count toward that candidate's one major party.
+#'
+#' D+R cross-nominees (a candidate nominated by BOTH the Democratic and the
+#' Republican party, either as separate lines or as a combined label such as
+#' "Dem/Rep") are not covered by the fusion rule. Per the Nov 2026 rule, such a
+#' chamber-year is excluded in skip_conditions_final.xlsx when the
+#' cross-nominees hold >= 1% of the vote or could flip the D-R margin. Below
+#' that, each cross-nominee is assigned the party listed in
+#' data/misc./cross_nominee_party.xlsx (their registered party). A
+#' cross-nominee who is neither assigned nor in a skipped race stops the run.
+#'
+#' @param df Returns for one office.
+#' @param race_col CES party variable for this office (e.g. "ST_REP_PARTY_rc"),
+#'   used with skip_conditions for the cross-nominee check.
+#' @param skip_conditions skip_conditions_final.xlsx as read in analysisHQ.Rmd.
+#' @param cross_nominee_party data/misc./cross_nominee_party.xlsx.
+make_bp_prop_table <- function(df, race_col = NULL, skip_conditions = NULL,
+                               cross_nominee_party = NULL) {
   
   # ------------------------------------------------------------------
   # 1. Basic normalization
@@ -273,17 +293,63 @@ make_bp_prop_table <- function(df) {
       )
     )
   
-  # Now assign PrimaryParty
+  # Now assign PrimaryParty (fusion rule; D+R cross-nominees handled below)
+  po_lower <- tolower(as.character(df$party_original))
+  df$.dr_label <- !is.na(po_lower) & grepl("dem", po_lower) & grepl("rep", po_lower)
   df <- df %>%
     group_by(Year, State, office_district, district, candidate) %>%
     mutate(
+      .cross = (any(Party_Simplified == "Democrat") &
+                  any(Party_Simplified == "Republican")) | any(.dr_label),
       PrimaryParty = case_when(
+        .cross ~ "Cross-nominated",
         any(Party_Simplified == "Democrat") ~ "Democrat",
         any(Party_Simplified == "Republican") ~ "Republican",
         TRUE ~ "Other"
       )
     ) %>%
     ungroup()
+
+  # Below-threshold cross-nominees: use the assigned (registered) party
+  if (!is.null(cross_nominee_party) && nrow(cross_nominee_party) > 0) {
+    assigned <- cross_nominee_party %>%
+      transmute(
+        State = toupper(state),
+        Year = as.character(year),
+        office_district,
+        candidate,
+        .assigned = assigned_party
+      ) %>%
+      distinct()
+    df <- df %>%
+      left_join(assigned, by = c("State", "Year", "office_district", "candidate")) %>%
+      mutate(PrimaryParty = if_else(.cross & !is.na(.assigned), .assigned, PrimaryParty)) %>%
+      select(-.assigned)
+  }
+
+  # Any cross-nominee still unassigned must be in a skipped race
+  unresolved <- df %>%
+    filter(PrimaryParty == "Cross-nominated") %>%
+    distinct(State, Year, office_district, candidate)
+  if (nrow(unresolved) > 0 && !is.null(race_col) && !is.null(skip_conditions)) {
+    unresolved$skipped <- mapply(
+      function(st, yr) should_skip_race(st, as.numeric(yr), race_col, skip_conditions),
+      unresolved$State, unresolved$Year
+    )
+    live <- unresolved %>% filter(!skipped)
+    if (nrow(live) > 0) {
+      stop(paste0(
+        "D+R cross-nominee(s) in a race that is not skipped (", race_col, "): ",
+        paste(unique(paste(live$State, live$Year, live$candidate, sep = " ")), collapse = "; "),
+        ". Add a skip row (>= 1% of the vote or could flip the D-R margin) ",
+        "or an entry in data/misc./cross_nominee_party.xlsx."
+      ))
+    }
+  }
+  # Unassigned cross-nominees (skipped races only) are tallied as Other
+  df <- df %>%
+    mutate(PrimaryParty = if_else(PrimaryParty == "Cross-nominated", "Other", PrimaryParty)) %>%
+    select(-.cross, -.dr_label)
   
   
   # ------------------------------------------------------------------

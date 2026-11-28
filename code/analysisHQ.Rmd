@@ -228,6 +228,8 @@ NC_flag_df <- read.csv("data/misc./NC_responents_incorrect_CD.csv") %>%
 
 # This is a list of all the races that should be skipped because they were asked about in the CES but did not actually occur
 skip_conditions <- read.xlsx("data/misc./skip_conditions_final.xlsx")
+# Party assignments for D+R cross-nominees in chamber-years kept under the 1% rule
+cross_nominee_party <- read_excel("data/misc./cross_nominee_party.xlsx")
 ```
 
 ## CPS Datasets
@@ -1035,22 +1037,22 @@ president_candid_prop_table <- calculate_cand_num_proportions(President_0820_num
   )
 
 # State Senate
-state_senate_prop_table <- make_bp_prop_table(State_senate_full) %>%
+state_senate_prop_table <- make_bp_prop_table(State_senate_full, "ST_SENATOR_PARTY_rc", skip_conditions, cross_nominee_party) %>%
   mutate(Office = "State Senator") %>%   
   select(Office, everything())    
 
 # State House
-state_house_prop_table <- make_bp_prop_table(State_house_full) %>%
+state_house_prop_table <- make_bp_prop_table(State_house_full, "ST_REP_PARTY_rc", skip_conditions, cross_nominee_party) %>%
   mutate(Office = "State Representative") %>%   
   select(Office, everything())    
 
 # Attorney General
-attorney_general_prop_table <- make_bp_prop_table(Attorney_general_full) %>%
+attorney_general_prop_table <- make_bp_prop_table(Attorney_general_full, "AG_PARTY_rc", skip_conditions, cross_nominee_party) %>%
   mutate(Office = "Attorney General") %>%   
   select(Office, everything()) 
 
 # Secretary of State
-secretary_of_state_prop_table <- make_bp_prop_table(Secretary_of_state_full) %>%
+secretary_of_state_prop_table <- make_bp_prop_table(Secretary_of_state_full, "SECSTATE_PARTY_rc", skip_conditions, cross_nominee_party) %>%
   mutate(Office = "Secretary of State") %>%   
   select(Office, everything()) 
 
