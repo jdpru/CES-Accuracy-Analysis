@@ -1129,9 +1129,6 @@ candidate_name_crosswalk <- tibble::tribble(
   # Treat manually reviewed write-in variants as the same person.
   # Canonical version is the highest-vote observed version.
   2018, "RHODE ISLAND", "US SENATE", "statewide",
-  "FONTES, PATRICIA A.", "FONTES, PATRICIA",
-
-  2018, "RHODE ISLAND", "US SENATE", "statewide",
   "FONTES, PATRICIA J", "FONTES, PATRICIA",
 
   2018, "RHODE ISLAND", "US SENATE", "statewide",
@@ -1150,9 +1147,6 @@ candidate_name_crosswalk <- tibble::tribble(
   # House: Rhode Island 2018, District 1
   # Treat manually reviewed middle-initial variants as the same person.
   # Canonical version is the highest-vote observed version.
-  2018, "RHODE ISLAND", "US HOUSE", "1",
-  "Ugilmette, Daniel G.", "Ugilmette, Daniel",
-
   2018, "RHODE ISLAND", "US HOUSE", "1",
   "Ugilmette, Daniel J", "Ugilmette, Daniel"
 )

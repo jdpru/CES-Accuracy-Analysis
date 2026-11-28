@@ -1468,7 +1468,7 @@ candidate_benchmark_overrides <- tibble::tribble(
   2012, "MAINE",        "US Senate", "statewide", "CHARLES E. SUMMERS JR.",
   2012, "VERMONT",      "US Senate", "statewide", "JOHN MACGOVERN",
   2018, "MAINE",        "US Senate", "statewide", "ERIC L. BRAKEY",
-  2018, "VERMONT",      "US Senate", "statewide", "LAWRENCE # ZUPAN"
+  2018, "VERMONT",      "US Senate", "statewide", "LAWRENCE ZUPAN"
 )
 
 # -------------------------------------------------------------------
