@@ -1,0 +1,203 @@
+state,year,ch,name,nom,aff,v,our,our_dist,our_v,po,state_full,office
+NH,2006,S,Bob Letourneau,R/D,R,12554.0,Letourneau,State Senate - District No. 19,12554.0,Democratic Party,New Hampshire,State Senate
+NH,2006,S,Iris W. Estabrook,D/R,D,14740.0,Estabrook,State Senate - District No. 21,14740.0,Republican Party,New Hampshire,State Senate
+NH,2014,S,David Pierce,D/R,D,18474.0,David Pierce,State Senate District 5,18474.0,Independent/Not affiliated,New Hampshire,State Senate
+VT,2006,S,Claire Ayer,D/R,D,14512.0,Claire Ayer,State Senator Addison District,14512.0,Democratic Party,Vermont,State Senate
+VT,2006,S,Harold Giard,D/R,D,11854.0,Harold Giard,State Senator Addison District,11854.0,Democratic Party,Vermont,State Senate
+VT,2006,H,Albert C. Krawczyk,R/D,R,1080.0,Albert C. Krawczyk,State House of Representatives Bennington 2-2 District,1080.0,Republican Party,Vermont,State House
+VT,2006,H,Dexter Randall,P/D/R,P,1123.0,Dexter Randall,State House of Representatives Orleans-Franklin 1 District,1123.0,Progressive Party,Vermont,State House
+VT,2008,H,Albert Pearce,R/D,R,1958.0,Albert Pearce,State House of Representatives Franklin 6 District,1958.0,Republican Party,Vermont,State House
+VT,2010,S,ROBERT A. STARR,D/R,D,9902.0,Robert A. Starr,State Senator Essex-Orleans District,9902.0,Democratic Party,Vermont,State Senate
+VT,2010,S,VINCENT ILLUZZI,R/D,R,9231.0,Vincent Illuzzi,State Senator Essex-Orleans District,9231.0,Republican Party,Vermont,State Senate
+VT,2010,S,"RICHARD ""DICK"" MAZZA",D/R,D,7492.0,Richard Mazza,State Senator Grand Isle District,7492.0,Democratic Party,Vermont,State Senate
+VT,2010,H,HOWARD CRAWFORD,R/D,R,2015.0,Howard Crawford,State House of Representatives Caledonia 4 District,2015.0,Republican Party,Vermont,State House
+VT,2010,H,"WILLIAM ""BILL"" JOHNSON",R/D,R,1215.0,William F. Johnson,State House of Representatives Essex-Caledonia-Orleans District,1215.0,Republican Party,Vermont,State House
+VT,2010,H,NORMAN H. MCALLISTER,R/D,R,2019.0,Norman H. McAllister,State House of Representatives Franklin 6 District,2019.0,Republican Party,Vermont,State House
+VT,2010,H,"ALBERT ""CHUCK"" PEARCE",R/D,R,1745.0,Albert Pearce,State House of Representatives Franklin 6 District,1745.0,Republican Party,Vermont,State House
+VT,2010,H,MICHAEL J. MARCOTTE,R/D,R,2043.0,Michael J. Marcotte,State House of Representatives Orleans 2 District,2043.0,Republican Party,Vermont,State House
+VT,2010,H,DUNCAN F. KILMARTIN,R/D,R,1629.0,Duncan Kilmartin,State House of Representatives Orleans 2 District,1629.0,Republican Party,Vermont,State House
+VT,2010,H,"WILLIAM ""BILL"" CANFIELD",R/D,R,2092.0,William Canfield,State House of Representatives Rutland 2 District,2092.0,Republican Party,Vermont,State House
+VT,2010,H,"ROBERT ""BOB"" HELM",R/D,R,1923.0,Robert Helm,State House of Representatives Rutland 2 District,1923.0,Republican Party,Vermont,State House
+VT,2010,H,JAMES L. MCNEIL,R/D,R,1688.0,James L. McNeil,State House of Representatives Rutland 4 District,1688.0,Republican Party,Vermont,State House
+VT,2010,H,"CHARLES ""BUTCH"" SHAW",R/D,R,1302.0,Charles Shaw,State House of Representatives Rutland 6 District,1302.0,Republican Party,Vermont,State House
+VT,2010,H,JOE ACINAPURA,R/D,R,1258.0,Joe Acinapura,State House of Representatives Rutland 7 District,1258.0,Republican Party,Vermont,State House
+VT,2010,H,"THOMAS F. ""TOM"" KOCH",R/D,R,2700.0,Thomas F. Koch,State House of Representatives Washington 4 District,2700.0,Republican Party,Vermont,State House
+VT,2010,H,"FRANCIS ""TOPPER"" MCFAUN",R/D,R,2620.0,Francis McFaun,State House of Representatives Washington 4 District,2620.0,Republican Party,Vermont,State House
+VT,2012,S,KEVIN J. MULLIN,R/D,R,16606.0,Kevin J. Mullin,State Senator Rutland District,16606.0,Republican Party,Vermont,State Senate
+VT,2012,S,PEG FLORY,R/D,R,15936.0,Peg Flory,State Senator Rutland District,15936.0,Republican Party,Vermont,State Senate
+VT,2012,S,"WILLIAM ""BILL"" DOYLE",R/D/W,R,17179.0,William Bill Doyle,State Senator Washington District,17179.0,Republican Party,Vermont,State Senate
+VT,2012,H,DONALD H. TURNER JR,R/D,R,3144.0,Donald H. Turner,State House of Representatives Chittenden 10 District,3144.0,Republican Party,Vermont,State House
+VT,2012,H,CONNIE QUIMBY,R/D,R,943.0,Connie Quimby,State House of Representatives Essex-Caledonia District,943.0,Republican Party,Vermont,State House
+VT,2012,H,"EILEEN ""LYNN"" DICKINSON",R/D,R,1715.0,Eileen Dickinson,State House of Representatives Franklin 3-2 District,1715.0,Republican Party,Vermont,State House
+VT,2012,H,BRIAN K. SAVAGE,R/D,R,2453.0,Brian K. Savage,State House of Representatives Franklin 4 District,2453.0,Republican Party,Vermont,State House
+VT,2012,H,"ALBERT ""CHUCK"" PEARCE",R/D,R,1881.0,Albert Pearce,State House of Representatives Franklin 5 District,1881.0,Republican Party,Vermont,State House
+VT,2012,H,LYNN D. BATCHELOR,R/D,R,2548.0,Lynn D. Batchelor,State House of Representatives Orleans 1 District,2548.0,Republican Party,Vermont,State House
+VT,2012,H,LOREN T. SHAW,R/D,R,2473.0,Loren T. Shaw,State House of Representatives Orleans 1 District,2473.0,Republican Party,Vermont,State House
+VT,2012,H,MICHAEL J. MARCOTTE,R/D,R,1976.0,Michael J. Marcotte,State House of Representatives Orleans 2 District,1976.0,Republican Party,Vermont,State House
+VT,2012,H,DUNCAN KILMARTIN,R/D,R,1441.0,Duncan Kilmartin,State House of Representatives Orleans 2 District,1441.0,Republican Party,Vermont,State House
+VT,2012,H,VICKI STRONG,R/D,R,2571.0,Vicki Strong,State House of Representatives Orleans-Caledonia District,2571.0,Republican Party,Vermont,State House
+VT,2012,H,THOMAS P. TERENZINI,R/D,R,1897.0,Thomas P. Terenzini,State House of Representatives Rutland 4 District,1897.0,Republican Party,Vermont,State House
+VT,2012,H,"CHARLES ""BUTCH"" SHAW",R/D,R,2233.0,Charles Shaw,State House of Representatives Rutland 6 District,2233.0,Republican Party,Vermont,State House
+VT,2012,H,"THOMAS ""TOM"" F. KOCH",R/D,R,3160.0,Thomas F. Koch,State House of Representatives Washington 2 District,3160.0,Republican Party,Vermont,State House
+VT,2012,H,"FRANCIS ""TOPPER"" MCFAUN",R/D,R,2974.0,Francis McFaun,State House of Representatives Washington 2 District,2974.0,Republican Party,Vermont,State House
+VT,2014,S,RICHARD A. WESTMAN,R/D,R,6198.0,Richard A. Westman,State Senator Lamoille District,6198.0,Republican Party,Vermont,State Senate
+VT,2014,H,CONNIE QUIMBY,R/D,R,848.0,Connie Quimby,State House of Representatives Essex-Caledonia District,848.0,Republican Party,Vermont,State House
+VT,2014,H,BERNARD C. JUSKIEWICZ,R/D,R,1155.0,Bernard C. Juskiewicz,State House of Representatives Lamoille 3 District,1155.0,Republican Party,Vermont,State House
+VT,2014,H,LYNN D. BATCHELOR,R/D,R,1780.0,Lynn D. Batchelor,State House of Representatives Orleans 1 District,1780.0,Republican Party,Vermont,State House
+VT,2014,H,LOREN T. SHAW,R/D,R,1749.0,Loren T. Shaw,State House of Representatives Orleans 1 District,1749.0,Republican Party,Vermont,State House
+VT,2014,H,MICHAEL J. MARCOTTE,R/D,R,1486.0,Michael J. Marcotte,State House of Representatives Orleans 2 District,1486.0,Republican Party,Vermont,State House
+VT,2016,S,Jane Kitchel,D/R,D,12383.0,Jane Kitchel,State Senator Caledonia District,12383.0,Democratic Party,Vermont,State Senate
+VT,2016,S,Joe Benning,R/D,R,10908.0,Joe Benning,State Senator Caledonia District,10908.0,Republican Party,Vermont,State Senate
+VT,2016,S,"Richard ""Dick"" Mazza",D/R,D,9771.0,"Richard ""Dick"" Mazza",State Senator Grand Isle District,9771.0,Democratic Party,Vermont,State Senate
+VT,2016,H,Steve Beyor,R/D,R,1772.0,Steve Beyor,State House of Representatives Franklin 5 District,1772.0,Democratic Party,Vermont,State House
+VT,2016,H,Bernard C. Juskiewicz,R/D,R,2058.0,Bernard C. Juskiewicz,State House of Representatives Lamoille 3 District,2058.0,Republican Party,Vermont,State House
+VT,2016,H,Brian Smith,R/D,R,2607.0,Brian Smith,State House of Representatives Orleans 1 District,2607.0,Republican Party,Vermont,State House
+VT,2016,H,"Francis ""Topper"" McFaun",R/D,R,2945.0,"Francis ""Topper"" McFaun",State House of Representatives Washington 2 District,2945.0,Republican Party,Vermont,State House
+VT,2016,H,Tommy J. Walz,D/R,D,1728.0,Tommy J. Walz,State House of Representatives Washington 3 District,1728.0,Democratic Party,Vermont,State House
+VT,2016,H,"Michael ""Mike"" Hebert",R/D,R,1919.0,"Michael ""Mike"" Hebert",State House of Representatives Windham 1 District,1919.0,Republican Party,Vermont,State House
+VT,2016,H,Thomas A. Bock,D/R,D,1860.0,Thomas A. Bock,State House of Representatives Windsor 3-1 District,1860.0,Democratic Party,Vermont,State House
+VT,2018,S,JANE KITCHEL,D/R,D,10967.0,Jane Kitchel,Vermont State Senate Caledonia District,10967.0,Democratic Party,Vermont,State Senate
+VT,2018,S,JOE BENNING,R/D,R,9818.0,Joe Benning,Vermont State Senate Caledonia District,9818.0,Republican Party,Vermont,State Senate
+VT,2018,S,ROBERT A. STARR,D/R,D,9323.0,Robert Starr,Vermont State Senate Essex-Orleans District,9323.0,Democratic Party,Vermont,State Senate
+VT,2018,S,JOHN S. RODGERS,D/R,D,8799.0,John Rodgers,Vermont State Senate Essex-Orleans District,8799.0,Democratic Party,Vermont,State Senate
+VT,2018,S,"RICHARD ""DICK"" MAZZA",D/R,D,8253.0,Richard Mazza,Vermont State Senate Grand Isle District,8253.0,Democratic Party,Vermont,State Senate
+VT,2018,S,RICHARD A. WESTMAN,R/D,R,9099.0,Richard Westman,Vermont State Senate Lamoille District,9099.0,Republican Party,Vermont,State Senate
+VT,2018,H,MARY A. MORRISSEY,R/D,R,1810.0,Mary Morrissey,Vermont House of Representatives Bennington 2-2 District (Historical),1810.0,Republican Party,Vermont,State House
+VT,2018,H,CYNTHIA BROWNING,D/R,D,1938.0,Cynthia Browning,Vermont House of Representatives Bennington 4 District,1938.0,Democratic Party,Vermont,State House
+VT,2018,H,LINDA JOY SULLIVAN,D/R,D,1699.0,Linda Sullivan,Vermont House of Representatives Bennington Rutland District,1699.0,Democratic Party,Vermont,State House
+VT,2018,H,JESSICA BRUMSTED,D/R,D,1866.0,Jessica Brumsted,Vermont House of Representatives Chittenden 5-2 District (Historical),1866.0,Democratic Party,Vermont,State House
+VT,2018,H,"EILEEN ""LYNN"" DICKINSON",R/D,R,1215.0,Eileen Dickinson,Vermont House of Representatives Franklin 3-2 District (Historical),1215.0,Republican Party,Vermont,State House
+VT,2018,H,BRIAN K. SAVAGE,R/D,R,1793.0,Brian Savage,Vermont House of Representatives Franklin 4 District,1793.0,Republican Party,Vermont,State House
+VT,2018,H,DANIEL NOYES,D/R,D,2051.0,Daniel Noyes,Vermont House of Representatives Lamoille 2 District,2051.0,Democratic Party,Vermont,State House
+VT,2018,H,MATT HILL,D/R,D,1977.0,Matthew Hill,Vermont House of Representatives Lamoille 2 District,1977.0,Democratic Party,Vermont,State House
+VT,2018,H,BRIAN SMITH,R/D,R,1862.0,Brian Smith,Vermont House of Representatives Orleans 1 District,1862.0,Republican Party,Vermont,State House
+VT,2018,H,LYNN D. BATCHELOR,R/D,R,1721.0,Lynn Batchelor,Vermont House of Representatives Orleans 1 District,1721.0,Republican Party,Vermont,State House
+VT,2018,H,MICHAEL J. MARCOTTE,R/D,R,1951.0,Michael Marcotte,Vermont House of Representatives Orleans 2 District,1951.0,Republican Party,Vermont,State House
+VT,2018,H,"WOODMAN ""WOODY"" H. PAGE",R/D,R,1502.0,Woodman Page,Vermont House of Representatives Orleans 2 District,1502.0,Republican Party,Vermont,State House
+VT,2018,H,MARK HIGLEY,R/D,R,1359.0,Mark Higley,Vermont House of Representatives Orleans-Lamoille District,1359.0,Republican Party,Vermont,State House
+VT,2018,H,"LARRY ""COOPER"" CUPOLI",R/D,R,1206.0,Larry Cupoli,Vermont House of Representatives Rutland 5-2 District (Historical),1206.0,Republican Party,Vermont,State House
+VT,2018,H,"FRANCIS ""TOPPER"" MCFAUN",R/D,R,2198.0,Francis McFaun,Vermont House of Representatives Washington 2 District,2198.0,Republican Party,Vermont,State House
+VT,2020,S,RICHARD A. WESTMAN,R/D,R,11477.0,Richard Westman,Vermont State Senate Lamoille District,11477.0,Republican Party,Vermont,State Senate
+OR,2010,H,Lew Frederick,D/R/W,D,19821.0,Lew Frederick,State House of Representatives District 43,19821.0,Democratic Party,Oregon,State House
+OR,2010,H,Mike McLane,R/D,R,17204.0,Mike McLane,State House of Representatives District 55,17204.0,Republican Party,Oregon,State House
+OR,2012,H,Dennis Richardson,R/D,R,21284.0,Dennis Richardson,State House of Representatives District 4,21284.0,Republican Party,Oregon,State House
+OR,2012,H,Sal C Esquivel,R/D,R,16594.0,Sal C Esquivel,State House of Representatives District 6,16594.0,Republican Party,Oregon,State House
+OR,2012,H,Vic Gilliam,R/D,R,20824.0,Vic Gilliam,State House of Representatives District 18,20824.0,Republican Party,Oregon,State House
+OR,2012,H,Jules Kopel Bailey,D/W/R,D,27055.0,Jules KopelBailey,State House of Representatives District 42,27055.0,Democratic Party,Oregon,State House
+OR,2012,H,Lew Frederick,D/W/R,D,27623.0,Lew Frederick,State House of Representatives District 43,27623.0,Democratic Party,Oregon,State House
+OR,2012,H,Alissa Keny-Guyer,D/R/W,D,19945.0,Alissa KenyGuyer,State House of Representatives District 46,19945.0,Democratic Party,Oregon,State House
+OR,2012,H,Gene Whisnant,R/D,R,21675.0,Gene Whisnant,State House of Representatives District 53,21675.0,Republican Party,Oregon,State House
+OR,2012,H,Cliff Bentz,R/D,R,20310.0,Cliff Bentz,State House of Representatives District 60,20310.0,Republican Party,Oregon,State House
+OR,2012,S,Jackie Dingfelder,D/W/R,D,43582.0,Jackie Dingfelder,State Senator District 23,43582.0,Democratic Party,Oregon,State Senate
+OR,2012,S,Douglas K Whitsett,R/D,R,40658.0,Douglas K Whitsett,State Senator District 28,40658.0,Republican Party,Oregon,State Senate
+OR,2012,S,Ted Ferrioli,R/D,R,38678.0,Ted Ferrioli,State Senator District 30,38678.0,Republican Party,Oregon,State Senate
+OR,2014,H,Sal Esquivel,R/D/L,R,15329.0,Sal C Esquivel,State House of Representatives District 6,15329.0,Republican Party,Oregon,State House
+OR,2014,H,Cedric Hayden,R/D,R,16725.0,Cedric Hayden,State House of Representatives District 7,16725.0,Republican Party,Oregon,State House
+OR,2014,H,David Gomberg,D/I/R,D,16881.0,David Gomberg,State House of Representatives District 10,16881.0,Democratic Party,Oregon,State House
+OR,2014,H,Andy Olson,R/D/I,R,19048.0,Andy Olson,State House of Representatives District 15,19048.0,Republican Party,Oregon,State House
+OR,2014,H,Tobias Read,D/R,D,17621.0,Tobias Read,State House of Representatives District 27,17621.0,Democratic Party,Oregon,State House
+OR,2014,H,Jeff Barker,D/R/W,D,14582.0,Jeff Barker,State House of Representatives District 28,14582.0,Democratic Party,Oregon,State House
+OR,2014,H,Mitch Greenlick,D/R,D,19413.0,Mitch Greenlick,State House of Representatives District 33,19413.0,Democratic Party,Oregon,State House
+OR,2014,H,Margaret Doherty,D/R,D,18334.0,Margaret Doherty,State House of Representatives District 35,18334.0,Democratic Party,Oregon,State House
+OR,2014,H,Bill Kennemer,R/D/I,R,20041.0,Bill Kennemer,State House of Representatives District 39,20041.0,Republican Party,Oregon,State House
+OR,2014,H,Lew Frederick,D/R/W,D,21553.0,Lew Frederick,State House of Representatives District 43,21553.0,Democratic Party,Oregon,State House
+OR,2014,H,Barbara Smith Warner,D/W/R,D,18707.0,Barbara Smith Warner,State House of Representatives District 45,18707.0,Democratic Party,Oregon,State House
+OR,2014,H,Gene Whisnant,R/D,R,20173.0,Gene Whisnant,State House of Representatives District 53,20173.0,Republican Party,Oregon,State House
+OR,2014,H,Gail D Whitsett,R/L/D,R,16252.0,Gail D Whitsett,State House of Representatives District 56,16252.0,Republican Party,Oregon,State House
+OR,2014,H,Greg Smith,R/D,R,12637.0,Greg Smith,State House of Representatives District 57,12637.0,Republican Party,Oregon,State House
+OR,2014,H,John E Huffman,R/D,R,18325.0,John E Huffman,State House of Representatives District 59,18325.0,Republican Party,Oregon,State House
+OR,2014,S,Jackie Winters,R/D/I,R,38129.0,Jackie Winters,State Senator District 10,38129.0,Republican Party,Oregon,State Senate
+OR,2014,S,Betsy Johnson,D/R,D,34324.0,Betsy Johnson,State Senator District 16,34324.0,Democratic Party,Oregon,State Senate
+OR,2014,S,Richard Devlin,D/R/W,D,39529.0,Richard Devlin,State Senator District 19,39529.0,Democratic Party,Oregon,State Senate
+OR,2014,S,Rod Monroe,D/R/W,D,22491.0,Rod Monroe,State Senator District 24,22491.0,Democratic Party,Oregon,State Senate
+OR,2018,H,Duane A Stark,R/D/I,R,20751.0,Duane Stark,Oregon House of Representatives District 4,20751.0,Republican Party,Oregon,State House
+OR,2018,H,Jeff Barker,D/I/R,D,20789.0,Jeff Barker,Oregon House of Representatives District 28,20789.0,Democratic Party,Oregon,State House
+OR,2018,H,Andrea Salinas,D/I/R,D,25974.0,Andrea Salinas,Oregon House of Representatives District 38,25974.0,Democratic Party,Oregon,State House
+OR,2018,H,Karin Power,D/I/R,D,23638.0,Karin Power,Oregon House of Representatives District 41,23638.0,Democratic Party,Oregon,State House
+OR,2018,H,Greg Smith,R/D/I,R,15794.0,Greg Smith,Oregon House of Representatives District 57,15794.0,Republican Party,Oregon,State House
+OR,2018,H,Greg Barreto,R/D,R,19828.0,Greg Barreto,Oregon House of Representatives District 58,19828.0,Republican Party,Oregon,State House
+OR,2018,H,Lynn P Findley,R/D/I,R,18194.0,Lynn Findley,Oregon House of Representatives District 60,18194.0,Republican Party,Oregon,State House
+OR,2018,S,Betsy Johnson,D/I/R,D,50398.0,Betsy Johnson,Oregon State Senate District 16,50398.0,Democratic Party,Oregon,State Senate
+OR,2018,S,Elizabeth Steiner Hayward,D/I/R,D,46784.0,Elizabeth Steiner Hayward,Oregon State Senate District 17,46784.0,Democratic Party,Oregon,State Senate
+OR,2020,H,Ken Helm,D/W/R,D,26867.0,Ken Helm,Oregon House of Representatives District 34,26867.0,"Democratic Party, Working Families Party",Oregon,State House
+PA,2006,H,Mark Longietti,D/R,D,17756.0,Mark Longietti,State House of Representatives District 7,17756.0,Democratic Party,Pennsylvania,State House
+PA,2006,H,Chris Sainato,D/R,D,18397.0,Chris Sainato,State House of Representatives District 9,18397.0,Democratic Party,Pennsylvania,State House
+PA,2006,H,Jess Stairs,D/R,R,20334.0,Jess Stairs,State House of Representatives District 59,20334.0,Republican Party,Pennsylvania,State House
+PA,2006,H,Kathy L. Rapp,D/R,R,16168.0,Kathy L Rapp,State House of Representatives District 65,16168.0,Republican Party,Pennsylvania,State House
+PA,2006,H,Matthew E. Baker,D/R,R,17235.0,Matthew E Baker,State House of Representatives District 68,17235.0,Republican Party,Pennsylvania,State House
+PA,2006,H,Jim Wansacz,D/R,D,21199.0,Jim Wansacz,State House of Representatives District 114,21199.0,Democratic Party,Pennsylvania,State House
+PA,2008,S,Don White,D/R,R,97625.0,Don White,State Senator District 41,97625.0,Republican Party,Pennsylvania,State Senate
+PA,2008,H,Mark Longietti,D/R,D,25941.0,Mark Longietti,State House of Representatives District 7,25941.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Chris Sainato,D/R,D,24294.0,Chris Sainato,State House of Representatives District 9,24924.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Joseph F. Markosek,D/R,D,28916.0,Joseph F Markosek,State House of Representatives District 25,28916.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Jeffrey Pyle,D/R,R,24173.0,Jeffrey Pyle,State House of Representatives District 60,24173.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Dave Reed,D/R,R,24819.0,Dave Reed,State House of Representatives District 62,24819.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Kathy L. Rapp,D/R,R,22618.0,Kathy L Rapp,State House of Representatives District 65,22618.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Matthew E. Baker,D/R,R,24411.0,Matthew E Baker,State House of Representatives District 68,24411.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Gary Haluska,D/R,D,22601.0,Gary Haluska,State House of Representatives District 73,22601.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Dick L. Hess,D/R,R,25511.0,Dick L Hess,State House of Representatives District 78,25511.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Mark K. Keller,D/R,R,25334.0,Mark K Keller,State House of Representatives District 86,25334.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Mauree Gingrich,D/R,R,25647.0,Mauree Gingrich,State House of Representatives District 101,25647.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Ron Marsico,D/R,R,34732.0,Ron Marsico,State House of Representatives District 105,34732.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Ken Smith,D/R,D,24359.0,Ken Smith,State House of Representatives District 112,24359.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Todd A. Eachus,D/R,D,21093.0,Todd A Eachus,State House of Representatives District 116,21093.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Josh Shapiro,D/R,D,33165.0,Josh Shapiro,State House of Representatives District 153,33165.0,Democratic Party,Pennsylvania,State House
+PA,2008,H,Mario J. Civera Jr.,D/R,R,25981.0,Mario J Civera,State House of Representatives District 164,25981.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Dennis M. O'Brien,D/R,R,26337.0,Dennis M O'Brien,State House of Representatives District 169,26337.0,Republican Party,Pennsylvania,State House
+PA,2008,H,Mario M. Scavello,D/R,R,26386.0,Mario M Scavello,State House of Representatives District 176,26386.0,Republican Party,Pennsylvania,State House
+PA,2010,S,John H. Eichelberger Jr.,D/R,R,67457.0,John H Eichelberger,State Senator District 30,33168.0,Republican Party,Pennsylvania,State Senate
+PA,2010,S,Richard A. Kasunic,D/R,D,58000.0,Richard A Kasunic,State Senator District 32,58000.0,Democratic Party,Pennsylvania,State Senate
+PA,2010,S,Bob Robbins,D/R,R,59267.0,Bob Robbins,State Senator District 50,59267.0,Republican Party,Pennsylvania,State Senate
+PA,2010,H,Mark Longietti,D/R,D,16884.0,Mark Longietti,State House of Representatives District 7,16884.0,Democratic Party,Pennsylvania,State House
+PA,2010,H,Chris Sainato,D/R,D,15452.0,Chris Sainato,State House of Representatives District 9,15452.0,Democratic Party,Pennsylvania,State House
+PA,2010,H,Mike Reese,D/R,R,20437.0,Mike Reese,State House of Representatives District 59,20437.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Dave Reed,D/R,R,16057.0,Dave Reed,State House of Representatives District 62,16057.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Donna Oberlander,D/R,R,13866.0,Donna Oberlander,State House of Representatives District 63,13866.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Matthew E. Baker,D/R,R,16204.0,Matthew E Baker,State House of Representatives District 68,16204.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Carl Walker Metzgar,D/R,R,18252.0,Carl Walker Metzgar,State House of Representatives District 69,18252.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Frank Burns,D/R,D,18831.0,Frank Burns,State House of Representatives District 72,18831.0,Democratic Party,Pennsylvania,State House
+PA,2010,H,Dick L. Hess,D/R,R,18858.0,Dick L Hess,State House of Representatives District 78,18858.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Mark K. Keller,D/R,R,18595.0,Mark K Keller,State House of Representatives District 86,18595.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Ron Buxton,D/R,D,13348.0,Ron Buxton,State House of Representatives District 103,13348.0,Democratic Party,Pennsylvania,State House
+PA,2010,H,Marcia Hahn,D/R,R,22112.0,Marcia Hahn,State House of Representatives District 138,22112.0,Republican Party,Pennsylvania,State House
+PA,2010,H,Mario M. Scavello,D/R,R,14871.0,Mario M Scavello,State House of Representatives District 176,14871.0,Republican Party,Pennsylvania,State House
+PA,2012,S,Patricia H. Vance,R/D,R,123096.0,Patricia H Vance,State Senator District 31,123096.0,Republican Party,Pennsylvania,State Senate
+PA,2012,S,Kim L. Ward,R/D,R,92984.0,Kim L Ward,State Senator District 39,92984.0,Republican Party,Pennsylvania,State Senate
+PA,2012,H,Mark Longietti,R/D,D,24586.0,Mark Longietti,State House of Representatives District 7,24586.0,Democratic Party,Pennsylvania,State House
+PA,2012,H,Brian L. Ellis,R/D,R,25433.0,Brian L Ellis,State House of Representatives District 11,25433.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Jim Marshall,R/D,R,23250.0,Jim Marshall,State House of Representatives District 14,23250.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Matt Smith,R/D,D,30826.0,Matt Smith,State House of Representatives District 42,30826.0,Democratic Party,Pennsylvania,State House
+PA,2012,H,Jesse J. White,R/D,D,26314.0,Jesse J White,State House of Representatives District 46,26314.0,Democratic Party,Pennsylvania,State House
+PA,2012,H,Donna Oberlander,R/D,R,22069.0,Donna Oberlander,State House of Representatives District 63,22069.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Matthew E. Baker,R/D,R,22598.0,Matthew E Baker,State House of Representatives District 68,22598.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Carl W. Metzgar,R/D,R,24145.0,Carl W Metzgar,State House of Representatives District 69,24145.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Dick L. Hess,R/D,R,24864.0,Dick L Hess,State House of Representatives District 78,24864.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Sid Michaels Kavulich,R/D,D,24661.0,Sid Michaels Kavulich,State House of Representatives District 114,24661.0,Democratic Party,Pennsylvania,State House
+PA,2012,H,Karen Boback,R/D,R,24092.0,Karen Boback,State House of Representatives District 117,24092.0,Republican Party,Pennsylvania,State House
+PA,2012,H,Nick Miccarelli,R/D,R,25447.0,Nick Miccarelli,State House of Representatives District 162,25447.0,Republican Party,Pennsylvania,State House
+PA,2014,S,Lisa M. Boscola,R/D,D,54943.0,Lisa M Boscola,State Senator District 18,54943.0,Democratic Party,Pennsylvania,State Senate
+PA,2014,H,Mark A. Longietti,R/D,D,14930.0,Mark A Longietti,State House of Representatives District 7,14930.0,Democratic Party,Pennsylvania,State House
+PA,2014,H,James E. Marshall,R/D,R,17597.0,James E Marshall,State House of Representatives District 14,17597.0,Republican Party,Pennsylvania,State House
+PA,2014,H,Carl Walker Metzgar,R/D,R,17861.0,Carl Walker Metzgar,State House of Representatives District 69,17861.0,Republican Party,Pennsylvania,State House
+PA,2014,H,Thomas R. Sankey III,R/D,R,14971.0,Thomas R Sankey III,State House of Representatives District 73,14971.0,Republican Party,Pennsylvania,State House
+PA,2014,H,Tarah C. Toohil,R/D,R,11710.0,Tarah C Toohil,State House of Representatives District 116,11710.0,Republican Party,Pennsylvania,State House
+PA,2014,H,Jerome P. Knowles,R/D,R,15532.0,Jerome P Knowles,State House of Representatives District 124,15532.0,Republican Party,Pennsylvania,State House
+PA,2014,H,Nicholas Anthony Miccarelli,R/D,R,17902.0,Nicholas Anthony Miccarelli,State House of Representatives District 162,17902.0,Republican Party,Pennsylvania,State House
+PA,2016,S,Judith L. Schwank,D/R,D,98370.0,Judith L Schwank,State Senator District 11,98370.0,Democratic Party,Pennsylvania,State Senate
+PA,2016,S,Kim Ward,D/R,R,111696.0,Kim Ward,State Senator District 39,111696.0,Republican Party,Pennsylvania,State Senate
+PA,2016,H,Mark A. Longietti,D/R,D,27497.0,Mark A Longietti,State House of Representatives District 7,27497.0,Democratic Party,Pennsylvania,State House
+PA,2016,H,Christopher Sainato,D/R,D,24848.0,Christopher Sainato,State House of Representatives District 9,24848.0,Democratic Party,Pennsylvania,State House
+PA,2016,H,James E. Marshall,D/R,R,29499.0,James E Marshall,State House of Representatives District 14,29499.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Harold A. English,D/R,R,35575.0,Harold A English,State House of Representatives District 30,35575.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Anita Astorino Kulik,D/R,D,29949.0,Anita Astorino Kulik,State House of Representatives District 45,29949.0,Democratic Party,Pennsylvania,State House
+PA,2016,H,Matthew E. Baker,D/R,R,24920.0,Matthew E Baker,State House of Representatives District 68,24920.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Carl Walker Metzgar,D/R,R,28988.0,Carl Walker Metzgar,State House of Representatives District 69,28988.0,Republican Party,Pennsylvania,State House
+PA,2016,H,H. Scott Conklin,D/R,D,25387.0,H Scott Conklin,State House of Representatives District 77,25387.0,Democratic Party,Pennsylvania,State House
+PA,2016,H,Ronald S. Marsico,D/R,R,34353.0,Ronald S Marsico,State House of Representatives District 105,34353.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Karen Boback,D/R,R,24869.0,Karen Boback,State House of Representatives District 117,24869.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Jerome P. Knowles,D/R,R,26187.0,Jerome P Knowles,State House of Representatives District 124,26187.0,Republican Party,Pennsylvania,State House
+PA,2016,H,Gary W. Day,D/R,R,29870.0,Gary W Day,State House of Representatives District 187,29870.0,Republican Party,Pennsylvania,State House
+PA,2018,H,Mark Alfred Longietti,D/R,D,21573.0,Mark Longietti,Pennsylvania House of Representatives District 7,21573.0,Democratic Party,Pennsylvania,State House
+PA,2018,H,Aaron Joseph Bernstine,D/R,R,16090.0,Aaron Bernstine,Pennsylvania House of Representatives District 10,16090.0,Republican Party,Pennsylvania,State House
+PA,2018,H,Thomas R. Sankey III,D/R,R,19607.0,Thomas Sankey,Pennsylvania House of Representatives District 73,19607.0,Republican Party,Pennsylvania,State House
+PA,2018,H,Matthew M. Gabler,D/R,R,21725.0,Matt Gabler,Pennsylvania House of Representatives District 75,21725.0,Republican Party,Pennsylvania,State House
