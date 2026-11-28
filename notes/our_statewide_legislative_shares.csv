@@ -383,7 +383,7 @@ Missouri,2006,State Senate,17,476673.0,528121.0,47326.0,45.31,50.2,True
 Missouri,2008,State House,163,1384162.0,1241184.0,32028.0,52.09,46.71,True
 Missouri,2008,State Senate,17,661806.0,648148.0,15772.0,49.92,48.89,True
 Missouri,2010,State House,163,698064.0,1085289.0,31660.0,38.46,59.8,True
-Missouri,2010,State Senate,1,311264.0,585705.0,42272.0,33.14,62.36,True
+Missouri,2010,State Senate,17,311264.0,585705.0,42272.0,33.14,62.36,True
 Missouri,2012,State House,163,1003740.0,1447203.0,20321.0,40.62,58.56,True
 Missouri,2012,State Senate,17,536801.0,653296.0,3351.0,44.98,54.74,True
 Missouri,2014,State House,162,447077.0,833674.0,14890.0,34.51,64.34,True
@@ -414,15 +414,15 @@ Montana,2020,State House,100,202171.0,346429.0,7999.0,36.32,62.24,True
 Montana,2020,State Senate,25,92138.0,180596.0,4983.0,33.18,65.03,True
 Montana,2022,State House,100,151477.0,274897.0,4336.0,35.17,63.82,True
 Montana,2022,State Senate,27,84414.0,142720.0,0.0,37.16,62.84,True
-Nebraska,2006,State Senate,24,0.0,0.0,271180.0,0.0,0.0,True
-Nebraska,2008,State Senate,25,0.0,0.0,357023.0,0.0,0.0,True
+Nebraska,2006,State Senate,24,0.0,0.0,271180.0,0.0,0.0,False
+Nebraska,2008,State Senate,25,0.0,0.0,357023.0,0.0,0.0,False
 Nebraska,2010,State Senate,24,0.0,0.0,210343.0,0.0,0.0,False
-Nebraska,2012,State Senate,25,0.0,0.0,333076.0,0.0,0.0,True
-Nebraska,2014,State Senate,24,0.0,0.0,242881.0,0.0,0.0,True
-Nebraska,2016,State Senate,25,0.0,0.0,369739.0,0.0,0.0,True
-Nebraska,2018,State Senate,24,0.0,0.0,308181.0,0.0,0.0,True
-Nebraska,2020,State Senate,25,0.0,0.0,416449.0,0.0,0.0,True
-Nebraska,2022,State Senate,25,0.0,0.0,327012.0,0.0,0.0,True
+Nebraska,2012,State Senate,25,0.0,0.0,333076.0,0.0,0.0,False
+Nebraska,2014,State Senate,24,0.0,0.0,242881.0,0.0,0.0,False
+Nebraska,2016,State Senate,25,0.0,0.0,369739.0,0.0,0.0,False
+Nebraska,2018,State Senate,24,0.0,0.0,308181.0,0.0,0.0,False
+Nebraska,2020,State Senate,25,0.0,0.0,416449.0,0.0,0.0,False
+Nebraska,2022,State Senate,25,0.0,0.0,327012.0,0.0,0.0,False
 Nevada,2006,State House,42,276292.0,249332.0,14869.0,51.12,46.13,True
 Nevada,2006,State Senate,11,113470.0,182964.0,44607.0,33.27,53.65,True
 Nevada,2008,State House,42,441003.0,401443.0,32802.0,50.39,45.87,True
@@ -442,16 +442,16 @@ Nevada,2020,State Senate,10,321290.0,234367.0,16394.0,56.16,40.97,True
 Nevada,2022,State House,42,397353.0,535471.0,25095.0,41.48,55.9,True
 Nevada,2022,State Senate,11,201014.0,305964.0,3064.0,39.41,59.99,True
 New Hampshire,2006,State House,10,873343.0,790402.0,132738.0,48.61,44.0,False
-New Hampshire,2006,State Senate,24,210337.0,182614.0,0.0,53.53,46.47,False
-New Hampshire,2008,State House,102,1392691.0,1273957.0,7630.0,52.08,47.64,True
-New Hampshire,2008,State Senate,24,332788.0,306525.0,0.0,52.05,47.95,True
+New Hampshire,2006,State Senate,24,212523.0,180428.0,0.0,54.08,45.92,False
+New Hampshire,2008,State House,103,1384486.0,1318393.0,11553.0,51.0,48.57,True
+New Hampshire,2008,State Senate,24,330098.0,306525.0,2690.0,51.63,47.95,True
 New Hampshire,2010,State House,103,778767.0,1151106.0,6484.0,40.22,59.45,True
 New Hampshire,2010,State Senate,24,186093.0,252134.0,0.0,42.46,57.54,True
-New Hampshire,2012,State House,208,1039097.0,1079382.0,5177.0,48.93,50.83,True
+New Hampshire,2012,State House,204,1038412.0,1077070.0,10106.0,48.85,50.67,True
 New Hampshire,2012,State Senate,24,325063.0,312407.0,5765.0,50.54,48.57,True
-New Hampshire,2014,State House,187,598212.0,832631.0,10659.0,41.5,57.76,True
-New Hampshire,2014,State Senate,24,215070.0,230950.0,18474.0,46.3,49.72,False
-New Hampshire,2016,State House,204,1029644.0,1154818.0,4767.0,47.03,52.75,True
+New Hampshire,2014,State House,204,674073.0,872136.0,11666.0,43.27,55.98,True
+New Hampshire,2014,State Senate,24,233544.0,230950.0,0.0,50.28,49.72,False
+New Hampshire,2016,State House,204,1029644.0,1154813.0,4767.0,47.03,52.75,True
 New Hampshire,2016,State Senate,24,342052.0,346474.0,0.0,49.68,50.32,True
 New Hampshire,2018,State House,204,1013494.0,889902.0,11319.0,52.93,46.48,True
 New Hampshire,2018,State Senate,24,296608.0,253434.0,1461.0,53.78,45.95,True
@@ -554,7 +554,7 @@ Oklahoma,2006,State House,48,208681.0,237393.0,3461.0,46.42,52.81,True
 Oklahoma,2006,State Senate,15,142061.0,142459.0,0.0,49.93,50.07,True
 Oklahoma,2008,State House,51,304074.0,410839.0,6036.0,42.18,56.99,True
 Oklahoma,2010,State House,36,228830.0,262128.0,6871.0,45.97,52.65,True
-Oklahoma,2010,State Senate,1,81968.0,105804.0,0.0,43.65,56.35,True
+Oklahoma,2010,State Senate,10,81968.0,105804.0,0.0,43.65,56.35,True
 Oklahoma,2012,State House,34,190789.0,249708.0,0.0,43.31,56.69,True
 Oklahoma,2012,State Senate,12,134010.0,178109.0,12789.0,41.25,54.82,True
 Oklahoma,2014,State House,36,122085.0,172285.0,3575.0,40.98,57.82,True
@@ -740,7 +740,7 @@ Washington,2012,State House,98,2892897.0,2403343.0,128632.0,53.33,44.3,True
 Washington,2012,State Senate,26,712691.0,701658.0,47414.0,48.76,48.0,False
 Washington,2014,State House,98,1839583.0,1777919.0,168623.0,48.59,46.96,True
 Washington,2014,State Senate,25,544306.0,450064.0,0.0,54.74,45.26,True
-Washington,2016,State House,98,3130575.0,2459877.0,191235.0,54.15,42.55,True
+Washington,2016,State House,98,3130575.0,2459877.0,191235.0,54.15,42.55,False
 Washington,2016,State Senate,26,709898.0,711606.0,127697.0,45.82,45.93,False
 Washington,2018,State House,98,3440269.0,2214282.0,155351.0,59.21,38.11,True
 Washington,2018,State Senate,25,982741.0,516476.0,23245.0,64.55,33.92,True

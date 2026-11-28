@@ -1,0 +1,10 @@
+{
+  "input_rows": 3129,
+  "official_candidates": 3193,
+  "missing_candidates": 75,
+  "wrong_district_rows": 46,
+  "duplicate_rows": 9,
+  "nonballot_rows": 2,
+  "matches": 3004,
+  "mismatches": 123
+}

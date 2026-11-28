@@ -9,6 +9,7 @@ FILES={
  "data/Benchmarks/Election Returns/US_Senate_Returns_2006_2022.xlsx":MIT,
  "data/misc./CES_Reported_Errors.xlsx":[['Year','Race']],
  "data/misc./skip_conditions_final.xlsx":[['State','Year','Race','Skip?'],['State','Year','Race']],
+ "data/misc./cross_nominee_party.xlsx":[['state','year','candidate','assigned_party'],['state','year','candidate']],
  "data/misc./mixed_in_special_election_candidates.xlsx":[['state','year','office_district','candidate','votes'],['state','year','office_district','candidate']],
 }
 def norm(v):

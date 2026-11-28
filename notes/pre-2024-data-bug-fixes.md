@@ -287,3 +287,43 @@ Agent output: `notes/agent_outputs/oregon_2016_audit.csv` and `_summary.md`. Sou
 
 ### Still to do
 - JD: run the cross-nomination inventory and Klarner prompts, re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel. The Nov 27 work is committed without the `_backup_*` folders.
+
+## 11. Fixes applied Nov 28 (commits d5dd3bc, e54bc08, and the NH 2006–2016 commit)
+Cell-level record of everything below: `notes/benchmark_corrections_log.csv`. Backups: `_backup_2026-11-28*` beside each file (not committed).
+
+### Cleanup (d5dd3bc)
+- NE 2018 AG Argyrakis row deleted (withdrew; not on the ballot). GA 2012 HD30 and MI 2006 HD29 special flags set to False. 16 names damaged by the old find-and-replace restored.
+- Removal list: MA 2022 key fixed; 6 dead keys deleted (LA HD86 2018 ×2, PR ×4); 101 rows.
+- Federal files: `#`/`*` markers stripped from 7 US Senate names (override for VT 2018 Zupan updated); 17 US House names normalized, TX-3 Srivastava and OH-10 Esrati fixed, 48 contests' totalvotes set to the candidate sum; Governor "Gimenez, Carmen Jackie" and OTHER; President JACOB-FAMBRO. The President and Governor files were patched in the XML because openpyxl drops cached formula values.
+- OK 2014 AG skip reason rewritten (Pruitt unopposed; no AG votes in the returns).
+
+### New Hampshire 2010 House replaced (e54bc08)
+- The 526 unofficial "outreach" rows (five counties missing) were replaced by 750 rows from the official NH SOS county returns, final after recounts: 103 districts, 1,936,357 votes. Source and per-row pages: `notes/agent_outputs/nh_2010_house_official_candidates.csv` and `nh_2010_house_HANDOFF.md`; the returns' notes column cites it on every row.
+- Cross-nominees Coulombe (Coos 4) and Wall (Strafford 7), both Democrats, are in `cross_nominee_party.xlsx`.
+
+### Colorado, Georgia, MO/OK (e54bc08)
+- Source: official audit, `notes/agent_outputs/official_audit_2026-11-28/`.
+- CO 2010 AG: deleted the "Dan Maes / Tambor Williams" row (the governor ticket). CO SoS: deleted 2010 "Danny E. Stroud" (a House candidate) and a blank 2022 "Jeff Orrok" row; Pam Anderson 2022 1,045,482 → 1,045,582; Campbell → American Constitution Party; Thorne → Unaffiliated (write-in).
+- GA 2010 HD30: note that Dunahoo was the only candidate. MO and OK 2010 Senate district labels restored.
+
+### Skip file (e54bc08)
+- WA 2016 State House excluded under the hybrid-label rule: seven "Independent Democratic" party-preference candidates, 198,091 votes (3.4%). Same wording as WA Senate 2012/2016.
+- Nebraska: State Senate excluded explicitly in all nine years (nonpartisan ballot; the returns have no party labels), and the State House reasons now say there is no lower chamber. No result changes: CES left the State Senate item blank for Nebraska respondents in every year except 2010, which was already skipped.
+
+### New Hampshire 2006–2016 replaced with official returns
+- Source: NH SOS county and Senate returns (final after recounts), cross-checked to the Manual for the General Court. Audit package: `notes/agent_outputs/nh_2006_2016_audit/` (README; `vote_reconciliation.csv` bridges our old totals to the official ones with zero residual).
+- Replaced chamber-years: House 2008, 2012, 2014, 2016; Senate 2006, 2008, 2010, 2012, 2014, 2016 (3,129 old rows → 3,193 official rows).
+- What was wrong before: 2008 House 6 missing candidates, 27 wrong-district rows, a duplicate and 2 non-ballot rows; 2012 House 10 missing and 8 Strafford rows duplicated as Sullivan; 2014 House 59 missing candidates (116,363 votes); 2016 House one 5-vote error; 2006 Senate Letourneau/Estabrook parties reversed; 2008 Senate an Independent Moderate (2,690) counted as D; 2014 Senate Pierce (D+R) shown as Independent.
+- Statewide shares (D/R), before → after: 2008 House 52.08/47.64 → 51.00/48.57; 2008 Senate 52.05/47.95 → 51.63/47.95; 2012 House 48.93/50.83 → 48.85/50.67; 2014 House 41.50/57.76 → 43.27/55.98. 2016 House, 2010/2012/2016 Senate unchanged. 2006 and 2014 Senate stay excluded (D+R 6.9% and 4.0%).
+- Labels: a minor line plus one major party counts as that party (fusion rule): Roll, Stiller Ward (I+R, 2008), Lachance (U+R), Madigan (I+R, 2012) → R; Cheney (I+D, 2016) → D. D+R cross-nominees in the kept House years are 0.29–0.74% of the vote with no flip, so they count with their documented party; their `cross_nominee_party.xlsx` keys now use the official district strings.
+- Known gaps in the audit: the 2014 House all-vote figure of 1,559,968 is 17 votes off the selected candidate total plus scattering; Timothy J. Smith (Hillsborough 17) is 1,178 in the county recount but 1,188 in a Manual appendix (1,178 used).
+- Still unofficial: NH 2006 House (county-level aggregates, wrong election date; excluded) and NH 2018–2022 (not audited).
+
+### Klarner cross-check (findings; fixes pending the verification agent)
+- Compared every used chamber-year with Klarner's district totals: 93 used chamber-years flagged. Ours looks wrong in IL 2014 (both chambers, 27–29% of the vote), MD 2010 and 2014 (both chambers, about 20% low), OH 2010 Senate (Buehrer 8,579,800), IN 2006 Senate (one row shifted), CO 2010 Senate, UT 2006, KY 2006 Senate, OK 2008 and 2010 House, AK 2012, NH 2014 House (now fixed above), and party labels in MT 2008 House, NV 2008 Senate, TN 2012 Senate and SD 2006 Senate. SC 2008 is exactly 2× Klarner (unclear which is right).
+- Klarner is wrong for NH 2022, VT 2018 Senate and ID 2020 HD2B. Write-in and nonpartisan coding differences are left as they are.
+- Inputs for the verification agent: `notes/klarner_verify_districts.csv` (860 rows) and `notes/klarner_verify_chamber_years.csv` (67).
+
+### Still to do
+- JD: run the Klarner verification prompt; then apply its fixes and re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel.
+- Paper (via Sonnet subagent): the cross-nomination 1% rule, the hybrid-label rule (WA), Nebraska's exclusion, the SC 2012 House exclusion, the updated exclusion count, and a sentence on returns corrected from official sources.
