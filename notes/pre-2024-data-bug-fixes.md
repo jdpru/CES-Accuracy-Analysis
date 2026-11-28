@@ -8,7 +8,7 @@ Bugs that change the 2006–2022 numbers. Sections 1–6 are committed locally o
 
 These commits are NOT pushed: GitHub push is blocked from the Cowork sandbox, so JD needs to run `git push` from his own terminal. analysisHQ.Rmd and figuresHQ.ipynb need re-running.
 
-Section 10 (Nov 27) is applied to the data files but not committed.
+Section 10 (Nov 27) is committed in 906458f and a9f2c47.
 
 **Rule for all offices:** a candidate's minor-party (fusion) lines count toward that candidate and their major party. Where each office applies it:
 - House and Senate party tables: `calculate_state_level_party_proportions()`.
@@ -211,7 +211,7 @@ Files: party_label_audit.csv (1,539 rows + 11 missing lines), _summary, _missing
 - An independent cross-check needs an external dataset: Klarner State Legislative Election Returns 1967–2022 (Harvard Dataverse), which is blocked from Cowork.
   - Our statewide shares for every chamber-year are in notes/our_statewide_legislative_shares.csv (recomputed after the Nov 27 fixes), which goes to the agent with the comparison prompt.
 
-## 10. Fixes applied Nov 27 (NOT committed)
+## 10. Fixes applied Nov 27 (commits 906458f, a9f2c47)
 JD's decisions (Nov 27):
 1. Exclude same-day same-seat specials.
 2. Include November specials in seats with no regular race that day.
@@ -248,7 +248,7 @@ Backups of the pre-fix files: `_backup_2026-11-27/` beside each file. Cell-level
 - Party-flip scan: MI 2018 and MO 2012 no longer flag; the highest rate left is AL 2014 House at 6.5%.
 - Third-party-winner scan: only real independents remain, except Oregon 2016 State House.
 
-### Oregon 2016 audit results (applied Nov 27, NOT committed)
+### Oregon 2016 audit results (applied Nov 27, commit a9f2c47)
 Agent output: `notes/agent_outputs/oregon_2016_audit.csv` and `_summary.md`. Source: certified SOS results PDF (votes), SOS results site (nominations). Backup: `_backup_2026-11-27_oregon/`.
 - 11 party labels fixed: Verbeek → R; Greenlick, Doherty, Williamson, Southwick, Gallia → D; Hershiser, Cousineau, De Klotz → R; Haffner → Libertarian; Langley (Independent, Republican) → R under the fusion rule.
 - 11 vote counts fixed: HD30–33 carried the count from two candidates earlier (Mason, Witt, Miller, Bobek, Boone, Verbeek, Greenlick); HD3 Wilson and Johnson held HD5's counts; McMenamin 9,199 → 9,799 and Tlustos-Arnold 18,472 → 18,742 were typos.
