@@ -1,0 +1,463 @@
+state,year,office
+Alabama,2006,State House
+Alabama,2006,State Senate
+Alaska,2006,State House
+Alaska,2006,State Senate
+Alaska,2008,State House
+Alaska,2008,State Senate
+Alaska,2010,State House
+Alaska,2010,State Senate
+Alaska,2014,State House
+Alaska,2014,State Senate
+Alaska,2018,State House
+Alaska,2018,State Senate
+Alaska,2020,State House
+Alaska,2020,State Senate
+Arizona,2006,State House
+Arizona,2006,State Senate
+Arizona,2008,State House
+Arizona,2008,State Senate
+Arizona,2020,State House
+Arizona,2020,State Senate
+Arkansas,2006,State House
+Arkansas,2006,State Senate
+Arkansas,2012,State House
+Arkansas,2012,State Senate
+Arkansas,2014,State House
+Arkansas,2014,State Senate
+Arkansas,2016,State House
+Arkansas,2016,State Senate
+Arkansas,2018,State House
+Arkansas,2018,State Senate
+Arkansas,2020,State House
+Arkansas,2020,State Senate
+Arkansas,2022,State House
+Arkansas,2022,State Senate
+California,2006,State House
+California,2006,State Senate
+California,2008,State Senate
+California,2010,State House
+California,2012,State House
+California,2012,State Senate
+California,2014,State House
+California,2014,State Senate
+California,2016,State House
+California,2016,State Senate
+California,2018,State House
+California,2018,State Senate
+California,2020,State House
+California,2020,State Senate
+California,2022,State House
+California,2022,State Senate
+Colorado,2006,State House
+Colorado,2006,State Senate
+Colorado,2008,State House
+Colorado,2008,State Senate
+Colorado,2010,State House
+Colorado,2010,State Senate
+Colorado,2012,State House
+Colorado,2012,State Senate
+Colorado,2014,State House
+Colorado,2014,State Senate
+Colorado,2016,State Senate
+Colorado,2018,State House
+Colorado,2018,State Senate
+Colorado,2020,State House
+Colorado,2020,State Senate
+Colorado,2022,State House
+Colorado,2022,State Senate
+Connecticut,2006,State House
+Connecticut,2006,State Senate
+Connecticut,2008,State Senate
+Connecticut,2010,State House
+Connecticut,2010,State Senate
+Connecticut,2012,State House
+Connecticut,2012,State Senate
+Connecticut,2014,State House
+Connecticut,2014,State Senate
+Connecticut,2018,State House
+Connecticut,2018,State Senate
+Connecticut,2020,State House
+Connecticut,2020,State Senate
+Connecticut,2022,State Senate
+Delaware,2006,State House
+Delaware,2006,State Senate
+Delaware,2008,State House
+Delaware,2008,State Senate
+Delaware,2010,State House
+Delaware,2010,State Senate
+Delaware,2012,State House
+Delaware,2012,State Senate
+Delaware,2014,State House
+Delaware,2014,State Senate
+Delaware,2016,State House
+Delaware,2016,State Senate
+Delaware,2018,State House
+Delaware,2018,State Senate
+Delaware,2020,State House
+Delaware,2020,State Senate
+Delaware,2022,State House
+Delaware,2022,State Senate
+Florida,2006,State House
+Florida,2006,State Senate
+Florida,2008,State House
+Florida,2008,State Senate
+Florida,2014,State House
+Florida,2014,State Senate
+Florida,2020,State House
+Florida,2020,State Senate
+Georgia,2006,State House
+Georgia,2006,State Senate
+Georgia,2008,State House
+Georgia,2008,State Senate
+Georgia,2012,State House
+Georgia,2012,State Senate
+Georgia,2014,State House
+Georgia,2014,State Senate
+Georgia,2016,State House
+Georgia,2016,State Senate
+Georgia,2018,State House
+Georgia,2018,State Senate
+Georgia,2020,State House
+Georgia,2020,State Senate
+Georgia,2022,State House
+Georgia,2022,State Senate
+Hawaii,2006,State House
+Hawaii,2006,State Senate
+Hawaii,2008,State House
+Hawaii,2008,State Senate
+Hawaii,2010,State House
+Hawaii,2010,State Senate
+Hawaii,2012,State House
+Hawaii,2012,State Senate
+Hawaii,2014,State House
+Hawaii,2014,State Senate
+Hawaii,2016,State House
+Hawaii,2016,State Senate
+Hawaii,2018,State House
+Hawaii,2018,State Senate
+Hawaii,2020,State House
+Hawaii,2020,State Senate
+Hawaii,2022,State House
+Hawaii,2022,State Senate
+Idaho,2006,State House
+Idaho,2006,State Senate
+Idaho,2008,State Senate
+Idaho,2012,State Senate
+Idaho,2014,State House
+Idaho,2014,State Senate
+Idaho,2020,State House
+Idaho,2020,State Senate
+Idaho,2022,State House
+Idaho,2022,State Senate
+Illinois,2006,State House
+Illinois,2006,State Senate
+Illinois,2008,State House
+Illinois,2008,State Senate
+Illinois,2010,State Senate
+Illinois,2014,State House
+Illinois,2014,State Senate
+Illinois,2016,State House
+Illinois,2016,State Senate
+Illinois,2018,State House
+Illinois,2018,State Senate
+Illinois,2020,State House
+Illinois,2020,State Senate
+Indiana,2006,State House
+Indiana,2006,State Senate
+Indiana,2008,State House
+Indiana,2008,State Senate
+Indiana,2010,State Senate
+Indiana,2012,State Senate
+Indiana,2014,State House
+Indiana,2014,State Senate
+Indiana,2018,State House
+Indiana,2018,State Senate
+Indiana,2020,State House
+Indiana,2020,State Senate
+Indiana,2022,State Senate
+Iowa,2006,State House
+Iowa,2006,State Senate
+Iowa,2008,State House
+Iowa,2008,State Senate
+Iowa,2018,State House
+Iowa,2018,State Senate
+Kansas,2006,State House
+Kansas,2008,State House
+Kansas,2008,State Senate
+Kansas,2010,State House
+Kansas,2012,State House
+Kansas,2012,State Senate
+Kansas,2014,State House
+Kansas,2016,State House
+Kansas,2016,State Senate
+Kansas,2018,State House
+Kansas,2020,State House
+Kansas,2020,State Senate
+Kansas,2022,State House
+Kentucky,2006,State House
+Kentucky,2006,State Senate
+Kentucky,2008,State House
+Kentucky,2008,State Senate
+Kentucky,2010,State House
+Kentucky,2010,State Senate
+Kentucky,2012,State Senate
+Kentucky,2014,State House
+Kentucky,2014,State Senate
+Kentucky,2016,State House
+Kentucky,2016,State Senate
+Kentucky,2020,State House
+Kentucky,2020,State Senate
+Maine,2006,State House
+Maine,2006,State Senate
+Maine,2008,State House
+Maine,2008,State Senate
+Maine,2010,State Senate
+Maine,2014,State Senate
+Maine,2016,State House
+Maine,2018,State House
+Maine,2020,State House
+Maine,2022,State House
+Maryland,2006,State House
+Maryland,2006,State Senate
+Massachusetts,2006,State House
+Massachusetts,2006,State Senate
+Massachusetts,2012,State House
+Massachusetts,2012,State Senate
+Massachusetts,2014,State House
+Massachusetts,2014,State Senate
+Massachusetts,2018,State House
+Massachusetts,2018,State Senate
+Michigan,2006,State House
+Michigan,2006,State Senate
+Michigan,2008,State House
+Michigan,2010,State Senate
+Michigan,2014,State House
+Michigan,2014,State Senate
+Michigan,2018,State House
+Michigan,2018,State Senate
+Michigan,2020,State House
+Minnesota,2006,State House
+Minnesota,2006,State Senate
+Missouri,2006,State House
+Missouri,2006,State Senate
+Missouri,2010,State Senate
+Missouri,2012,State Senate
+Missouri,2014,State House
+Missouri,2014,State Senate
+Montana,2006,State House
+Montana,2006,State Senate
+Montana,2008,State House
+Montana,2008,State Senate
+Montana,2010,State House
+Montana,2010,State Senate
+Montana,2012,State House
+Montana,2012,State Senate
+Montana,2014,State House
+Montana,2014,State Senate
+Montana,2016,State House
+Montana,2016,State Senate
+Montana,2018,State House
+Montana,2018,State Senate
+Montana,2020,State House
+Montana,2020,State Senate
+Montana,2022,State House
+Montana,2022,State Senate
+Nevada,2006,State House
+Nevada,2006,State Senate
+Nevada,2008,State House
+Nevada,2008,State Senate
+Nevada,2010,State House
+Nevada,2010,State Senate
+Nevada,2012,State House
+Nevada,2012,State Senate
+Nevada,2014,State House
+Nevada,2014,State Senate
+Nevada,2016,State House
+Nevada,2016,State Senate
+Nevada,2018,State House
+Nevada,2018,State Senate
+Nevada,2020,State House
+Nevada,2020,State Senate
+Nevada,2022,State House
+Nevada,2022,State Senate
+New Hampshire,2008,State Senate
+New Hampshire,2012,State House
+New Hampshire,2018,State House
+New Hampshire,2018,State Senate
+New Jersey,2018,State House
+New Mexico,2006,State House
+New Mexico,2008,State House
+New Mexico,2008,State Senate
+New Mexico,2010,State House
+New Mexico,2012,State Senate
+New Mexico,2016,State House
+New Mexico,2016,State Senate
+New Mexico,2020,State House
+New Mexico,2020,State Senate
+New York,2006,State House
+New York,2006,State Senate
+New York,2014,State House
+New York,2014,State Senate
+New York,2018,State House
+New York,2018,State Senate
+North Carolina,2006,State House
+North Carolina,2006,State Senate
+North Carolina,2008,State House
+North Carolina,2008,State Senate
+North Carolina,2010,State House
+North Carolina,2010,State Senate
+North Carolina,2012,State Senate
+North Carolina,2014,State House
+North Carolina,2014,State Senate
+North Carolina,2016,State Senate
+North Carolina,2018,State House
+North Carolina,2018,State Senate
+North Carolina,2020,State Senate
+North Carolina,2022,State House
+North Dakota,2006,State House
+North Dakota,2006,State Senate
+North Dakota,2008,State House
+North Dakota,2008,State Senate
+North Dakota,2014,State House
+North Dakota,2014,State Senate
+North Dakota,2018,State House
+North Dakota,2018,State Senate
+Ohio,2006,State House
+Ohio,2006,State Senate
+Ohio,2008,State House
+Ohio,2008,State Senate
+Ohio,2010,State Senate
+Ohio,2012,State Senate
+Ohio,2014,State House
+Ohio,2014,State Senate
+Ohio,2018,State Senate
+Ohio,2020,State House
+Ohio,2020,State Senate
+Oklahoma,2006,State House
+Oklahoma,2006,State Senate
+Oklahoma,2008,State House
+Oklahoma,2010,State House
+Oklahoma,2010,State Senate
+Oklahoma,2012,State House
+Oklahoma,2012,State Senate
+Oklahoma,2014,State House
+Oklahoma,2014,State Senate
+Oklahoma,2016,State House
+Oklahoma,2016,State Senate
+Oklahoma,2018,State House
+Oklahoma,2018,State Senate
+Oklahoma,2020,State House
+Oklahoma,2020,State Senate
+Oklahoma,2022,State House
+Oklahoma,2022,State Senate
+Oregon,2006,State House
+Oregon,2006,State Senate
+Oregon,2008,State House
+Oregon,2008,State Senate
+Pennsylvania,2006,State Senate
+Pennsylvania,2018,State Senate
+Pennsylvania,2020,State House
+Pennsylvania,2020,State Senate
+Pennsylvania,2022,State House
+Pennsylvania,2022,State Senate
+Rhode Island,2006,State House
+Rhode Island,2006,State Senate
+Rhode Island,2008,State House
+Rhode Island,2008,State Senate
+Rhode Island,2010,State House
+Rhode Island,2010,State Senate
+Rhode Island,2014,State House
+Rhode Island,2014,State Senate
+Rhode Island,2018,State House
+Rhode Island,2018,State Senate
+South Carolina,2006,State House
+South Carolina,2008,State House
+South Carolina,2008,State Senate
+South Carolina,2018,State House
+South Dakota,2006,State House
+South Dakota,2006,State Senate
+South Dakota,2008,State House
+South Dakota,2008,State Senate
+South Dakota,2010,State House
+South Dakota,2010,State Senate
+South Dakota,2012,State House
+South Dakota,2012,State Senate
+South Dakota,2014,State House
+South Dakota,2014,State Senate
+South Dakota,2016,State House
+South Dakota,2016,State Senate
+South Dakota,2018,State House
+South Dakota,2018,State Senate
+South Dakota,2020,State House
+South Dakota,2020,State Senate
+South Dakota,2022,State House
+South Dakota,2022,State Senate
+Tennessee,2006,State House
+Tennessee,2006,State Senate
+Tennessee,2008,State House
+Tennessee,2012,State House
+Tennessee,2012,State Senate
+Tennessee,2018,State House
+Tennessee,2018,State Senate
+Tennessee,2020,State House
+Tennessee,2020,State Senate
+Texas,2006,State House
+Texas,2006,State Senate
+Texas,2008,State House
+Texas,2008,State Senate
+Texas,2014,State Senate
+Texas,2016,State Senate
+Texas,2018,State Senate
+Texas,2020,State House
+Texas,2020,State Senate
+Texas,2022,State House
+Texas,2022,State Senate
+Utah,2006,State House
+Utah,2006,State Senate
+Utah,2008,State Senate
+Utah,2010,State Senate
+Utah,2012,State House
+Utah,2014,State House
+Utah,2014,State Senate
+Utah,2020,State House
+Utah,2020,State Senate
+Washington,2006,State House
+Washington,2006,State Senate
+Washington,2008,State House
+Washington,2008,State Senate
+Washington,2010,State House
+Washington,2010,State Senate
+Washington,2012,State House
+Washington,2014,State Senate
+Washington,2018,State House
+West Virginia,2006,State House
+West Virginia,2006,State Senate
+West Virginia,2008,State House
+West Virginia,2008,State Senate
+West Virginia,2010,State House
+West Virginia,2010,State Senate
+West Virginia,2012,State House
+West Virginia,2012,State Senate
+West Virginia,2014,State House
+West Virginia,2014,State Senate
+West Virginia,2016,State House
+West Virginia,2016,State Senate
+West Virginia,2018,State House
+West Virginia,2018,State Senate
+West Virginia,2020,State House
+West Virginia,2020,State Senate
+West Virginia,2022,State House
+West Virginia,2022,State Senate
+Wisconsin,2006,State House
+Wisconsin,2006,State Senate
+Wisconsin,2008,State House
+Wisconsin,2008,State Senate
+Wyoming,2006,State House
+Wyoming,2006,State Senate
+Wyoming,2008,State House
+Wyoming,2008,State Senate
+Wyoming,2012,State House
+Wyoming,2012,State Senate
+Wyoming,2018,State House
+Wyoming,2018,State Senate

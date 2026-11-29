@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-11-29T06:21:06.490Z",
+  "counts": {
+    "A": 245,
+    "B": 47,
+    "C": 462,
+    "district_details": 13018,
+    "failed_attempts": 362,
+    "failed_unique_urls": 313,
+    "validation_issues": 0
+  },
+  "A_verdicts": {
+    "klarner_correct": 175,
+    "klarner_wrong": 45,
+    "unchecked": 23,
+    "source_conflict": 2
+  },
+  "B_verdicts": {
+    "verified_correct": 47
+  },
+  "C_publication": {
+    "yes": 191,
+    "unknown": 122,
+    "no": 149
+  },
+  "major_party_nominees": [],
+  "unresolved_rows": 168,
+  "caveat_rows": 409
+}
