@@ -1,0 +1,137 @@
+item,state,year,office,districts,issue,our_office_district,candidate,party_original,votes,special_election
+S1,Florida,2010,State Senate,27,Special and regular contest in the same district,State Senator 27,Kevin Rader,Democratic Party,67621.0,False
+S1,Florida,2010,State Senate,27,Special and regular contest in the same district,State Senator 27,Lizbeth Benacquisto,Republican Party,79750.0,False
+S2,Hawaii,2010,State Senate,22,Special and regular contest in the same district,"State Senator, Dist 22","AKI, Charles (Bo)",Republican Party,3576.0,False
+S2,Hawaii,2010,State Senate,22,Special and regular contest in the same district,"State Senator, Dist 22","DELA CRUZ, Donovan",Democratic Party,8738.0,False
+S3,Hawaii,2020,State Senate,16,Special and regular contest in the same district,Hawaii State Senate District 16,Bennette Misalucha,Democratic Party,11508.0,
+S3,Hawaii,2020,State Senate,16,Special and regular contest in the same district,Hawaii State Senate District 16,Kelly Puamailani Kitashima,Republican Party,10335.0,
+S3,Hawaii,2020,State Senate,16,Special and regular contest in the same district,Hawaii State Senate District 16,Lance Tashima,Nonpartisan,,
+S4,Nevada,2012,State Senate,9,Special and regular contest in the same district,"State Senate, District 9","JONES, JUSTIN C.",Democrat,21849.0,False
+S4,Nevada,2012,State Senate,9,Special and regular contest in the same district,"State Senate, District 9","ST. MARTIN, MARI NAKASHIMA",Republican,21548.0,False
+S5,Utah,2012,State Senate,28,Special and regular contest in the same district,State Senator District 28,Evan J Vickers,Republican Party,28073.0,False
+S5,Utah,2012,State Senate,28,Special and regular contest in the same district,State Senator District 28,Geoffrey L Chestfun,Democratic Party,5894.0,False
+S6,Washington,2014,State Senate,28,Special and regular contest in the same district,State Senator District 28,Steve O'Ban,Republican Party,20945.0,False
+S6,Washington,2014,State Senate,28,Special and regular contest in the same district,State Senator District 28,Tami Green,Democratic Party,17503.0,False
+S7,West Virginia,2010,State Senate,10,Special and regular contest in the same district,State Senator District 10,Johnny Robert Barnes,Republican Party,13067.0,False
+S7,West Virginia,2010,State Senate,10,Special and regular contest in the same district,State Senator District 10,Mark Edward Wills,Democratic Party,14029.0,False
+S7,West Virginia,2010,State Senate,10,Special and regular contest in the same district,State Senator District 10,Philip L. Stevens,Republican Party,12900.0,False
+S7,West Virginia,2010,State Senate,10,Special and regular contest in the same district,State Senator District 10,Ronald F. Miller,Democratic Party,14093.0,False
+S8,West Virginia,2016,State Senate,3,Two contests in the same district,State Senator District 3,BRADLEY VANZILE,Democratic Party,14826.0,False
+S8,West Virginia,2016,State Senate,3,Two contests in the same district,State Senator District 3,DONNA J. BOLEY,Republican Party,27172.0,False
+S8,West Virginia,2016,State Senate,3,Two contests in the same district,State Senator District 3,GREGORY K. SMITH,Democratic Party,19125.0,False
+S8,West Virginia,2016,State Senate,3,Two contests in the same district,State Senator District 3,MIKE AZINGER,Republican Party,23034.0,False
+O1,Texas,2018,State Senate,6,Possibly a special held on another date,Texas State Senate District 6,Ana Hernandez,Democratic Party,3670.0,False
+O1,Texas,2018,State Senate,6,Possibly a special held on another date,Texas State Senate District 6,Carol Alvarado,Democratic Party,7602.0,False
+O1,Texas,2018,State Senate,6,Possibly a special held on another date,Texas State Senate District 6,Martha Fierro,Republican Party,3493.0,False
+O1,Texas,2018,State Senate,6,Possibly a special held on another date,Texas State Senate District 6,Mia Mundy,Democratic Party,319.0,False
+O2,Missouri,2018,State Senate,17,Possibly a special held on another date,Missouri State Senate District 17,Kevin Corlew,Republican Party,9923.0,False
+O2,Missouri,2018,State Senate,17,Possibly a special held on another date,Missouri State Senate District 17,Lauren Arthur,Democratic Party,14675.0,False
+O3,Tennessee,2018,State Senate,14,Possibly a special held on another date,Tennessee State Senate District 14,Gayle Jordan,Democratic Party,5180.0,False
+O3,Tennessee,2018,State Senate,14,Possibly a special held on another date,Tennessee State Senate District 14,Shane Reeves,Republican Party,13140.0,False
+R1,California,2020,State Senate,28,Off-date special removed; regular November contest?,California State Senate District 28,Elizabeth Romero,Democratic Party,85311.0,
+R1,California,2020,State Senate,28,Off-date special removed; regular November contest?,California State Senate District 28,Melissa Melendez,Republican Party,105940.0,
+R2,Pennsylvania,2020,State Senate,48,Off-date special removed; regular November contest?,Pennsylvania State Senate District 48,David Arnold,Republican Party,18234.0,
+R2,Pennsylvania,2020,State Senate,48,Off-date special removed; regular November contest?,Pennsylvania State Senate District 48,Michael Schroeder,Democratic Party,9950.0,
+R3,Pennsylvania,2022,State Senate,5,Off-date special removed; regular November contest?,Pennsylvania State Senate District 5,Jimmy Dillon,Democratic Party,17339.0,
+R3,Pennsylvania,2022,State Senate,5,Off-date special removed; regular November contest?,Pennsylvania State Senate District 5,Sam Oropeza,Republican Party,13246.0,
+R3,Pennsylvania,2022,State Senate,5,Off-date special removed; regular November contest?,Pennsylvania State Senate District 5,Shawn Dillon,Democratic Party,,
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Carlos Antonio Raymond,Republican Party,920.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Charles Urbina Jones,Democratic Party,789.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Jesse Alaniz,Republican Party,461.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Pete Gallego,Democratic Party,7580.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Peter P. Flores,Republican Party,9003.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Roland Gutierrez,Democratic Party,6389.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Tomas Uresti,Democratic Party,799.0,False
+R4,Texas,2018,State Senate,19,Off-date special removed; regular November contest?,Texas State Senate District 19,Tony Valdivia,Libertarian Party,266.0,False
+R5,Florida,2018,State Senate,31,Off-date special removed; regular November contest?,Florida State Senate District 31,Lori Berman,Democratic Party,22872.0,False
+R5,Florida,2018,State Senate,31,Off-date special removed; regular November contest?,Florida State Senate District 31,Tami Donnally,Republican Party,7704.0,False
+R6,Oklahoma,2018,State Senate,27,Off-date special removed; regular November contest?,Oklahoma State Senate District 27,Amber Jensen,Democratic Party,2918.0,False
+R6,Oklahoma,2018,State Senate,27,Off-date special removed; regular November contest?,Oklahoma State Senate District 27,Casey Murdock,Republican Party,6190.0,False
+R7,Wisconsin,2018,State Senate,10,Off-date special removed; regular November contest?,Wisconsin State Senate District 10,Adam Jarchow,Republican Party,9909.0,False
+R7,Wisconsin,2018,State Senate,10,Off-date special removed; regular November contest?,Wisconsin State Senate District 10,Brian Corriea,Libertarian Party,273.0,False
+R7,Wisconsin,2018,State Senate,10,Off-date special removed; regular November contest?,Wisconsin State Senate District 10,Patty Schachtner,Democratic Party,12249.0,False
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 7,Beth McCann,Democratic Party,19897.0,
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 7,Pauline Olvera,Republican Party,5616.0,
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 8,Joe Miklosi,Democratic Party,14205.0,
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 8,ThereseMarie O'Sullivan,Republican Party,3329.0,
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 9,Greg Brophy,Republican Party,34632.0,
+E1,Colorado,2010,State House,7;8;9,Senate row (Brophy) in House HD9; HD7-9 labels look scrambled,STATE REPRESENTATIVE DISTRICT 9,"Robert J. ""Bob"" Lane",Republican Party,8888.0,
+E1b,Colorado,2010,State Senate,1,Senate SD1 (for comparison with E1),STATE SENATE DISTRICT 1,Greg Brophy,Republican Party,34632.0,False
+E1b,Colorado,2010,State Senate,1,Senate SD1 (for comparison with E1),STATE SENATE DISTRICT 1,Michael Bowman,Democratic Party,10080.0,False
+E2,Idaho,2008,State House,33,Seat A holds the Senate LD33 candidates,State Representative A / Legislative District 33,Bart M. Davis,Republican Party,9456.0,False
+E2,Idaho,2008,State House,33,Seat A holds the Senate LD33 candidates,State Representative A / Legislative District 33,Neil M. Williams,Democratic Party,5136.0,False
+E2,Idaho,2008,State House,33,Seat A holds the Senate LD33 candidates,State Representative B / Legislative District 33,John McGimpsey,Democratic Party,6605.0,False
+E2,Idaho,2008,State House,33,Seat A holds the Senate LD33 candidates,State Representative B / Legislative District 33,Russ Mathews,Republican Party,7952.0,False
+E3,South Carolina,2014,State House,122;123;124,"Votes look shifted by one row; 45,049 in HD124",State House of Representatives District 122,Bill Bowers,Democratic Party,9744.0,False
+E3,South Carolina,2014,State House,122;123;124,"Votes look shifted by one row; 45,049 in HD124",State House of Representatives District 123,Jeff Bradley,Republican Party,7340.0,False
+E3,South Carolina,2014,State House,122;123;124,"Votes look shifted by one row; 45,049 in HD124",State House of Representatives District 124,Shannon S Erickson,Republican Party,45049.0,False
+E4,Arizona,2018,State House,27,"Bolding 29,360 vs Klarner 28,360",Arizona House of Representatives District 27,Diego Rodriguez,Democratic Party,31521.0,False
+E4,Arizona,2018,State House,27,"Bolding 29,360 vs Klarner 28,360",Arizona House of Representatives District 27,Reginald Bolding,Democratic Party,29360.0,False
+E5,North Carolina,2022,State Senate,14,"Chris Baker 18,738 equals another candidate's votes; Klarner 18,378",North Carolina State Senate District 14,Chris Baker,Republican Party,18738.0,
+E5,North Carolina,2022,State Senate,14,"Chris Baker 18,738 equals another candidate's votes; Klarner 18,378",North Carolina State Senate District 14,Dan Blue,Democratic Party,45020.0,
+E5,North Carolina,2022,State Senate,14,"Chris Baker 18,738 equals another candidate's votes; Klarner 18,378",North Carolina State Senate District 14,Matthew Laszacs,Libertarian Party,1875.0,
+E6,Ohio,2008,State House,77;78,Totals about a quarter of normal; one county only?,State Representative District 77,James Zehringer,Republican Party,13024.0,
+E6,Ohio,2008,State House,77;78,Totals about a quarter of normal; one county only?,State Representative District 78,John Adams,Republican Party,12566.0,
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 110th Assembly District,Dave M. Feiden,Conservative Party,1670.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 110th Assembly District,Dave M. Feiden,Republican Party,15927.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 110th Assembly District,Phillip G. Steck,Democratic Party,23892.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 110th Assembly District,Phillip G. Steck,Independence Party,862.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 110th Assembly District,Phillip G. Steck,Working Families Party,2272.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 115th Assembly District,D. Billy Jones,Democratic Party,971.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 115th Assembly District,D. Billy Jones,Independence Party,124.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 115th Assembly District,D. Billy Jones,Working Families Party,262.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 116th Assembly District,Alex V. Hammond,Democratic Party,8497.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 116th Assembly District,Mark C. Walczyk,Conservative Party,1413.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 116th Assembly District,Mark C. Walczyk,Independence Party,545.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 116th Assembly District,Mark C. Walczyk,Republican Party,15653.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 119th Assembly District,John S. Zielinski,Republican Party,18233.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 119th Assembly District,Marianne Buttenschon,Democratic Party,23904.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 119th Assembly District,Marianne Buttenschon,Independence Party,1906.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 119th Assembly District,Michael C. Gentile,SAM,273.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 124th Assembly District,Christopher S. Friend,Conservative Party,33791.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 124th Assembly District,Christopher S. Friend,Independence Party,2681.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 124th Assembly District,Christopher S. Friend,Republican Party,21053.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 139th Assembly District,Mark E. Glogowski,Libertarian Party,2051.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 139th Assembly District,Stephen M. Hawley,Conservative Party,2676.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 139th Assembly District,Stephen M. Hawley,Independence Party,1305.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 139th Assembly District,Stephen M. Hawley,Republican Party,19347.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 64th Assembly District,Brandon S. Patterson,Democratic Party,7086.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 64th Assembly District,Brandon S. Patterson,Independence Party,126.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 64th Assembly District,Michael Tannousis,Conservative Party,507.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 64th Assembly District,Michael Tannousis,Republican Party,3744.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Ann M. Brancato,Democratic Party,24542.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Ann M. Brancato,Working Families Party,1483.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Michael A. Durso,Conservative Party,3737.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Michael A. Durso,Independence Party,645.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Michael A. Durso,Libertarian Party,344.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 9th Assembly District,Michael A. Durso,Republican Party,38614.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 98th Assembly District,Karl A. Brabenec,Conservative Party,3276.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 98th Assembly District,Karl A. Brabenec,Independence Party,2115.0,False
+E7,New York,2020,State House,9;64;98;110;115;116;119;124;139,Major candidates or party lines missing,Member of Assembly 98th Assembly District,Karl A. Brabenec,Republican Party,27610.0,False
+E8,Minnesota,2006,State Senate,34,District missing from our file,(none in our file),,,,
+E9,Kansas,2016,State Senate,13,District missing from our file,(none in our file),,,,
+E10,Iowa,2008,State House,15;63;74;77;93,One of two candidates missing,State Representative District 015,BRIAN J. QUIRK,Democratic Party,9679.0,False
+E10,Iowa,2008,State House,15;63;74;77;93,One of two candidates missing,State Representative District 063,SCOTT RAECKER,Republican Party,12599.0,False
+E10,Iowa,2008,State House,15;63;74;77;93,One of two candidates missing,State Representative District 074,MARK DAVITT,Republican Party,8683.0,False
+E10,Iowa,2008,State House,15;63;74;77;93,One of two candidates missing,State Representative District 077,MARY MASCHER,Democratic Party,11284.0,False
+E10,Iowa,2008,State House,15;63;74;77;93,One of two candidates missing,State Representative District 093,MARY GASKILL,Democratic Party,8548.0,False
+E11,Missouri,2014,State House,47;51;149;163,HD163 missing; others lack a candidate,State Representative - District 149,Bill Burlison,Democratic Party,2770.0,False
+E11,Missouri,2014,State House,47;51;149;163,HD163 missing; others lack a candidate,State Representative - District 47,John Wright,Democratic Party,4746.0,False
+E11,Missouri,2014,State House,47;51;149;163,HD163 missing; others lack a candidate,State Representative - District 51,Bill Wayne,Libertarian Party,431.0,False
+E11,Missouri,2014,State House,47;51;149;163,HD163 missing; others lack a candidate,State Representative - District 51,Dean A. Dohrman,Republican Party,4727.0,False
+E12,Illinois,2012,State House,97;98;104,D/R labels possibly reversed,104TH REPRESENTATIVE,CHAD D. HAYS,Democratic Party,26479.0,False
+E12,Illinois,2012,State House,97;98;104,D/R labels possibly reversed,104TH REPRESENTATIVE,MICHAEL LANGENDORF,Republican Party,15240.0,False
+E12,Illinois,2012,State House,97;98;104,D/R labels possibly reversed,97TH REPRESENTATIVE,TOM CROSS,Democratic Party,37494.0,False
+E12,Illinois,2012,State House,97;98;104,D/R labels possibly reversed,98TH REPRESENTATIVE,NATALIE A. MANLEY,Republican Party,25242.0,False
+E12,Illinois,2012,State House,97;98;104,D/R labels possibly reversed,98TH REPRESENTATIVE,"ROBERT ""BOB"" KALNICKY",Republican Party,15799.0,False
+E13,Kentucky,2010,State House,72,D/R labels possibly reversed,"State Representative, 72nd Representative District",Sannie OVERLY,Republican Party,8022.0,False
+E13,Kentucky,2010,State House,72,D/R labels possibly reversed,"State Representative, 72nd Representative District",Stephen WEST,Democratic Party,4105.0,False
+E14,Utah,2008,State House,34,D/R labels possibly reversed,State House of Representatives District 34,Barbara Benton,Conservative Party,414.0,False
+E14,Utah,2008,State House,34,D/R labels possibly reversed,State House of Representatives District 34,Kathie A Davies,Republican Party,4025.0,False
+E14,Utah,2008,State House,34,D/R labels possibly reversed,State House of Representatives District 34,Kory Holdaway,Democratic Party,5006.0,False
+E15,Utah,2010,State House,33,D/R labels possibly reversed,State House of Representatives District 33,John Huntinghouse,Democratic Party,2258.0,False
+E15,Utah,2010,State House,33,D/R labels possibly reversed,State House of Representatives District 33,Neal B Hendrickson,Republican Party,2514.0,False
+E16,Iowa,2016,State House,47,D/R labels possibly reversed,State Rep. Dist. 047,"Chip Baltimore,",Democratic Party,9165.0,False
+E16,Iowa,2016,State House,47,D/R labels possibly reversed,State Rep. Dist. 047,"Deb Duncan,",Republican Party,5983.0,False
+E17,Maine,2006,State Senate,35,D/R labels or votes possibly reversed,SS 35,"MARTIN, CATHY A.",Republican Party,8449.0,False
+E17,Maine,2006,State Senate,35,D/R labels or votes possibly reversed,SS 35,"MARTIN, JOHN L.",Democratic Party,4891.0,False
