@@ -328,7 +328,7 @@ Cell-level record of everything below: `notes/benchmark_corrections_log.csv`. Ba
 - JD: run the Klarner verification prompt; then apply its fixes and re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel.
 - Paper (via Sonnet subagent): the cross-nomination 1% rule, the hybrid-label rule (WA), Nebraska's exclusion, the SC 2012 House exclusion, the updated exclusion count, and a sentence on returns corrected from official sources.
 
-## 12. Klarner verification audit applied (Nov 29; commit 59c9ab7)
+## 12. Klarner verification audit applied (Nov 29; commit 59c9ab7, verifier pass uncommitted)
 Decisions (JD, Nov 28): apply the official values; hybrid-label rule covers "Independent"-type Washington labels only, with below-threshold ones counted as the party they name; AR 2006 Mark Martin R. JD added (Nov 28): change our data only where a finding in real data is verified.
 
 Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, part_A/part_B, input_only, supporting_evidence ledgers). Backups: `_backup_2026-11-29/` beside each file. Cell-level record: `notes/benchmark_corrections_log.csv` (WORKTREE entries).
@@ -352,5 +352,16 @@ Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, pa
 ### Oregon 2008 Senate: no change (correction to the Nov 28 recommendation)
 - The seven D+R "cross-nominations" were write-in wins in the other party's primary. The official November abstract and ORESTAR print one party for each (`supporting_evidence/or_nominations/findings.md`). Our rule looks at the November returns, so they are not cross-nominees there.
 
-### Verification still to run
-- Verifier prompt given to JD Nov 29; inputs in `notes/verify_2026-11-29/` (pending_exact_counts.csv, chamber_totals_vs_official.csv, spot_check_sample.csv with 77 applied changes, all_removed_rows.csv).
+### Independent verifier results (Nov 29; applied, uncommitted)
+Output: `notes/agent_outputs/legislative_returns_verification_2026-11-29/` (README and five CSVs). Backups: `_backup_2026-11-29b/`.
+- Spot check: 72 of 77 applied changes confirmed exactly; the other 5 are conventions or the Stransky district below. Of the 127 removals, 108 confirmed outright; the 19 flags are 16 Oklahoma unopposed winners (our removed counts were the previous election's; correct to remove), one Colorado write-in (Blanchard 14; correct to exclude as a nominee), and Magaña (OR 2006 SD8) and Weidner (SD 2006 SD26), which are in our file under corrected spellings (the verifier did not have the full file).
+- The 10 pending rows are confirmed. Alaska 2022 uses the official raw first-choice count after the recount, the same measure as every other Alaska 2022 row (the RCV Round 1 report differs slightly by definition).
+- Applied: AK 2012 HD34 (Kreiss-Tomkins 4,125 → 4,130; Thomas 4,091 → 4,098) and SD J (French 7,593 → 7,605; Bell 7,542 → 7,546) recounts; ME 2014 SD10/SD15 Dec 1 certified counts (Cushing 10,434, Fontaine 4,597, Cornell du Houx 4,600, Katz 11,938); UT 2006 official county counts (Watson 2,241 → 2,246; Richards 266 → 226); WY 2012 HD9 Kenworthy 358 → 385; added Tim Wells (MO 2016 SD31, Independent, 11,798) and Raimundo Delgado (MA 2006 2nd Bristol and Plymouth, Unenrolled, 8,104); removed AK 2022 HD38 "Myron Naneng" 466 (not an official nominee; the return shows only McCormick and 468 aggregate write-ins); ID 2014 Stransky district set to 2A.
+- WA 2020: printed labels confirmed as "(Prefers Ind Republican Party)" for Moore (House, 0.35%, stays in, counts R) and "(Prefers Ind. Republican Party)" for Reynolds; WA 2020 State Senate excluded (1.60%; D−R margin 0.57).
+- Our values confirmed and the audit's "official" totals wrong: AZ 2016 Senate (ours 2,199,388 is right) and MT 2008 House (ours 452,186 is right).
+- MO 2016 SD4 was a separately certified November 8 special in a seat with no regular race; it stays in under the Nov 27 decision.
+
+### State after both passes
+- 58 of 69 audited chamber-years equal the official totals exactly. The rest: our write-in convention (ID 2020, KY 2020, MA 2020, MT 2020, ME 2016 Aiguier 27 counted as D, AR 2006 Sargent 51), NH 2014 dual nominees (convention; 3-vote residual), AR 2006 Martin (R, confirmed by the official roster), AZ 2016 and MT 2008 (ours right), UT 2006 (1 vote), and SD 2006 Senate (ours 48 above the final 304,939, in SD8 +30 and SD30 +18; the verifier gave district totals only, so the candidate rows are not changed).
+- Not changed and open: SD 2006 SD8/SD30 candidate counts (48 votes).
+- Write-ins (decided by JD, Nov 29): keep the named write-ins already in our file, as before. The official nominee-only totals exclude them; the difference is about 1,900 votes across these chamber-years, under 0.1 point in each.
