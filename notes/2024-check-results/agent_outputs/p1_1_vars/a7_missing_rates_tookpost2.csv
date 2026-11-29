@@ -1,0 +1,110 @@
+var,label,n_post,n_missing,pct_missing,in_guide
+caseid,Case ID,49432,0,0.0,False
+tookpost,Took post-election survey,49432,0,0.0,True
+inputzip_post,Zip code post,49432,48982,99.09,False
+votereg_f_post,Registered to vote post,49432,48615,98.35,True
+regzip_post,Zip code where registered post,49432,49350,99.83,False
+commonweight,Weight - Common,49432,0,0.0,False
+commonpostweight,Weight - Common Post,49432,0,0.0,False
+vvweight,Weight - Validated Registered Voters,49432,13435,27.18,False
+vvweight_post,Weight - Validated Registered Voters - Post,49432,13435,27.18,False
+inputstate,State of Residence,49432,0,0.0,True
+inputstate_post,State post,49432,0,0.0,True
+cdid118,cdid118,49432,0,0.0,False
+cdid118_post,CD 118th Congress - post,49432,0,0.0,False
+cdid119,cdid119,49432,0,0.0,False
+cdid119_post,CD 119th Congress - post,49432,0,0.0,False
+gender4,Gender,49432,0,0.0,True
+educ,Education,49432,0,0.0,True
+birthyr,Birth Year,49432,0,0.0,True
+cit1,US citizen,49432,38,0.08,True
+milstat_1,Military Household - I am,49432,0,0.0,False
+milstat_3,Military Household - I served previously,49432,0,0.0,False
+CC24_368,Residency,49432,55,0.11,True
+region,Region,49432,0,0.0,True
+votereg,Voter Registration Status,49432,0,0.0,True
+employ,Employment Status,49432,92,0.19,True
+union,Labor union member,49432,26,0.05,True
+ownhome,Home ownership,49432,24,0.05,True
+faminc_new,Family income,49432,11,0.02,True
+immstat,Immigration background,49432,25,0.05,True
+hispanic,Hispanic,49432,0,0.0,True
+CC24_401,Voted in 2024 General election,49432,2417,4.89,True
+CC24_402a,Main reason didn't vote,49432,43816,88.64,True
+CC24_403,Vote in person or by mail,49432,5136,10.39,True
+CC24_410,Pres vote post,49432,5620,11.37,True
+CC24_364a,Pres vote,49432,41002,82.95,True
+CC24_411,Senate vote post,49432,16651,33.68,True
+CC24_365_voted,Senate vote,49432,42853,86.69,True
+CC24_411b,Senate vote 2nd race post,49432,49166,99.46,True
+CC24_365b_voted,Senate vote 2nd race,49432,49370,99.87,True
+CC24_412,House vote post,49432,5685,11.5,True
+CC24_413,Governor vote post,49432,43523,88.05,True
+CC24_414a,State Vote - AG,49432,39877,80.67,True
+CC24_414b,State Vote - SOS,49432,43993,89.0,True
+CC24_415c,Vote State legislature -- $inputstate State Senate,49432,12637,25.56,False
+CC24_415d,Vote State legislature -- $LowerChamberName,49432,10567,21.38,False
+GovCand1Name,Governor Candidate 1 Name,49432,42807,86.6,False
+GovCand1Name_post,Governor Candidate 1 Name - post,49432,42809,86.6,False
+GovCand1Party,Governor Candidate 1 Party,49432,42807,86.6,False
+GovCand1Party_post,Governor Candidate 1 Party - post,49432,42809,86.6,False
+GovCand2Name,Governor Candidate 2 Name,49432,42807,86.6,False
+GovCand2Name_post,Governor Candidate 2 Name - post,49432,42809,86.6,False
+GovCand2Party,Governor Candidate 2 Party,49432,42807,86.6,False
+GovCand2Party_post,Governor Candidate 2 Party - post,49432,42809,86.6,False
+GovCand3Name,Governor Candidate 3 Name,49432,44993,91.02,False
+GovCand3Name_post,Governor Candidate 3 Name - post,49432,44995,91.02,False
+GovCand3Party,Governor Candidate 3 Party,49432,44993,91.02,False
+GovCand3Party_post,Governor Candidate 3 Party - post,49432,44995,91.02,False
+SenCand1Name,Senate Candidate 1 Name,49432,12495,25.28,False
+SenCand1Name_post,Senate Candidate 1 Name - post,49432,12503,25.29,False
+SenCand1Party,Senate Candidate 1 Party,49432,12495,25.28,False
+SenCand1Party_post,Senate Candidate 1 Party - post,49432,12503,25.29,False
+SenCand2Name,Senate Candidate 2 Name,49432,12495,25.28,False
+SenCand2Name_post,Senate Candidate 2 Name - post,49432,12503,25.29,False
+SenCand2Party,Senate Candidate 2 Party,49432,12495,25.28,False
+SenCand2Party_post,Senate Candidate 2 Party - post,49432,12503,25.29,False
+SenCand3Name,Senate Candidate 3 Name,49432,42532,86.04,False
+SenCand3Name_post,Senate Candidate 3 Name - post,49432,42535,86.05,False
+SenCand3Party,Senate Candidate 3 Party,49432,42532,86.04,False
+SenCand3Party_post,Senate Candidate 3 Party - post,49432,42535,86.05,False
+HouseCand1Name,House Candidate 1 Name,49432,1646,3.33,False
+HouseCand1Name_post,House Candidate 1 Name - post,49432,1649,3.34,False
+HouseCand1Party,House Candidate 1 Party,49432,1646,3.33,False
+HouseCand1Party_post,House Candidate 1 Party - post,49432,1649,3.34,False
+HouseCand2Name,House Candidate 2 Name,49432,1196,2.42,False
+HouseCand2Name_post,House Candidate 2 Name - post,49432,1199,2.43,False
+HouseCand2Party,House Candidate 2 Party,49432,1196,2.42,False
+HouseCand2Party_post,House Candidate 2 Party - post,49432,1199,2.43,False
+HouseCand3Name,House Candidate 3 Name,49432,36040,72.91,False
+HouseCand3Name_post,House Candidate 3 Name - post,49432,36040,72.91,False
+HouseCand3Party,House Candidate 3 Party,49432,36040,72.91,False
+HouseCand3Party_post,House Candidate 3 Party - post,49432,36040,72.91,False
+HouseCand4Name,House Candidate 4 Name,49432,48455,98.02,False
+HouseCand4Name_post,House Candidate 4 Name - post,49432,48454,98.02,False
+HouseCand4Party,House Candidate 4 Party,49432,48455,98.02,False
+HouseCand4Party_post,House Candidate 4 Party - post,49432,48454,98.02,False
+HouseCand5Name,House Candidate 5 Name,49432,48792,98.71,False
+HouseCand5Name_post,House Candidate 5 Name - post,49432,48789,98.7,False
+HouseCand5Party,House Candidate 5 Party,49432,48792,98.71,False
+HouseCand5Party_post,House Candidate 5 Party - post,49432,48789,98.7,False
+SenCand1Name2,Senate Candidate 1 Name - 2nd race,49432,49131,99.39,False
+SenCand1Name2_post,Senate Candidate 1 Name - 2nd race - post,49432,0,0.0,False
+SenCand1Party2,Senate Candidate 1 Party - 2nd race,49432,49131,99.39,False
+SenCand1Party2_post,Senate Candidate 1 Party - 2nd race - post,49432,0,0.0,False
+SenCand2Name2,Senate Candidate 2 Name - 2nd race,49432,49131,99.39,False
+SenCand2Name2_post,Senate Candidate 2 Name - 2nd race - post,49432,0,0.0,False
+SenCand2Party2,Senate Candidate 2 Party - 2nd race,49432,49131,99.39,False
+SenCand2Party2_post,Senate Candidate 2 Party - 2nd race - post,49432,0,0.0,False
+AttCand1Name,Attorney General Candidate 1 Name - post,49432,39866,80.65,False
+AttCand1Party,Attorney General Candidate 1 Party - post,49432,39866,80.65,False
+AttCand2Name,Attorney General Candidate 2 Name - post,49432,39866,80.65,False
+AttCand2Party,Attorney General Candidate 2 Party - post,49432,39866,80.65,False
+AttCand3Name,Attorney General Candidate 3 Name - post,49432,45572,92.19,False
+AttCand3Party,Attorney General Candidate 3 Party - post,49432,45572,92.19,False
+SecCand1Name,Secretary of State Candidate 1 Name - post,49432,43979,88.97,False
+SecCand1Party,Secretary of State Candidate 1 Party - post,49432,43979,88.97,False
+SecCand2Name,Secretary of State Candidate 2 Name - post,49432,43979,88.97,False
+SecCand2Party,Secretary of State Candidate 2 Party - post,49432,43979,88.97,False
+SecCand3Name,Secretary of State Candidate 3 Name - post,49432,47217,95.52,False
+SecCand3Party,Secretary of State Candidate 3 Party - post,49432,47217,95.52,False

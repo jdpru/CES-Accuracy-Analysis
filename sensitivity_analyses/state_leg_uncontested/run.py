@@ -24,7 +24,10 @@ import statsmodels.formula.api as smf
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 
-leg = pd.read_excel(REPO / "data/Benchmarks/Election Returns/State_Legislative_and_Constitutional_Offices_2006_2023.xlsx")
+RET = REPO / "data/Benchmarks/Election Returns"
+leg = pd.concat([pd.read_excel(RET / "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx"),
+                 pd.read_excel(RET / "State_Legislative_and_Constitutional_Offices_2024.xlsx")],
+                ignore_index=True)
 leg = leg[leg.office.isin(["State House", "State Senate"])].copy()
 leg = leg[(leg.special_election.fillna(False) != True) & (leg.concurrent_special.fillna(False) != True)]
 leg["Year"] = pd.to_datetime(leg.election_date).dt.year

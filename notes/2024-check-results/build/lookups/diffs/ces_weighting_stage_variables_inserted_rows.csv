@@ -1,0 +1,172 @@
+new_file_line,change,column,before,after
+11,inserted row,Year,,2024
+11,inserted row,Variable,,Age Group
+11,inserted row,Guide_Variable,,Age
+11,inserted row,Used_in_Target_Strata,,FALSE
+11,inserted row,Used_in_Matching,,TRUE
+11,inserted row,Used_in_Stage1_Weighting,,TRUE
+11,inserted row,Stage1_Weighting_Method,,Entropy balancing
+11,inserted row,Used_in_PostStratification,,TRUE
+11,inserted row,Notes,,"Direct mapping to the guide's Age row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
+21,inserted row,Year,,2024
+21,inserted row,Variable,,Sex
+21,inserted row,Guide_Variable,,Gender
+21,inserted row,Used_in_Target_Strata,,FALSE
+21,inserted row,Used_in_Matching,,TRUE
+21,inserted row,Used_in_Stage1_Weighting,,TRUE
+21,inserted row,Stage1_Weighting_Method,,Entropy balancing
+21,inserted row,Used_in_PostStratification,,TRUE
+21,inserted row,Notes,,"Sex maps to the guide's Gender row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
+31,inserted row,Year,,2024
+31,inserted row,Variable,,Hispanic Origin
+31,inserted row,Guide_Variable,,Hispanic origin
+31,inserted row,Used_in_Target_Strata,,FALSE
+31,inserted row,Used_in_Matching,,FALSE
+31,inserted row,Used_in_Stage1_Weighting,,TRUE
+31,inserted row,Stage1_Weighting_Method,,Entropy balancing
+31,inserted row,Used_in_PostStratification,,FALSE
+31,inserted row,Notes,,"For Stage-1 weighting, the variable is named among the frame distributions matched (p. 17, 'gender, age, race, Hispanic origin, and education level') but not among the enumerated moment conditions (p. 17); rule 20 (first sentence) gives TRUE, as for 2018-2022. It is on the 2023 ACS frame (p. 16) but not in the matching list (p. 16) or the post-stratification list (p. 17). Direct mapping to the guide's Hispanic origin row."
+41,inserted row,Year,,2024
+41,inserted row,Variable,,Education
+41,inserted row,Guide_Variable,,Education
+41,inserted row,Used_in_Target_Strata,,FALSE
+41,inserted row,Used_in_Matching,,TRUE
+41,inserted row,Used_in_Stage1_Weighting,,TRUE
+41,inserted row,Stage1_Weighting_Method,,Entropy balancing
+41,inserted row,Used_in_PostStratification,,TRUE
+41,inserted row,Notes,,"Direct mapping to the guide's Education row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
+51,inserted row,Year,,2024
+51,inserted row,Variable,,Family Income
+51,inserted row,Guide_Variable,,Family income
+51,inserted row,Used_in_Target_Strata,,FALSE
+51,inserted row,Used_in_Matching,,FALSE
+51,inserted row,Used_in_Stage1_Weighting,,FALSE
+51,inserted row,Stage1_Weighting_Method,,Entropy balancing
+51,inserted row,Used_in_PostStratification,,FALSE
+51,inserted row,Notes,,Direct mapping to the guide's Family income row. No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+61,inserted row,Year,,2024
+61,inserted row,Variable,,Employment Status
+61,inserted row,Guide_Variable,,Employment status
+61,inserted row,Used_in_Target_Strata,,FALSE
+61,inserted row,Used_in_Matching,,FALSE
+61,inserted row,Used_in_Stage1_Weighting,,FALSE
+61,inserted row,Stage1_Weighting_Method,,Entropy balancing
+61,inserted row,Used_in_PostStratification,,FALSE
+61,inserted row,Notes,,Direct mapping to the guide's Employment status row. No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+71,inserted row,Year,,2024
+71,inserted row,Variable,,Union Membership
+71,inserted row,Guide_Variable,,
+71,inserted row,Used_in_Target_Strata,,FALSE
+71,inserted row,Used_in_Matching,,FALSE
+71,inserted row,Used_in_Stage1_Weighting,,FALSE
+71,inserted row,Stage1_Weighting_Method,,Entropy balancing
+71,inserted row,Used_in_PostStratification,,FALSE
+71,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+81,inserted row,Year,,2024
+81,inserted row,Variable,,Veteran Status
+81,inserted row,Guide_Variable,,
+81,inserted row,Used_in_Target_Strata,,FALSE
+81,inserted row,Used_in_Matching,,FALSE
+81,inserted row,Used_in_Stage1_Weighting,,FALSE
+81,inserted row,Stage1_Weighting_Method,,Entropy balancing
+81,inserted row,Used_in_PostStratification,,FALSE
+81,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+91,inserted row,Year,,2024
+91,inserted row,Variable,,Residence Duration
+91,inserted row,Guide_Variable,,
+91,inserted row,Used_in_Target_Strata,,FALSE
+91,inserted row,Used_in_Matching,,FALSE
+91,inserted row,Used_in_Stage1_Weighting,,FALSE
+91,inserted row,Stage1_Weighting_Method,,Entropy balancing
+91,inserted row,Used_in_PostStratification,,FALSE
+91,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). The residence-duration item is in the 2024 file as CC24_368 (Residency; guide2024.txt:2358-2360).
+101,inserted row,Year,,2024
+101,inserted row,Variable,,Voting Turnout
+101,inserted row,Guide_Variable,,"Turnout, earlier election"
+101,inserted row,Used_in_Target_Strata,,FALSE
+101,inserted row,Used_in_Matching,,FALSE
+101,inserted row,Used_in_Stage1_Weighting,,FALSE
+101,inserted row,Stage1_Weighting_Method,,Entropy balancing
+101,inserted row,Used_in_PostStratification,,FALSE
+101,inserted row,Notes,,"Turnout (2020 or any other election) is not named at any stage of the 2024 guide: not on the frame (p. 16, which attaches registration only, from the 2020 and 2022 CPS), not among the frame distributions or moment conditions (p. 17), and not in the post-stratification list (p. 17). This differs from 2022, whose frame distributions included turnout. Voter registration is used (matching p. 16; post-stratification p. 17) but is a different variable. The analysis outcome is mapped to the guide's Turnout, earlier election row."
+111,inserted row,Year,,2024
+111,inserted row,Variable,,Voting Method
+111,inserted row,Guide_Variable,,
+111,inserted row,Used_in_Target_Strata,,FALSE
+111,inserted row,Used_in_Matching,,FALSE
+111,inserted row,Used_in_Stage1_Weighting,,FALSE
+111,inserted row,Stage1_Weighting_Method,,Entropy balancing
+111,inserted row,Used_in_PostStratification,,FALSE
+111,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+121,inserted row,Year,,2024
+121,inserted row,Variable,,President
+121,inserted row,Guide_Variable,,"Presidential vote, prior election"
+121,inserted row,Used_in_Target_Strata,,FALSE
+121,inserted row,Used_in_Matching,,FALSE
+121,inserted row,Used_in_Stage1_Weighting,,FALSE
+121,inserted row,Stage1_Weighting_Method,,Entropy balancing
+121,inserted row,Used_in_PostStratification,,TRUE
+121,inserted row,Notes,,"Post-stratification lists both '2020 Presidential vote choice' (prior election) and '2024 Presidential vote choice as needed' (current election) (p. 17); the accuracy section says 'presidential vote is used in the weighting process' (p. 18). Presidential vote is not among the 2023 ACS frame distributions or moment conditions (p. 17), unlike 2022. Target source and the meaning of 'as needed' are not stated. Add 2024 to the guide_only_patterns row 'Presidential vote, current election' / Post-stratification. The analysis outcome is mapped to the guide's Presidential vote, prior election row."
+131,inserted row,Year,,2024
+131,inserted row,Variable,,U.S. Senate
+131,inserted row,Guide_Variable,,"Vote choice, U.S. senator"
+131,inserted row,Used_in_Target_Strata,,FALSE
+131,inserted row,Used_in_Matching,,FALSE
+131,inserted row,Used_in_Stage1_Weighting,,FALSE
+131,inserted row,Stage1_Weighting_Method,,Entropy balancing
+131,inserted row,Used_in_PostStratification,,TRUE
+131,inserted row,Notes,,"'for the common content, the weights were post-stratified across states and statewide political races (for governor and senator)' (p. 17). The target source and the share definition (two-party or all-candidate) are not stated. The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
+141,inserted row,Year,,2024
+141,inserted row,Variable,,U.S. House
+141,inserted row,Guide_Variable,,
+141,inserted row,Used_in_Target_Strata,,FALSE
+141,inserted row,Used_in_Matching,,FALSE
+141,inserted row,Used_in_Stage1_Weighting,,FALSE
+141,inserted row,Stage1_Weighting_Method,,Entropy balancing
+141,inserted row,Used_in_PostStratification,,FALSE
+141,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+151,inserted row,Year,,2024
+151,inserted row,Variable,,Governor
+151,inserted row,Guide_Variable,,"Vote choice, governor"
+151,inserted row,Used_in_Target_Strata,,FALSE
+151,inserted row,Used_in_Matching,,FALSE
+151,inserted row,Used_in_Stage1_Weighting,,FALSE
+151,inserted row,Stage1_Weighting_Method,,Entropy balancing
+151,inserted row,Used_in_PostStratification,,TRUE
+151,inserted row,Notes,,"'for the common content, the weights were post-stratified across states and statewide political races (for governor and senator)' (p. 17). The target source and the share definition are not stated. The analysis outcome is mapped to the guide's Vote choice, governor row."
+161,inserted row,Year,,2024
+161,inserted row,Variable,,Attorney General
+161,inserted row,Guide_Variable,,
+161,inserted row,Used_in_Target_Strata,,FALSE
+161,inserted row,Used_in_Matching,,FALSE
+161,inserted row,Used_in_Stage1_Weighting,,FALSE
+161,inserted row,Stage1_Weighting_Method,,Entropy balancing
+161,inserted row,Used_in_PostStratification,,FALSE
+161,inserted row,Notes,,"No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). Attorney general appears only as an accuracy comparison office (pp. 18-19, Table 3)."
+171,inserted row,Year,,2024
+171,inserted row,Variable,,Secretary of State
+171,inserted row,Guide_Variable,,
+171,inserted row,Used_in_Target_Strata,,FALSE
+171,inserted row,Used_in_Matching,,FALSE
+171,inserted row,Used_in_Stage1_Weighting,,FALSE
+171,inserted row,Stage1_Weighting_Method,,Entropy balancing
+171,inserted row,Used_in_PostStratification,,FALSE
+171,inserted row,Notes,,"No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). Secretary of state appears only as an accuracy comparison office (pp. 18-19, Table 3)."
+181,inserted row,Year,,2024
+181,inserted row,Variable,,State Senator
+181,inserted row,Guide_Variable,,
+181,inserted row,Used_in_Target_Strata,,FALSE
+181,inserted row,Used_in_Matching,,FALSE
+181,inserted row,Used_in_Stage1_Weighting,,FALSE
+181,inserted row,Stage1_Weighting_Method,,Entropy balancing
+181,inserted row,Used_in_PostStratification,,FALSE
+181,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+191,inserted row,Year,,2024
+191,inserted row,Variable,,State Representative
+191,inserted row,Guide_Variable,,
+191,inserted row,Used_in_Target_Strata,,FALSE
+191,inserted row,Used_in_Matching,,FALSE
+191,inserted row,Used_in_Stage1_Weighting,,FALSE
+191,inserted row,Stage1_Weighting_Method,,Entropy balancing
+191,inserted row,Used_in_PostStratification,,FALSE
+191,inserted row,Notes,,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).

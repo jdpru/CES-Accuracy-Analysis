@@ -1,0 +1,9 @@
+comparison,n_both,n_disagree,share
+President: CC24_364a (pre early vote) vs CC24_410,8300,54,0.0065
+President: CC24_364b (pre intent) vs CC24_410,33887,817,0.0241
+Senate: CC24_365_voted (pre early vote) vs CC24_411,6388,55,0.0086
+Senate: CC24_365 (pre intent) vs CC24_411,23763,570,0.024
+Governor: CC24_366_voted (pre early vote) vs CC24_413,993,28,0.0282
+Governor: CC24_366 (pre intent) vs CC24_413,4358,183,0.042
+House: CC24_367_voted (pre early vote) vs CC24_412 [same CD pre/post],7902,135,0.0171
+House: CC24_367 (pre intent) vs CC24_412 [same CD pre/post],30065,874,0.0291

@@ -1,0 +1,271 @@
+(1353, 20)
+party
+REPUBLICAN                          427
+DEMOCRAT                            422
+LIBERTARIAN                          72
+INDEPENDENT                          37
+GREEN                                30
+CONSERVATIVE                         22
+WORKING FAMILIES                     12
+UNAFFILIATED                         10
+CONSTITUTION                          9
+WORKING CLASS                         8
+UNITY PARTY                           6
+DEMOCRATIC-FARMER-LABOR               5
+APPROVAL VOTING PARTY                 5
+U.S. TAXPAYERS                        4
+COMMON SENSE                          3
+PACIFIC GREEN                         3
+NO POLITICAL PARTY                    3
+INDEPENDENT AMERICAN                  3
+NO PARTY                              2
+ALLIANCE                              2
+NO PARTY AFFILIATION                  2
+LAROUCHE                              1
+COMMON SENSE SUFFOLK                  1
+FORWARD PARTY                         1
+AMERICAN CONSTITUTION                 1
+NO PARTY PREFERENCE                   1
+TRUTH                                 1
+PROGRESSIVE, INDEPENDENT              1
+DEMOCRATIC-NONPARTISAN LEAGUE         1
+ALL OF US!                            1
+INDEPENDENCE                          1
+UNITED CITIZENS                       1
+UNITED UTAH                           1
+GREEN MOUNTAIN PEACE AND JUSTICE      1
+TRUTH FREEDOM PROSPERITY              1
+SOCIAL ACTIVIST                       1
+UNENROLLED INDEPENDENT                1
+C4C 2024                              1
+LABOUR                                1
+SOCIALIST WORKERS                     1
+COMMON SENSE INDEPENDENT              1
+PEACE FREEDOM LIBERTY                 1
+JOIN THE REVOLUTION                   1
+WHY NOT WYNN                          1
+NO SLOGAN                             1
+STATEHOOD GREEN                       1
+BETTER PARTY                          1
+CONSTITUTIONAL CONSERVATIVE           1
+LIBERTARIAN PARTY OF FLORIDA          1
+NONPARTISAN                           1
+REPUBLICAN, LIBERTARIAN               1
+       year    state state_po  state_fips  state_cen  state_ic    office  district stage runoff  special         candidate       party  writein   mode  candidatevotes  totalvotes  unofficial   version  fusion_ticket
+32452  2024  ALABAMA       AL           1         63        41  US HOUSE         1   GEN  False    False       BARRY MOORE  REPUBLICAN    False  TOTAL          258619      329854       False  20250910          False
+32453  2024  ALABAMA       AL           1         63        41  US HOUSE         1   GEN  False    False        TOM HOLMES    DEMOCRAT    False  TOTAL           70929      329854       False  20250910          False
+32454  2024  ALABAMA       AL           1         63        41  US HOUSE         1   GEN  False    False           WRITEIN         NaN     True  TOTAL             306      329854       False  20250910          False
+32455  2024  ALABAMA       AL           1         63        41  US HOUSE         2   GEN  False    False  CAROLEENE DOBSON  REPUBLICAN    False  TOTAL          131414      289674       False  20250910          False
+32456  2024  ALABAMA       AL           1         63        41  US HOUSE         2   GEN  False    False   SHOMARI FIGURES    DEMOCRAT    False  TOTAL          158041      289674       False  20250910          False
+fusion_ticket
+False    1316
+True       37
+Name: count, dtype: int64 stage
+GEN    1353
+Name: count, dtype: int64 special
+False    1353
+Name: count, dtype: int64 mode
+TOTAL    1353
+Name: count, dtype: int64 unofficial
+False    1353
+Name: count, dtype: int64
+(148, 19)
+     state_po                   candidate                 party_detailed party_simplified  writein  special stage  candidatevotes
+3797       AZ            EDUARDO QUINTANA                          GREEN            OTHER    False    False   GEN         75868.0
+3798       AZ                   KARI LAKE                     REPUBLICAN       REPUBLICAN    False    False   GEN       1595761.0
+3799       AZ               RUBEN GALLEGO                       DEMOCRAT         DEMOCRAT    False    False   GEN       1676335.0
+3800       CA              ADAM B. SCHIFF                       DEMOCRAT         DEMOCRAT    False    False   GEN       9036252.0
+3801       CA                STEVE GARVEY                     REPUBLICAN       REPUBLICAN    False    False   GEN       6312594.0
+3802       CA              ADAM B. SCHIFF                       DEMOCRAT         DEMOCRAT    False     True   GEN       8837051.0
+3803       CA                STEVE GARVEY                     REPUBLICAN       REPUBLICAN    False     True   GEN       6204637.0
+3804       CT       CHRISTOPHER S. MURPHY                     DEMOCRATIC         DEMOCRAT    False    False   GEN        953646.0
+3805       CT       CHRISTOPHER S. MURPHY               WORKING FAMILIES            OTHER    False    False   GEN         47049.0
+3806       CT           JUSTIN C. PAGLINO                          GREEN            OTHER    False    False   GEN         14422.0
+3807       CT            MATTHEW M. COREY                     REPUBLICAN       REPUBLICAN    False    False   GEN        678256.0
+3808       CT                       OTHER                          OTHER            OTHER    False    False   GEN             7.0
+3809       CT          ROBERT FINLEY HYDE          CHEAPER GAS GROCERIES            OTHER    False    False   GEN         14879.0
+3810       DE                 ERIC HANSEN                     REPUBLICAN       REPUBLICAN    False    False   GEN        197753.0
+3811       DE        LISA BLUNT ROCHESTER                     DEMOCRATIC         DEMOCRAT    False    False   GEN        283298.0
+3812       DE     MICHAEL "DR. MIKE" KATZ  INDEPENDENT PARTY OF DELAWARE            OTHER    False    False   GEN         19555.0
+3813       FL                BEN EVERIDGE           NO PARTY AFFILIATION            OTHER    False    False   GEN         62683.0
+3814       FL      DEBBIE MUCARSEL-POWELL                       DEMOCRAT         DEMOCRAT    False    False   GEN       4603077.0
+3815       FL                FEENA BONOAN   LIBERTARIAN PARTY OF FLORIDA            OTHER    False    False   GEN         57363.0
+3816       FL                       OTHER                          OTHER            OTHER    False    False   GEN            13.0
+3817       FL                  RICK SCOTT                     REPUBLICAN       REPUBLICAN    False    False   GEN       5977706.0
+3818       FL                 TUAN NGUYEN           NO PARTY AFFILIATION            OTHER    False    False   GEN         56586.0
+3819       HI               BOB MCDERMOTT                     REPUBLICAN       REPUBLICAN    False    False   GEN        160075.0
+3820       HI     EMMA JANE AVILA POHLMAN                          GREEN            OTHER    False    False   GEN          8270.0
+3821       HI             MAZIE K. HIRONO                       DEMOCRAT         DEMOCRAT    False    False   GEN        324194.0
+3822       HI  SHELBY PIKACHU BILLIONAIRE                  WE THE PEOPLE            OTHER    False    False   GEN          9224.0
+3823       IN              ANDREW HORNING                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         73233.0
+3824       IN                   JIM BANKS                     REPUBLICAN       REPUBLICAN    False    False   GEN       1659416.0
+3825       IN                       OTHER                          OTHER            OTHER    False    False   GEN           187.0
+3826       IN              VALERIE MCCRAY                     DEMOCRATIC         DEMOCRAT    False    False   GEN       1097061.0
+3827       ME           ANGUS S. KING JR.                    INDEPENDENT            OTHER    False    False   GEN        427570.0
+3828       ME        DAVID ALLEN COSTELLO                     DEMOCRATIC         DEMOCRAT    False    False   GEN         88875.0
+3829       ME              DEMI KOUZOUNAS                     REPUBLICAN       REPUBLICAN    False    False   GEN        284434.0
+3830       ME             JASON S. CHERRY                    INDEPENDENT            OTHER    False    False   GEN         20193.0
+3831       ME                  UNDERVOTES                            NaN            OTHER    False    False   GEN         21375.0
+3832       MD           ANGELA ALSOBROOKS                     DEMOCRATIC         DEMOCRAT    False    False   GEN       1650912.0
+3833       MD                 LARRY HOGAN                     REPUBLICAN       REPUBLICAN    False    False   GEN       1294344.0
+3834       MD                  MIKE SCOTT                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         69396.0
+3835       MD                       OTHER                          OTHER            OTHER    False    False   GEN          6726.0
+3836       MA        ELIZABETH ANN WARREN                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2041668.0
+3837       MA                 JOHN DEATON                     REPUBLICAN       REPUBLICAN    False    False   GEN       1365440.0
+3838       MA                       OTHER                          OTHER            OTHER    False    False   GEN          6221.0
+3839       MA                  UNDERVOTES                            NaN            OTHER    False    False   GEN         99601.0
+3840       MI                  DAVE STEIN                 U.S. TAXPAYERS            OTHER    False    False   GEN         41363.0
+3841       MI                   DOUG DERN                    NATURAL LAW            OTHER    False    False   GEN         18779.0
+3842       MI            DOUGLAS P. MARSH                          GREEN            OTHER    False    False   GEN         53978.0
+3843       MI              ELISSA SLOTKIN                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2712686.0
+3844       MI         JOSEPH SOLIS-MULLEN                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         56697.0
+3845       MI                 MIKE ROGERS                     REPUBLICAN       REPUBLICAN    False    False   GEN       2693680.0
+3846       MI                       OTHER                          OTHER            OTHER    False    False   GEN             4.0
+3847       MN               AMY KLOBUCHAR        DEMOCRATIC-FARMER-LABOR         DEMOCRAT    False    False   GEN       1792441.0
+3848       MN           JOYCE LYNNE LACEY          INDEPENDENCE-ALLIANCE            OTHER    False    False   GEN         46377.0
+3849       MN                       OTHER                          OTHER            OTHER    False    False   GEN          3578.0
+3850       MN             REBECCA WHITING                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         55215.0
+3851       MN                 ROYCE WHITE                     REPUBLICAN       REPUBLICAN    False    False   GEN       1291712.0
+3852       MS             ROGER F. WICKER                            NaN       REPUBLICAN    False    False   GEN        763420.0
+3853       MS                  TY PINKINS                            NaN         DEMOCRAT    False    False   GEN        451981.0
+3854       MO                 JARED YOUNG                         BETTER            OTHER    False    False   GEN         21111.0
+3855       MO                 JOSH HAWLEY                     REPUBLICAN       REPUBLICAN    False    False   GEN       1651907.0
+3856       MO                 LUCAS KUNCE                     DEMOCRATIC         DEMOCRAT    False    False   GEN       1243728.0
+3857       MO                NATHAN KLINE                          GREEN            OTHER    False    False   GEN         20123.0
+3858       MO                       OTHER                          OTHER            OTHER    False    False   GEN            19.0
+3859       MO                 W. C. YOUNG                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         35671.0
+3860       MT                  JON TESTER                       DEMOCRAT         DEMOCRAT    False    False   GEN        276305.0
+3861       MT                 ROBERT BARB                          GREEN            OTHER    False    False   GEN          4003.0
+3862       MT                   SID DAOUD                    LIBERTARIAN      LIBERTARIAN    False    False   GEN          7272.0
+3863       MT                  TIM SHEEHY                     REPUBLICAN       REPUBLICAN    False    False   GEN        319682.0
+3864       NE                  DAN OSBORN                    BY PETITION            OTHER    False    False   GEN        436493.0
+3865       NE                 DEB FISCHER                     REPUBLICAN       REPUBLICAN    False    False   GEN        499124.0
+3866       NE                       OTHER                          OTHER            OTHER    False    False   GEN          2719.0
+3867       NE               PETE RICKETTS                     REPUBLICAN       REPUBLICAN    False     True   GEN        585103.0
+3868       NE            PRESTON LOVE JR.                       DEMOCRAT         DEMOCRAT    False     True   GEN        349902.0
+3869       NV            CHRIS CUNNINGHAM                            NaN      LIBERTARIAN    False    False   GEN         20881.0
+3870       NV              JACKY S. ROSEN                            NaN         DEMOCRAT    False    False   GEN        701105.0
+3871       NV               JANINE HANSEN                            NaN            OTHER    False    False   GEN         21316.0
+3872       NV    NONE OF THESE CANDIDATES                            NaN            OTHER    False    False   GEN         44380.0
+3873       NV                   SAM BROWN                            NaN       REPUBLICAN    False    False   GEN        677046.0
+3874       NJ                    ANDY KIM                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2161491.0
+3875       NJ            CHRISTINA KHALIL                          GREEN            OTHER    False    False   GEN         45443.0
+3876       NJ               CURTIS BASHAW                     REPUBLICAN       REPUBLICAN    False    False   GEN       1773589.0
+3877       NJ            JOANNE KUNIANSKY        SOCIALIST WORKERS PARTY            OTHER    False    False   GEN          9806.0
+3878       NJ           KENNETH R. KAPLAN                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         24242.0
+3879       NJ       PATRICIA G. MOONEYHAM                    VOTE BETTER            OTHER    False    False   GEN         17224.0
+3880       NM             MARTIN HEINRICH                     DEMOCRATIC         DEMOCRAT    False    False   GEN        497333.0
+3881       NM       NELLA LOUISE DOMENICI                     REPUBLICAN       REPUBLICAN    False    False   GEN        405978.0
+3882       NY                  DIANE SARE                       LAROUCHE            OTHER    False    False   GEN         39421.0
+3883       NY       KIRSTEN E. GILLIBRAND    DEMOCRATIC/WORKING FAMILIES         DEMOCRAT    False    False   GEN       4711669.0
+3884       NY       MICHAEL D. SAPRAICONE        REPUBLICAN/CONSERVATIVE       REPUBLICAN    False    False   GEN       3246690.0
+3885       NY                       OTHER                          OTHER            OTHER    False    False   GEN         13490.0
+3886       NY                  UNDERVOTES                            NaN            OTHER    False    False   GEN        365232.0
+3887       NY                        VOID                            NaN            OTHER    False    False   GEN          4895.0
+3888       ND        KATRINA CHRISTIANSEN                 DEMOCRATIC-NPL         DEMOCRAT    False    False   GEN        121602.0
+3889       ND                KEVIN CRAMER                     REPUBLICAN       REPUBLICAN    False    False   GEN        241569.0
+3890       ND                       OTHER                          OTHER            OTHER    False    False   GEN          1156.0
+3891       OH               BERNIE MORENO                     REPUBLICAN       REPUBLICAN    False    False   GEN       2857383.0
+3892       OH                 DON KISSICK                    LIBERTARIAN      LIBERTARIAN    False    False   GEN        195648.0
+3893       OH                       OTHER                          OTHER            OTHER    False    False   GEN           640.0
+3894       OH               SHERROD BROWN                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2650949.0
+3895       PA              DAVE MCCORMICK                     REPUBLICAN       REPUBLICAN    False    False   GEN       3399295.0
+3896       PA               JOHN C THOMAS                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         89653.0
+3897       PA                 LEILA HAZOU                          GREEN            OTHER    False    False   GEN         66388.0
+3898       PA                MARTY SELKER                   CONSTITUTION            OTHER    False    False   GEN         23621.0
+3899       PA           ROBERT P CASEY JR                     DEMOCRATIC         DEMOCRAT    False    False   GEN       3384180.0
+3900       RI                       OTHER                          OTHER            OTHER    False    False   GEN          1244.0
+3901       RI             PATRICIA MORGAN                     REPUBLICAN       REPUBLICAN    False    False   GEN        196039.0
+3902       RI          SHELDON WHITEHOUSE                     DEMOCRATIC         DEMOCRAT    False    False   GEN        294665.0
+3903       TN              GLORIA JOHNSON                     DEMOCRATIC         DEMOCRAT    False    False   GEN       1027461.0
+3904       TN            HASTINA ROBINSON                    INDEPENDENT            OTHER    False    False   GEN          8278.0
+3905       TN            MARSHA BLACKBURN                     REPUBLICAN       REPUBLICAN    False    False   GEN       1918743.0
+3906       TN   PAMELA JEANINE "P." MOSES                    INDEPENDENT            OTHER    False    False   GEN         24682.0
+3907       TN             THARON CHANDLER                    INDEPENDENT            OTHER    False    False   GEN         28444.0
+3908       TX                COLIN ALLRED                     DEMOCRATIC         DEMOCRAT    False    False   GEN       5031249.0
+3909       TX                       OTHER                          OTHER            OTHER    False    False   GEN          2825.0
+3910       TX                   TED BROWN                    LIBERTARIAN      LIBERTARIAN    False    False   GEN        267039.0
+3911       TX                    TED CRUZ                     REPUBLICAN       REPUBLICAN    False    False   GEN       5990741.0
+3912       UT            CARLTON E. BOWEN           INDEPENDENT AMERICAN            OTHER    False    False   GEN         83972.0
+3913       UT             CAROLINE GLEICH                     DEMOCRATIC         DEMOCRAT    False    False   GEN        464515.0
+3914       UT                 JOHN CURTIS                     REPUBLICAN       REPUBLICAN    False    False   GEN        914700.0
+3915       UT                       OTHER                          OTHER            OTHER    False    False   GEN           322.0
+3916       VT              BERNIE SANDERS                    INDEPENDENT            OTHER    False    False   GEN        229429.0
+3917       VT               GERALD MALLOY                     REPUBLICAN       REPUBLICAN    False    False   GEN        116512.0
+3918       VT            JUSTIN SCHOVILLE              PEACE AND JUSTICE            OTHER    False    False   GEN          3339.0
+3919       VT     MARK STEWART GREENSTEIN                           EPIC            OTHER    False    False   GEN          1104.0
+3920       VT                   MATT HILL                    LIBERTARIAN      LIBERTARIAN    False    False   GEN          4530.0
+3921       VT                       OTHER                          OTHER            OTHER    False    False   GEN           398.0
+3922       VT                     SPOILED                            NaN            OTHER    False    False   GEN           296.0
+3923       VT                 STEVE BERRY                    INDEPENDENT            OTHER    False    False   GEN          7941.0
+3924       VT                  UNDERVOTES                            NaN            OTHER    False    False   GEN          9336.0
+3925       VA                    HUNG CAO                     REPUBLICAN       REPUBLICAN    False    False   GEN       2019911.0
+3926       VA                       OTHER                          OTHER            OTHER    False    False   GEN          8509.0
+3927       VA            TIMOTHY M. KAINE                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2417115.0
+3928       WA              DR RAUL GARCIA                            GOP       REPUBLICAN    False    False   GEN       1549187.0
+3929       WA              MARIA CANTWELL                     DEMOCRATIC         DEMOCRAT    False    False   GEN       2252577.0
+3930       WA                       OTHER                          OTHER            OTHER    False    False   GEN         10627.0
+3931       WV                 DAVID MORAN                    LIBERTARIAN      LIBERTARIAN    False    False   GEN         26075.0
+3932       WV               GLENN ELLIOTT                     DEMOCRATIC         DEMOCRAT    False    False   GEN        207548.0
+3933       WV                 JIM JUSTICE                     REPUBLICAN       REPUBLICAN    False    False   GEN        514079.0
+3934       WV                       OTHER                          OTHER            OTHER    False    False   GEN            15.0
+3935       WI                  ERIC HOVDE                     REPUBLICAN       REPUBLICAN    False    False   GEN       1643996.0
+3936       WI                       OTHER                          OTHER            OTHER    False    False   GEN          2948.0
+3937       WI               PHIL ANDERSON                    INDEPENDENT            OTHER    False    False   GEN         42315.0
+3938       WI               TAMMY BALDWIN                     DEMOCRATIC         DEMOCRAT    False    False   GEN       1672777.0
+3939       WI               THOMAS LEAGER                    INDEPENDENT            OTHER    False    False   GEN         28751.0
+3940       WY               JOHN BARRASSO                     REPUBLICAN       REPUBLICAN    False    False   GEN        198418.0
+3941       WY                       OTHER                          OTHER            OTHER    False    False   GEN          2017.0
+3942       WY                   OVERVOTES                            NaN            OTHER    False    False   GEN           101.0
+3943       WY              SCOTT D MORROW                     DEMOCRATIC         DEMOCRAT    False    False   GEN         63727.0
+3944       WY                  UNDERVOTES                            NaN            OTHER    False    False   GEN          6860.0
+    year           state state_abs  state_fips    office   district stage  special                 candidate  Incumbent        party_detailed  writein  candidatevotes  totalvotes party_simplified  cand_num                                                                                                                                                                                                         source
+0   2024        DELAWARE        DE          10  GOVERNOR  statewide   gen    False               Meyer, Matt      False              DEMOCRAT    False          279585      498635              DEM       1.0                                                                                                                                                             https://elections.delaware.gov/reports/GE2024.html
+1   2024        DELAWARE        DE          10  GOVERNOR  statewide   gen    False              Ramone, Mike      False            REPUBLICAN    False          219050      498635              REP       2.0                                                                                                                                                             https://elections.delaware.gov/reports/GE2024.html
+2   2024         INDIANA        IN          18  GOVERNOR  statewide   gen    False               Braun, Mike      False            REPUBLICAN    False         1566081     2879655              REP       2.0                                                                                                                                                https://enr.indianavoters.in.gov/archive/2024General/index.html
+3   2024         INDIANA        IN          18  GOVERNOR  statewide   gen    False       McCormick, Jennifer      False              DEMOCRAT    False         1183741     2879655              DEM       1.0                                                                                                                                                https://enr.indianavoters.in.gov/archive/2024General/index.html
+4   2024         INDIANA        IN          18  GOVERNOR  statewide   gen    False         Rainwater, Donald      False           LIBERTARIAN    False          129781     2879655            OTHER       NaN                                                                                                                                                https://enr.indianavoters.in.gov/archive/2024General/index.html
+5   2024         INDIANA        IN          18  GOVERNOR  statewide   gen    False  Stried, Christopher Ryan      False           INDEPENDENT     True              52     2879655            OTHER       NaN                                                                                                                                                https://enr.indianavoters.in.gov/archive/2024General/index.html
+6   2024        MISSOURI        MO          29  GOVERNOR  statewide   gen    False               Kehoe, Mike      False            REPUBLICAN    False         1750802     2960266              REP       2.0                                                                                                                                 https://sos.mo.gov/CMSImages/ElectionResultsStatistics/2024GeneralElection.pdf
+7   2024        MISSOURI        MO          29  GOVERNOR  statewide   gen    False            Quade, Crystal      False              DEMOCRAT    False         1146173     2960266              DEM       1.0                                                                                                                                 https://sos.mo.gov/CMSImages/ElectionResultsStatistics/2024GeneralElection.pdf
+8   2024        MISSOURI        MO          29  GOVERNOR  statewide   gen    False              Slantz, Bill      False           LIBERTARIAN    False           40908     2960266            OTHER       NaN                                                                                                                                 https://sos.mo.gov/CMSImages/ElectionResultsStatistics/2024GeneralElection.pdf
+9   2024        MISSOURI        MO          29  GOVERNOR  statewide   gen    False             Lehmann, Paul      False                 GREEN    False           22359     2960266            OTHER       NaN                                                                                                                                 https://sos.mo.gov/CMSImages/ElectionResultsStatistics/2024GeneralElection.pdf
+10  2024        MISSOURI        MO          29  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True              24     2960266            OTHER       NaN                                                                                                                                 https://sos.mo.gov/CMSImages/ElectionResultsStatistics/2024GeneralElection.pdf
+11  2024         MONTANA        MT          30  GOVERNOR  statewide   gen    False           Gianforte, Greg       True            REPUBLICAN    False          354569      602404              REP       2.0                                                                                                                       https://sosmt.gov/docs/31/post-election/66775/2024-general-election-report-state-canvass
+12  2024         MONTANA        MT          30  GOVERNOR  statewide   gen    False               Busse, Ryan      False              DEMOCRAT    False          232644      602404              DEM       1.0                                                                                                                       https://sosmt.gov/docs/31/post-election/66775/2024-general-election-report-state-canvass
+13  2024         MONTANA        MT          30  GOVERNOR  statewide   gen    False              Leib, Kaiser      False           LIBERTARIAN    False           15191      602404            OTHER       NaN                                                                                                                       https://sosmt.gov/docs/31/post-election/66775/2024-general-election-report-state-canvass
+14  2024   NEW HAMPSHIRE        NH          33  GOVERNOR  statewide   gen    False             Ayotte, Kelly      False            REPUBLICAN    False          436122      813497              REP       2.0                                                                                                                                                           https://www.sos.nh.gov/2024-general-election-results
+15  2024   NEW HAMPSHIRE        NH          33  GOVERNOR  statewide   gen    False              Craig, Joyce      False              DEMOCRAT    False          360149      813497              DEM       1.0                                                                                                                                                           https://www.sos.nh.gov/2024-general-election-results
+16  2024   NEW HAMPSHIRE        NH          33  GOVERNOR  statewide   gen    False           Villee, Stephen      False           LIBERTARIAN    False           16202      813497            OTHER       NaN                                                                                                                                                           https://www.sos.nh.gov/2024-general-election-results
+17  2024   NEW HAMPSHIRE        NH          33  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True            1024      813497            OTHER       NaN                                                                                                                                                           https://www.sos.nh.gov/2024-general-election-results
+18  2024  NORTH CAROLINA        NC          37  GOVERNOR  statewide   gen    False               Stein, Josh      False              DEMOCRAT    False         3069496     5591547              DEM       1.0                                                                                                                                  https://er.ncsbe.gov/?election_dt=11/05/2024&county_id=0&office=COS&contest=0
+19  2024  NORTH CAROLINA        NC          37  GOVERNOR  statewide   gen    False            Robinson, Mark      False            REPUBLICAN    False         2241309     5591547              REP       2.0                                                                                                                                  https://er.ncsbe.gov/?election_dt=11/05/2024&county_id=0&office=COS&contest=0
+20  2024  NORTH CAROLINA        NC          37  GOVERNOR  statewide   gen    False                Ross, Mike      False           LIBERTARIAN    False          176392     5591547            OTHER       NaN                                                                                                                                  https://er.ncsbe.gov/?election_dt=11/05/2024&county_id=0&office=COS&contest=0
+21  2024  NORTH CAROLINA        NC          37  GOVERNOR  statewide   gen    False              Smith, Vinny      False          CONSTITUTION    False           54738     5591547            OTHER       NaN                                                                                                                                  https://er.ncsbe.gov/?election_dt=11/05/2024&county_id=0&office=COS&contest=0
+22  2024  NORTH CAROLINA        NC          37  GOVERNOR  statewide   gen    False             Turner, Wayne      False                 GREEN    False           49612     5591547            OTHER       NaN                                                                                                                                  https://er.ncsbe.gov/?election_dt=11/05/2024&county_id=0&office=COS&contest=0
+23  2024    NORTH DAKOTA        ND          38  GOVERNOR  statewide   gen    False          Armstrong, Kelly      False            REPUBLICAN    False          247056      361951              REP       2.0                                                                                                                                             https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+24  2024    NORTH DAKOTA        ND          38  GOVERNOR  statewide   gen    False         Piepkorn, Merrill      False              DEMOCRAT    False           94043      361951              DEM       1.0                                                                                                                                             https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+25  2024    NORTH DAKOTA        ND          38  GOVERNOR  statewide   gen    False         Coachman, Michael      False           INDEPENDENT    False           20322      361951            OTHER       NaN                                                                                                                                             https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+26  2024    NORTH DAKOTA        ND          38  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True             530      361951            OTHER       NaN                                                                                                                                             https://results.sos.nd.gov/ResultsSW.aspx?text=All&type=SW&map=CTY
+27  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False           Cox, Spencer J.       True            REPUBLICAN    False          781431     1477457              REP       2.0                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+28  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False         King, Brian Smith      False              DEMOCRAT    False          420514     1477457              DEM       1.0                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+29  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False               Lyman, Phil      False           INDEPENDENT     True          200551     1477457            OTHER       NaN                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+30  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False         Latham, J. Robert      False           LIBERTARIAN    False           41164     1477457            OTHER       NaN                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+31  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False           Williams, Tommy      False  INDEPENDENT AMERICAN    False           27480     1477457            OTHER       NaN                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+32  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False               Tomeny, Tom      False           INDEPENDENT    False            5792     1477457            OTHER       NaN                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+33  2024            UTAH        UT          49  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True             525     1477457            OTHER       NaN                                                                                                          https://vote.utah.gov/wp-content/uploads/sites/42/2024/11/2024-General-Election-Statewide-Canvass.pdf
+34  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False               Scott, Phil       True            REPUBLICAN    False          266439      362841              REP       2.0  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+35  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False        Charlestin, Esther      False              DEMOCRAT    False           79217      362841              DEM       1.0  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+36  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False               Hoyt, Kevin      False           INDEPENDENT    False            9368      362841            OTHER       NaN  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+37  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False            Goodband, June      False     PEACE AND JUSTICE    False            4512      362841            OTHER       NaN  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+38  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False               Mutino, Eli      False           INDEPENDENT    False            2414      362841            OTHER       NaN  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+39  2024         VERMONT        VT          50  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True             891      362841            OTHER       NaN  https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2024_general_election_official_report_canvassing_committee_united_states_vermont_statewide_offices.pdf
+40  2024      WASHINGTON        WA          53  GOVERNOR  statewide   gen    False             Ferguson, Bob      False              DEMOCRAT    False         2143368     3861388              DEM       1.0                                                                                                                                           https://results.vote.wa.gov/results/20241105/stateexecutive-all.html
+41  2024      WASHINGTON        WA          53  GOVERNOR  statewide   gen    False            Reichert, Dave      False            REPUBLICAN    False         1709818     3861388              REP       2.0                                                                                                                                           https://results.vote.wa.gov/results/20241105/stateexecutive-all.html
+42  2024      WASHINGTON        WA          53  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True            8202     3861388            OTHER       NaN                                                                                                                                           https://results.vote.wa.gov/results/20241105/stateexecutive-all.html
+43  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False         Morrisey, Patrick      False            REPUBLICAN    False          459300      740938              REP       2.0                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300
+44  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False           Williams, Steve      False              DEMOCRAT    False          233976      740938              DEM       1.0                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300
+45  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False      Kolenich, Erika Klie      False           LIBERTARIAN    False           21228      740938            OTHER       NaN                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300
+46  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False       Wilson, S. Marshall      False          CONSTITUTION    False           16828      740938            OTHER       NaN                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300
+47  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False       Linko-Looper, Chase      False              MOUNTAIN    False            9596      740938            OTHER       NaN                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300
+48  2024   WEST VIRGINIA        WV          54  GOVERNOR  statewide   gen    False                 Write-Ins      False             SCATTERED     True              10      740938            OTHER       NaN                                                                                                                                     https://results.enr.clarityelections.com/WV/122766/web.345435/#/detail/300

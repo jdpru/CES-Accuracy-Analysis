@@ -1,0 +1,96 @@
+file,record_or_line,state,district,candidate,field,old,new,action,rule,issue_id,tier,note
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",all 2024 rows,(all),nationwide,(all),party_simplified,DEMOCRAT / REPUBLICAN / LIBERTARIAN / NA,DEM / REP / OTHER / OTHER,recode,rule 11,B-09,required,"Recode party_simplified, not party_detailed; assert no NA."
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",4294,ALABAMA,nationwide,WRITE-IN,party_simplified,NA,OTHER,set,rule 7,B-09,required,"8,738 votes"
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",4744,VERMONT,nationwide,SPOILED,(row),268,,drop,rule 7,B-10,required,
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",4639,NEW YORK,nationwide,SCATTERING,(row),100,,drop,rule 7,B-12,required,Double-counts five itemized write-ins (100).
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",4694,RHODE ISLAND,nationwide,"WELLS, ROBERT",candidatevotes,59,359,set,rule 7,B-11,required,RI Summary Results Report p.2 and FEC both 359.
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",all 2024 rows,(all),,,district,(missing),nationwide,add column,inventory section 4,B-13,required,
+"federal/US_president_state_medsl.csv (record number, header = 1; physical line = record + 1 after record 4318)",4318,CALIFORNIA,nationwide,PETER\r\nSONSKI,candidate,PETER\r\nSONSKI,PETER SONSKI,clean,rule 19,F-08,optional,
+federal/US_president_state_fec.xlsx -> President file,FEC row 40,PENNSYLVANIA,nationwide,WRITE-INS (SCATTERED),(new row),,24526,"add row (writein TRUE, OTHER)",rule 7,D-08,if D-08 = yes,
+federal/US_president_state_fec.xlsx -> President file,FEC row 4,ARIZONA,nationwide,Ayyadurai 77; De la Cruz 689; Skousen 53; scattered 23,(new rows),,842,"add rows (writein TRUE, OTHER)",rule 7,D-08,if D-08 = yes,
+federal/US_president_state_fec.xlsx -> President file,FEC MT rows,MONTANA,nationwide,Ayyadurai 21; scattered 6,(new rows),,27,"add rows (writein TRUE, OTHER)",rule 7,D-08,if D-08 = yes,
+~/Downloads/US_Senate_Returns_2024.xlsx,(new row),PENNSYLVANIA,statewide,SCATTERED,(new row),,(from FEC 2024 Senate results; not in collection),add row,rule 7,D-08,if D-08 = yes; needs input,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32687,DISTRICT OF COLUMBIA,0,OVER VOTES,(row),561,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32688,DISTRICT OF COLUMBIA,0,UNDER VOTES,(row),13774,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32784,HAWAII,1,BLANK VOTES,(row),22669,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32786,HAWAII,1,OVER VOTES,(row),153,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32789,HAWAII,2,BLANK VOTES,(row),20266,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32791,HAWAII,2,OVER VOTES,(row),382,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32799,IDAHO,1,OVER VOTES,(row),246,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32801,IDAHO,1,UNDER VOTES,(row),22598,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32805,IDAHO,2,OVER VOTES,(row),552,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32807,IDAHO,2,UNDER VOTES,(row),20500,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32946,MAINE,1,BLANK,(row),14037,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32951,MAINE,2,EXHAUSTED BALLOTS,(row),11340,,drop (whole-string match),rule 7,B-18,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32983,MASSACHUSETTS,1,BLANKS,(row),26947,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32987,MASSACHUSETTS,2,BLANKS,(row),23009,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32991,MASSACHUSETTS,3,BLANKS,(row),91119,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32994,MASSACHUSETTS,4,BLANKS,(row),113853,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32998,MASSACHUSETTS,5,BLANKS,(row),87811,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33001,MASSACHUSETTS,6,BLANKS,(row),110196,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33005,MASSACHUSETTS,7,BLANKS,(row),44193,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33007,MASSACHUSETTS,8,BLANKS,(row),20937,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33011,MASSACHUSETTS,9,BLANKS,(row),18702,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33158,NEW HAMPSHIRE,1,OVER VOTES,(row),76,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33160,NEW HAMPSHIRE,1,UNDER VOTES,(row),11678,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33164,NEW HAMPSHIRE,2,OVER VOTES,(row),58,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33165,NEW HAMPSHIRE,2,UNDER VOTES,(row),14548,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33227,NEW YORK,1,BLANK,(row),19984,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33233,NEW YORK,1,VOID,(row),376,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33235,NEW YORK,2,BLANK,(row),23708,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33239,NEW YORK,2,VOID,(row),251,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33241,NEW YORK,3,BLANK,(row),18315,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33247,NEW YORK,3,VOID,(row),443,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33249,NEW YORK,4,BLANK,(row),16465,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33254,NEW YORK,4,VOID,(row),347,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33255,NEW YORK,5,BLANK,(row),12060,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33260,NEW YORK,6,BLANK,(row),12467,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33267,NEW YORK,7,BLANK,(row),15556,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33272,NEW YORK,8,BLANK,(row),17346,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33277,NEW YORK,9,BLANK,(row),17562,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33283,NEW YORK,10,BLANK,(row),24718,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33288,NEW YORK,11,BLANK,(row),12861,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33292,NEW YORK,12,BLANK,(row),17949,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33298,NEW YORK,13,BLANK,(row),22917,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33303,NEW YORK,14,BLANK,(row),12366,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33308,NEW YORK,15,BLANK,(row),17450,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33314,NEW YORK,16,BLANK,(row),26008,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33319,NEW YORK,17,BLANK,(row),13917,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33324,NEW YORK,17,VOID,(row),535,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33326,NEW YORK,18,BLANK,(row),13490,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33330,NEW YORK,18,VOID,(row),289,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33332,NEW YORK,19,BLANK,(row),11862,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33337,NEW YORK,19,VOID,(row),121,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33339,NEW YORK,20,BLANK,(row),14140,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33344,NEW YORK,20,VOID,(row),163,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33346,NEW YORK,21,BLANK,(row),11688,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33351,NEW YORK,21,VOID,(row),130,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33353,NEW YORK,22,BLANK,(row),10310,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33358,NEW YORK,22,VOID,(row),161,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33360,NEW YORK,23,BLANK,(row),21881,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33365,NEW YORK,23,VOID,(row),146,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33366,NEW YORK,24,BLANK,(row),19371,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33371,NEW YORK,24,VOID,(row),133,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33372,NEW YORK,25,BLANK,(row),18899,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33376,NEW YORK,25,VOID,(row),84,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33379,NEW YORK,26,BLANK,(row),20903,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33383,NEW YORK,26,VOID,(row),197,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33694,VERMONT,0,BLANK VOTES,(row),21982,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33697,VERMONT,0,OVER VOTES,(row),287,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33803,WYOMING,0,OVER VOTES,(row),1576,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33805,WYOMING,0,UNDER VOTES,(row),7999,,drop (whole-string match),rule 7,B-15,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32950-32952,MAINE,2,GOLDEN; THERIAULT,candidatevotes,probably final-round,Maine SoS round-1 counts incl. write-ins,replace,rule 13,B-18,required; needs input,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32663,CONNECTICUT,1,WORKING FAMILIES,candidate,WORKING FAMILIES,JOHN B. LARSON,set (keep the party line as its own row),rule 9,B-17,required,"10,861 votes; CT SOV CD1. Use the exact string of the candidate's major-line row."
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32668,CONNECTICUT,3,INDEPENDENT,candidate,INDEPENDENT,MICHAEL MASSEY,set (keep the party line as its own row),rule 9,B-17,required,"5,018 votes; CT SOV CD3. Use the exact string of the candidate's major-line row."
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32680,CONNECTICUT,5,WORKING FAMILIES,candidate,WORKING FAMILIES,JAHANA HAYES,set (keep the party line as its own row),rule 9,B-17,required,"8,931 votes; CT SOV CD5. Use the exact string of the candidate's major-line row."
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33256,NEW YORK,5,CONSERVATIVE,candidate,CONSERVATIVE,PAUL KING,set (keep the party line as its own row),rule 9,B-17,required,"5,840 votes; NY SBOE p.16 ""Paul King (CON, CS) 5,840"". Use the exact string of the candidate's major-line row."
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",all 2024 rows,(all),,,party_simplified (new),(missing),"DEMOCRAT, DEMOCRATIC-FARMER-LABOR, DEMOCRATIC-NONPARTISAN LEAGUE -> DEM; REPUBLICAN, ""REPUBLICAN, LIBERTARIAN"" -> REP; write-ins and all else -> OTHER",create from party (rename party -> party_detailed),"rules 9, 11",B-16,required,
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33696,VERMONT,0,MARK COESTER,party_simplified,(OTHER under exact map),REP,set,"rules 9, 11",B-16,required,"party ""REPUBLICAN, LIBERTARIAN"", 104,451; CES label Republican; party_source manual"
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33068,MINNESOTA,1,RACHEL BOHMAN,party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-FARMER-LABOR; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33074,MINNESOTA,3,KELLY MORRISON,party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-FARMER-LABOR; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33083,MINNESOTA,6,JEANNE HENDRICKS,party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-FARMER-LABOR; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33086,MINNESOTA,7,"A J ""JOHN"" PETERS",party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-FARMER-LABOR; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33089,MINNESOTA,8,JEN SCHULTZ,party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-FARMER-LABOR; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",33420,NORTH DAKOTA,0,TRYGVE HAMMER,party_simplified,(OTHER under exact map),DEM,set,rule 11,B-16,required,party DEMOCRATIC-NONPARTISAN LEAGUE; CES label Democratic
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32480,ARIZONA,2,DAVID ALEXANDER (write-in),party_simplified,DEM under a party map,OTHER,set,rule 11,B-16,required,"write-in tagged DEMOCRAT, 22 votes"
+"federal/US_house_us_district_medsl.tab (line number, header = 1)",32617,COLORADO,1,"CHARLES H. ""CHUCK"" NORRIS (write-in)",party_simplified,DEM under a party map,OTHER,set,rule 11,B-16,required,"write-in tagged DEMOCRAT, 88 votes"

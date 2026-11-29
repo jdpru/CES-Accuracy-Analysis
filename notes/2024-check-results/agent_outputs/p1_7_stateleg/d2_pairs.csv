@@ -1,0 +1,6 @@
+state,chamber,district,name_a,party_a,name_b,party_b,why,same_normalized,src
+GA,state_house,41,Andrea Smith (Rep),Rep,Michael Smith (I) (Dem),Dem,same_last,False,GA/GA_legislature_district_sos.xlsx
+NH,state_house,hillsborough 4,Ray Newman,d,Sue Newman,d,same_last,False,NH/house/NH_statehouse_hillsborough_sos.xls
+NY,state_senate,10,Michael A. O'Reilly,CON; REP,Michael A. OReilly,CSP,"ratio=1.00,same_last,contains",True,NY/NY_legislature_district_sboe.txt:1003
+VT,state_house,Grand_Isle-Chittenden,Michael R. Morgan,Republican,Leland Morgan,Republican,same_last,False,VT/house/VT_statehouse_Grand_Isle-Chittenden_sos.csv
+VT,state_house,Windsor_3,Keith Stern,Republican,Judith Stern,Republican,same_last,False,VT/house/VT_statehouse_Windsor_3_sos.csv

@@ -1,0 +1,305 @@
+cell,sheet22,sheet24
+G50,CC22_361,CC24_368
+G64,CC22_401,CC24_401
+I64,Voted in 2022 Midterms,Voted in 2024 General election
+K66,I thought about voting this time â but didn't.,I thought about voting this time – but didn't.
+K69,I definitely voted in the November 2022 General Election.,I definitely voted in the November 2024 General Election.
+G70,CC22_403,CC24_403
+G141,CC22_411,CC24_410
+H141,SENATOR_CANDIDATE_rc,PRES_CANDIDATE_rc
+I141,Senate vote post,Pres vote post
+K142,$SenCand1Name ($SenCand1Party),Kamala Harris
+L142,SenCand1Name_post,Kamala D. Harris
+K143,$SenCand2Name ($SenCand2Party),Donald Trump
+L143,SenCand2Name_post,Donald J. Trump
+K144,$SenCand3Name ($SenCand3Party),"Robert F. Kennedy, Jr."
+L144,SenCand3Name_post,Other
+K145,$SenCand4Name ($SenCand4Party),Jill Stein
+L145,SenCand4Name_post,Other
+K146,Other,Cornel West
+K147,I did not vote in this race,Chase Oliver
+L147,NA,Other
+J148,7,8
+K148,I did not vote,Other
+L148,NA,Other
+J149,8,9
+K149,Not sure,Did not vote for President
+G150,CC22_411,CC24_410
+H150,SENATOR_PARTY_rc,PRES_PARTY_rc
+I150,Senate vote post,Pres vote post
+K151,$SenCand1Name ($SenCand1Party),Kamala Harris
+L151,SenCand1Party_post,Democrat
+K152,$SenCand2Name ($SenCand2Party),Donald Trump
+L152,SenCand2Party_post,Republican
+K153,$SenCand3Name ($SenCand3Party),"Robert F. Kennedy, Jr."
+L153,SenCand3Party_post,Other
+K154,$SenCand4Name ($SenCand4Party),Jill Stein
+L154,SenCand4Party_post,Other
+K155,Other,Cornel West
+K156,I did not vote in this race,Chase Oliver
+L156,NA,Other
+J157,7,8
+K157,I did not vote,Other
+L157,NA,Other
+J158,8,9
+K158,Not sure,Did not vote for President
+G159,CC22_365_voted,CC24_411
+H159,SENATOREARLY_rc,SENATOR_CANDIDATE_rc
+I159,Senate vote,Senate vote post
+J159,"=_xlfn.TEXTJOIN("","", TRUE, J160:J166)","=_xlfn.TEXTJOIN("","", TRUE, J160:J165)"
+L159,"=_xlfn.TEXTJOIN("","", TRUE, L160:L166)","=_xlfn.TEXTJOIN("","", TRUE, L160:L165)"
+L160,Cand1,SenCand1Name_post
+L161,Cand2,SenCand2Name_post
+L162,Cand3,SenCand3Name_post
+J163,4,5
+K163,$SenCand4Name ($SenCand4Party),Other
+L163,Cand4,Other
+J164,7,6
+K164,Other,I did not vote in this race
+L164,Other,NA
+K165,I'm not sure,Not sure
+G166,,CC24_411
+H166,,SENATOR_PARTY_rc
+I166,,Senate vote post
+J166,9,"=_xlfn.TEXTJOIN("","", TRUE, J167:J172)"
+K166,I didn't vote in this election,
+L166,NA,"=_xlfn.TEXTJOIN("","", TRUE, L167:L172)"
+G167,CC22_411b,
+H167,SENATOR2_rc,
+I167,Senate vote 2nd race post,
+J167,"=_xlfn.TEXTJOIN("","", TRUE, J168:J172)",1
+K167,,$SenCand1Name ($SenCand1Party)
+L167,"=_xlfn.TEXTJOIN("","", TRUE, L168:L172)",SenCand1Party_post
+J168,1,2
+K168,$SenCand1Name2 ($SenCand1Party2),$SenCand2Name ($SenCand2Party)
+L168,Cand1,SenCand2Party_post
+J169,2,3
+K169,$SenCand2Name2 ($SenCand2Party2),$SenCand3Name ($SenCand3Party)
+L169,Cand2,SenCand3Party_post
+J170,7,5
+J171,8,6
+J172,10,8
+G173,CC22_365b_voted,CC24_365_voted
+H173,SENATOR2EARLY_rc,SENATOREARLY_rc
+I173,Senate vote 2nd race,Senate vote
+J173,"=_xlfn.TEXTJOIN("","", TRUE, J174:J177)","=_xlfn.TEXTJOIN("","", TRUE, J174:J179)"
+L173,"=_xlfn.TEXTJOIN("","", TRUE, L174:L177)","=_xlfn.TEXTJOIN("","", TRUE, L174:L179)"
+K174,$SenCand1Name2 ($SenCand1Party2),$SenCand1Name ($SenCand1Party)
+K175,$SenCand2Name2 ($SenCand2Party2),$SenCand2Name ($SenCand2Party)
+J176,8,3
+K176,I'm not sure,$SenCand3Name ($SenCand3Party)
+L176,NA,Cand3
+J177,9,7
+K177,I didn't vote in this election,Other
+L177,NA,Other
+G178,CC22_412,
+H178,HOUSE_rc,
+I178,House vote post,
+J178,"=_xlfn.TEXTJOIN("","", TRUE, J179:J190)",8
+K178,,I'm not sure
+L178,"=_xlfn.TEXTJOIN("","", TRUE, L179:L190)",NA
+N178,check if pre?,
+J179,1,9
+K179,$HouseCand1Name ($HouseCand1Party),I didn't vote in this election
+L179,HouseCand1Name_post,NA
+G180,,CC24_411b
+H180,,SENATOR2_rc
+I180,,Senate vote 2nd race post
+J180,2,"=_xlfn.TEXTJOIN("","", TRUE, J181:J185)"
+K180,$HouseCand2Name ($HouseCand2Party),
+L180,HouseCand2Name_post,"=_xlfn.TEXTJOIN("","", TRUE, L181:L185)"
+J181,3,1
+K181,$HouseCand3Name ($HouseCand3Party),$SenCand1Name2 ($SenCand1Party2)
+L181,HouseCand3Name_post,Cand1
+J182,4,2
+K182,$HouseCand4Name ($HouseCand4Party),$SenCand2Name2 ($SenCand2Party2)
+L182,HouseCand4Name_post,Cand2
+J183,5,7
+K183,$HouseCand5Name ($HouseCand5Party),Other
+L183,HouseCand5Name_post,Other
+J184,6,8
+K184,$HouseCand6Name ($HouseCand6Party),I did not vote in this race
+L184,HouseCand6Name_post,NA
+J185,7,10
+K185,$HouseCand7Name ($HouseCand7Party),Not sure
+L185,HouseCand7Name_post,NA
+G186,,CC24_365b_voted
+H186,,SENATOR2EARLY_rc
+I186,,Senate vote 2nd race
+J186,8,"=_xlfn.TEXTJOIN("","", TRUE, J187:J191)"
+K186,$HouseCand8Name ($HouseCand8Party),
+L186,HouseCand8Name_post,"=_xlfn.TEXTJOIN("","", TRUE, L187:L191)"
+J187,10,1
+K187,Other,$SenCand1Name2 ($SenCand1Party2)
+L187,Other,Cand1
+J188,11,2
+K188,I did not vote in this race,$SenCand2Name2 ($SenCand2Party2)
+L188,NA,Cand2
+J189,12,7
+K189,I did not vote,Other
+L189,NA,Other
+J190,13,8
+K190,Not sure,I'm not sure
+G191,CC22_412,
+H191,HOUSE_CANDIDATE_rc,
+I191,House vote post,
+J191,"=_xlfn.TEXTJOIN("","", TRUE, J192:J203)",9
+K191,,I didn't vote in this election
+L191,"=_xlfn.TEXTJOIN("","", TRUE, L192:L203)",NA
+N191,check if pre?,
+G192,,CC24_412
+H192,,HOUSE_rc
+I192,,House vote post
+J192,1,"=_xlfn.TEXTJOIN("","", TRUE, J193:J200)"
+K192,$HouseCand1Name ($HouseCand1Party),
+L192,HouseCand1Name_post,"=_xlfn.TEXTJOIN("","", TRUE, L193:L200)"
+N192,,check if pre?
+J193,2,1
+K193,$HouseCand2Name ($HouseCand2Party),$HouseCand1Name ($HouseCand1Party)
+L193,HouseCand2Name_post,HouseCand1Name_post
+J194,3,2
+K194,$HouseCand3Name ($HouseCand3Party),$HouseCand2Name ($HouseCand2Party)
+L194,HouseCand3Name_post,HouseCand2Name_post
+J195,4,3
+K195,$HouseCand4Name ($HouseCand4Party),$HouseCand3Name ($HouseCand3Party)
+L195,HouseCand4Name_post,HouseCand3Name_post
+J196,5,4
+K196,$HouseCand5Name ($HouseCand5Party),$HouseCand4Name ($HouseCand4Party)
+L196,HouseCand5Name_post,HouseCand4Name_post
+J197,6,5
+K197,$HouseCand6Name ($HouseCand6Party),$HouseCand5Name ($HouseCand5Party)
+L197,HouseCand6Name_post,HouseCand5Name_post
+J198,7,10
+K198,$HouseCand7Name ($HouseCand7Party),Other
+L198,HouseCand7Name_post,Other
+J199,8,11
+K199,$HouseCand8Name ($HouseCand8Party),I did not vote in this race
+L199,HouseCand8Name_post,NA
+J200,10,13
+K200,Other,Not sure
+L200,Other,NA
+G201,,CC24_412
+H201,,HOUSE_CANDIDATE_rc
+I201,,House vote post
+J201,11,"=_xlfn.TEXTJOIN("","", TRUE, J202:J209)"
+K201,I did not vote in this race,
+L201,NA,"=_xlfn.TEXTJOIN("","", TRUE, L202:L209)"
+N201,,check if pre?
+J202,12,1
+K202,I did not vote,$HouseCand1Name ($HouseCand1Party)
+L202,NA,HouseCand1Name_post
+J203,13,2
+K203,Not sure,$HouseCand2Name ($HouseCand2Party)
+L203,NA,HouseCand2Name_post
+G204,CC22_412,
+H204,HOUSE_PARTY_rc,
+I204,House vote post,
+J204,"=_xlfn.TEXTJOIN("","", TRUE, J205:J216)",3
+K204,,$HouseCand3Name ($HouseCand3Party)
+L204,"=_xlfn.TEXTJOIN("","", TRUE, L205:L216)",HouseCand3Name_post
+N204,check if pre?,
+J205,1,4
+K205,$HouseCand1Name ($HouseCand1Party),$HouseCand4Name ($HouseCand4Party)
+L205,HouseCand1Party_post,HouseCand4Name_post
+J206,2,5
+K206,$HouseCand2Name ($HouseCand2Party),$HouseCand5Name ($HouseCand5Party)
+L206,HouseCand2Party_post,HouseCand5Name_post
+J207,3,10
+K207,$HouseCand3Name ($HouseCand3Party),Other
+L207,HouseCand3Party_post,Other
+J208,4,11
+K208,$HouseCand4Name ($HouseCand4Party),I did not vote in this race
+L208,HouseCand4Party_post,NA
+J209,5,13
+K209,$HouseCand5Name ($HouseCand5Party),Not sure
+L209,HouseCand5Party_post,NA
+G210,,CC24_412
+H210,,HOUSE_PARTY_rc
+I210,,House vote post
+J210,6,"=_xlfn.TEXTJOIN("","", TRUE, J211:J218)"
+K210,$HouseCand6Name ($HouseCand6Party),
+L210,HouseCand6Party_post,"=_xlfn.TEXTJOIN("","", TRUE, L211:L218)"
+N210,,check if pre?
+J211,7,1
+K211,$HouseCand7Name ($HouseCand7Party),$HouseCand1Name ($HouseCand1Party)
+L211,HouseCand7Party_post,HouseCand1Party_post
+J212,8,2
+K212,$HouseCand8Name ($HouseCand8Party),$HouseCand2Name ($HouseCand2Party)
+L212,HouseCand8Party_post,HouseCand2Party_post
+J213,10,3
+K213,Other,$HouseCand3Name ($HouseCand3Party)
+L213,Other,HouseCand3Party_post
+J214,11,4
+K214,I did not vote in this race,$HouseCand4Name ($HouseCand4Party)
+L214,NA,HouseCand4Party_post
+J215,12,5
+K215,I did not vote,$HouseCand5Name ($HouseCand5Party)
+L215,NA,HouseCand5Party_post
+J216,13,10
+K216,Not sure,Other
+L216,NA,Other
+G217,CC22_413,
+H217,GOV_CANDIDATE_rc,
+I217,Governor vote post,
+J217,"=_xlfn.TEXTJOIN("","", TRUE, J218:J224)",11
+K217,,I did not vote in this race
+L217,"=_xlfn.TEXTJOIN("","", TRUE, L218:L224)",NA
+N217,check if there's a pre,
+J218,1,13
+K218,$GovCand1Name ($GovCand1Party),Not sure
+L218,GovCand1Name_post,NA
+G219,,CC24_413
+H219,,GOV_CANDIDATE_rc
+I219,,Governor vote post
+J219,2,"=_xlfn.TEXTJOIN("","", TRUE, J220:J225)"
+K219,$GovCand2Name ($GovCand2Party),
+L219,GovCand2Name_post,"=_xlfn.TEXTJOIN("","", TRUE, L220:L225)"
+N219,,check if there's a pre
+J220,3,1
+K220,$GovCand3Name ($GovCand3Party),$GovCand1Name ($GovCand1Party)
+L220,GovCand3Name_post,GovCand1Name_post
+J221,4,2
+K221,Other,$GovCand2Name ($GovCand2Party)
+L221,Other,GovCand2Name_post
+J222,5,3
+K222,I did not vote in this race,$GovCand3Name ($GovCand3Party)
+L222,NA,GovCand3Name_post
+J223,6,4
+K223,I did not vote,Other
+L223,NA,Other
+J224,7,5
+K224,Not sure,I did not vote in this race
+G225,CC22_413,
+H225,GOV_PARTY_rc,
+I225,Governor vote post,
+J225,"=_xlfn.TEXTJOIN("","", TRUE, J226:J232)",7
+K225,,Not sure
+L225,"=_xlfn.TEXTJOIN("","", TRUE, L226:L232)",NA
+N225,check if there's a pre,
+G226,,CC24_413
+H226,,GOV_PARTY_rc
+I226,,Governor vote post
+J226,1,"=_xlfn.TEXTJOIN("","", TRUE, J227:J232)"
+K226,$GovCand1Name ($GovCand1Party),
+L226,GovCand1Party_post,"=_xlfn.TEXTJOIN("","", TRUE, L227:L232)"
+N226,,check if there's a pre
+J227,2,1
+K227,$GovCand2Name ($GovCand2Party),$GovCand1Name ($GovCand1Party)
+L227,GovCand2Party_post,GovCand1Party_post
+J228,3,2
+K228,$GovCand3Name ($GovCand3Party),$GovCand2Name ($GovCand2Party)
+L228,GovCand3Party_post,GovCand2Party_post
+J229,4,3
+K229,Other,$GovCand3Name ($GovCand3Party)
+L229,Other,GovCand3Party_post
+J230,5,4
+K230,I did not vote in this race,Other
+L230,NA,Other
+J231,6,5
+K231,I did not vote,I did not vote in this race
+G233,CC22_414a,CC24_414a
+G239,CC22_414a,CC24_414a
+G245,CC22_414b,CC24_414b
+G251,CC22_414b,CC24_414b
+G257,CC22_415c,CC24_415c
+G263,CC22_415d,CC24_415d

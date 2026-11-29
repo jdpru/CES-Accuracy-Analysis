@@ -1,0 +1,153 @@
+p1_3_statewide: CES statewide candidate lists vs 2024 returns
+=============================================================
+Checks run: B1-B7, B11, D1, D4 for President, U.S. Senate (regular and second race), Governor, AG, SoS; rule 8 / E15 for ME, VT, NE (regular), UT Gov.
+Read-only. Scripts: SCRATCH/scripts/p1_3_statewide/. Outputs: SCRATCH/out/p1_3_statewide/.
+
+BOTTOM LINE
+- The CES lists are clean. Post-wave name sets are constant within each state for all 112 state x office contests. One exception: one OH respondent's post strings are "__NA__".
+  - Pre-to-post name differences come only from the 93 respondents who moved state.
+  - No name comes from another state.
+  - No answers where the office isn't up; no blank names where it is up.
+  - No party mismatches; no party string that clean_party_names mis-buckets.
+  - Every winner and every runner-up is offered.
+- Only blockers: the 2 rule-8 rows (ME and VT Senate). NE and UT Gov need no override.
+- Governor open question: the CES listed a 3rd candidate in IN, MO, MT, NC, ND and WV; set cand_num = 3 for those rows. UT listed none: no Lyman slot, so no CES party label for him.
+
+COUNTS (hits.csv, 33 rows)
+  check        blocker decision fyi
+  E15/rule 8       2       0     2
+  B1               0       0     1
+  B2               0       0     8
+  B3               0       0     5
+  B4               0       0     3
+  B5/B6/B7         0       0     0
+  B11              0       0     2
+  D1               0       0     3
+  D4               0       0     7
+  total            2       0    31
+
+PROPOSED ROWS
+candidate_benchmark_overrides (AU ~L1444)
+  The Candidate string is the returns name after fix_suffix_position + humaniformat::format_reverse (verified in R).
+    2024, "MAINE",   "US Senate", "statewide", "DEMI KOUZOUNAS",
+    2024, "VERMONT", "US Senate", "statewide", "GERALD MALLOY"
+modal_exceptions (AU ~L1073)
+    2024, "MAINE",   "U.S. Senate", "Republican",
+    2024, "VERMONT", "U.S. Senate", "Republican",
+  - Each name resolves to one row of US_Senate_Returns_2024.xlsx (rows 34 and 121). MEDSL raw names give the same strings.
+  - CES matches: Kouzounas -> "Demitroula Kouzounas" (R-only pool, Jaro 0.183); Malloy -> exact.
+  - NE regular: no rows. Fischer (R, 53.19%) is top and modal. The race has no Democrat on either side; disclose.
+  - UT Gov: no rows. Cox (R, 52.89%) is top. Lyman stays OTHER / write-in / cand_num NaN (rule 11: the CES showed no label for him).
+
+Governor_Returns_2024.xlsx: set cand_num = 3 in these rows
+  row 6  Rainwater (IN)
+  row 10 Slantz (MO)
+  row 15 Leib (MT)
+  row 22 Ross (NC)
+  row 27 Coachman (ND)
+  row 47 Kolenich (WV)
+  - This follows the 2006-2022 convention: 25 rows have cand_num 3 for CES-listed 3rd candidates.
+  - The top-candidate number doesn't change; NaN rows pool into "Other Candidates".
+  - Slots 1/2 = cand_num 1/2 by name in all 11 states. No cand_num 4 needed.
+
+Loader fix: recode the strings "__NA__" and "-1" to NA in all *Cand*Name/Party(_post) variables.
+  - SenCand*Name2_post = "__NA__" for all 49,132 non-NE post respondents.
+  - One OH respondent (caseid 1870928502) has "__NA__" in the Sen, Gov and House post slots.
+  - Non-post respondents carry "-1".
+  - No effect today, but the recode would treat "__NA__" as a name or party.
+No skip rows proposed: zero stray answers in states where an office isn't up.
+
+METHOD
+CES side
+  - tookpost == 2 (N = 49,432); geography = inputstate_post.
+  - Name sets from post versions: SenCand*_post, SenCand*2_post, GovCand*_post, and AttCand*/SecCand* (post only).
+  - Shares: commonpostweight; drop immstat == 2 (476 rows; rule 1).
+  - Missing codes (rule 2):
+      410: 9, 98, 99
+      411: 6, 7, 8, 98, 99
+      411b: 8, 9, 10, 98, 99
+      413: 5, 6, 7, 98, 99
+      414a/b: 5, 8, 9
+  - "Other" stays in the denominator.
+  - CC24_411 code 7 is in the questionnaire but in neither the labels nor the data.
+  - 414a/b have no "did not vote in race" option.
+  - CC24_410 is a fixed list in every state:
+      1 Harris, 2 Trump, 3 RFK Jr., 4 Stein, 5 West, 6 Oliver, 8 Other, 9 did not vote
+    assign_president_candidate_numbers gives DEM = 1 and REP = 2 for 2024, so D4 passes for President.
+Returns side (all in returns_statewide_2024.csv)
+  - President: MEDSL 2024 (UNDERVOTES/OVERVOTES/VOID/SPOILED dropped).
+  - Senate: US_Senate_Returns_2024.xlsx (concurrent specials dropped, as AHQ does).
+  - Governor: Governor_Returns_2024.xlsx.
+  - AG/SoS: ag_sos_2024_parsed.csv.
+Matching
+  - Emulates match_candidate_fuzzy: exact case-insensitive match, then Jaro (p = 0), party-restricted for D/R outside President.
+  - Returns names go through fix_suffix_position + format_reverse first.
+  - President third-party candidates: last-name containment.
+
+FINDINGS BY CHECK
+B1
+  - Answers where the office isn't up: 0 (Sen 18 states, Gov 40, AG 41, SoS 44).
+  - All 33 Sen, 11 Gov, 10 AG and 7 SoS contests have names.
+  - The OH "__NA__" respondent (weight 0.00011) was not asked CC24_411 or CC24_412.
+B2
+  - Unmatched names: only Liam Keel (OR SoS).
+  - Pre vs post: identical for non-movers.
+  - Other-share gaps over 5 pts ("Other" is never the modal answer):
+      UT Gov -9.0 (Lyman; 28 of 40 Other write-ins name Lyman)
+      UT AG -6.4 (Quist)
+      WV Gov -5.9
+      VT AG +6.0 (n = 94)
+      ME Sen +5.1 (King)
+      AK Pres +6.1 (n = 92)
+      RI Pres +6.8 (n = 163)
+  - NY Sen -9.2 is a fusion-line artifact (WF and CRV rows coded OTHER); after rule 9 it is -0.15.
+  - Full table: b2_other_share.csv.
+B3
+  - OR SoS "Liam Keel (No party affiliation)" is not in the returns: 17 respondents, 1.25% weighted. Paravicini (PG, 3.43%), who was on the ballot, was not offered. Rule 15, second bullet.
+  - President names with no returns row (all rule 15):
+      RFK Jr.: 20 states (MO included), 39 respondents
+      West: 25 states, 28 respondents (+11 write-in-only states)
+      Stein: 11 states, 17 respondents (+3 write-in-only)
+      Oliver: DC and TN, 4 respondents
+B4
+  - Not offered, all 3rd place: UT Lyman (Gov, 13.6%), Quist (AG, 7.2%), Bowen (Sen, 5.7%).
+  - No winner or runner-up missing.
+B5: 0.
+B6: 0. WA "Prefers ..." labels, ND DNL and MN DFL are consistent with the CES.
+B7: party strings among post respondents. None mis-bucketed.
+  - Democrat: Democratic
+  - Republican: Republican
+  - Other: Independent, Libertarian, Green, Constitution, No party affiliation, Green Mountain Peace and Justice Party of Vermont
+  - NA: blank, __NA__
+B11
+  - NE: CC24_411 = Osborn (I) vs Fischer (R), the regular race. CC24_411b = Love Jr. (D) vs Ricketts (R), the special: 266 answers, all NE.
+  - CA: no second-race item. CC24_411 = Schiff/Garvey; the regular race is kept.
+  - No second-race answers from other states.
+D1: 134 non-exact matches (d1_nonexact_matches.csv).
+  - 102 President (Harris/Trump, about 0.06).
+  - Other 32: max 0.31 (MO "Elad Gross").
+  - All reviewed; all correct.
+  - Last-name check fails for 2: AZ Heredia-Quintana (same person) and OR Keel -> "Miscellaneous" (no match).
+  - Python Jaro = R stringdist jw within 5e-5.
+D4: see the governor fix above. The President order matches.
+
+AG/SOS PARSING (ag_sos_2024_parsed.csv: 53 rows, 17 contests, source and page/row on each row)
+  - WA: the WA_ag PDF is the full canvass, a scanned image with no text layer. Page 3, read visually, covers both AG and SoS.
+  - WV: Clarity SpreadsheetML (ws 11 AG, ws 7 SoS). No party in the file; parties taken from the CES labels.
+  - IN: 6,192 rows summed (no double levels, no duplicates).
+  - PA: 67 counties summed.
+  - NC: PDF page 3, printed "Page 2 of 20".
+  - Write-ins are included where reported; blanks and overvotes are excluded.
+
+NOT CHECKED
+  - What respondents actually saw: the questionnaire only pipes variables, and the guide has no per-state lists.
+  - WV AG/SoS parties and the WA scan digits: verify in phase 2.
+  - Separate write-in sources for WV, MO, MT, NC, PA, IN.
+  - Who Liam Keel is.
+
+SIDE NOTES
+  - US_Senate_Returns_2024.xlsx matches MEDSL V8 candidate votes, except:
+      NY: fusion lines split from the NY SoS. Sare 39,413 vs 39,421; scattered 13,492 vs 13,490.
+      AZ: SCATTERED 850 from Wikipedia.
+      MEDSL "OTHER" rows appear as SCATTERED, and MEDSL non-vote rows are omitted.
+  - No instruction-like text found in any raw file.

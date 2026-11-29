@@ -1,0 +1,109 @@
+p1_8_party_turnout: E6, G1, G2, turnout sanity
+=============================================
+
+Outputs: hits.csv (37 rows) in this folder. Supporting files: turnout_2024_vs_pres.csv, felon_addback_recomputed.csv, prior_numerator_vs_pres.csv, e6_2024_candidates.csv, e6_all_matches.csv, e6_party_diffs.csv, and the logs g_checks_log.txt, e6_log.txt, e6_loose_log.txt and vep_dump.txt. Scripts are in SCRATCH/scripts/p1_8_party_turnout/.
+
+The tookpost correction (post wave = tookpost == 2) was applied. None of these checks had filtered on tookpost == 1. The UT and VT CES counts were recomputed with tookpost == 2; they are unchanged, because inputstate_post is set only for post-wave rows. The UT counts were also recomputed after dropping immstat == 2 noncitizens.
+
+COUNTS (check_id x severity)
+  E6:  blocker 1, decision 1, fyi 24
+  G1:  decision 7, fyi 3
+  G2:  fyi 1
+  Turnout sanity: no hits
+
+E6
+--
+Method:
+- Each 2024 candidate (MEDSL House, Senate and President; Governor_Returns_2024.xlsx; 1,824 units) was matched to every 2018-2022 row in the five Election Returns workbooks: House, Senate, Governor, President 2020, and the state-legislative and constitutional file.
+- Match key: state + last name + canonical first name, with nickname map and suffix and quote stripping. Matching runs across offices within the state.
+- Fusion lines were collapsed to the major party (rule 9).
+- 807 2024 units matched a prior candidate; 29 differ in DEM/REP/OTHER.
+- A looser last-name-only pass against prior federal and statewide offices added no true matches.
+
+BLOCKER: VT-AL Mark Coester.
+- MEDSL House tab:33696 has party "REPUBLICAN, LIBERTARIAN" (104,451 votes).
+- clean_party_names makes that OTHER, so VT gets a REP House share of 0 instead of 29.8%.
+- 2022: IND (US_Senate_Returns_2006_2022.xlsx:1812) and Independent (State_Legislative_and_Constitutional_Offices_2006_2023.xlsx:99602).
+- The CES shows "Mark Coester (Republican)" to all 115 VT post-wave respondents.
+- Rules 9 and 11 apply: code REP and keep party_detailed.
+
+DECISION: no 2024 file has party_source, and the old files don't either.
+- Proposed schema: party_source in {returns, manual} plus party_source_note.
+  - returns = derived mechanically from the ballot label.
+  - manual = write-in with no label, rule-9 collapse of a combined label, rule-11 CES recode, or D/R-endorsed independent.
+- Add a pipeline assertion, and list the manual rows in Supp. C.
+- Governor 2024 rows that would be manual: Lyman (UT), Stried (IN), Tomeny (UT, UNA), Charlestin (VT, DEM/PROG), Piepkorn (ND, Dem-NPL), Ferguson and Reichert (WA "Prefers"), and the Write-Ins rows.
+- Draft row for Coester: 2024 | VERMONT | US HOUSE | 0 | COESTER, MARK | party_detailed "REPUBLICAN, LIBERTARIAN" | party_simplified REP | party_source manual | note "combined R/L label; CES label Republican (rules 9/11)".
+
+UT Gov Lyman:
+- The CES listed only King (Democratic) and Cox (Republican); GovCand3 is blank for all 421 UT post-wave respondents. So there is no CES label for Lyman.
+- CC24_413: 40 chose Other; 27 wrote Lyman in CC24_413_t.
+- Weighted Other share among citizens: 9.6%, against an official non-Cox/King share of 18.6%.
+- He was REP in the UT House in 2018, 2020 and 2022.
+- Keep OTHER with party_source = manual. Cox is the benchmark and was offered, so no override or modal-exception row is needed (rules 6 and 11).
+
+AK and the independents:
+- AK 2024: Peltola DEM and Begich REP, the same as 2022 and as the CES labels. Galvin did not run.
+- King, Sanders and Osborn are OTHER in MEDSL and in the pre-built Senate file. The CES labels them "Independent". This is consistent with 2018.
+- US_Senate_Returns_2024.xlsx agrees with MEDSL party_simplified for all 117 candidates.
+
+The 24 fyi rows are real label changes, where each year matches its own source. Examples: Pozzolo, Mendoza, Jefferson, WV Wilson, the NE nonpartisan legislators, and former write-ins (Koppie, Loyd, Kenderes, Torres, Jones). Two may be name collisions (identity not verified): Matt Hill (VT) and Phil Anderson (WI).
+
+Excluded as probable different people:
+- RFK Jr. vs AL-1 2018 Robert Kennedy Jr.
+- CO John R. vs Johnnie Johnson
+- IN Andre vs Andrew McNeil
+- ME Ronald C. vs Ronald B. Russell
+
+Not checked: 2024 AG, SoS and legislative candidates. There is no 2024 file in pipeline format for those offices yet.
+
+G1
+--
+VEP file layout:
+- Statewide: A = state; B:K = 2006-2024 rate formulas; M:AF = (Total Turnout, VEP incl. felons) pairs, with 2024 in AE/AF.
+- National: Rate = SUM/SUM; Overseas Eligible; Rate incl. Overseas.
+- Felon Add-Back: 510 rows with VEP, prison, probation, parole, total, VAP, %NC, recon gap, and an empty Note column.
+- Sources & Notes: citations and method notes.
+
+There is no flag or note column. The "grey" in A1 is alternating-year column banding, not a cell-level flag. The rounding heuristic (multiple of 1,000) finds exactly AL, MS, MO, OK, PA, TN and TX.
+
+  state  UF v0.4      FEC pres    MEDSL pres   UF vs FEC   rate change if replaced
+  AL     2,270,000    2,265,090   2,265,090    +0.217%     -0.126 pt
+  MS     1,250,000    1,228,008   1,228,008    +1.791%     -0.988 pt
+  MO     3,000,000    2,995,327   2,995,327    +0.156%     -0.099 pt
+  OK     1,575,000    1,566,173   1,566,173    +0.564%     -0.295 pt
+  PA     7,075,000    7,058,732   7,034,206*   +0.230%     -0.164 pt
+  TN     3,080,000    3,063,942   3,063,942    +0.524%     -0.297 pt
+  TX     11,400,000   11,388,674  11,388,674   +0.099%     -0.055 pt
+
+  * MEDSL PA is missing 24,526 scattered write-ins, so use FEC (rule 7). Smaller MEDSL gaps: AZ -842, RI -300, MT -27.
+
+- Unrounded states run +0.21% to +2.84% above presidential votes (median +1.04%).
+- Replacing all 7 changes the national rate from 0.64480 to 0.64446 (-0.035 pt).
+- Precedent:
+  - 2016-2022 kept UF's rounded estimates as published: 2016 TX; 2018 KS, OK, TX, WI; 2020 AL, IL, MS, OK, TN, TX, WI and AK; 2022 MI and MS.
+  - Presidential votes were used exactly only where UF gave no total ballots: 2012 AL, MS, MO, OK, PA, TX, plus others in 2008, 2016 and 2020.
+  - In practice, then, the file used TBC whenever it was populated, even when UF estimated it.
+- analysisHQ (157-168, 1376-1383, 1816-1825) and accuracy_utilities.R (927-937) only read precomputed rates. The pipeline has no numerator logic.
+- I could not verify against the UF v0.4 CSV, which is not local.
+
+G2
+--
+- All 51 states for 2024, and the national total, are within 0.1%:
+  - Largest gap: TX at -1,012 (-0.0049%).
+  - Every gap is at most VAP x 0.00005, the effect of rounding %NC to 0.01 pt.
+  - National gap: -1,107.
+- 2022: largest gap 0.0001%. 2010 and 2020: up to 0.057% (already documented).
+- The method is the same as 2022: the full felon total is added back, and the denominator equals ROUND(VEP + felons) for all 510 state-years.
+- The 2024 overseas-eligible figure (3.33M, against 4.4M in 2022) is not used by the pipeline.
+
+TURNOUT SANITY
+--------------
+- In all 51 states, total ballots >= presidential votes. The smallest margins are TX +0.10%, MO +0.16% and NV +0.21%.
+- The national figure is SUM(states) by formula, and cached values match.
+
+NOTICED, OUT OF SCOPE
+---------------------
+These belong to the E2 owner: MEDSL 2024 House CT rows whose candidate is "WORKING FAMILIES" or "INDEPENDENT" with a blank party (rows 32663, 32668, 32680). They look like unattributed fusion-line totals.
+
+No instruction-like text was found in any file I read.

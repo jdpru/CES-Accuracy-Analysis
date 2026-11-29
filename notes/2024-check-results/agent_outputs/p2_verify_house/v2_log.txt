@@ -1,0 +1,112 @@
+martha/marhta 0.0556 dixon/dicksonx 0.2333
+118!=119 by state: {'ALABAMA': 191, 'GEORGIA': 456, 'LOUISIANA': 111, 'NEW YORK': 236, 'NORTH CAROLINA': 574}
+
+C1 random 5
+KANSAS 2 CES: ['Derek Schmidt', 'John Hauer', 'Nancy Boyda'] | returns: [('DEREK SCHMIDT', 0.571), ('NANCY BOYDA', 0.382), ('JOHN HAUER', 0.047)] | unmatched CES: [] | winner offered: True
+COLORADO 5 CES: ['Jeff Crank', 'Joseph Gaye', 'River Gassen'] | returns: [('JEFF CRANK', 0.547), ('RIVER GASSEN', 0.409), ('MICHAEL KEITH VANCE', 0.018), ('JOSEPH GAYE', 0.011), ('CHRISTOPHER MITCHELL', 0.011), ('CHRISTOPHER SWEAT', 0.004), ('MARCUS MURPHY', 0.0)] | unmatched CES: [] | winner offered: True
+MICHIGAN 4 CES: ['Bill Huizenga', 'Jessica Swartz'] | returns: [('BILL HUIZENGA', 0.551), ('JESSICA SWARTZ', 0.434), ('CURTIS CLARK', 0.016)] | unmatched CES: [] | winner offered: True
+PENNSYLVANIA 9 CES: ['Amanda Waldman', 'Dan Meuser'] | returns: [('DANIEL MEUSER', 0.705), ('AMANDA WALDMAN', 0.295)] | unmatched CES: [] | winner offered: True
+CALIFORNIA 4 CES: ['John Munn', 'Mike Thompson'] | returns: [('MIKE THOMPSON', 0.665), ('JOHN MUNN', 0.335)] | unmatched CES: [] | winner offered: True
+
+C1 NC + AL
+ALABAMA 1 CES: ['Barry Moore', 'Tom Holmes'] | returns: [('BARRY MOORE', 0.784), ('TOM HOLMES', 0.215)] | unmatched CES: [] | winner offered: True
+ALABAMA 2 CES: ['Caroleene Dobson', 'Shomari Figures'] | returns: [('SHOMARI FIGURES', 0.546), ('CAROLEENE DOBSON', 0.454)] | unmatched CES: [] | winner offered: True
+ALABAMA 3 CES: ['Mike Rogers'] | returns: [('MIKE ROGERS', 0.979)] | unmatched CES: [] | winner offered: True
+ALABAMA 4 CES: ['Robert Aderholt'] | returns: [('ROBERT B. ADERHOLT', 0.988)] | unmatched CES: [] | winner offered: True
+ALABAMA 5 CES: ['Dale Strong'] | returns: [('DALE W. STRONG', 0.954)] | unmatched CES: [] | winner offered: True
+ALABAMA 6 CES: ['Elizabeth Anderson', 'Gary Palmer'] | returns: [('GARY J. PALMER', 0.703), ('ELIZABETH ANDERSON', 0.296)] | unmatched CES: [] | winner offered: True
+ALABAMA 7 CES: ['Robin Litaker', 'Terri Sewell'] | returns: [('TERRI A. SEWELL', 0.637), ('ROBIN LITAKER', 0.363)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 1 CES: ['Don Davis', 'Laurie Buckhout', 'Tom Bailey'] | returns: [('DONALD G. DAVIS', 0.495), ('LAURIE BUCKHOUT', 0.478), ('TOM BAILEY', 0.026)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 2 CES: ['Alan Swain', 'Deborah Ross', 'Michael Dublin'] | returns: [('DEBORAH K. ROSS', 0.663), ('ALAN D. SWAIN', 0.316), ('MICHAEL DUBLIN', 0.021)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 3 CES: ['Gheorghe Cormos', 'Greg Murphy'] | returns: [('GREGORY F. MURPHY', 0.774), ('GHEORGHE CORMOS', 0.226)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 4 CES: ['Eric Blankenburg', 'Guy Meilleur', 'Valerie Foushee'] | returns: [('VALERIE P. FOUSHEE', 0.718), ('ERIC BLANKENBURG', 0.261), ('GUY MEILLEUR', 0.02)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 5 CES: ['Chuck Hubbard', 'Virginia Foxx'] | returns: [('VIRGINIA FOXX', 0.595), ('CHUCK HUBBARD', 0.405)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 6 CES: ['Addison McDowell'] | returns: [('ADDISON MCDOWELL', 0.692), ('KEVIN E. HAYES', 0.308)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 7 CES: ['David Rouzer', 'Marlando Pridgen'] | returns: [('DAVID ROUZER', 0.586), ('MARLANDO D. PRIDGEN', 0.414)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 8 CES: ['Justin Dues', 'Mark Harris'] | returns: [('MARK HARRIS', 0.596), ('JUSTIN E. DUES', 0.404)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 9 CES: ['Nigel Bristow', 'Richard Hudson', 'Shelane Etchison'] | returns: [('RICHARD HUDSON', 0.563), ('NIGEL WILLIAM BRISTOW', 0.378), ('SHELANE ETCHISON', 0.059)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 10 CES: ['Pat Harrigan', 'Ralph Scott Jr.', 'Steven Feldman'] | returns: [('PAT HARRIGAN', 0.575), ('RALPH R. SCOTT, JR.', 0.382), ('STEVEN FELDMAN', 0.029), ('TODD HELM', 0.014)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 11 CES: ['Caleb Rudow', 'Chuck Edwards'] | returns: [('CHUCK EDWARDS', 0.568), ('CALEB RUDOW', 0.432)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 12 CES: ['Addul Ali', 'Alma Adams'] | returns: [('ALMA S. ADAMS', 0.74), ('ADDUL ALI', 0.26)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 13 CES: ['Brad Knott', 'Frank Pierce'] | returns: [('BRAD KNOTT', 0.586), ('FRANK PIERCE', 0.414)] | unmatched CES: [] | winner offered: True
+NORTH CAROLINA 14 CES: ['Pam Genant', 'Tim Moore'] | returns: [('TIM MOORE', 0.581), ('PAM GENANT', 0.419)] | unmatched CES: [] | winner offered: True
+
+all districts: n= 436 with CES: 436 districts with unmatched CES names (last token): [(('COLORADO', 1), ['Dom Waters']), (('COLORADO', 3), ['Gary Swing']), (('COLORADO', 8), ['Dan Ward']), (('DELAWARE', 1), ['John Whallen']), (('GEORGIA', 1), ['Joyce Marie Griggs']), (('GEORGIA', 4), ['Ansel Postell']), (('HAWAII', 1), ['Calvin Griffin']), (('IOWA', 1), ['Nicholas Gluba']), (('IOWA', 3), ['Marco Battaglia']), (('IOWA', 4), ['Charles Aldrich']), (('LOUISIANA', 1), ['Ross Shale']), (('MAINE', 1), ['Elias Bassile']), (('MARYLAND', 1), ["Joshua O'Brien"]), (('MICHIGAN', 10), ['Mike Salibo']), (('MISSOURI', 4), ['Alexander Heidenreich']), (('NEW YORK', 4), ["Anthony D'Esposito"]), (('OREGON', 5), ['Andrew Aasen']), (('PENNSYLVANIA', 1), ['Bradley Cooper']), (('VIRGINIA', 3), ['Rhonda Taylor-Young'])]
+winner not offered (last-token test): []
+mixed name sets OHIO 8.0 {('Vanessa Enoch', 'Warren Davidson'): 127, (): 1}
+TEXAS 18 CES: ['Lana Centonze', 'Sylvester Turner'] | returns: [('SYLVESTER TURNER', 0.694), ('LANA CENTONZE', 0.305), ('VINCE DUNCAN', 0.0), ('KEVIN DURAL', 0.0)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['']} CC24_412: {1.0: 26, 2.0: 15, 11.0: 4, 13.0: 1}
+WISCONSIN 8 CES: ['Kristin Lyerly', 'Tony Wied'] | returns: [('TONY WIED', 0.573), ('KRISTIN LYERLY', 0.426)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['']} CC24_412: {2.0: 64, 1.0: 55, 11.0: 5, 10.0: 1, 13.0: 1}
+NEVADA 2 CES: ['Javi Tachiquin', 'Mark Amodei', 'Robert Kidd'] | returns: [('MARK E. AMODEI', 0.55), ('GREG KIDD', 0.361), ('LYNN CHAPMAN', 0.05), ('JAVI \\"TRUJILLO\\" TACHIQUIN', 0.04)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Independent'], 2: ['Republican'], 3: ['Libertarian']} CC24_412: {2.0: 63, 1.0: 62, 10.0: 6, 11.0: 6, 3.0: 4, 13.0: 3}
+PENNSYLVANIA 2 CES: ['Brendan Boyle', 'Haroon Bashir'] | returns: [('BRENDAN F. BOYLE', 0.715), ('AARON BASHIR', 0.285)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['']} CC24_412: {1.0: 66, 2.0: 24, 11.0: 4, 13.0: 2, 10.0: 1}
+VERMONT 1 CES: ['Adam Ortiz', 'Becca Balint', 'Mark Coester'] | returns: [('BECCA BALINT', 0.586), ('MARK COESTER', 0.28), ('ADAM ORTIZ', 0.052), ('JILL \\"JESSY\\" DIAMONDSTONE', 0.02)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['Independent']} CC24_412: {1.0: 70, 2.0: 26, 3.0: 4, 13.0: 2, 11.0: 2, 10.0: 2}
+MAINE 2 CES: ['Austin Theriault', 'Jared Golden'] | returns: [('JARED F. GOLDEN', 0.489), ('AUSTIN THERIAULT', 0.483)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['']} CC24_412: {2.0: 64, 1.0: 61, 11.0: 4, 13.0: 3, 10.0: 1}
+ALASKA 1 CES: ['Mary Peltola', 'Nick Begich III'] | returns: [('NICK BEGICH', 0.484), ('MARY SATTLER PELTOLA', 0.464), ('JOHN WAYNE HOWE', 0.039), ('ERIC HAFNER', 0.01)] | unmatched CES: [] | winner offered: True
+   parties: {1: ['Democratic'], 2: ['Republican'], 3: ['']} CC24_412: {1.0: 49, 2.0: 41, 11.0: 1, 13.0: 1}
+
+D1 rows 277 max |my-their| jaro 9.71445146547012e-17
+                    state  cd                ret_candidate        jaro_match  jaro_dist   my_jaro   pool
+220        NORTH CAROLINA   2              DEBORAH K. ROSS      Deborah Ross   0.066667  0.066667  party
+58   DISTRICT OF COLUMBIA   1    MYRTLE PATRICIA ALEXANDER  Myrtle Alexander   0.203333  0.203333  party
+89                  TEXAS  31               JOHN R. CARTER       John Carter   0.162338  0.162338  party
+73                FLORIDA  24        JESUS GABRIEL NAVARRO     Jesus Navarro   0.178266  0.178266  party
+65               KENTUCKY   5                HAROLD ROGERS        Hal Rogers   0.193590  0.193590  party
+67                FLORIDA  17            W. GREGORY STEUBE       Greg Steube   0.193405  0.193405  party
+155              MICHIGAN   9              LISA C. MCCLAIN      Lisa McClain   0.094444  0.094444  party
+115            CALIFORNIA  29          BENITO BENNY BERNAL     Benito Bernal   0.130904  0.130904  party
+170            CALIFORNIA  25                 IAN M. WEEKS         Ian Weeks   0.083333  0.083333  party
+16   DISTRICT OF COLUMBIA   1               KYMONE FREEMAN             Other   0.395238  0.395238    all
+168               FLORIDA   2                 NEAL P. DUNN         Neal Dunn   0.083333  0.083333  party
+146             LOUISIANA   2               TROY A. CARTER       Troy Carter   0.101732  0.101732  party
+264                  OHIO   6          MICHAEL L. KRIPCHAK  Michael Kripchak   0.052632  0.052632  party
+50             CALIFORNIA   5  MICHAEL J. \"MIKE\" BARKLEY   Michael Barkley   0.214815  0.214815  party
+38               VIRGINIA   2          JENNIFER A. KIGGANS       Jen Kiggans   0.246411  0.246411  party
+223                 MAINE   2              JARED F. GOLDEN      Jared Golden   0.066667  0.066667  party
+134              NEW YORK   7                 BILL KREGLER   William Kregler   0.116667  0.116667  party
+153          PENNSYLVANIA   6                   NEIL YOUNG    Neil Young Jr.   0.095238  0.095238  party
+181               GEORGIA  12                RICK W. ALLEN        Rick Allen   0.076923  0.076923  party
+83               VIRGINIA   5          GLORIA TINSLEY WITT       Gloria Witt   0.170654  0.170654  party
+
+flagged 36
+                   state  cd                     ret_candidate        ret_party  ret_share  ret_rank         jaro_match  jaro_dist   pool   normalized_match  last_token_in_returns  agrees
+0               VIRGINIA   4     WILLIAM J. \"BILL\" MOHER III       REPUBLICAN   0.324398       2.0         Bill Moher   0.508812  party         Bill Moher                   True    True
+1          MASSACHUSETTS   2                    CORNELIUS SHEA      INDEPENDENT   0.311374       2.0              Other   0.506349    all                NaN                  False   False
+2               ILLINOIS   4          JESúS G. \"CHUY\" GARCíA         DEMOCRAT   0.675125       1.0        Chuy Garcia   0.500180  party        Chuy Garcia                   True    True
+3         NORTH CAROLINA   6                    KEVIN E. HAYES     CONSTITUTION   0.308363       2.0   Addison McDowell   0.488095    all                NaN                  False   False
+4               ILLINOIS   4                        ED HERSHEY    WORKING CLASS   0.051861       3.0              Other   0.477778    all                NaN                  False   False
+5               VIRGINIA   3         ROBERT C. \"BOBBY\" SCOTT         DEMOCRAT   0.699517       1.0        Bobby Scott   0.463409  party        Bobby Scott                   True    True
+6                GEORGIA  11          KATY \"KATE\" L. STAMPER         DEMOCRAT   0.326914       2.0       Kate Stamper   0.446429  party       Kate Stamper                   True    True
+7                FLORIDA  23            JOSEPH \"JOE\" KAUFMAN       REPUBLICAN   0.475549       2.0        Joe Kaufman   0.439394  party        Joe Kaufman                   True    True
+8             CALIFORNIA  20                    MIKE BOUDREAUX       REPUBLICAN   0.349481       2.0         Vince Fong   0.438095  party                NaN                  False   False
+9   DISTRICT OF COLUMBIA   1                  MICHAEL A. BROWN      INDEPENDENT   0.060601       4.0   Myrtle Alexander   0.437500    all                NaN                  False   False
+10         MASSACHUSETTS   1              NADIA DONYA MILLERON      INDEPENDENT   0.372990       2.0       Richard Neal   0.436111    all                NaN                  False   False
+11               INDIANA   9              TIMOTHY \"TIM\" PECK         DEMOCRAT   0.327994       2.0           Tim Peck   0.433333  party           Tim Peck                   True    True
+12               GEORGIA  10        ALEXANDRA \"LEXY\" DOHERTY         DEMOCRAT   0.369481       2.0       Lexy Doherty   0.425214  party       Lexy Doherty                   True    True
+13               GEORGIA  12         ELIZABETH \"LIZ\" JOHNSON         DEMOCRAT   0.396808       2.0        Liz Johnson   0.408831  party        Liz Johnson                   True    True
+14              ARKANSAS   1         ERIC A. \"RICK\" CRAWFORD       REPUBLICAN   0.728772       1.0      Rick Crawford   0.408490  party      Rick Crawford                   True    True
+15               GEORGIA   1          EARL L. \"BUDDY\" CARTER       REPUBLICAN   0.619844       1.0       Buddy Carter   0.400000  party       Buddy Carter                   True    True
+16  DISTRICT OF COLUMBIA   1                    KYMONE FREEMAN  STATEHOOD GREEN   0.069644       2.0              Other   0.395238    all                NaN                  False   False
+17              ILLINOIS  14           JAMES T. \"JIM\" MARTER       REPUBLICAN   0.448937       2.0         Jim Marter   0.388225  party         Jim Marter                   True    True
+18               FLORIDA  15             PATRICIA \"PAT\" KEMP         DEMOCRAT   0.438203       2.0           Pat Kemp   0.378968  party           Pat Kemp                   True    True
+19               INDIANA   6           CYNTHIA \"CINDE\" WIRTH         DEMOCRAT   0.317047       2.0        Cinde Wirth   0.374616  party        Cinde Wirth                   True    True
+20                 IDAHO   2                     TODD CORSETTI      LIBERTARIAN   0.052299       3.0         David Roth   0.368376    all                NaN                  False   False
+21               GEORGIA   4    HENRY C. \"HANK\" JOHNSON, JR.         DEMOCRAT   0.755832       1.0       Hank Johnson   0.352778  party       Hank Johnson                   True    True
+22            NEW JERSEY   1        THEODORE \"TEDDY\" LIDDELL       REPUBLICAN   0.399906       2.0      Teddy Liddell   0.334499  party      Teddy Liddell                   True    True
+23              OKLAHOMA   1         MARK DAVID GARCIA SANDERS      INDEPENDENT   0.050451       3.0       Mark Sanders   0.333704    all       Mark Sanders                   True    True
+24                 TEXAS  23                          S. LIMON         DEMOCRAT   0.377027       2.0       Santos Limon   0.323413  party       Santos Limon                   True    True
+25                  OHIO   5                   ROBERT E. LATTA       REPUBLICAN   0.675104       1.0          Bob Latta   0.317593  party          Bob Latta                   True    True
+26               INDIANA   4                    JAMES R. BAIRD       REPUBLICAN   0.648323       1.0          Jim Baird   0.304894  party          Jim Baird                   True    True
+27           CONNECTICUT   4                    JAMES A. HIMES         DEMOCRAT   0.610572       1.0          Jim Himes   0.304894  party          Jim Himes                   True    True
+28                  UTAH   2                     CASSIE EASLEY     CONSTITUTION   0.055534       3.0      Celeste Maloy   0.297721    all                NaN                  False   False
+29                 TEXAS   5             RUTH \"TRUTH\" TORRES         DEMOCRAT   0.359163       2.0        Ruth Torres   0.297258  party        Ruth Torres                   True    True
+30             TENNESSEE   3  CHARLES J. \"CHUCK\" FLEISCHMANN       REPUBLICAN   0.675136       1.0  Chuck Fleischmann   0.283701  party  Chuck Fleischmann                   True    True
+31               FLORIDA  14         ROBERT \"ROCKY\" ROCHFORD       REPUBLICAN   0.415903       2.0     Rocky Rochford   0.277619  party     Rocky Rochford                   True    True
+32                  OHIO  10                 MICHAEL R. TURNER       REPUBLICAN   0.576392       1.0        Mike Turner   0.267558  party        Mike Turner                   True    True
+33              NEW YORK  23            NICHOLAS A. LANGWORTHY       REPUBLICAN   0.657542       1.0    Nick Langworthy   0.262482  party    Nick Langworthy                   True    True
+34         MASSACHUSETTS   2                 JAMES P. MCGOVERN         DEMOCRAT   0.686382       1.0       Jim McGovern   0.251485  party       Jim McGovern                   True    True
+94              DELAWARE   1                JOHN J. WHALEN III       REPUBLICAN   0.421373       2.0       John Whallen   0.157407  party       John Whallen                  False    True

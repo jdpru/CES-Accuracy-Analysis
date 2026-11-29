@@ -10,6 +10,7 @@ manuscript.tex and supplementary_material.tex load sensitivity_numbers.tex
 next to prose_numbers.tex.
 """
 import re
+import os
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -57,8 +58,9 @@ flags = flags[flags.In_Analysis]
 nflag = lambda *f: flags[flags.Flag.isin(f)].Race_Key.nunique()
 
 # AG races won with >90% and their share of AG squared error (CES weights, pooled).
-ms = pd.read_pickle(Path.home() / "ces_sens_scratch" / "_cache" / "most_specific.pkl") \
-    if (Path.home() / "ces_sens_scratch" / "_cache" / "most_specific.pkl").exists() \
+# Same scratch location as run_variants.py (SCRATCH env var, default ~/ces_sens_scratch).
+_ms_cache = Path(os.environ.get("SCRATCH", Path.home() / "ces_sens_scratch")) / "_cache" / "most_specific.pkl"
+ms = pd.read_pickle(_ms_cache) if _ms_cache.exists() \
     else pd.read_excel(HERE.parent / "tables_and_figures" / "input_tables" / "most_specific.xlsx")
 ag = ms[(ms.Class == "Candidate Choice") & (ms.Validity_Scheme == "All")
         & (ms.Weighting_Method == "CES-Provided Weights") & (ms.Variable == "Attorney General")
@@ -96,13 +98,23 @@ mac = {
     "SensGuideGapMax": f1(max(num(M[v]["GuideGapOverall"]) for v in four[1:])),
     "SensNamedOnlyTrendBeta": M["A2_named_only"]["TrendSecMatchBeta"],
     "SensNamedOnlyTrendP": M["A2_named_only"]["TrendSecMatchP"],
+    # Section H: secondary-variable trend p-values across the four exclusion sets
+    "SensTrendSecMatchPMin": min((M[v]["TrendSecMatchP"] for v in four[1:]), key=num),
+    "SensTrendSecMatchPMax": max((M[v]["TrendSecMatchP"] for v in four[1:]), key=num),
+    "SensTrendSecMatchPermPMin": min((M[v]["TrendSecMatchPermP"] for v in four[1:]), key=num),
+    "SensTrendSecMatchPermPMax": max((M[v]["TrendSecMatchPermP"] for v in four[1:]), key=num),
+    "SensTrendSecWtdPMin": min((M[v]["TrendSecWtdP"] for v in four[1:]), key=num),
+    "SensTrendSecWtdPMax": max((M[v]["TrendSecWtdP"] for v in four[1:]), key=num),
 }
 
 # Checks behind the Section H wording; fail loudly if a rerun changes them.
 for v in four[1:]:
     m = M[v]
     assert num(m["TrendSecMatchBeta"]) > 0 and num(m["TrendSecWtdBeta"]) < 0, f"{v}: trend sign changed"
-    assert num(m["TrendSecMatchP"]) >= 0.05 and num(m["TrendSecWtdP"]) >= 0.05, f"{v}: trend now significant"
+    # Section H wording (JD, Nov 29, 2026): matching-only trend significant by HC3 but not by
+    # permutation in every set; weighted trend not significant.
+    assert num(m["TrendSecMatchP"]) < 0.05 and num(m["TrendSecMatchPermP"]) >= 0.05, f"{v}: matching-only trend significance changed"
+    assert num(m["TrendSecWtdP"]) >= 0.05, f"{v}: weighted trend now significant"
     assert num(m["CesThreeVarReduction"]) > 0 and num(m["AnesThreeVarIncrease"]) > 0, f"{v}: Table 13 direction changed"
 
 src = {"SensAGShareSSE": "Table 11 data", "SensAGNGtNinety": "Table 11 data"}

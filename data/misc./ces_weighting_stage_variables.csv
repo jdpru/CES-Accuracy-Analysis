@@ -8,6 +8,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Age row.
 2020,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Age row.
 2022,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Age row.
+2024,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,"Direct mapping to the guide's Age row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
 2006,Sex,Gender,TRUE,,,Not documented,,Matching and weighting stages are not documented for 2006. Sex maps to the guide's Gender row.
 2008,Sex,Gender,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Sex maps to the guide's Gender row.
 2010,Sex,Gender,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Sex maps to the guide's Gender row.
@@ -17,6 +18,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Sex,Gender,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Sex maps to the guide's Gender row.
 2020,Sex,Gender,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Sex maps to the guide's Gender row.
 2022,Sex,Gender,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Sex maps to the guide's Gender row.
+2024,Sex,Gender,FALSE,TRUE,TRUE,Entropy balancing,TRUE,"Sex maps to the guide's Gender row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
 2006,Hispanic Origin,Hispanic origin,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. Direct mapping to the guide's Hispanic origin row.
 2008,Hispanic Origin,Hispanic origin,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Hispanic origin row.
 2010,Hispanic Origin,Hispanic origin,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Hispanic origin row.
@@ -26,6 +28,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Hispanic Origin,Hispanic origin,FALSE,FALSE,TRUE,Entropy balancing,FALSE,"For Stage-1 weighting, the variable is named among the frame distributions matched but not among the enumerated moment conditions. Direct mapping to the guide's Hispanic origin row."
 2020,Hispanic Origin,Hispanic origin,FALSE,FALSE,TRUE,Entropy balancing,FALSE,"For Stage-1 weighting, the variable is named among the frame distributions matched but not among the enumerated moment conditions. Direct mapping to the guide's Hispanic origin row."
 2022,Hispanic Origin,Hispanic origin,FALSE,FALSE,TRUE,Entropy balancing,FALSE,"For Stage-1 weighting, the variable is named among the frame distributions matched but not among the enumerated moment conditions. Direct mapping to the guide's Hispanic origin row."
+2024,Hispanic Origin,Hispanic origin,FALSE,FALSE,TRUE,Entropy balancing,FALSE,"For Stage-1 weighting, the variable is named among the frame distributions matched (p. 17, 'gender, age, race, Hispanic origin, and education level') but not among the enumerated moment conditions (p. 17); rule 20 (first sentence) gives TRUE, as for 2018-2022. It is on the 2023 ACS frame (p. 16) but not in the matching list (p. 16) or the post-stratification list (p. 17). Direct mapping to the guide's Hispanic origin row."
 2006,Education,Education,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. Direct mapping to the guide's Education row.
 2008,Education,Education,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Direct mapping to the guide's Education row.
 2010,Education,Education,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Direct mapping to the guide's Education row.
@@ -35,6 +38,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Education,Education,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Education row.
 2020,Education,Education,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Education row.
 2022,Education,Education,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Education row.
+2024,Education,Education,FALSE,TRUE,TRUE,Entropy balancing,TRUE,"Direct mapping to the guide's Education row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
 2006,Family Income,Family income,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. Direct mapping to the guide's Family income row.
 2008,Family Income,Family income,FALSE,TRUE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Family income row.
 2010,Family Income,Family income,FALSE,TRUE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Family income row.
@@ -44,6 +48,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Family Income,Family income,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Family income row.
 2020,Family Income,Family income,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Family income row.
 2022,Family Income,Family income,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Family income row.
+2024,Family Income,Family income,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Family income row. No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Employment Status,Employment status,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. Direct mapping to the guide's Employment status row.
 2008,Employment Status,Employment status,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Employment status row.
 2010,Employment Status,Employment status,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Employment status row.
@@ -53,6 +58,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Employment Status,Employment status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Employment status row.
 2020,Employment Status,Employment status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Employment status row.
 2022,Employment Status,Employment status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Employment status row.
+2024,Employment Status,Employment status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Employment status row. No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Union Membership,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Union Membership,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Union Membership,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -62,6 +68,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Union Membership,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Union Membership,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Union Membership,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Union Membership,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Veteran Status,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Veteran Status,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Veteran Status,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -71,6 +78,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Veteran Status,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Veteran Status,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Veteran Status,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Veteran Status,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Residence Duration,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Residence Duration,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Residence Duration,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -80,6 +88,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). The residence-duration item is in the 2024 file as CC24_368 (Residency; guide2024.txt:2358-2360).
 2006,Voting Turnout,"Turnout, earlier election",FALSE,,,Not documented,,"Matching and weighting stages are not documented for 2006. The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2008,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,TRUE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2010,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,TRUE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."
@@ -89,6 +98,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,FALSE,Entropy balancing,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2020,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,FALSE,Entropy balancing,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2022,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,TRUE,Entropy balancing,FALSE,"For Stage-1 weighting, the variable is named among the frame distributions matched but not among the enumerated moment conditions. The analysis outcome is mapped to the guide's Turnout, earlier election row."
+2024,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,FALSE,Entropy balancing,FALSE,"Turnout (2020 or any other election) is not named at any stage of the 2024 guide: not on the frame (p. 16, which attaches registration only, from the 2020 and 2022 CPS), not among the frame distributions or moment conditions (p. 17), and not in the post-stratification list (p. 17). This differs from 2022, whose frame distributions included turnout. Voter registration is used (matching p. 16; post-stratification p. 17) but is a different variable. The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2006,Voting Method,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Voting Method,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Voting Method,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -98,6 +108,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Voting Method,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Voting Method,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Voting Method,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Voting Method,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,President,"Presidential vote, prior election",FALSE,,,Not documented,,"Matching and weighting stages are not documented for 2006. The analysis outcome is mapped to the guide's Presidential vote, prior election row."
 2008,President,"Presidential vote, prior election",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Presidential vote, prior election row."
 2010,President,"Presidential vote, prior election",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Presidential vote, prior election row."
@@ -107,6 +118,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,President,"Presidential vote, prior election",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Presidential vote, prior election row."
 2020,President,"Presidential vote, prior election",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Presidential vote, prior election row."
 2022,President,"Presidential vote, prior election",FALSE,FALSE,TRUE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Presidential vote, prior election row."
+2024,President,"Presidential vote, prior election",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"Post-stratification lists both '2020 Presidential vote choice' (prior election) and '2024 Presidential vote choice as needed' (current election) (p. 17); the accuracy section says 'presidential vote is used in the weighting process' (p. 18). Presidential vote is not among the 2023 ACS frame distributions or moment conditions (p. 17), unlike 2022. Target source and the meaning of 'as needed' are not stated. Add 2024 to the guide_only_patterns row 'Presidential vote, current election' / Post-stratification. The analysis outcome is mapped to the guide's Presidential vote, prior election row."
 2006,U.S. Senate,"Vote choice, U.S. senator",FALSE,,,Not documented,,"Matching and weighting stages are not documented for 2006. The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
 2008,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
 2010,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
@@ -116,6 +128,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
 2020,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
 2022,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
+2024,U.S. Senate,"Vote choice, U.S. senator",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"'for the common content, the weights were post-stratified across states and statewide political races (for governor and senator)' (p. 17). The target source and the share definition (two-party or all-candidate) are not stated. The analysis outcome is mapped to the guide's Vote choice, U.S. senator row."
 2006,U.S. House,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,U.S. House,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,U.S. House,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -125,6 +138,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,U.S. House,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,U.S. House,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,U.S. House,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,U.S. House,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Governor,"Vote choice, governor",FALSE,,,Not documented,,"Matching and weighting stages are not documented for 2006. The analysis outcome is mapped to the guide's Vote choice, governor row."
 2008,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Vote choice, governor row."
 2010,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Vote choice, governor row."
@@ -134,6 +148,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, governor row."
 2020,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, governor row."
 2022,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"The analysis outcome is mapped to the guide's Vote choice, governor row."
+2024,Governor,"Vote choice, governor",FALSE,FALSE,FALSE,Entropy balancing,TRUE,"'for the common content, the weights were post-stratified across states and statewide political races (for governor and senator)' (p. 17). The target source and the share definition are not stated. The analysis outcome is mapped to the guide's Vote choice, governor row."
 2006,Attorney General,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Attorney General,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Attorney General,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -143,6 +158,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Attorney General,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Attorney General,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Attorney General,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Attorney General,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,"No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). Attorney general appears only as an accuracy comparison office (pp. 18-19, Table 3)."
 2006,Secretary of State,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,Secretary of State,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,Secretary of State,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -152,6 +168,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Secretary of State,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Secretary of State,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Secretary of State,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Secretary of State,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,"No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). Secretary of state appears only as an accuracy comparison office (pp. 18-19, Table 3)."
 2006,State Senator,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,State Senator,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,State Senator,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -161,6 +178,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,State Senator,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,State Senator,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,State Senator,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,State Senator,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,State Representative,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
 2008,State Representative,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
 2010,State Representative,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
@@ -170,3 +188,4 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,State Representative,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,State Representative,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,State Representative,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,State Representative,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).

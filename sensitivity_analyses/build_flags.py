@@ -8,9 +8,9 @@ Flags
 -----
 Analysis 1 (Supplement C cases still in the analysis)
   suppC_list_mismatch   CES candidate list did not match the ballot but the
-                        contest was retained (KS/IA Senate 2014, CT SoS 2022,
+                        contest was retained (KS/IA Senate 2014, CT SoS 2022, OR SoS 2024,
                         HI-2 House 2006)
-  suppC_nominee_bench   one of the eight contests benchmarked against a
+  suppC_nominee_bench   one of the 10 contests benchmarked against a
                         major-party nominee rather than the top vote-getter
   suppC_fusion          a candidate's votes were summed over two or more
                         ballot lines (detail = share of the race's votes on
@@ -67,13 +67,15 @@ for y, s, v, d, note in [
     (2014, "IOWA", "U.S. Senate", None, "CES listed Williams (I), not on ballot"),
     (2022, "CONNECTICUT", "Secretary of State", None, "CES file named Harris (R), not on ballot"),
     (2006, "HAWAII", "U.S. House", "District 2", "Hanabusa shown instead of nominee Hirono"),
+    (2024, "OREGON", "Secretary of State", None, "CES listed Keel (no party affiliation), not on ballot"),
 ]:
     add(key(y, s, v, d), "suppC_list_mismatch", note)
 
 for y, s, v in [(2010, "ALASKA", "U.S. Senate"), (2012, "MAINE", "U.S. Senate"),
                 (2018, "MAINE", "U.S. Senate"), (2012, "VERMONT", "U.S. Senate"),
                 (2018, "VERMONT", "U.S. Senate"), (2016, "LOUISIANA", "U.S. Senate"),
-                (2010, "RHODE ISLAND", "Governor"), (2018, "NORTH DAKOTA", "Secretary of State")]:
+                (2010, "RHODE ISLAND", "Governor"), (2018, "NORTH DAKOTA", "Secretary of State"),
+                (2024, "MAINE", "U.S. Senate"), (2024, "VERMONT", "U.S. Senate")]:
     add(key(y, s, v, None), "suppC_nominee_bench", "benchmarked to major-party nominee")
 
 for y, s, v, d, note in [
@@ -84,8 +86,23 @@ for y, s, v, d, note in [
     add(key(y, s, v, d), "ces_manual_fix", note)
 
 # ---------------------------------------------------------------- returns files
+# Each office's multi-year file plus its 2024 file (same columns), as analysisHQ binds them.
+RET_2024 = {
+    "US_Senate_Returns_2006_2022.xlsx": "US_Senate_Returns_2024.xlsx",
+    "US_House_Returns_2006_2022.xlsx": "US_House_Returns_2024.xlsx",
+    "Governor_Returns_2006_2022.xlsx": "Governor_Returns_2024.xlsx",
+    "President_Returns_2008_2020.xlsx": "President_Returns_2024.xlsx",
+    "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx": "State_Legislative_and_Constitutional_Offices_2024.xlsx",
+}
+
+def read_returns(path):
+    old = pd.read_excel(path)
+    new = pd.read_excel(RET / RET_2024[path.name])
+    assert list(old.columns) == list(new.columns), f"column mismatch: {path.name}"
+    return pd.concat([old, new], ignore_index=True)
+
 def fed(path, variable, district_fn):
-    r = pd.read_excel(path)
+    r = read_returns(path)
     r = r[(r.get("stage", "gen") == "gen")]
     if "concurrent_special" in r:
         r = r[r.concurrent_special.fillna(False) != True]
@@ -102,7 +119,7 @@ frames = [
     fed(RET / "President_Returns_2008_2020.xlsx", "President", state_d),
 ]
 
-leg = pd.read_excel(RET / "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx")
+leg = read_returns(RET / "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx")
 leg = leg[leg.concurrent_special.fillna(False) != True].copy()
 leg["year"] = pd.to_datetime(leg.election_date).dt.year
 office_map = {"State House": "State Representative", "State Senate": "State Senator",
@@ -139,13 +156,13 @@ fusion(leg, ["Race_Key", "subrace"])
 # no regular rows (Supplement C's "only election was a special" rule). Checked on
 # the unfiltered returns, because such specials can also be marked concurrent.
 def raw_fed(path, variable, district_fn):
-    r = pd.read_excel(path)
+    r = read_returns(path)
     r["Race_Key"] = [key(y, s, variable, district_fn(d)) for y, s, d in zip(r.year, r.state, r.district)]
     return r[["Race_Key", "special"]]
 raw = [raw_fed(RET / "US_Senate_Returns_2006_2022.xlsx", "U.S. Senate", state_d),
        raw_fed(RET / "US_House_Returns_2006_2022.xlsx", "U.S. House", house_d),
        raw_fed(RET / "Governor_Returns_2006_2022.xlsx", "Governor", state_d)]
-leg_raw = pd.read_excel(RET / "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx")
+leg_raw = read_returns(RET / "State_Legislative_and_Constitutional_Offices_2006_2023.xlsx")
 leg_raw = leg_raw[leg_raw.office.isin(office_map)].copy()
 leg_raw["Race_Key"] = [key(pd.Timestamp(d).year, s, office_map[o], None)
                        for d, s, o in zip(leg_raw.election_date, leg_raw.state, leg_raw.office)]

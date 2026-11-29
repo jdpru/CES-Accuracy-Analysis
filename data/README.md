@@ -30,6 +30,7 @@ Cooperative Election Study common-content files, one per year. Required for the 
 | 2018 | `cces18_common_vv.dta` |
 | 2020 | `CES20_Common_OUTPUT_vv.dta` |
 | 2022 | `CCES22_Common_OUTPUT_vv_topost.dta` |
+| 2024 | `US_ces_state_other.dta` (CES 2024 Common Content, Dataverse doi:10.7910/DVN/X11EP6, Release 2) |
 
 CES sometimes releases updated versions; if filenames change, update the paths in `analysisHQ.Rmd` to match.
 
@@ -48,6 +49,7 @@ Reference data used to compute election accuracy (e.g., vote shares, turnout).
 | `US_Senate_Returns_2006_2022.xlsx` | U.S. Senate returns |
 | `US_House_Returns_2006_2022.xlsx` | U.S. House returns |
 | `State_Legislative_and_Constitutional_Offices_2006_2023.xlsx` | State legislative and constitutional office returns |
+| `*_2024.xlsx` (President, Governor, US_Senate, US_House, State_Legislative_and_Constitutional_Offices) | 2024 rows for each office, same columns as the multi-year file; `analysisHQ.Rmd` binds each onto its multi-year file |
 
 Loaded in `analysisHQ.Rmd` from `data/Benchmarks/Election Returns/` (and `data/benchmarks/Election Returns/` for the state legislative file—path case may vary).
 

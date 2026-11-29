@@ -1,0 +1,60 @@
+sheet,cell,before,after
+Statewide,AE3,2270000,2272911
+Statewide,K3 (cached =AE3/AF3),0.582533888973147,0.583280918114469
+Statewide,AE45,3080000,3090161
+Statewide,K45 (cached =AE45/AF45),0.568991619381554,0.570868737512897
+National,B11 (cached),0.644804648687032,0.644858415916643
+National,D11 (cached),0.636104551267848,0.636157593037219
+Statewide,AG2,,numerator_source
+Statewide,AG3 (Alabama),,state official total ballots cast
+Statewide,AG4 (Alaska),,UF Election Lab v0.4 estimate
+Statewide,AG5 (Arizona),,UF Election Lab v0.4 estimate
+Statewide,AG6 (Arkansas),,UF Election Lab v0.4 estimate
+Statewide,AG7 (California),,UF Election Lab v0.4 estimate
+Statewide,AG8 (Colorado),,UF Election Lab v0.4 estimate
+Statewide,AG9 (Connecticut),,UF Election Lab v0.4 estimate
+Statewide,AG10 (Delaware),,UF Election Lab v0.4 estimate
+Statewide,AG11 (District of Columbia),,UF Election Lab v0.4 estimate
+Statewide,AG12 (Florida),,UF Election Lab v0.4 estimate
+Statewide,AG13 (Georgia),,UF Election Lab v0.4 estimate
+Statewide,AG14 (Hawaii),,UF Election Lab v0.4 estimate
+Statewide,AG15 (Idaho),,UF Election Lab v0.4 estimate
+Statewide,AG16 (Illinois),,UF Election Lab v0.4 estimate
+Statewide,AG17 (Indiana),,UF Election Lab v0.4 estimate
+Statewide,AG18 (Iowa),,UF Election Lab v0.4 estimate
+Statewide,AG19 (Kansas),,UF Election Lab v0.4 estimate
+Statewide,AG20 (Kentucky),,UF Election Lab v0.4 estimate
+Statewide,AG21 (Louisiana),,UF Election Lab v0.4 estimate
+Statewide,AG22 (Maine),,UF Election Lab v0.4 estimate
+Statewide,AG23 (Maryland),,UF Election Lab v0.4 estimate
+Statewide,AG24 (Massachusetts),,UF Election Lab v0.4 estimate
+Statewide,AG25 (Michigan),,UF Election Lab v0.4 estimate
+Statewide,AG26 (Minnesota),,UF Election Lab v0.4 estimate
+Statewide,AG27 (Mississippi),,UF Election Lab v0.4 estimate
+Statewide,AG28 (Missouri),,UF Election Lab v0.4 estimate
+Statewide,AG29 (Montana),,UF Election Lab v0.4 estimate
+Statewide,AG30 (Nebraska),,UF Election Lab v0.4 estimate
+Statewide,AG31 (Nevada),,UF Election Lab v0.4 estimate
+Statewide,AG32 (New Hampshire),,UF Election Lab v0.4 estimate
+Statewide,AG33 (New Jersey),,UF Election Lab v0.4 estimate
+Statewide,AG34 (New Mexico),,UF Election Lab v0.4 estimate
+Statewide,AG35 (New York),,UF Election Lab v0.4 estimate
+Statewide,AG36 (North Carolina),,UF Election Lab v0.4 estimate
+Statewide,AG37 (North Dakota),,UF Election Lab v0.4 estimate
+Statewide,AG38 (Ohio),,UF Election Lab v0.4 estimate
+Statewide,AG39 (Oklahoma),,UF Election Lab v0.4 estimate
+Statewide,AG40 (Oregon),,UF Election Lab v0.4 estimate
+Statewide,AG41 (Pennsylvania),,UF Election Lab v0.4 estimate
+Statewide,AG42 (Rhode Island),,UF Election Lab v0.4 estimate
+Statewide,AG43 (South Carolina),,UF Election Lab v0.4 estimate
+Statewide,AG44 (South Dakota),,UF Election Lab v0.4 estimate
+Statewide,AG45 (Tennessee),,state official total ballots cast
+Statewide,AG46 (Texas),,UF Election Lab v0.4 estimate
+Statewide,AG47 (Utah),,UF Election Lab v0.4 estimate
+Statewide,AG48 (Vermont),,UF Election Lab v0.4 estimate
+Statewide,AG49 (Virginia),,UF Election Lab v0.4 estimate
+Statewide,AG50 (Washington),,UF Election Lab v0.4 estimate
+Statewide,AG51 (West Virginia),,UF Election Lab v0.4 estimate
+Statewide,AG52 (Wisconsin),,UF Election Lab v0.4 estimate
+Statewide,AG53 (Wyoming),,UF Election Lab v0.4 estimate
+Sources & Notes,A23,,"2024 numerators (Nov 28, 2026; JD decision D-10, Nov 27, 2026): the state's official total ballots cast where it publishes one, otherwise the UF v0.4 estimate. Alabama 2,272,911 replaces UF's 2,270,000: Alabama Secretary of State, ""General Election - November 5, 2024 Official Total Ballots Cast"", https://sos.alabama.gov/sites/default/files/election-data/2025-01/2024GeneralElectionTotalBallotsCast.pdf. Tennessee 3,090,161 replaces UF's 3,080,000: Tennessee Secretary of State, ""Statistical Analysis of Voter Turnout for the November 5, 2024 Election as Submitted by the Counties"" (Total Votes Cast), https://sos-prod.tnsosgovfiles.com/s3fs-public/document/2024%20November%20Turnout%20Report.pdf. MO, MS, OK, PA and TX keep UF's rounded estimates (no official total-ballots figure). Statewide column AG (numerator_source) gives the 2024 source for each state; for 2006-2022 the source is shown by grey fill (see above). Denominators are unchanged."

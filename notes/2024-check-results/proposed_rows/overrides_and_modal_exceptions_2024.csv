@@ -1,0 +1,5 @@
+table,Year,State,Office_or_Variable,District,Candidate_or_Category,R_line,issue_id,note
+candidate_benchmark_overrides (AU ~L1444),2024,MAINE,US Senate,statewide,DEMI KOUZOUNAS,"2024, ""MAINE"", ""US Senate"", ""statewide"", ""DEMI KOUZOUNAS"",",B-08,"Name after fix_suffix_position + format_reverse of ""KOUZOUNAS, DEMI"" (run in R). CES shows ""Demitroula Kouzounas"" (R-only pool, Jaro 0.183): hand-review the match."
+candidate_benchmark_overrides (AU ~L1444),2024,VERMONT,US Senate,statewide,GERALD MALLOY,"2024, ""VERMONT"", ""US Senate"", ""statewide"", ""GERALD MALLOY"",",B-08,"Exact match to CES ""Gerald Malloy""."
+modal_exceptions (AU L1073),2024,MAINE,U.S. Senate,,Republican,"2024, ""MAINE"", ""U.S. Senate"", ""Republican"",",B-08,Pairs with the override (same party).
+modal_exceptions (AU L1073),2024,VERMONT,U.S. Senate,,Republican,"2024, ""VERMONT"", ""U.S. Senate"", ""Republican"",",B-08,Pairs with the override (same party).

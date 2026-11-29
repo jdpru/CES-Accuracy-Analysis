@@ -1,0 +1,50 @@
+N total 60000 tookpost==2 49432 tookpost==1 10568
+--- cdid119_post (base n=49432; state from inputstate_post) NA=0 (0.0000%); unmapped state=0
+  non-integer 0 negative 0 distinct [1, 2, 3] ... 52.0
+  at-large ALASKA: codes [1]
+  at-large DELAWARE: codes [1]
+  at-large DISTRICT OF COLUMBIA: codes [1]
+  at-large NORTH DAKOTA: codes [1]
+  at-large SOUTH DAKOTA: codes [1]
+  at-large VERMONT: codes [1]
+  at-large WYOMING: codes [1]
+--- cdid118_post (base n=49432; state from inputstate_post) NA=0 (0.0000%); unmapped state=0
+  non-integer 0 negative 0 distinct [1, 2, 3] ... 52.0
+  at-large ALASKA: codes [1]
+  at-large DELAWARE: codes [1]
+  at-large DISTRICT OF COLUMBIA: codes [1]
+  at-large NORTH DAKOTA: codes [1]
+  at-large SOUTH DAKOTA: codes [1]
+  at-large VERMONT: codes [1]
+  at-large WYOMING: codes [1]
+--- cdid119 (base n=60000; state from inputstate) NA=0 (0.0000%); unmapped state=0
+  non-integer 0 negative 0 distinct [1, 2, 3] ... 52.0
+  at-large ALASKA: codes [1]
+  at-large DELAWARE: codes [1]
+  at-large DISTRICT OF COLUMBIA: codes [1]
+  at-large NORTH DAKOTA: codes [1]
+  at-large SOUTH DAKOTA: codes [1]
+  at-large VERMONT: codes [1]
+  at-large WYOMING: codes [1]
+--- cdid118 (base n=60000; state from inputstate) NA=0 (0.0000%); unmapped state=0
+  non-integer 0 negative 0 distinct [1, 2, 3] ... 52.0
+  at-large ALASKA: codes [1]
+  at-large DELAWARE: codes [1]
+  at-large DISTRICT OF COLUMBIA: codes [1]
+  at-large NORTH DAKOTA: codes [1]
+  at-large SOUTH DAKOTA: codes [1]
+  at-large VERMONT: codes [1]
+  at-large WYOMING: codes [1]
+--- returns district codes (MEDSL, 2024 GEN)
+returns rows 1353 states 51 district units 436 non-integer district 0 NA district 0
+returns at-large codes {'ALASKA': array([0]), 'DELAWARE': array([0]), 'DISTRICT OF COLUMBIA': array([0]), 'NORTH DAKOTA': array([0]), 'SOUTH DAKOTA': array([0]), 'VERMONT': array([0]), 'WYOMING': array([0])}
+--- cdid118_post != cdid119_post by state: {'NORTH CAROLINA': 581, 'GEORGIA': 465, 'NEW YORK': 237, 'ALABAMA': 192, 'LOUISIANA': 112}
+  ALABAMA: 192/716 respondents (26.8%) have cdid118_post != cdid119_post
+  GEORGIA: 465/1612 respondents (28.8%) have cdid118_post != cdid119_post
+  LOUISIANA: 112/545 respondents (20.6%) have cdid118_post != cdid119_post
+  NORTH CAROLINA: 581/1556 respondents (37.3%) have cdid118_post != cdid119_post
+  NEW YORK: 237/2784 respondents (8.5%) have cdid118_post != cdid119_post
+--- inputstate != inputstate_post: 94 ; same state but cdid119 != cdid119_post: 130
+  pre-post state changes by post state {'CALIFORNIA': 9, 'TEXAS': 8, 'GEORGIA': 7, 'FLORIDA': 7, 'ILLINOIS': 5, 'MARYLAND': 4, 'MASSACHUSETTS': 4, 'TENNESSEE': 4, 'MICHIGAN': 3, 'ARIZONA': 3}
+cdid119_post NA among tookpost: 0
+--- possible change-flag vars: [('CC24_303', 'Price change in past year'), ('CC24_305_1', 'Life Changes - Married'), ('CC24_305_2', 'Life Changes - Lost a job'), ('CC24_305_3', 'Life Changes - Finished school'), ('CC24_305_4', 'Life Changes - Retired'), ('CC24_305_5', 'Life Changes - Divorced'), ('CC24_305_6', 'Life Changes - Had a child'), ('CC24_305_7', 'Life Changes - Taken a new job'), ('CC24_305_9', 'Life Changes - Been a victim of a crime'), ('CC24_305_10', 'Life Changes - Visited an emergency room'), ('CC24_305_11', 'Life Changes - Visited a doctor for a regular examination'), ('CC24_305_12', 'Life Changes - Received a raise at work'), ('CC24_305_13', 'Life Changes - Had a pay cut at work'), ('CC24_305_14', 'Life Changes - None of the above'), ('cdid118', 'cdid118'), ('cdid119', 'cdid119'), ('lookupzip', 'Zip code used for CD mapping'), ('CC24_406b_3', 'Problem with voting - Wrong place'), ('CC24_432b_5', 'Run for office - City or District Attorney'), ('lookupzip_post', 'Zip code for mapping CD - post'), ('cdid118_post', 'CD 118th Congress - post'), ('cdid119_post', 'CD 119th Congress - post')]

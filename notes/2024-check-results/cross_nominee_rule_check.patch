@@ -1,0 +1,148 @@
+--- a/code/utilities/election_return_utilities.R
++++ b/code/utilities/election_return_utilities.R
+@@ -246,6 +246,117 @@
+       )
+     ) %>%
+     relocate(cand_num, .after = party_simplified)
++}
++
++#' D+R cross-nominee rule (Nov 27, 2026)
++#'
++#' A chamber-year is excluded from the party comparison when candidates
++#' nominated by both the Democratic and the Republican party hold at least
++#' CROSS_NOMINEE_SHARE_THRESHOLD of the vote, or a share at least as large as
++#' the D-R margin among all other candidates (so they could flip it).
++#' Candidates' minor-party lines count toward their major party (fusion rule).
++CROSS_NOMINEE_SHARE_THRESHOLD <- 0.01
++
++#' One row per State-Year with D+R cross-nominees: their number and vote share,
++#' the D-R margin among all other candidates, and whether the rule excludes the
++#' chamber-year. Expects the columns make_bp_prop_table() builds (State, Year,
++#' Party_Simplified, .cross).
++cross_nominee_rule_table <- function(df) {
++  df %>%
++    group_by(Year, State, office_district, district, candidate) %>%
++    mutate(.party = case_when(
++      any(Party_Simplified == "Democrat")   ~ "Democrat",
++      any(Party_Simplified == "Republican") ~ "Republican",
++      TRUE                                  ~ "Other"
++    )) %>%
++    group_by(State, Year) %>%
++    summarise(
++      n_cross     = n_distinct(paste(office_district, district, candidate)[.cross]),
++      cross_votes = sum(votes[.cross], na.rm = TRUE),
++      total_votes = sum(votes, na.rm = TRUE),
++      dem_votes   = sum(votes[!.cross & .party == "Democrat"], na.rm = TRUE),
++      rep_votes   = sum(votes[!.cross & .party == "Republican"], na.rm = TRUE),
++      .groups = "drop"
++    ) %>%
++    filter(n_cross > 0) %>%
++    mutate(
++      cross_share = cross_votes / total_votes,
++      dr_margin   = abs(dem_votes - rep_votes) / total_votes,
++      excluded    = cross_share >= CROSS_NOMINEE_SHARE_THRESHOLD | cross_share >= dr_margin
++    )
++}
++
++#' Stop unless the skip file and data/misc./cross_nominee_party.xlsx agree with
++#' the cross-nominee rule for this office:
++#'   1. every chamber-year the rule excludes has Skip? = TRUE;
++#'   2. no skip row gives cross-nominees as its reason for a chamber-year the
++#'      rule keeps (or one with no cross-nominees in the returns);
++#'   3. in a kept chamber-year that is not skipped for another reason, every
++#'      cross-nominee has an assigned party;
++#'   4. every assignment for this office matches a cross-nominee in a kept
++#'      chamber-year (catches name or district typos).
++check_cross_nominee_rule <- function(df, race_col, skip_conditions,
++                                     cross_nominee_party = NULL) {
++  rule <- cross_nominee_rule_table(df)
++  rule$skipped <- mapply(
++    function(st, yr) should_skip_race(st, as.numeric(yr), race_col, skip_conditions),
++    rule$State, rule$Year
++  )
++  fmt <- function(x) paste(x, collapse = "; ")
++  problems <- character(0)
++
++  # 1. Excluded by the rule but not skipped
++  bad <- rule %>% filter(excluded, !skipped)
++  if (nrow(bad) > 0) problems <- c(problems, paste0(
++    "excluded by the rule but not skipped: ",
++    fmt(sprintf("%s %s (%.2f%% of the vote, D-R margin %.2f)", bad$State, bad$Year,
++                100 * bad$cross_share, 100 * bad$dr_margin))))
++
++  # 2. Skipped for cross-nominees although the rule keeps the chamber-year
++  xnom_skips <- skip_conditions %>%
++    filter(Race == race_col, `Skip?` == TRUE,
++           grepl("nominated by both the Democratic and Republican", Reason)) %>%
++    transmute(State, Year = as.character(Year))
++  bad <- xnom_skips %>%
++    filter(Year %in% unique(df$Year)) %>%
++    anti_join(rule %>% filter(excluded), by = c("State", "Year"))
++  if (nrow(bad) > 0) problems <- c(problems, paste0(
++    "skipped for D+R cross-nominees but the rule keeps them (or none are in the returns): ",
++    fmt(paste(bad$State, bad$Year))))
++
++  # 3. Kept and not skipped: every cross-nominee needs an assigned party
++  kept <- rule %>% filter(!excluded, !skipped) %>% select(State, Year)
++  bad <- df %>%
++    filter(PrimaryParty == "Cross-nominated") %>%
++    semi_join(kept, by = c("State", "Year")) %>%
++    distinct(State, Year, candidate)
++  if (nrow(bad) > 0) problems <- c(problems, paste0(
++    "cross-nominees with no entry in data/misc./cross_nominee_party.xlsx: ",
++    fmt(paste(bad$State, bad$Year, bad$candidate))))
++
++  # 4. Every assignment for this office must match a kept cross-nominee
++  if (!is.null(cross_nominee_party) && nrow(cross_nominee_party) > 0) {
++    this_office <- unique(df$office)
++    matched <- df %>%
++      filter(.cross) %>%
++      semi_join(rule %>% filter(!excluded), by = c("State", "Year")) %>%
++      distinct(State, Year, office_district, candidate)
++    bad <- cross_nominee_party %>%
++      filter(office %in% this_office,
++             as.character(year) %in% unique(df$Year)) %>%
++      transmute(State = toupper(state), Year = as.character(year),
++                office_district, candidate) %>%
++      anti_join(matched, by = c("State", "Year", "office_district", "candidate"))
++    if (nrow(bad) > 0) problems <- c(problems, paste0(
++      "assignments that match no kept cross-nominee (excluded chamber-year, or a name or district typo): ",
++      fmt(paste(bad$State, bad$Year, bad$candidate))))
++  }
++
++  if (length(problems) > 0) {
++    stop(paste0("D+R cross-nominee rule (", race_col, "):\n- ",
++                paste(problems, collapse = "\n- ")))
++  }
++  invisible(rule)
+ }
+ 
+ #' Statewide party shares for state offices (State House, State Senate, AG, SoS)
+@@ -327,24 +438,9 @@
+       select(-.assigned)
+   }
+ 
+-  # Any cross-nominee still unassigned must be in a skipped race
+-  unresolved <- df %>%
+-    filter(PrimaryParty == "Cross-nominated") %>%
+-    distinct(State, Year, office_district, candidate)
+-  if (nrow(unresolved) > 0 && !is.null(race_col) && !is.null(skip_conditions)) {
+-    unresolved$skipped <- mapply(
+-      function(st, yr) should_skip_race(st, as.numeric(yr), race_col, skip_conditions),
+-      unresolved$State, unresolved$Year
+-    )
+-    live <- unresolved %>% filter(!skipped)
+-    if (nrow(live) > 0) {
+-      stop(paste0(
+-        "D+R cross-nominee(s) in a race that is not skipped (", race_col, "): ",
+-        paste(unique(paste(live$State, live$Year, live$candidate, sep = " ")), collapse = "; "),
+-        ". Add a skip row (>= 1% of the vote or could flip the D-R margin) ",
+-        "or an entry in data/misc./cross_nominee_party.xlsx."
+-      ))
+-    }
++  # The 1% rule, checked against the skip file and the assignment file
++  if (!is.null(race_col) && !is.null(skip_conditions)) {
++    check_cross_nominee_rule(df, race_col, skip_conditions, cross_nominee_party)
+   }
+   # Unassigned cross-nominees (skipped races only) are tallied as Other
+   df <- df %>%

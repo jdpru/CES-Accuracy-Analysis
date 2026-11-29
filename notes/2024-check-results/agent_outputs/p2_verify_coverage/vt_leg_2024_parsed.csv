@@ -1,0 +1,412 @@
+chamber,district,candidate,label,votes,file
+house,Addison-Rutland,Jim Casey,Republican,1881,VT_statehouse_Addison-Rutland_sos.csv
+house,Addison-Rutland,Write-Ins,,102,VT_statehouse_Addison-Rutland_sos.csv
+house,Addison 1,Amy Sheldon,Democratic,2898,VT_statehouse_Addison_1_sos.csv
+house,Addison 1,Robin Scheu,Democratic,2776,VT_statehouse_Addison_1_sos.csv
+house,Addison 1,Write-Ins,,163,VT_statehouse_Addison_1_sos.csv
+house,Addison 2,Peter Conlon,Democratic,1438,VT_statehouse_Addison_2_sos.csv
+house,Addison 2,Christine Stone,Republican,1124,VT_statehouse_Addison_2_sos.csv
+house,Addison 2,Write-Ins,,11,VT_statehouse_Addison_2_sos.csv
+house,Addison 3,Rob North,Republican,2679,VT_statehouse_Addison_3_sos.csv
+house,Addison 3,Matt Birong,Democratic,2374,VT_statehouse_Addison_3_sos.csv
+house,Addison 3,Diane Lanpher,Democratic,2357,VT_statehouse_Addison_3_sos.csv
+house,Addison 3,"Joseph ""Joe"" Baker",Republican,2240,VT_statehouse_Addison_3_sos.csv
+house,Addison 3,Write-Ins,,13,VT_statehouse_Addison_3_sos.csv
+house,Addison 4,Herb Olson,Democratic,3041,VT_statehouse_Addison_4_sos.csv
+house,Addison 4,Mari Cordes,Democratic,2830,VT_statehouse_Addison_4_sos.csv
+house,Addison 4,Chanin Hill,Republican,2374,VT_statehouse_Addison_4_sos.csv
+house,Addison 4,Renee Mcguinness,Republican,1975,VT_statehouse_Addison_4_sos.csv
+house,Addison 4,Write-Ins,,3,VT_statehouse_Addison_4_sos.csv
+house,Addison 5,Jubilee McGill,Democratic,1403,VT_statehouse_Addison_5_sos.csv
+house,Addison 5,Del Thompson,Republican,1149,VT_statehouse_Addison_5_sos.csv
+house,Addison 5,Write-Ins,,6,VT_statehouse_Addison_5_sos.csv
+house,Bennington-Rutland,"Sandra ""Sandy"" Pinsonault",Republican,1475,VT_statehouse_Bennington-Rutland_sos.csv
+house,Bennington-Rutland,Mike Rice,Democratic,1225,VT_statehouse_Bennington-Rutland_sos.csv
+house,Bennington-Rutland,Write-Ins,,5,VT_statehouse_Bennington-Rutland_sos.csv
+house,Bennington 1,Jonathan Cooper,Democratic,1265,VT_statehouse_Bennington_1_sos.csv
+house,Bennington 1,Bruce Busa,Republican,1240,VT_statehouse_Bennington_1_sos.csv
+house,Bennington 1,Write-Ins,,3,VT_statehouse_Bennington_1_sos.csv
+house,Bennington 2,Timothy R. Corcoran Ii,Democratic,2136,VT_statehouse_Bennington_2_sos.csv
+house,Bennington 2,"William ""Will"" Greer",Democratic,1858,VT_statehouse_Bennington_2_sos.csv
+house,Bennington 2,Anthony A. Cook,Republican,1363,VT_statehouse_Bennington_2_sos.csv
+house,Bennington 2,Write-Ins,,52,VT_statehouse_Bennington_2_sos.csv
+house,Bennington 3,David K. Durfee,Democratic,1342,VT_statehouse_Bennington_3_sos.csv
+house,Bennington 3,"Victor K. Harwood, Jr",Republican,1046,VT_statehouse_Bennington_3_sos.csv
+house,Bennington 3,Write-Ins,,2,VT_statehouse_Bennington_3_sos.csv
+house,Bennington 4,Robert Hunter,Democratic,3250,VT_statehouse_Bennington_4_sos.csv
+house,Bennington 4,Kathleen James,Democratic,3244,VT_statehouse_Bennington_4_sos.csv
+house,Bennington 4,Write-Ins,,243,VT_statehouse_Bennington_4_sos.csv
+house,Bennington 5,Mary A. Morrissey,Republican,2157,VT_statehouse_Bennington_5_sos.csv
+house,Bennington 5,Michael Nigro,Democratic,1940,VT_statehouse_Bennington_5_sos.csv
+house,Bennington 5,Jim Carroll,Democratic,1763,VT_statehouse_Bennington_5_sos.csv
+house,Bennington 5,Write-Ins,,54,VT_statehouse_Bennington_5_sos.csv
+house,Caledonia-Essex,Deborah Cordz Dolgin,Republican,2225,VT_statehouse_Caledonia-Essex_sos.csv
+house,Caledonia-Essex,R. Scott Campbell,Democratic,2159,VT_statehouse_Caledonia-Essex_sos.csv
+house,Caledonia-Essex,Frank Empsall,Democratic,1541,VT_statehouse_Caledonia-Essex_sos.csv
+house,Caledonia-Essex,Write-Ins,,74,VT_statehouse_Caledonia-Essex_sos.csv
+house,Caledonia-Washington,Greg Burtt,Republican,1639,VT_statehouse_Caledonia-Washington_sos.csv
+house,Caledonia-Washington,"Thomas ""Tomz"" Ziobrowski",Democratic,1271,VT_statehouse_Caledonia-Washington_sos.csv
+house,Caledonia-Washington,Write-Ins,,2,VT_statehouse_Caledonia-Washington_sos.csv
+house,Caledonia 1,Debra Lynn Powers,Republican,1468,VT_statehouse_Caledonia_1_sos.csv
+house,Caledonia 1,Bobby Farlice-Rubio,Democratic,1082,VT_statehouse_Caledonia_1_sos.csv
+house,Caledonia 1,Write-Ins,,10,VT_statehouse_Caledonia_1_sos.csv
+house,Caledonia 2,"Michael ""Mike"" Southworth",Republican,1313,VT_statehouse_Caledonia_2_sos.csv
+house,Caledonia 2,Sabrina Morrison,Democratic,931,VT_statehouse_Caledonia_2_sos.csv
+house,Caledonia 2,Write-Ins,,1,VT_statehouse_Caledonia_2_sos.csv
+house,Caledonia 3,"Martha ""Marty"" Feltus",Republican,2335,VT_statehouse_Caledonia_3_sos.csv
+house,Caledonia 3,Beth M. Quimby,Republican,2222,VT_statehouse_Caledonia_3_sos.csv
+house,Caledonia 3,Dennis Labounty,Democratic,1487,VT_statehouse_Caledonia_3_sos.csv
+house,Caledonia 3,Eileen Boland,Democratic,1191,VT_statehouse_Caledonia_3_sos.csv
+house,Caledonia 3,Write-Ins,,10,VT_statehouse_Caledonia_3_sos.csv
+house,Chittenden-Franklin,Chris Taylor,Republican,2655,VT_statehouse_Chittenden-Franklin_sos.csv
+house,Chittenden-Franklin,"Anthony ""Tony"" Micklus",Republican,1973,VT_statehouse_Chittenden-Franklin_sos.csv
+house,Chittenden-Franklin,Lonnie Poland,Democratic,1775,VT_statehouse_Chittenden-Franklin_sos.csv
+house,Chittenden-Franklin,Henry A. Bonges Iii,Democratic,1126,VT_statehouse_Chittenden-Franklin_sos.csv
+house,Chittenden-Franklin,Write-Ins,,19,VT_statehouse_Chittenden-Franklin_sos.csv
+house,Chittenden 10,Kate Nugent,Democratic,1971,VT_statehouse_Chittenden_10_sos.csv
+house,Chittenden 10,Write-Ins,,71,VT_statehouse_Chittenden_10_sos.csv
+house,Chittenden 11,Brian Minier,Democratic,1693,VT_statehouse_Chittenden_11_sos.csv
+house,Chittenden 11,Write-Ins,,34,VT_statehouse_Chittenden_11_sos.csv
+house,Chittenden 12,Martin Lalonde,Democratic,2402,VT_statehouse_Chittenden_12_sos.csv
+house,Chittenden 12,Write-Ins,,51,VT_statehouse_Chittenden_12_sos.csv
+house,Chittenden 13,Tiff Bluemle,Democratic,3801,VT_statehouse_Chittenden_13_sos.csv
+house,Chittenden 13,Bram Kleppner,Democratic,3296,VT_statehouse_Chittenden_13_sos.csv
+house,Chittenden 13,Write-Ins,,66,VT_statehouse_Chittenden_13_sos.csv
+house,Chittenden 14,Mary-Katherine Stone,Democratic,1137,VT_statehouse_Chittenden_14_sos.csv
+house,Chittenden 14,Barbara Rachelson,Democratic/Progressive,1104,VT_statehouse_Chittenden_14_sos.csv
+house,Chittenden 14,Write-Ins,,13,VT_statehouse_Chittenden_14_sos.csv
+house,Chittenden 15,Brian Cina,Progressive/Democratic,2124,VT_statehouse_Chittenden_15_sos.csv
+house,Chittenden 15,Troy Headrick,Progressive/Democratic,1898,VT_statehouse_Chittenden_15_sos.csv
+house,Chittenden 15,Write-Ins,,53,VT_statehouse_Chittenden_15_sos.csv
+house,Chittenden 16,Jill Krowinski,Democratic,2457,VT_statehouse_Chittenden_16_sos.csv
+house,Chittenden 16,Kate Logan,Progressive/Democratic,2009,VT_statehouse_Chittenden_16_sos.csv
+house,Chittenden 16,Write-Ins,,34,VT_statehouse_Chittenden_16_sos.csv
+house,Chittenden 17,Abbey Duke,Democratic,1542,VT_statehouse_Chittenden_17_sos.csv
+house,Chittenden 17,Missa Aloisi,Progressive,935,VT_statehouse_Chittenden_17_sos.csv
+house,Chittenden 17,Write-Ins,,20,VT_statehouse_Chittenden_17_sos.csv
+house,Chittenden 18,Carol Ode,Democratic,3264,VT_statehouse_Chittenden_18_sos.csv
+house,Chittenden 18,Robert J. Hooper,Democratic,3091,VT_statehouse_Chittenden_18_sos.csv
+house,Chittenden 18,Write-Ins,,123,VT_statehouse_Chittenden_18_sos.csv
+house,Chittenden 19,Wendy Critchlow,Democratic,2682,VT_statehouse_Chittenden_19_sos.csv
+house,Chittenden 19,Sarita Austin,Democratic,2458,VT_statehouse_Chittenden_19_sos.csv
+house,Chittenden 19,Leland Gazo,Republican,2408,VT_statehouse_Chittenden_19_sos.csv
+house,Chittenden 19,Spencer Sherman,Republican/Libertarian,934,VT_statehouse_Chittenden_19_sos.csv
+house,Chittenden 19,Write-Ins,,23,VT_statehouse_Chittenden_19_sos.csv
+house,Chittenden 1,Jana Brown,Democratic,2298,VT_statehouse_Chittenden_1_sos.csv
+house,Chittenden 1,Write-Ins,,52,VT_statehouse_Chittenden_1_sos.csv
+house,Chittenden 20,Doug Bishop,Democratic,2233,VT_statehouse_Chittenden_20_sos.csv
+house,Chittenden 20,Gayle Pezzo,Democratic,1742,VT_statehouse_Chittenden_20_sos.csv
+house,Chittenden 20,Doug Wood,Republican,1690,VT_statehouse_Chittenden_20_sos.csv
+house,Chittenden 20,Joshua Cropp,Republican,1184,VT_statehouse_Chittenden_20_sos.csv
+house,Chittenden 20,Write-Ins,,22,VT_statehouse_Chittenden_20_sos.csv
+house,Chittenden 21,Daisy Berbeco,Democratic,2554,VT_statehouse_Chittenden_21_sos.csv
+house,Chittenden 21,Chloe Tomlinson,Progressive/Democratic,2183,VT_statehouse_Chittenden_21_sos.csv
+house,Chittenden 21,Write-Ins,,79,VT_statehouse_Chittenden_21_sos.csv
+house,Chittenden 22,Lori Houghton,Democratic,3631,VT_statehouse_Chittenden_22_sos.csv
+house,Chittenden 22,Karen Dolan,Democratic,3500,VT_statehouse_Chittenden_22_sos.csv
+house,Chittenden 22,Write-Ins,,186,VT_statehouse_Chittenden_22_sos.csv
+house,Chittenden 23,Leonora Dodge,Democratic,2816,VT_statehouse_Chittenden_23_sos.csv
+house,Chittenden 23,"Golrang ""Rey"" Garofano",Democratic,2395,VT_statehouse_Chittenden_23_sos.csv
+house,Chittenden 23,Lynn U. Smith,Republican,2093,VT_statehouse_Chittenden_23_sos.csv
+house,Chittenden 23,Write-Ins,,8,VT_statehouse_Chittenden_23_sos.csv
+house,Chittenden 24,Alyssa Black,Democratic,1531,VT_statehouse_Chittenden_24_sos.csv
+house,Chittenden 24,Ron Lawrence,Republican,1122,VT_statehouse_Chittenden_24_sos.csv
+house,Chittenden 24,Write-Ins,,1,VT_statehouse_Chittenden_24_sos.csv
+house,Chittenden 25,Brenda Steady,Republican,1437,VT_statehouse_Chittenden_25_sos.csv
+house,Chittenden 25,Julia Andrews,Democratic,1296,VT_statehouse_Chittenden_25_sos.csv
+house,Chittenden 25,Write-Ins,,8,VT_statehouse_Chittenden_25_sos.csv
+house,Chittenden 2,Erin Brady,Democratic,4203,VT_statehouse_Chittenden_2_sos.csv
+house,Chittenden 2,Angela Arsenault,Democratic,4016,VT_statehouse_Chittenden_2_sos.csv
+house,Chittenden 2,Write-Ins,,204,VT_statehouse_Chittenden_2_sos.csv
+house,Chittenden 3,Trevor Squirrell,Democratic,3965,VT_statehouse_Chittenden_3_sos.csv
+house,Chittenden 3,Edye Graning,Democratic,3866,VT_statehouse_Chittenden_3_sos.csv
+house,Chittenden 3,Write-Ins,,160,VT_statehouse_Chittenden_3_sos.csv
+house,Chittenden 4,Phil Pouech,Democratic,2159,VT_statehouse_Chittenden_4_sos.csv
+house,Chittenden 4,Write-Ins,,414,VT_statehouse_Chittenden_4_sos.csv
+house,Chittenden 5,Chea Waters Evans,Democratic,1963,VT_statehouse_Chittenden_5_sos.csv
+house,Chittenden 5,Write-Ins,,135,VT_statehouse_Chittenden_5_sos.csv
+house,Chittenden 6,Kate Lalley,Democratic,2042,VT_statehouse_Chittenden_6_sos.csv
+house,Chittenden 6,Deb Mayfield,Republican,828,VT_statehouse_Chittenden_6_sos.csv
+house,Chittenden 6,Write-Ins,,0,VT_statehouse_Chittenden_6_sos.csv
+house,Chittenden 7,Shawn Sweeney,Democratic,2422,VT_statehouse_Chittenden_7_sos.csv
+house,Chittenden 7,Write-Ins,,51,VT_statehouse_Chittenden_7_sos.csv
+house,Chittenden 8,Bridget Marie Burkhardt,Democratic,2182,VT_statehouse_Chittenden_8_sos.csv
+house,Chittenden 8,Write-Ins,,60,VT_statehouse_Chittenden_8_sos.csv
+house,Chittenden 9,Emilie Krasnow,Democratic,1924,VT_statehouse_Chittenden_9_sos.csv
+house,Chittenden 9,Write-Ins,,50,VT_statehouse_Chittenden_9_sos.csv
+house,Essex-Caledonia,John Kascenska,Republican,1936,VT_statehouse_Essex-Caledonia_sos.csv
+house,Essex-Caledonia,Write-Ins,,50,VT_statehouse_Essex-Caledonia_sos.csv
+house,Essex-Orleans,Larry Labor,Republican,2164,VT_statehouse_Essex-Orleans_sos.csv
+house,Essex-Orleans,Write-Ins,,75,VT_statehouse_Essex-Orleans_sos.csv
+house,Franklin 1,Carolyn Branagan,Republican/Democratic,3997,VT_statehouse_Franklin_1_sos.csv
+house,Franklin 1,Ashley R. Bartley,Republican/Democratic,3954,VT_statehouse_Franklin_1_sos.csv
+house,Franklin 1,Write-Ins,,92,VT_statehouse_Franklin_1_sos.csv
+house,Franklin 2,"Eileen ""Lynn"" Dickinson",Republican/Democratic,2028,VT_statehouse_Franklin_2_sos.csv
+house,Franklin 2,Write-Ins,,83,VT_statehouse_Franklin_2_sos.csv
+house,Franklin 3,Joe Luneau,Republican,1125,VT_statehouse_Franklin_3_sos.csv
+house,Franklin 3,Mike McCarthy,Democratic,955,VT_statehouse_Franklin_3_sos.csv
+house,Franklin 3,Write-Ins,,8,VT_statehouse_Franklin_3_sos.csv
+house,Franklin 4,Matthew E. Walker,Republican/Democratic,3206,VT_statehouse_Franklin_4_sos.csv
+house,Franklin 4,"Thomas ""Tom"" Oliver Jr",Republican/Democratic,3049,VT_statehouse_Franklin_4_sos.csv
+house,Franklin 4,Write-Ins,,59,VT_statehouse_Franklin_4_sos.csv
+house,Franklin 5,Wayne A. Laroche,Republican/Democratic,3190,VT_statehouse_Franklin_5_sos.csv
+house,Franklin 5,Lisa A. Hango,Republican/Democratic,3082,VT_statehouse_Franklin_5_sos.csv
+house,Franklin 5,Write-Ins,,64,VT_statehouse_Franklin_5_sos.csv
+house,Franklin 6,James Gregoire,Republican/Democratic,2334,VT_statehouse_Franklin_6_sos.csv
+house,Franklin 6,Write-Ins,,82,VT_statehouse_Franklin_6_sos.csv
+house,Franklin 7,"Allen ""Penny"" Demar",Republican,1389,VT_statehouse_Franklin_7_sos.csv
+house,Franklin 7,Heather Moore,Progressive/Democratic,692,VT_statehouse_Franklin_7_sos.csv
+house,Franklin 7,Write-Ins,,5,VT_statehouse_Franklin_7_sos.csv
+house,Franklin 8,Casey Toof,Republican,1416,VT_statehouse_Franklin_8_sos.csv
+house,Franklin 8,Zach Scheffler,Democratic,825,VT_statehouse_Franklin_8_sos.csv
+house,Franklin 8,Write-Ins,,11,VT_statehouse_Franklin_8_sos.csv
+house,Grand Isle-Chittenden,Michael R. Morgan,Republican,3211,VT_statehouse_Grand_Isle-Chittenden_sos.csv
+house,Grand Isle-Chittenden,Leland Morgan,Republican,3175,VT_statehouse_Grand_Isle-Chittenden_sos.csv
+house,Grand Isle-Chittenden,Josie Leavitt,Democratic,2368,VT_statehouse_Grand_Isle-Chittenden_sos.csv
+house,Grand Isle-Chittenden,Luke Richter,Democratic,1719,VT_statehouse_Grand_Isle-Chittenden_sos.csv
+house,Grand Isle-Chittenden,Write-Ins,,23,VT_statehouse_Grand_Isle-Chittenden_sos.csv
+house,Lamoille-Washington,David Yacovone,Democratic,3098,VT_statehouse_Lamoille-Washington_sos.csv
+house,Lamoille-Washington,Saudia Lamont,Democratic,2412,VT_statehouse_Lamoille-Washington_sos.csv
+house,Lamoille-Washington,Charles Burnham,Republican,1873,VT_statehouse_Lamoille-Washington_sos.csv
+house,Lamoille-Washington,Nick Lopez,Republican,1670,VT_statehouse_Lamoille-Washington_sos.csv
+house,Lamoille-Washington,Write-Ins,,15,VT_statehouse_Lamoille-Washington_sos.csv
+house,Lamoille 1,Jed Lipsky,Independent,2345,VT_statehouse_Lamoille_1_sos.csv
+house,Lamoille 1,Write-Ins,,34,VT_statehouse_Lamoille_1_sos.csv
+house,Lamoille 2,Daniel Noyes,Democratic,2141,VT_statehouse_Lamoille_2_sos.csv
+house,Lamoille 2,Richard J. Bailey,Republican,2055,VT_statehouse_Lamoille_2_sos.csv
+house,Lamoille 2,"Malcolm ""Mac"" Teale",Republican,1671,VT_statehouse_Lamoille_2_sos.csv
+house,Lamoille 2,Jim Ryan,Democratic,1658,VT_statehouse_Lamoille_2_sos.csv
+house,Lamoille 2,Write-Ins,,13,VT_statehouse_Lamoille_2_sos.csv
+house,Lamoille 3,Lucy Boyden,Democratic,1412,VT_statehouse_Lamoille_3_sos.csv
+house,Lamoille 3,Paul Sciortino,Republican,1188,VT_statehouse_Lamoille_3_sos.csv
+house,Lamoille 3,Write-Ins,,5,VT_statehouse_Lamoille_3_sos.csv
+house,Orange-Caledonia,Joe Parsons,Republican,1530,VT_statehouse_Orange-Caledonia_sos.csv
+house,Orange-Caledonia,James Merriam,Democratic,909,VT_statehouse_Orange-Caledonia_sos.csv
+house,Orange-Caledonia,Write-Ins,,3,VT_statehouse_Orange-Caledonia_sos.csv
+house,Orange-Washington-Addison,Jay Hooper,Democratic,2885,VT_statehouse_Orange-Washington-Addison_sos.csv
+house,Orange-Washington-Addison,Larry Satcowitz,Democratic,2089,VT_statehouse_Orange-Washington-Addison_sos.csv
+house,Orange-Washington-Addison,Wayne Townsend,Republican,1955,VT_statehouse_Orange-Washington-Addison_sos.csv
+house,Orange-Washington-Addison,"Kenneth ""Rob"" Sikora",Republican,1516,VT_statehouse_Orange-Washington-Addison_sos.csv
+house,Orange-Washington-Addison,Write-Ins,,21,VT_statehouse_Orange-Washington-Addison_sos.csv
+house,Orange 1,Michael Tagliavia,Republican,1363,VT_statehouse_Orange_1_sos.csv
+house,Orange 1,Carl Demrow,Democratic,1188,VT_statehouse_Orange_1_sos.csv
+house,Orange 1,Write-Ins,,2,VT_statehouse_Orange_1_sos.csv
+house,Orange 2,Monique Priestley,Democratic,1314,VT_statehouse_Orange_2_sos.csv
+house,Orange 2,Zachary Michael Lang,Republican,1138,VT_statehouse_Orange_2_sos.csv
+house,Orange 2,Write-Ins,,8,VT_statehouse_Orange_2_sos.csv
+house,Orange 3,Joshua Dobrovich,Republican,1839,VT_statehouse_Orange_3_sos.csv
+house,Orange 3,Write-Ins,,65,VT_statehouse_Orange_3_sos.csv
+house,Orleans-Lamoille,Mark A. Higley,Republican,3169,VT_statehouse_Orleans-Lamoille_sos.csv
+house,Orleans-Lamoille,Michael J. Marcotte,Republican,2929,VT_statehouse_Orleans-Lamoille_sos.csv
+house,Orleans-Lamoille,Write-Ins,,77,VT_statehouse_Orleans-Lamoille_sos.csv
+house,Orleans 1,Richard M. Nelson,Republican,2257,VT_statehouse_Orleans_1_sos.csv
+house,Orleans 1,Write-Ins,,40,VT_statehouse_Orleans_1_sos.csv
+house,Orleans 2,"Woodman ""Woody"" H. Page",Republican,1478,VT_statehouse_Orleans_2_sos.csv
+house,Orleans 2,Write-Ins,,41,VT_statehouse_Orleans_2_sos.csv
+house,Orleans 3,Ken Wells,Republican,1565,VT_statehouse_Orleans_3_sos.csv
+house,Orleans 3,Write-Ins,,81,VT_statehouse_Orleans_3_sos.csv
+house,Orleans 4,Leanne Harple,Democratic,1284,VT_statehouse_Orleans_4_sos.csv
+house,Orleans 4,"Anthony ""Tony"" Daniels",Republican,1164,VT_statehouse_Orleans_4_sos.csv
+house,Orleans 4,Write-Ins,,18,VT_statehouse_Orleans_4_sos.csv
+house,Rutland-Bennington,Chris Pritchard,Republican,1450,VT_statehouse_Rutland-Bennington_sos.csv
+house,Rutland-Bennington,Robin Chesnut-Tangerman,Democratic,1135,VT_statehouse_Rutland-Bennington_sos.csv
+house,Rutland-Bennington,Write-Ins,,15,VT_statehouse_Rutland-Bennington_sos.csv
+house,Rutland-Windsor,Kevin C. Winter,Republican,1572,VT_statehouse_Rutland-Windsor_sos.csv
+house,Rutland-Windsor,Adrienne Raymond,Democratic,1153,VT_statehouse_Rutland-Windsor_sos.csv
+house,Rutland-Windsor,Write-Ins,,8,VT_statehouse_Rutland-Windsor_sos.csv
+house,Rutland 10,"William ""Bill"" Canfield",Republican,1814,VT_statehouse_Rutland_10_sos.csv
+house,Rutland 10,Write-Ins,,25,VT_statehouse_Rutland_10_sos.csv
+house,Rutland 11,Jim Harrison,Republican,2175,VT_statehouse_Rutland_11_sos.csv
+house,Rutland 11,Write-Ins,,39,VT_statehouse_Rutland_11_sos.csv
+house,Rutland 1,Patricia A. McCoy,Republican,1955,VT_statehouse_Rutland_1_sos.csv
+house,Rutland 1,Write-Ins,,51,VT_statehouse_Rutland_1_sos.csv
+house,Rutland 2,"Thomas ""Tom"" Burditt",Republican,3014,VT_statehouse_Rutland_2_sos.csv
+house,Rutland 2,"David ""Dave"" Bosch",Republican,2836,VT_statehouse_Rutland_2_sos.csv
+house,Rutland 2,Dave Potter,Democratic,2234,VT_statehouse_Rutland_2_sos.csv
+house,Rutland 2,Write-Ins,,52,VT_statehouse_Rutland_2_sos.csv
+house,Rutland 3,Chris Brown,Republican,1727,VT_statehouse_Rutland_3_sos.csv
+house,Rutland 3,Write-Ins,,54,VT_statehouse_Rutland_3_sos.csv
+house,Rutland 4,Christopher Howland,Republican,1458,VT_statehouse_Rutland_4_sos.csv
+house,Rutland 4,Anna Tadio,Democratic,1148,VT_statehouse_Rutland_4_sos.csv
+house,Rutland 4,Write-Ins,,5,VT_statehouse_Rutland_4_sos.csv
+house,Rutland 5,Eric Maguire,Republican,1754,VT_statehouse_Rutland_5_sos.csv
+house,Rutland 5,Write-Ins,,62,VT_statehouse_Rutland_5_sos.csv
+house,Rutland 6,Mary E. Howard,Democratic,849,VT_statehouse_Rutland_6_sos.csv
+house,Rutland 6,Cindy Laskevich,Republican,802,VT_statehouse_Rutland_6_sos.csv
+house,Rutland 6,Write-Ins,,11,VT_statehouse_Rutland_6_sos.csv
+house,Rutland 7,Chris Keyser,Republican,1157,VT_statehouse_Rutland_7_sos.csv
+house,Rutland 7,William Notte,Democratic,837,VT_statehouse_Rutland_7_sos.csv
+house,Rutland 7,Write-Ins,,3,VT_statehouse_Rutland_7_sos.csv
+house,Rutland 8,Alicia Malay,Republican/Democratic,2263,VT_statehouse_Rutland_8_sos.csv
+house,Rutland 8,Write-Ins,,52,VT_statehouse_Rutland_8_sos.csv
+house,Rutland 9,Todd Nielsen,Republican,1260,VT_statehouse_Rutland_9_sos.csv
+house,Rutland 9,Stephanie Zak Jerome,Democratic,1056,VT_statehouse_Rutland_9_sos.csv
+house,Rutland 9,Write-Ins,,0,VT_statehouse_Rutland_9_sos.csv
+house,Washington-Chittenden,Theresa  A. Wood,Democratic,3369,VT_statehouse_Washington-Chittenden_sos.csv
+house,Washington-Chittenden,Thomas Stevens,Democratic,2825,VT_statehouse_Washington-Chittenden_sos.csv
+house,Washington-Chittenden,Jonathan Griffin,Republican,2093,VT_statehouse_Washington-Chittenden_sos.csv
+house,Washington-Chittenden,James R. Haddad,Independent,1349,VT_statehouse_Washington-Chittenden_sos.csv
+house,Washington-Chittenden,Write-Ins,,57,VT_statehouse_Washington-Chittenden_sos.csv
+house,Washington-Orange,Gina Galfetti,Republican,3271,VT_statehouse_Washington-Orange_sos.csv
+house,Washington-Orange,"Francis ""Topper"" Mcfaun",Republican/Democratic,2911,VT_statehouse_Washington-Orange_sos.csv
+house,Washington-Orange,Melissa Battah,Democratic,1781,VT_statehouse_Washington-Orange_sos.csv
+house,Washington-Orange,Write-Ins,,35,VT_statehouse_Washington-Orange_sos.csv
+house,Washington 1,Anne B. Donahue,Independent,2421,VT_statehouse_Washington_1_sos.csv
+house,Washington 1,Kenneth W. Goslant,Republican,2344,VT_statehouse_Washington_1_sos.csv
+house,Washington 1,Lucas J. Herring,Democratic,1173,VT_statehouse_Washington_1_sos.csv
+house,Washington 1,David Rapacz,Democratic,1137,VT_statehouse_Washington_1_sos.csv
+house,Washington 1,Write-Ins,,31,VT_statehouse_Washington_1_sos.csv
+house,Washington 2,Candice White,Democratic,3164,VT_statehouse_Washington_2_sos.csv
+house,Washington 2,Dara Torre,Democratic,2644,VT_statehouse_Washington_2_sos.csv
+house,Washington 2,John J. Burns,Independent,2201,VT_statehouse_Washington_2_sos.csv
+house,Washington 2,Eugene Bifano,COMMON SENSE,1039,VT_statehouse_Washington_2_sos.csv
+house,Washington 2,Write-Ins,,41,VT_statehouse_Washington_2_sos.csv
+house,Washington 3,Michael Boutin,Republican,1857,VT_statehouse_Washington_3_sos.csv
+house,Washington 3,"Edward ""Teddy"" Waszazak",Democratic,1422,VT_statehouse_Washington_3_sos.csv
+house,Washington 3,Jonathan Williams,Democratic,1384,VT_statehouse_Washington_3_sos.csv
+house,Washington 3,Carol Dawes,Independent,1363,VT_statehouse_Washington_3_sos.csv
+house,Washington 3,Write-Ins,,19,VT_statehouse_Washington_3_sos.csv
+house,Washington 4,Kate McCann,Democratic/Progressive,3834,VT_statehouse_Washington_4_sos.csv
+house,Washington 4,Conor Casey,Democratic/Progressive,3789,VT_statehouse_Washington_4_sos.csv
+house,Washington 4,Write-Ins,,128,VT_statehouse_Washington_4_sos.csv
+house,Washington 5,"Elanor ""Ela"" Chapin",Democratic,2268,VT_statehouse_Washington_5_sos.csv
+house,Washington 5,Write-Ins,,79,VT_statehouse_Washington_5_sos.csv
+house,Washington 6,Marc Mihaly,Democratic,2101,VT_statehouse_Washington_6_sos.csv
+house,Washington 6,Write-Ins,,136,VT_statehouse_Washington_6_sos.csv
+house,Windham-Windsor-Bennington,Chris Morrow,Democratic,1585,VT_statehouse_Windham-Windsor-Bennington_sos.csv
+house,Windham-Windsor-Bennington,"Janet ""Jan"" Payne",Republican,936,VT_statehouse_Windham-Windsor-Bennington_sos.csv
+house,Windham-Windsor-Bennington,Write-Ins,,3,VT_statehouse_Windham-Windsor-Bennington_sos.csv
+house,Windham 1,Zon Eastes,Democratic,1468,VT_statehouse_Windham_1_sos.csv
+house,Windham 1,Nancy Gassett,Republican,1092,VT_statehouse_Windham_1_sos.csv
+house,Windham 1,Write-Ins,,14,VT_statehouse_Windham_1_sos.csv
+house,Windham 2,Laura Sibilia,Independent,1580,VT_statehouse_Windham_2_sos.csv
+house,Windham 2,Write-Ins,,115,VT_statehouse_Windham_2_sos.csv
+house,Windham 3,Leslie Goldman,Democratic,2312,VT_statehouse_Windham_3_sos.csv
+house,Windham 3,Michelle Bos-Lun,Democratic,2271,VT_statehouse_Windham_3_sos.csv
+house,Windham 3,Casey K. Cota,Independent,2004,VT_statehouse_Windham_3_sos.csv
+house,Windham 3,Ryan Coyne,Republican,1128,VT_statehouse_Windham_3_sos.csv
+house,Windham 3,Write-Ins,,12,VT_statehouse_Windham_3_sos.csv
+house,Windham 4,Mike Mrowicki,Democratic/Progressive,1958,VT_statehouse_Windham_4_sos.csv
+house,Windham 4,Lynne Wilkins,Republican,719,VT_statehouse_Windham_4_sos.csv
+house,Windham 4,Write-Ins,,7,VT_statehouse_Windham_4_sos.csv
+house,Windham 5,Emily Long,Democratic,1944,VT_statehouse_Windham_5_sos.csv
+house,Windham 5,Write-Ins,,99,VT_statehouse_Windham_5_sos.csv
+house,Windham 6,Emily Carris-Duncan,Democratic,1316,VT_statehouse_Windham_6_sos.csv
+house,Windham 6,Pam Baker,Republican,1062,VT_statehouse_Windham_6_sos.csv
+house,Windham 6,Write-Ins,,2,VT_statehouse_Windham_6_sos.csv
+house,Windham 7,Emilie Kornheiser,Democratic,1363,VT_statehouse_Windham_7_sos.csv
+house,Windham 7,Susan Murray,Republican,646,VT_statehouse_Windham_7_sos.csv
+house,Windham 7,Write-Ins,,28,VT_statehouse_Windham_7_sos.csv
+house,Windham 8,Mollie S. Burke,Democratic,1566,VT_statehouse_Windham_8_sos.csv
+house,Windham 8,"William ""Bill"" Harvey",Republican,323,VT_statehouse_Windham_8_sos.csv
+house,Windham 8,Ken Fay,Independent,69,VT_statehouse_Windham_8_sos.csv
+house,Windham 8,Write-Ins,,3,VT_statehouse_Windham_8_sos.csv
+house,Windham 9,Ian Goodnow,Democratic,1882,VT_statehouse_Windham_9_sos.csv
+house,Windham 9,Write-Ins,,48,VT_statehouse_Windham_9_sos.csv
+house,Windsor-Addison,Kirk White,Democratic,1721,VT_statehouse_Windsor-Addison_sos.csv
+house,Windsor-Addison,Write-Ins,,144,VT_statehouse_Windsor-Addison_sos.csv
+house,Windsor-Orange 1,John O'Brien,Democratic,1202,VT_statehouse_Windsor-Orange_1_sos.csv
+house,Windsor-Orange 1,Bruce V. Post,Republican,1146,VT_statehouse_Windsor-Orange_1_sos.csv
+house,Windsor-Orange 1,Write-Ins,,16,VT_statehouse_Windsor-Orange_1_sos.csv
+house,Windsor-Orange 2,Rebecca Holcombe,Democratic,4348,VT_statehouse_Windsor-Orange_2_sos.csv
+house,Windsor-Orange 2,Jim Masland,Democratic,4089,VT_statehouse_Windsor-Orange_2_sos.csv
+house,Windsor-Orange 2,Kevin Blakeman,Republican,1342,VT_statehouse_Windsor-Orange_2_sos.csv
+house,Windsor-Orange 2,Lisa Flanders,Republican,1214,VT_statehouse_Windsor-Orange_2_sos.csv
+house,Windsor-Orange 2,Write-Ins,,34,VT_statehouse_Windsor-Orange_2_sos.csv
+house,Windsor-Windham,Thomas F. Charlton,Republican,1345,VT_statehouse_Windsor-Windham_sos.csv
+house,Windsor-Windham,Heather Chase,Democratic,1302,VT_statehouse_Windsor-Windham_sos.csv
+house,Windsor-Windham,Write-Ins,,5,VT_statehouse_Windsor-Windham_sos.csv
+house,Windsor 1,John Bartholomew,Democratic,3174,VT_statehouse_Windsor_1_sos.csv
+house,Windsor 1,Elizabeth Burrows,Democratic,2993,VT_statehouse_Windsor_1_sos.csv
+house,Windsor 1,Write-Ins,,317,VT_statehouse_Windsor_1_sos.csv
+house,Windsor 2,Vl Coffin,Republican,1417,VT_statehouse_Windsor_2_sos.csv
+house,Windsor 2,Mark D. Yuengling,Democratic,1273,VT_statehouse_Windsor_2_sos.csv
+house,Windsor 2,Write-Ins,,3,VT_statehouse_Windsor_2_sos.csv
+house,Windsor 3,Kristi C. Morris,Democratic,2062,VT_statehouse_Windsor_3_sos.csv
+house,Windsor 3,Alice M. Emmons,Democratic,2047,VT_statehouse_Windsor_3_sos.csv
+house,Windsor 3,Keith Stern,Republican,2026,VT_statehouse_Windsor_3_sos.csv
+house,Windsor 3,Judith Stern,Republican,1890,VT_statehouse_Windsor_3_sos.csv
+house,Windsor 3,Write-Ins,,25,VT_statehouse_Windsor_3_sos.csv
+house,Windsor 4,Heather Surprenant,Democratic,2050,VT_statehouse_Windsor_4_sos.csv
+house,Windsor 4,Write-Ins,,94,VT_statehouse_Windsor_4_sos.csv
+house,Windsor 5,Charlie Kimbell,Democratic,2102,VT_statehouse_Windsor_5_sos.csv
+house,Windsor 5,Steven Radonis,Republican,701,VT_statehouse_Windsor_5_sos.csv
+house,Windsor 5,Write-Ins,,19,VT_statehouse_Windsor_5_sos.csv
+house,Windsor 6,Esme Cole,Democratic/Progressive,2997,VT_statehouse_Windsor_6_sos.csv
+house,Windsor 6,"Kevin ""Coach"" Christie",Democratic,2649,VT_statehouse_Windsor_6_sos.csv
+house,Windsor 6,Joe Trottier,Republican,2025,VT_statehouse_Windsor_6_sos.csv
+house,Windsor 6,Write-Ins,,82,VT_statehouse_Windsor_6_sos.csv
+senate,Addison,Ruth Hardy,Democratic,11715,VT_statesenate_Addison_sos.csv
+senate,Addison,Steven Heffernan,Republican,11645,VT_statesenate_Addison_sos.csv
+senate,Addison,Christopher Bray,Democratic,10998,VT_statesenate_Addison_sos.csv
+senate,Addison,Landel James Cochran,Republican,8211,VT_statesenate_Addison_sos.csv
+senate,Addison,Write-Ins,,61,VT_statesenate_Addison_sos.csv
+senate,Bennington,Seth Bongartz,Democratic,10053,VT_statesenate_Bennington_sos.csv
+senate,Bennington,Rob Plunkett,Democratic,9160,VT_statesenate_Bennington_sos.csv
+senate,Bennington,"Joseph ""Joe"" Gervais",Republican,8647,VT_statesenate_Bennington_sos.csv
+senate,Bennington,"Lawrence ""Spike"" Whitmire",Independent,3539,VT_statesenate_Bennington_sos.csv
+senate,Bennington,Cynthia Browning,Independent,2867,VT_statesenate_Bennington_sos.csv
+senate,Bennington,Steve Berry,Independent,2459,VT_statesenate_Bennington_sos.csv
+senate,Bennington,Write-Ins,,60,VT_statesenate_Bennington_sos.csv
+senate,Caledonia,Scott Beck,Republican,7245,VT_statesenate_Caledonia_sos.csv
+senate,Caledonia,Amanda Cochrane,Democratic,5182,VT_statesenate_Caledonia_sos.csv
+senate,Caledonia,Write-Ins,,24,VT_statesenate_Caledonia_sos.csv
+senate,Chittenden Central,Martine Larocque Gulick,Democratic,18191,VT_statesenate_Chittenden_Central_sos.csv
+senate,Chittenden Central,Phil Baruth,Democratic/Progressive,17782,VT_statesenate_Chittenden_Central_sos.csv
+senate,Chittenden Central,Tanya Vyhovsky,Progressive/Democratic,15936,VT_statesenate_Chittenden_Central_sos.csv
+senate,Chittenden Central,Write-Ins,,1086,VT_statesenate_Chittenden_Central_sos.csv
+senate,Chittenden North,Chris Mattos,Republican,7383,VT_statesenate_Chittenden_North_sos.csv
+senate,Chittenden North,Irene Wrenner,Democratic,5768,VT_statesenate_Chittenden_North_sos.csv
+senate,Chittenden North,Write-Ins,,24,VT_statesenate_Chittenden_North_sos.csv
+senate,Chittenden Southeast,Thomas Chittenden,Democratic,28729,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,"Virginia ""Ginny"" Lyons",Democratic,24922,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,Kesha Ram Hinsdale,Democratic,21498,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,Bruce Roy,Republican,16080,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,Rohan St Marthe,Republican,8619,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,Taylor Craven,Independent,7107,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Chittenden Southeast,Write-Ins,,290,VT_statesenate_Chittenden_Southeast_sos.csv
+senate,Essex,Russ Ingalls,Republican,9070,VT_statesenate_Essex_sos.csv
+senate,Essex,Write-Ins,,356,VT_statesenate_Essex_sos.csv
+senate,Franklin,Randy Brock,Republican/Democratic,16411,VT_statesenate_Franklin_sos.csv
+senate,Franklin,Robert W. Norris,Republican/Democratic,15680,VT_statesenate_Franklin_sos.csv
+senate,Franklin,Write-Ins,,410,VT_statesenate_Franklin_sos.csv
+senate,Grand Isle,Pat Brennan,Republican,6744,VT_statesenate_Grand_Isle_sos.csv
+senate,Grand Isle,Andy Julow,Democratic,6019,VT_statesenate_Grand_Isle_sos.csv
+senate,Grand Isle,Write-Ins,,11,VT_statesenate_Grand_Isle_sos.csv
+senate,Lamoille,Richard A. Westman,Republican/Democratic,7801,VT_statesenate_Lamoille_sos.csv
+senate,Lamoille,Maureen A. Heck,Independent,3868,VT_statesenate_Lamoille_sos.csv
+senate,Lamoille,Write-Ins,,57,VT_statesenate_Lamoille_sos.csv
+senate,Orange,Larry Hart Sr,Republican,7230,VT_statesenate_Orange_sos.csv
+senate,Orange,Mark A. Macdonald,Democratic,5523,VT_statesenate_Orange_sos.csv
+senate,Orange,Write-Ins,,43,VT_statesenate_Orange_sos.csv
+senate,Orleans,Samuel A. Douglass,Republican,7168,VT_statesenate_Orleans_sos.csv
+senate,Orleans,Katherine Sims,Democratic,4895,VT_statesenate_Orleans_sos.csv
+senate,Orleans,Write-Ins,,38,VT_statesenate_Orleans_sos.csv
+senate,Rutland,"Brian ""Bc"" Collamore",Republican,18380,VT_statesenate_Rutland_sos.csv
+senate,Rutland,David Weeks,Republican,16097,VT_statesenate_Rutland_sos.csv
+senate,Rutland,Terry K. Williams,Republican,15998,VT_statesenate_Rutland_sos.csv
+senate,Rutland,Marsha Cassel,Democratic,12040,VT_statesenate_Rutland_sos.csv
+senate,Rutland,Dana Peterson,Democratic,9704,VT_statesenate_Rutland_sos.csv
+senate,Rutland,Robert J. Richards,Democratic,9235,VT_statesenate_Rutland_sos.csv
+senate,Rutland,Write-Ins,,100,VT_statesenate_Rutland_sos.csv
+senate,Washington,Ann Cummings,Democratic,21814,VT_statesenate_Washington_sos.csv
+senate,Washington,Anne Watson,Democratic/Progressive,18555,VT_statesenate_Washington_sos.csv
+senate,Washington,Andrew Perchlik,Democratic/Progressive,17176,VT_statesenate_Washington_sos.csv
+senate,Washington,"Michael ""Mike"" Doyle",Republican,13700,VT_statesenate_Washington_sos.csv
+senate,Washington,Donald T. Koch,Republican,13639,VT_statesenate_Washington_sos.csv
+senate,Washington,"Michael Deering, II",Republican,11536,VT_statesenate_Washington_sos.csv
+senate,Washington,Write-Ins,,186,VT_statesenate_Washington_sos.csv
+senate,Windham,Wendy Harrison,Democratic,13477,VT_statesenate_Windham_sos.csv
+senate,Windham,Nader Hashim,Democratic,11741,VT_statesenate_Windham_sos.csv
+senate,Windham,"Richard ""Rick"" Morton",Republican,5577,VT_statesenate_Windham_sos.csv
+senate,Windham,Dale L. Gassett,Republican,5216,VT_statesenate_Windham_sos.csv
+senate,Windham,Ken Fay,Independent,1743,VT_statesenate_Windham_sos.csv
+senate,Windham,Write-Ins,,39,VT_statesenate_Windham_sos.csv
+senate,Windsor,Rebecca White,Democratic,17930,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Alison H. Clarkson,Democratic,17864,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Joe Major,Democratic,16792,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Andrea Murray,Republican,12318,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Jack Williams,Republican,10844,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Jonathan Gleason,Republican,10720,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Marc Nemeth,Independent,2903,VT_statesenate_Windsor_sos.csv
+senate,Windsor,Write-Ins,,118,VT_statesenate_Windsor_sos.csv
