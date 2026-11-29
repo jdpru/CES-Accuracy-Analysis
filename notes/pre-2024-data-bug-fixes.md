@@ -327,3 +327,30 @@ Cell-level record of everything below: `notes/benchmark_corrections_log.csv`. Ba
 ### Still to do
 - JD: run the Klarner verification prompt; then apply its fixes and re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel.
 - Paper (via Sonnet subagent): the cross-nomination 1% rule, the hybrid-label rule (WA), Nebraska's exclusion, the SC 2012 House exclusion, the updated exclusion count, and a sentence on returns corrected from official sources.
+
+## 12. Klarner verification audit applied (Nov 29; uncommitted)
+Decisions (JD, Nov 28): apply the official values; hybrid-label rule covers "Independent"-type Washington labels only, with below-threshold ones counted as the party they name; AR 2006 Mark Martin R. JD added (Nov 28): change our data only where a finding in real data is verified.
+
+Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, part_A/part_B, input_only, supporting_evidence ledgers). Backups: `_backup_2026-11-29/` beside each file. Cell-level record: `notes/benchmark_corrections_log.csv` (WORKTREE entries).
+
+### Verification standard used
+- A change was applied only when a second independent source agrees with the official value. 1,591 of 1,608 inserted rows have exactly the same votes and party in Klarner's SLER. The 4 that Klarner lists under a different name form (Conroy IL HD46, O'Donnell MD 29C ×2, Cobb-Hunter SC HD66) were matched by hand.
+- Removed rows (127) are absent from both the official returns and Klarner: off-date specials (TX 2020 SD14/SD30, KY 2020 SD26/SD38, AR 2018 SD16/SD29), March primary candidates (IL 2014), shifted rows (CO 2010 incl. Treasurer Kennedy 842,877), duplicated or extra rows (OK 2008/2010).
+- Not changed because ours already equals the official count: AR 2006 House (Martin already R), WV 2006/2008/2010 rows, MT 2020 (Klarner has a stray leading 1 in three counts), ID 2020 HD2.
+- Pending exact counts (10 rows, applied from the official recount/amendment source, marked PENDING VERIFICATION in notes): AK 2022 HD15 and SD E (first-round after recount; Klarner 1–2 votes lower), CO 2010 SD16 (amended abstract; Klarner 24–51 lower), ME 2014 SD25 (adjudicated; Klarner ±8–14). Our old values were far off in each.
+- Follow-on fixes found by checking each chamber-year against the official totals: OK 2010 House 14 extra rows removed (duplicates and other candidates in 11 districts; absent from official and Klarner, 67,799 votes); IA 2006 House 6 petition/minor nominees added (6,394 votes, exactly the gap to Klarner).
+
+### Result
+- 51 of 69 audited chamber-years now equal the official D/R/total exactly. Of the rest, 9 are known conventions (named write-ins we keep: ID 2020, KY 2020, MA 2020, MT 2020; NH 2014 dual nominees; AR 2006 Martin; UT 2006 source errata; AK 2022 House and ME 2016 small Other/D differences) and 9 need verification (AZ 2016 Senate, MO 2016 Senate, MT 2008 House, MA 2006 Senate Delgado, ME 2014 Senate, AK 2012 both, SD 2006 Senate, WY 2012 House). File: `notes/verify_2026-11-29/chamber_totals_vs_official.csv`.
+- 64 chamber-years move by ≥0.05 point; 60 are used in the paper. Largest D-share moves: OH 2010 SS +39.0, IN 2006 SS −28.7, CO 2010 SS −28.3, IL 2014 SH +12.6, IL 2014 SS +7.6, MT 2008 SH −5.9, NV 2008 SS +5.8, OK 2010 SH −5.8, KY 2006 SS +5.3.
+
+### Washington hybrid labels
+- Excluded (labels in our returns and in the official SOS labels agree): WA 2014 State House (Hurst "Independent Dem.", Benn "Independent R", Fortunato "Ind. Republican"; 1.41%) and WA 2018 State Senate (Wang, Pham "Independent Republican"; 2.15%). Already excluded: WA Senate 2012 and 2016, WA House 2016.
+- Below threshold, counted as the named party: party_simplified set to R for "Cut Taxes G.O.P." (2008 House), "Independent R", "GOP/Independent", "Independent-GOP" (7 rows).
+- Held: WA 2020 Senate (Reynolds) and 2020 House (Moore). The audit says their ballot label was "Ind. Republican"; our returns say "Republican Party", so the label needs verifying before the 2020 Senate (1.60%) is excluded.
+
+### Oregon 2008 Senate: no change (correction to the Nov 28 recommendation)
+- The seven D+R "cross-nominations" were write-in wins in the other party's primary. The official November abstract and ORESTAR print one party for each (`supporting_evidence/or_nominations/findings.md`). Our rule looks at the November returns, so they are not cross-nominees there.
+
+### Verification still to run
+- Verifier prompt given to JD Nov 29; inputs in `notes/verify_2026-11-29/` (pending_exact_counts.csv, chamber_totals_vs_official.csv, spot_check_sample.csv with 77 applied changes, all_removed_rows.csv).

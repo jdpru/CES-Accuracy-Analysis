@@ -1,0 +1,7 @@
+url,attempt,result,impact
+"https://www.nvsos.gov/SOSelectionPages/results/2008StateWideGeneral/ElectionSummary.aspx","2026-11-28 direct browser/webfetch","HTTP 200 Incapsula/hCaptcha challenge; no body of abstract retrievable","Used searchable official index only to resolve AD35 discrepancy."
+"http://www.nvsos.gov/SOSelectionPages/results/2008StateWideGeneral/ElectionSummary.aspx","2026-11-28 fetch","HTTP 200 Incapsula challenge","No result data."
+"https://nvsos.gov/SOSelectionPages/results/2008StateWideGeneral/ElectionSummary.aspx","2026-11-28 fetch","HTTP 200 Incapsula challenge","No result data."
+"https://www.nvsos.gov/elections/election-information/archived-election-results","prior recovery cache, inspected 2026-11-28","HTTP 200 Incapsula challenge","No result data."
+"https://www.sos.nv.gov/elections/election-information/previous-elections","prior recovery cache, inspected 2026-11-28","DNS host not found","No result data."
+"https://www.nvsos.gov/SOSelectionPages/results/2008StateWideGeneral/ElectionIndex.aspx","2026-11-28 fetch","Current site response, not preserved 2008 index","Not used; preserved SilverState return succeeded."

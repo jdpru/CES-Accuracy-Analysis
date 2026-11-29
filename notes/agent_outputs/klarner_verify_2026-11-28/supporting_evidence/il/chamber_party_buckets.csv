@@ -1,0 +1,3 @@
+state,year,office,districts,candidate_rows_excluding_writeins,write_in_rows,D_votes,R_votes,Other_candidate_votes,both_D_and_R_nominated_candidate_count,both_D_and_R_nominated_votes,write_in_scattering_votes,total
+Illinois,2014,State House,118,166,7,1603122,1566984,5611,0,0,2309,3178026
+Illinois,2014,State Senate,19,26,0,476373,569414,0,0,0,0,1045787
