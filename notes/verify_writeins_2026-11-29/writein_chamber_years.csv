@@ -1,0 +1,246 @@
+state,year,office,used_in_paper,klarner_writein_votes,districts_with_writeins,named_writein_rows,klarner_chamber_total,writein_pct_of_chamber,writein_votes_already_in_our_file
+Alabama,2010,State House,True,12738.0,105,0,1312423.0,0.971,0.0
+Alabama,2010,State Senate,True,7528.0,35,0,1381820.0,0.545,0.0
+Alabama,2014,State House,True,9747.0,105,0,1027868.0,0.948,0.0
+Alabama,2014,State Senate,True,7691.0,35,0,1049986.0,0.732,0.0
+Alabama,2018,State House,True,12441.0,105,0,1526735.0,0.815,0.0
+Alabama,2018,State Senate,True,14593.0,35,0,1515665.0,0.963,0.0
+Alabama,2022,State House,True,17690.0,105,0,1226416.0,1.442,0.0
+Alabama,2022,State Senate,True,12736.0,35,0,1230093.0,1.035,0.0
+Alaska,2012,State House,True,4094.0,40,0,259097.0,1.58,0.0
+Alaska,2012,State Senate,True,2771.0,19,0,250409.0,1.107,0.0
+Alaska,2016,State House,True,5791.0,40,0,274393.0,2.11,0.0
+Alaska,2016,State Senate,True,2749.0,10,0,133620.0,2.057,0.0
+Alaska,2022,State House,True,2850.0,40,0,242531.0,1.175,0.0
+Alaska,2022,State Senate,True,2031.0,19,0,237848.0,0.854,0.0
+Arizona,2010,State House,True,20.0,2,2,2481789.0,0.001,0.0
+Arizona,2010,State Senate,True,109.0,1,2,1566138.0,0.007,0.0
+Arizona,2012,State House,True,1549.0,6,9,3164718.0,0.049,0.0
+Arizona,2012,State Senate,True,1263.0,1,1,1959625.0,0.064,0.0
+Arizona,2014,State House,True,60.0,2,3,2236313.0,0.003,0.0
+Arizona,2014,State Senate,True,139.0,1,2,1380989.0,0.01,0.0
+Arizona,2016,State House,True,70.0,1,1,3580031.0,0.002,0.0
+Arizona,2016,State Senate,True,357.0,2,2,2199745.0,0.016,0.0
+Arizona,2018,State House,True,79.0,3,3,3724515.0,0.002,0.0
+Arizona,2018,State Senate,True,304.0,2,2,2268115.0,0.013,0.0
+Arizona,2022,State House,True,4255.0,3,5,3695033.0,0.115,4255.0
+Arizona,2022,State Senate,True,16104.0,5,15,2343615.0,0.687,16061.0
+California,2008,State House,True,17.0,1,1,11946539.0,0.0,0.0
+California,2010,State Senate,True,22.0,1,1,4102894.0,0.001,0.0
+Colorado,2016,State House,True,10.0,1,1,2513181.0,0.0,10.0
+Connecticut,2008,State House,True,2610.0,1,1,1386329.0,0.188,0.0
+Connecticut,2016,State House,True,173.0,6,8,1474766.0,0.012,86.0
+Connecticut,2016,State Senate,True,74.0,3,6,1541302.0,0.005,0.0
+Connecticut,2022,State House,True,44.0,2,2,1181676.0,0.004,44.0
+Florida,2010,State House,True,2449.0,14,15,3604339.0,0.068,1849.0
+Florida,2010,State Senate,True,1860.0,7,9,1580513.0,0.118,1860.0
+Florida,2012,State House,True,1340.0,16,18,4733689.0,0.028,1340.0
+Florida,2012,State Senate,True,830.0,6,6,5954999.0,0.014,830.0
+Florida,2016,State House,True,653.0,15,16,5599070.0,0.012,653.0
+Florida,2016,State Senate,True,1730.0,8,10,5272777.0,0.033,1335.0
+Florida,2018,State House,True,254.0,2,2,5904602.0,0.004,0.0
+Florida,2018,State Senate,True,406.0,3,3,3786329.0,0.011,0.0
+Florida,2022,State House,True,1251.0,4,5,4758611.0,0.026,1251.0
+Florida,2022,State Senate,True,1693.0,2,2,4707243.0,0.036,1693.0
+Georgia,2010,State House,True,1036.0,3,3,2256789.0,0.046,0.0
+Georgia,2010,State Senate,True,2647.0,2,2,2266923.0,0.117,0.0
+Idaho,2008,State House,True,808.0,4,4,1158789.0,0.07,0.0
+Idaho,2010,State House,True,2285.0,1,1,822451.0,0.278,0.0
+Idaho,2010,State Senate,True,0.0,1,1,412040.0,0.0,0.0
+Idaho,2012,State House,True,3.0,1,1,1211027.0,0.0,0.0
+Idaho,2016,State House,True,201.0,1,1,1259221.0,0.016,0.0
+Idaho,2016,State Senate,True,1954.0,3,7,628404.0,0.311,0.0
+Idaho,2018,State House,True,2837.0,2,3,1092124.0,0.26,0.0
+Idaho,2018,State Senate,True,67.0,1,1,554488.0,0.012,0.0
+Illinois,2010,State House,True,306.0,6,6,3435546.0,0.009,306.0
+Illinois,2012,State House,True,639.0,12,12,4467122.0,0.014,639.0
+Illinois,2012,State Senate,True,399.0,9,9,4572897.0,0.009,399.0
+Illinois,2022,State House,True,37.0,1,1,3816422.0,0.001,0.0
+Illinois,2022,State Senate,True,549.0,5,5,3640908.0,0.015,539.0
+Indiana,2010,State House,True,98.0,2,2,1652305.0,0.006,0.0
+Indiana,2012,State House,True,11.0,1,1,2372926.0,0.0,0.0
+Indiana,2016,State House,True,1.0,1,3,2520171.0,0.0,0.0
+Indiana,2016,State Senate,True,6.0,1,3,1233030.0,0.0,0.0
+Indiana,2022,State House,True,297.0,2,2,1679124.0,0.018,297.0
+Iowa,2010,State House,True,4919.0,100,0,1020520.0,0.482,0.0
+Iowa,2010,State Senate,True,2754.0,25,0,503570.0,0.547,0.0
+Iowa,2012,State House,True,6075.0,100,0,1422298.0,0.427,0.0
+Iowa,2012,State Senate,True,2505.0,25,0,723273.0,0.346,0.0
+Iowa,2014,State House,True,6497.0,100,0,987612.0,0.658,0.0
+Iowa,2014,State Senate,True,2185.0,25,0,493716.0,0.443,0.0
+Iowa,2016,State House,True,7942.0,100,0,1404456.0,0.565,0.0
+Iowa,2016,State Senate,True,1618.0,25,0,722508.0,0.224,0.0
+Iowa,2020,State House,True,9104.0,100,0,1534201.0,0.593,0.0
+Iowa,2020,State Senate,True,3880.0,25,0,768679.0,0.505,0.0
+Iowa,2022,State House,True,10419.0,100,0,1112267.0,0.937,0.0
+Iowa,2022,State Senate,True,4544.0,34,0,777079.0,0.585,0.0
+Kentucky,2012,State House,True,4.0,1,1,1542327.0,0.0,0.0
+Kentucky,2018,State House,True,8120.0,8,8,1526817.0,0.532,0.0
+Kentucky,2018,State Senate,True,3454.0,2,2,808730.0,0.427,0.0
+Kentucky,2022,State House,True,2508.0,5,5,1285119.0,0.195,2508.0
+Kentucky,2022,State Senate,True,2348.0,2,2,663119.0,0.354,2348.0
+Maine,2010,State House,True,5.0,1,0,557150.0,0.001,0.0
+Maine,2012,State House,True,640.0,3,3,681102.0,0.094,0.0
+Maine,2012,State Senate,True,48.0,1,1,673929.0,0.007,0.0
+Maine,2014,State House,True,4.0,1,0,578718.0,0.001,0.0
+Maine,2016,State Senate,True,27.0,1,1,735706.0,0.004,27.0
+Maine,2018,State Senate,True,7.0,1,1,622593.0,0.001,0.0
+Maine,2020,State Senate,True,35.0,2,0,791412.0,0.004,0.0
+Maine,2022,State Senate,True,25.0,1,0,667383.0,0.004,0.0
+Maryland,2010,State House,True,7930.0,65,4,3828832.0,0.207,0.0
+Maryland,2010,State Senate,True,16168.0,47,5,1723076.0,0.938,0.0
+Maryland,2014,State House,True,12826.0,67,7,3530302.0,0.363,0.0
+Maryland,2014,State Senate,True,10161.0,47,8,1614723.0,0.629,0.0
+Maryland,2018,State House,True,4755.0,6,6,4675115.0,0.102,0.0
+Maryland,2018,State Senate,True,5.0,1,1,2200703.0,0.0,0.0
+Maryland,2022,State House,True,26727.0,71,0,3829393.0,0.698,0.0
+Maryland,2022,State Senate,True,18065.0,47,0,1850479.0,0.976,0.0
+Massachusetts,2008,State House,True,6040.0,2,2,2457130.0,0.246,0.0
+Massachusetts,2008,State Senate,True,988.0,1,1,2426074.0,0.041,0.0
+Massachusetts,2010,State House,True,13015.0,160,2,2027383.0,0.642,0.0
+Massachusetts,2010,State Senate,True,9115.0,40,0,2041566.0,0.446,0.0
+Massachusetts,2016,State House,True,21559.0,159,0,2787525.0,0.773,0.0
+Massachusetts,2016,State Senate,True,20095.0,40,2,2755870.0,0.729,0.0
+Massachusetts,2020,State House,True,30628.0,160,0,3015019.0,1.016,0.0
+Massachusetts,2020,State Senate,True,35898.0,40,0,2924922.0,1.227,0.0
+Massachusetts,2022,State House,True,23462.0,159,3,2114387.0,1.11,571.0
+Massachusetts,2022,State Senate,True,16743.0,40,0,2223744.0,0.753,0.0
+Michigan,2010,State House,True,123.0,2,2,3067978.0,0.004,0.0
+Michigan,2012,State House,True,5487.0,3,3,4478331.0,0.123,0.0
+Michigan,2016,State House,True,37.0,5,11,4601289.0,0.001,11.0
+Michigan,2022,State House,True,22.0,4,4,4309712.0,0.001,0.0
+Michigan,2022,State Senate,True,4.0,1,1,4331512.0,0.0,0.0
+Minnesota,2010,State House,True,3631.0,134,0,2053837.0,0.177,0.0
+Minnesota,2010,State Senate,True,6813.0,67,0,2054867.0,0.332,0.0
+Minnesota,2012,State House,True,9918.0,134,0,2732433.0,0.363,0.0
+Minnesota,2012,State Senate,True,7251.0,67,0,2743970.0,0.264,0.0
+Minnesota,2014,State House,True,6455.0,134,0,1916854.0,0.337,0.0
+Minnesota,2016,State House,True,6734.0,133,0,2782505.0,0.242,0.0
+Minnesota,2016,State Senate,True,5964.0,67,0,2812824.0,0.212,0.0
+Minnesota,2018,State House,True,3925.0,134,0,2553249.0,0.154,0.0
+Minnesota,2020,State House,True,6141.0,134,0,3137805.0,0.196,0.0
+Minnesota,2020,State Senate,True,3839.0,67,0,3167929.0,0.121,0.0
+Minnesota,2022,State House,True,8178.0,134,0,2430573.0,0.336,0.0
+Minnesota,2022,State Senate,True,11550.0,67,0,2445079.0,0.472,0.0
+Missouri,2008,State House,True,95.0,3,3,2657469.0,0.004,0.0
+Missouri,2008,State Senate,True,1.0,1,1,1325727.0,0.0,0.0
+Missouri,2010,State House,True,598.0,1,1,1815013.0,0.033,598.0
+Missouri,2012,State House,True,76.0,1,1,2471340.0,0.003,0.0
+Missouri,2016,State House,True,35.0,1,1,2536566.0,0.001,0.0
+Missouri,2016,State Senate,True,33.0,1,1,1280320.0,0.003,0.0
+Missouri,2018,State House,True,6.0,2,2,2310688.0,0.0,0.0
+Missouri,2018,State Senate,True,19.0,1,1,1220489.0,0.002,0.0
+Missouri,2020,State House,True,0.0,2,0,2765202.0,0.0,0.0
+Missouri,2020,State Senate,True,0.0,2,0,1370102.0,0.0,0.0
+Missouri,2022,State House,True,10.0,1,1,1875250.0,0.001,10.0
+Missouri,2022,State Senate,True,24.0,1,1,1009828.0,0.002,24.0
+New Hampshire,2008,State House,True,1178.0,3,3,2715920.0,0.043,0.0
+New Hampshire,2010,State House,True,1680.0,76,0,1940826.0,0.087,0.0
+New Hampshire,2010,State Senate,True,508.0,23,0,438686.0,0.116,0.0
+New Hampshire,2012,State Senate,True,671.0,23,0,643906.0,0.104,0.0
+New Hampshire,2014,State House,True,1790.0,166,0,1562616.0,0.115,0.0
+New Hampshire,2016,State House,True,2523.0,204,2,2191716.0,0.115,0.0
+New Hampshire,2016,State Senate,True,872.0,24,0,689398.0,0.126,0.0
+New Hampshire,2020,State House,True,1459.0,204,0,2688753.0,0.054,0.0
+New Hampshire,2020,State Senate,True,416.0,23,0,765777.0,0.054,0.0
+New Hampshire,2022,State House,True,3141.0,196,2,3270872.0,0.096,0.0
+New Hampshire,2022,State Senate,True,1448.0,23,0,1186810.0,0.122,0.0
+New Mexico,2012,State House,True,187.0,1,1,668782.0,0.028,0.0
+New Mexico,2014,State House,True,832.0,2,4,448316.0,0.186,0.0
+New Mexico,2018,State House,True,2865.0,1,1,626793.0,0.457,0.0
+New Mexico,2022,State House,True,322.0,2,2,638592.0,0.05,322.0
+New York,2010,State House,True,6364.0,150,0,4226507.0,0.151,0.0
+New York,2016,State Senate,True,12189.0,63,0,6855533.0,0.178,0.0
+New York,2020,State House,True,22229.0,150,0,7701055.0,0.289,0.0
+New York,2022,State House,True,15233.0,150,0,5376855.0,0.283,0.0
+North Carolina,2012,State House,True,2386.0,2,2,3898930.0,0.061,1658.0
+North Carolina,2016,State House,True,1810.0,1,1,4134192.0,0.044,0.0
+North Carolina,2020,State House,True,50.0,1,0,5266692.0,0.001,0.0
+North Carolina,2022,State Senate,True,9506.0,1,1,3457757.0,0.275,1624.0
+North Dakota,2010,State House,True,447.0,24,0,211621.0,0.211,0.0
+North Dakota,2010,State Senate,True,783.0,24,0,116159.0,0.674,0.0
+North Dakota,2012,State House,True,929.0,25,0,281489.0,0.33,0.0
+North Dakota,2012,State Senate,True,705.0,25,0,162351.0,0.434,0.0
+North Dakota,2016,State House,True,646.0,23,0,277037.0,0.233,0.0
+North Dakota,2016,State Senate,True,696.0,23,0,161404.0,0.431,0.0
+North Dakota,2020,State House,True,1264.0,23,0,298294.0,0.424,0.0
+North Dakota,2020,State Senate,True,1109.0,23,0,166983.0,0.664,0.0
+North Dakota,2022,State House,True,2555.0,35,0,255001.0,1.002,0.0
+North Dakota,2022,State Senate,True,2343.0,32,0,151120.0,1.55,0.0
+Ohio,2010,State House,True,13.0,1,1,3655117.0,0.0,13.0
+Ohio,2012,State House,True,92.0,2,2,4994806.0,0.002,3.0
+Ohio,2016,State House,True,58.0,4,5,4845958.0,0.001,58.0
+Ohio,2016,State Senate,True,11.0,1,1,2462331.0,0.0,11.0
+Ohio,2018,State House,True,0.0,2,2,4277075.0,0.0,0.0
+Ohio,2022,State House,True,11153.0,9,9,3859983.0,0.289,11153.0
+Ohio,2022,State Senate,True,6472.0,2,2,1924280.0,0.336,6472.0
+Oregon,2010,State Senate,True,1712.0,15,0,688929.0,0.249,0.0
+Oregon,2020,State Senate,True,9038.0,15,0,1085567.0,0.833,0.0
+Rhode Island,2012,State House,True,4879.0,75,0,387076.0,1.26,0.0
+Rhode Island,2012,State Senate,True,3839.0,38,0,383230.0,1.002,0.0
+Rhode Island,2016,State House,True,8010.0,75,0,398862.0,2.008,0.0
+Rhode Island,2016,State Senate,True,6960.0,38,0,396428.0,1.756,0.0
+Rhode Island,2020,State House,True,10309.0,75,0,440437.0,2.341,0.0
+Rhode Island,2020,State Senate,True,9690.0,38,0,447036.0,2.168,0.0
+Rhode Island,2022,State House,True,5096.0,75,0,332852.0,1.531,0.0
+Rhode Island,2022,State Senate,True,4437.0,38,0,338633.0,1.31,0.0
+South Carolina,2010,State House,True,7576.0,123,0,1140462.0,0.664,0.0
+South Carolina,2012,State Senate,True,12900.0,46,0,1628201.0,0.792,0.0
+South Carolina,2014,State House,True,9376.0,124,0,1063383.0,0.882,0.0
+South Carolina,2016,State House,True,16289.0,124,0,1745083.0,0.933,0.0
+South Carolina,2016,State Senate,True,18052.0,46,0,1690295.0,1.068,0.0
+South Carolina,2020,State House,True,28855.0,124,0,2240418.0,1.288,0.0
+South Carolina,2020,State Senate,True,17735.0,46,0,2351766.0,0.754,0.0
+South Carolina,2022,State House,True,18402.0,124,0,1489719.0,1.235,0.0
+Tennessee,2008,State Senate,True,22805.0,1,1,1026657.0,2.221,0.0
+Tennessee,2010,State House,True,85.0,4,5,1429217.0,0.006,0.0
+Tennessee,2010,State Senate,True,294.0,2,2,753255.0,0.039,0.0
+Tennessee,2014,State House,True,5.0,2,4,1221346.0,0.0,0.0
+Tennessee,2014,State Senate,True,38.0,1,1,625185.0,0.006,0.0
+Tennessee,2016,State House,True,1235.0,6,6,2217626.0,0.056,0.0
+Tennessee,2016,State Senate,True,1.0,1,1,992576.0,0.0,0.0
+Tennessee,2022,State House,True,804.0,7,7,1528494.0,0.053,0.0
+Tennessee,2022,State Senate,True,6.0,1,1,774684.0,0.001,0.0
+Texas,2010,State House,True,357.0,1,1,4319432.0,0.008,0.0
+Texas,2010,State Senate,True,885.0,1,1,2603976.0,0.034,0.0
+Texas,2012,State House,True,715.0,1,1,6791225.0,0.011,0.0
+Texas,2012,State Senate,True,966.0,1,1,6935725.0,0.014,0.0
+Texas,2014,State House,True,165.0,1,4,4066312.0,0.004,0.0
+Texas,2016,State House,True,1237.0,2,2,7666558.0,0.016,0.0
+Texas,2018,State House,True,544.0,2,2,7743242.0,0.007,0.0
+Utah,2008,State House,True,6.0,1,1,1049807.0,0.001,0.0
+Utah,2010,State House,True,1.0,2,2,613931.0,0.0,0.0
+Utah,2012,State Senate,True,1.0,1,1,473989.0,0.0,0.0
+Utah,2016,State House,True,8.0,1,1,1033740.0,0.001,0.0
+Utah,2016,State Senate,True,11.0,2,5,539978.0,0.002,0.0
+Utah,2018,State House,True,325.0,1,1,1012585.0,0.032,0.0
+Utah,2018,State Senate,True,382.0,2,2,493506.0,0.077,0.0
+Utah,2022,State House,True,5080.0,3,5,976915.0,0.52,5080.0
+Utah,2022,State Senate,True,213.0,1,1,478147.0,0.045,213.0
+Washington,2020,State House,True,49411.0,98,0,7553742.0,0.654,0.0
+Washington,2022,State House,True,51881.0,98,0,5641038.0,0.92,0.0
+Washington,2022,State Senate,True,10477.0,24,0,1338866.0,0.783,0.0
+Wisconsin,2010,State House,True,6137.0,99,1,2002008.0,0.307,0.0
+Wisconsin,2010,State Senate,True,1675.0,17,0,1060974.0,0.158,0.0
+Wisconsin,2012,State House,True,13194.0,99,9,2707483.0,0.487,0.0
+Wisconsin,2012,State Senate,True,8160.0,16,1,1311491.0,0.622,0.0
+Wisconsin,2014,State House,True,16677.0,99,8,2093618.0,0.797,0.0
+Wisconsin,2014,State Senate,True,3839.0,17,3,1157103.0,0.332,0.0
+Wisconsin,2016,State House,True,17437.0,99,2,2587171.0,0.674,0.0
+Wisconsin,2016,State Senate,True,12126.0,16,0,1272353.0,0.953,0.0
+Wisconsin,2018,State House,True,18830.0,99,6,2466153.0,0.764,0.0
+Wisconsin,2018,State Senate,True,8336.0,17,2,1289345.0,0.647,0.0
+Wisconsin,2020,State House,True,12130.0,99,0,3095638.0,0.392,0.0
+Wisconsin,2020,State Senate,True,8439.0,16,0,1476100.0,0.572,0.0
+Wisconsin,2022,State House,True,21794.0,99,5,2520590.0,0.865,10069.0
+Wisconsin,2022,State Senate,True,16178.0,17,1,1262972.0,1.281,1237.0
+Wyoming,2010,State House,True,2182.0,60,0,168571.0,1.294,0.0
+Wyoming,2010,State Senate,True,870.0,15,0,81631.0,1.066,0.0
+Wyoming,2014,State House,True,2824.0,60,0,148821.0,1.898,0.0
+Wyoming,2014,State Senate,True,1217.0,15,0,71635.0,1.699,0.0
+Wyoming,2016,State House,True,1957.0,60,0,237794.0,0.823,0.0
+Wyoming,2016,State Senate,True,894.0,15,0,121785.0,0.734,0.0
+Wyoming,2020,State House,True,6514.0,60,0,248852.0,2.618,0.0
+Wyoming,2020,State Senate,True,2753.0,15,0,126692.0,2.173,0.0
+Wyoming,2022,State House,True,5651.0,62,0,180811.0,3.125,0.0
+Wyoming,2022,State Senate,True,3735.0,16,0,89550.0,4.171,0.0

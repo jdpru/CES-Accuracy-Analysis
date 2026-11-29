@@ -1,0 +1,459 @@
+state,year,office,district,klarner_name,klarner_label,klarner_votes,in_our_file
+California,2008,State House,31,"mccowan, christopher a",democraticwritein,17.0,False
+Connecticut,2008,State House,63,"riiska, william o",independentwritein,2610.0,False
+Idaho,2008,State House,5-A,"ducote, karin",independentwritein,515.0,False
+Idaho,2008,State House,7-B,"mosher, david",independentwritein,0.0,False
+Idaho,2008,State House,19-A,"banks, aaron",independentwritein,4.0,False
+Idaho,2008,State House,31-B,"mossman, ralph",independentwritein,289.0,False
+Massachusetts,2008,State House,Sixth Middlesex,"pillsbury, james m",independentwritein,341.0,False
+Massachusetts,2008,State House,Thirteenth Worcester,"mahoney, john j, jr 1",independentwritein,5699.0,False
+Massachusetts,2008,State Senate,Second Suffolk,"wilkerson, dianne",independentwritein,988.0,False
+Missouri,2008,State House,114,"steck, janine e",independentwritein,4.0,False
+Missouri,2008,State House,142,"green, richard",independentwritein,44.0,False
+Missouri,2008,State House,155,"jackson, james o, jr",independentwritein,47.0,False
+Missouri,2008,State Senate,13,"dienoff, arnie c (arniec)",independentwritein,1.0,False
+New Hampshire,2008,State House,Belknap 3,finn,independentwritein,281.0,False
+New Hampshire,2008,State House,Coos 4,weeks,independentwritein,306.0,False
+New Hampshire,2008,State House,Merrimack 12,"hager, elizabeth",independentwritein,591.0,False
+Tennessee,2008,State Senate,22,"kurita, rosalind",independentwritein,22805.0,False
+Utah,2008,State House,68,"york, william",independentwritein,6.0,False
+Arizona,2010,State House,12,"lewis, penny",independentwritein,4.0,False
+Arizona,2010,State House,17,"gaethje, marcus",independentwritein,16.0,False
+Arizona,2010,State Senate,27,"vasquez, jaime a",independentwritein,18.0,False
+Arizona,2010,State Senate,27,"schechter, j d (duke)",independentwritein,91.0,False
+California,2010,State Senate,24,"morrison, william r (rodriguez)",independentwritein,22.0,False
+Florida,2010,State House,2,"bagnell, jeremy r",independentwritein,99.0,True
+Florida,2010,State House,17,"rosso, john p, iii",independentwritein,138.0,False
+Florida,2010,State House,28,"dembinsky, richard p",independentwritein,114.0,True
+Florida,2010,State House,36,"limbaugh, larry l",independentwritein,11.0,True
+Florida,2010,State House,55,"graser, joseph l",independentwritein,42.0,True
+Florida,2010,State House,56,"laricchia, lewis",independentwritein,5.0,True
+Florida,2010,State House,66,"frankenburger, lyda",independentwritein,37.0,True
+Florida,2010,State House,79,"davis, danny",independentwritein,1.0,True
+Florida,2010,State House,80,"muller, derek",independentwritein,218.0,True
+Florida,2010,State House,88,"carter, maria y",independentwritein,1276.0,True
+Florida,2010,State House,92,"williams, arthur",independentwritein,27.0,True
+Florida,2010,State House,94,"manning, evon",independentwritein,17.0,True
+Florida,2010,State House,102,"vallejo, cali",independentwritein,1.0,True
+Florida,2010,State House,116,"diazdelaportilla, alex",independentwritein,462.0,False
+Florida,2010,State House,116,"montiel, mauricio",independentwritein,1.0,True
+Florida,2010,State Senate,2,"smith, margaret m (peggi)",independentwritein,310.0,True
+Florida,2010,State Senate,6,"arencibian, harrison",independentwritein,10.0,True
+Florida,2010,State Senate,8,"holcomb, rebecca a",independentwritein,110.0,True
+Florida,2010,State Senate,10,"brake, victoria",independentwritein,661.0,True
+Florida,2010,State Senate,12,"crabb, derek",independentwritein,364.0,True
+Florida,2010,State Senate,12,"renspie, kimberly",independentwritein,348.0,True
+Florida,2010,State Senate,36,"artiles, luisa",independentwritein,31.0,True
+Florida,2010,State Senate,36,"fortes, alberto e",independentwritein,6.0,True
+Florida,2010,State Senate,40,"dominguez, alexis",independentwritein,20.0,True
+Georgia,2010,State House,34,"demps, hope",independentwritein,3.0,False
+Georgia,2010,State House,76,"buckner, gail",independentwritein,1007.0,False
+Georgia,2010,State House,108,"howell, kirk",independentwritein,26.0,False
+Georgia,2010,State Senate,23,"evans, diane b",independentwritein,1732.0,False
+Georgia,2010,State Senate,44,"harrell, carlotta",independentwritein,915.0,False
+Idaho,2010,State House,3-B,"griffiths, howard l",independentwritein,2285.0,False
+Idaho,2010,State Senate,8,"clark, robert b",independentwritein,0.0,False
+Illinois,2010,State House,18,"funk, steve",independentwritein,114.0,True
+Illinois,2010,State House,30,"price, keith",independentwritein,151.0,True
+Illinois,2010,State House,36,"haynes, timothy",independentwritein,8.0,True
+Illinois,2010,State House,64,"phoenix, david",independentwritein,14.0,True
+Illinois,2010,State House,69,"hendrickson, kevin j",independentwritein,12.0,True
+Illinois,2010,State House,81,"petty, tim",independentwritein,7.0,True
+Indiana,2010,State House,26,"hass, james t",independentwritein,93.0,False
+Indiana,2010,State House,28,"shipley, danny w",independentwritein,5.0,False
+Maryland,2010,State House,10,"brown, michael t, sr",democraticwritein,9.0,False
+Maryland,2010,State House,10,"eybs, brian c",independentwritein,16.0,False
+Maryland,2010,State House,10,"warenewsome, frederick d",democraticwritein,11.0,False
+Maryland,2010,State House,47,"cicoria, anthony",democraticwritein,63.0,False
+Maryland,2010,State Senate,2,"munson, donald f",republicanwritein,8469.0,False
+Maryland,2010,State Senate,7,"stavropoulos, jim, jr",democraticwritein,53.0,False
+Maryland,2010,State Senate,10,"boston, stephanie",democraticwritein,438.0,False
+Maryland,2010,State Senate,25,"lowerybell, jennifer",democraticwritein,281.0,False
+Maryland,2010,State Senate,38,"lehrer, charles (mickey)",democraticwritein,3.0,False
+Massachusetts,2010,State House,Twenty-Second Middlesex,"simolaris, george j, jr",independentwritein,78.0,False
+Massachusetts,2010,State House,Fifth Suffolk,"lawton, barry",independentwritein,269.0,False
+Michigan,2010,State House,76,"murray, brian",independentwritein,0.0,False
+Michigan,2010,State House,106,"pokorski, patrick",independentwritein,123.0,False
+Missouri,2010,State House,72,"miller, marva",independentwritein,598.0,True
+Ohio,2010,State House,20,"thompson, jacquelyn",independentwritein,13.0,True
+Tennessee,2010,State House,59,"polsen, chris",independentwritein,1.0,False
+Tennessee,2010,State House,73,"mcdonald, timothy b",independentwritein,2.0,False
+Tennessee,2010,State House,74,"christie, teresa",independentwritein,2.0,False
+Tennessee,2010,State House,74,"travis, james e, jr",independentwritein,80.0,False
+Tennessee,2010,State House,89,"billingsley, colonel g",independentwritein,0.0,False
+Tennessee,2010,State Senate,19,"childress, aaron l (skeet)",independentwritein,6.0,False
+Tennessee,2010,State Senate,23,"hollis, melanie",independentwritein,288.0,False
+Texas,2010,State House,109,"adams, james b",independentwritein,357.0,False
+Texas,2010,State Senate,25,"anderson, eric r",independentwritein,885.0,False
+Utah,2010,State House,33,"elliott, barbara a",independentwritein,0.0,False
+Utah,2010,State House,52,"maxfield, steven",independentwritein,1.0,False
+Wisconsin,2010,State House,3,"mueller, joseph w",independentwritein,455.0,False
+Arizona,2012,State House,13,"van, clair",republicanwritein,110.0,False
+Arizona,2012,State House,13,"brown, cheryl",republicanwritein,194.0,False
+Arizona,2012,State House,13,"minore, john",republicanwritein,225.0,False
+Arizona,2012,State House,13,"garcia, robert 2",republicanwritein,323.0,False
+Arizona,2012,State House,16,"prior, cara",democraticwritein,234.0,False
+Arizona,2012,State House,17,"harris, jason",republicanwritein,41.0,False
+Arizona,2012,State House,21,"hack, helmuth",libertarianwritein,4.0,False
+Arizona,2012,State House,22,"white, pat",independentwritein,261.0,False
+Arizona,2012,State House,30,"gidwani, michael a",republicanwritein,157.0,False
+Arizona,2012,State Senate,2,"woolley, don",republicanwritein,1263.0,False
+Florida,2012,State House,3,"smith, margaret m (peggi)",independentwritein,100.0,True
+Florida,2012,State House,5,"holman, eddy g",independentwritein,2.0,True
+Florida,2012,State House,11,"walsh, daniel f (walshie)",independentwritein,8.0,True
+Florida,2012,State House,20,"brinkman, robert w",independentwritein,504.0,True
+Florida,2012,State House,36,"verola, joseph a",independentwritein,52.0,True
+Florida,2012,State House,45,"heinzelman, heinie (heinie)",independentwritein,7.0,True
+Florida,2012,State House,82,"hires, beverly j",independentwritein,212.0,True
+Florida,2012,State House,83,"conaway, dana k",independentwritein,326.0,True
+Florida,2012,State House,102,"walters, alejandro m",independentwritein,1.0,True
+Florida,2012,State House,103,"vazquez, josue",independentwritein,12.0,True
+Florida,2012,State House,105,"robayna, raul r",independentwritein,41.0,True
+Florida,2012,State House,110,"morera, angel e",independentwritein,14.0,True
+Florida,2012,State House,111,"limia, grettel",independentwritein,3.0,True
+Florida,2012,State House,111,"rodriguez, lizette b",independentwritein,4.0,True
+Florida,2012,State House,116,"daire, javier",independentwritein,3.0,True
+Florida,2012,State House,116,"mena, maria e",independentwritein,8.0,True
+Florida,2012,State House,118,"garganta, ramon j",independentwritein,26.0,True
+Florida,2012,State House,119,"oria, beatrice",independentwritein,17.0,True
+Florida,2012,State Senate,2,"hartigan, joshua w",independentwritein,234.0,True
+Florida,2012,State Senate,10,"adamczyk, james p",independentwritein,5.0,True
+Florida,2012,State Senate,22,"baker, raymond a",independentwritein,481.0,True
+Florida,2012,State Senate,24,"link, randolph",independentwritein,3.0,True
+Florida,2012,State Senate,27,"harris, travis g",independentwritein,105.0,True
+Florida,2012,State Senate,33,"gambardella, rita",independentwritein,2.0,True
+Idaho,2012,State House,29-A,"loraxcarta, idaho",independentwritein,3.0,False
+Illinois,2012,State House,2,"miller, richard a",independentwritein,10.0,True
+Illinois,2012,State House,8,"cruz, elida m",independentwritein,10.0,True
+Illinois,2012,State House,12,"rowder, frank 2",independentwritein,17.0,True
+Illinois,2012,State House,14,"minervino, paul",independentwritein,18.0,True
+Illinois,2012,State House,15,"hedrick, joesph",independentwritein,22.0,True
+Illinois,2012,State House,25,"diaz, juan a",independentwritein,4.0,True
+Illinois,2012,State House,34,"macklin, darnell b",independentwritein,129.0,True
+Illinois,2012,State House,43,"evans, richard",independentwritein,2.0,True
+Illinois,2012,State House,63,"rosner, joe",independentwritein,296.0,True
+Illinois,2012,State House,78,"vara, ralph p",independentwritein,39.0,True
+Illinois,2012,State House,79,"carrico, antonio",independentwritein,58.0,True
+Illinois,2012,State House,96,"dambrauskas, andrew",independentwritein,34.0,True
+Illinois,2012,State Senate,1,"maayteh, george",independentwritein,8.0,True
+Illinois,2012,State Senate,2,"baltierra, ronald j",independentwritein,6.0,True
+Illinois,2012,State Senate,5,"hunter, tonya h",independentwritein,19.0,True
+Illinois,2012,State Senate,6,"campbell, scott",independentwritein,79.0,True
+Illinois,2012,State Senate,7,"chagin, rafael",independentwritein,13.0,True
+Illinois,2012,State Senate,8,"morris, tom",independentwritein,172.0,True
+Illinois,2012,State Senate,17,"roman, xavier (x)",independentwritein,28.0,True
+Illinois,2012,State Senate,20,"ligas, lawrence (larry)",independentwritein,73.0,True
+Illinois,2012,State Senate,49,"vidricko, joseph",independentwritein,1.0,True
+Indiana,2012,State House,56,"atkinson, william e",republicanwritein,11.0,False
+Kentucky,2012,State House,40,"howland, james f",independentwritein,4.0,False
+Maine,2012,State House,34,"morison, arthur m",democraticwritein,568.0,False
+Maine,2012,State House,56,"alexander, david c",independentwritein,30.0,False
+Maine,2012,State House,132,"johnson, cris e",independentwritein,42.0,False
+Maine,2012,State Senate,8,"brown, john m",republicanwritein,48.0,False
+Michigan,2012,State House,39,"ayers, beth",independentwritein,1.0,False
+Michigan,2012,State House,53,"partridge, thomas",independentwritein,2.0,False
+Michigan,2012,State House,76,"goei, bing",independentwritein,5484.0,False
+Missouri,2012,State House,103,"schlereth, kyle",independentwritein,76.0,False
+New Mexico,2012,State House,49,"washington, dell p",democraticwritein,187.0,False
+North Carolina,2012,State House,34,"major, apryl",independentwritein,348.0,True
+North Carolina,2012,State House,95,"orr, barbara",independentwritein,1310.0,True
+Ohio,2012,State House,15,"butchko, john",independentwritein,3.0,True
+Ohio,2012,State House,24,"alban, thomas",independentwritein,89.0,False
+Texas,2012,State House,9,"mcintyre, john",independentwritein,715.0,False
+Texas,2012,State Senate,26,"parrish, deborah l",independentwritein,966.0,False
+Utah,2012,State Senate,16,"heineman, aaron",independentwritein,1.0,False
+Wisconsin,2012,State House,6,"kupsky, jon",independentwritein,9.0,False
+Wisconsin,2012,State House,7,"krusick, margaret a",democraticwritein,2499.0,False
+Wisconsin,2012,State House,7,"koehler, tiffany l",independentwritein,2.0,False
+Wisconsin,2012,State House,17,"pratt, virginia",republicanwritein,6.0,False
+Wisconsin,2012,State House,48,"rygiewicz, jonathon w",republicanwritein,13.0,False
+Wisconsin,2012,State House,50,"johnson, nathan",independentwritein,11.0,False
+Wisconsin,2012,State House,57,"garrow, brian",republicanwritein,668.0,False
+Wisconsin,2012,State House,67,"schulner, jayme r",republicanwritein,1.0,False
+Wisconsin,2012,State House,92,"doerr, stephen j",republicanwritein,50.0,False
+Wisconsin,2012,State Senate,8,"lueck, beth l",democraticwritein,453.0,False
+Arizona,2014,State House,11,"mccain, barry",democraticwritein,32.0,False
+Arizona,2014,State House,11,"mccain, barry",democraticwritein,17.0,False
+Arizona,2014,State House,30,"garcia, angel",independentwritein,11.0,False
+Arizona,2014,State Senate,1,"frost, teri",independentwritein,39.0,False
+Arizona,2014,State Senate,1,"frost, teri",independentwritein,100.0,False
+Maryland,2014,State House,10,"brown, michael t, sr",democraticwritein,68.0,False
+Maryland,2014,State House,14,"shell, v a",democraticwritein,33.0,False
+Maryland,2014,State House,28,"ford, john c",republicanwritein,913.0,False
+Maryland,2014,State House,35-A,"podlesak, mary c",republicanwritein,10.0,False
+Maryland,2014,State House,40,"tarrant, shawn z",democraticwritein,2814.0,False
+Maryland,2014,State House,44-B,"warenewsome, frederick d",democraticwritein,14.0,False
+Maryland,2014,State House,44-B,"chapman, bishop b",democraticwritein,4.0,False
+Maryland,2014,State Senate,10,"boston, stephanie",democraticwritein,195.0,False
+Maryland,2014,State Senate,25,"lowerybell, jennifer",democraticwritein,87.0,False
+Maryland,2014,State Senate,25,"fogg, matthew f",democraticwritein,524.0,False
+Maryland,2014,State Senate,37,"nance, taren j",democraticwritein,0.0,False
+Maryland,2014,State Senate,37,"nance, taren j",democraticwritein,4.0,False
+Maryland,2014,State Senate,37,"nance, taren j",democraticwritein,0.0,False
+Maryland,2014,State Senate,37,"nance, taren j",democraticwritein,0.0,False
+Maryland,2014,State Senate,46,"zar, mateen r",democraticwritein,77.0,False
+New Mexico,2014,State House,5,"jeff, sandra d",democraticwritein,473.0,False
+New Mexico,2014,State House,5,"jeff, sandra d",democraticwritein,290.0,False
+New Mexico,2014,State House,6,"chimoni, shelly c",democraticwritein,0.0,False
+New Mexico,2014,State House,6,"chimoni, shelly c",democraticwritein,69.0,False
+Tennessee,2014,State House,1,"tucker, harold w",independentwritein,1.0,False
+Tennessee,2014,State House,3,"carrier, vance a",independentwritein,0.0,False
+Tennessee,2014,State House,3,"carrier, vance a",independentwritein,0.0,False
+Tennessee,2014,State House,3,"carrier, vance a",independentwritein,4.0,False
+Tennessee,2014,State Senate,19,"dockery, rueben (dock)",independentwritein,38.0,False
+Texas,2014,State House,81,"mcculloch, michael j",independentwritein,4.0,False
+Texas,2014,State House,81,"mcculloch, michael j",independentwritein,127.0,False
+Texas,2014,State House,81,"mcculloch, michael j",independentwritein,26.0,False
+Texas,2014,State House,81,"mcculloch, michael j",independentwritein,8.0,False
+Wisconsin,2014,State House,12,"goodwin, russell",republicanwritein,3.0,False
+Wisconsin,2014,State House,60,"duman, perry",democraticwritein,5.0,False
+Wisconsin,2014,State House,60,"duman, perry",democraticwritein,0.0,False
+Wisconsin,2014,State House,87,"bub, michael",republicanwritein,0.0,False
+Wisconsin,2014,State House,87,"bub, michael",republicanwritein,0.0,False
+Wisconsin,2014,State House,87,"bub, michael",republicanwritein,2.0,False
+Wisconsin,2014,State House,87,"bub, michael",republicanwritein,0.0,False
+Wisconsin,2014,State House,87,"bub, michael",republicanwritein,50.0,False
+Wisconsin,2014,State Senate,21,"thompkins, bill",independentwritein,0.0,False
+Wisconsin,2014,State Senate,21,"thompkins, bill",independentwritein,34.0,False
+Wisconsin,2014,State Senate,21,"thompkins, bill",independentwritein,0.0,False
+Arizona,2016,State House,11,"mccain, barry",writeindemocrat,70.0,False
+Arizona,2016,State Senate,9,"spear, mark",writeinrepublican,344.0,False
+Arizona,2016,State Senate,22,"white, pat",writeinindependent,13.0,False
+Colorado,2016,State House,32,"zorn, steve",democraticwritein,10.0,True
+Connecticut,2016,State House,1,"fonfara, john w",democraticwritein,60.0,False
+Connecticut,2016,State House,1,"barry, barbara a",independentwritein,1.0,False
+Connecticut,2016,State House,1,"ruhe, barbara 2",republicanwritein,1.0,False
+Connecticut,2016,State House,2,"adams, annmarie",writein,0.0,False
+Connecticut,2016,State House,5,"jackson, charles",writein,3.0,False
+Connecticut,2016,State House,50,"perry, ty",writein,86.0,True
+Connecticut,2016,State House,63,"lapointe, david g",writein,22.0,False
+Connecticut,2016,State House,89,"korchin, stuart r",writein,0.0,False
+Connecticut,2016,State Senate,1,"ritter, matthew d",democraticwritein,60.0,False
+Connecticut,2016,State Senate,1,"lerman, ken 2",republicanwritein,1.0,False
+Connecticut,2016,State Senate,2,"kelly, martha s",writein,0.0,False
+Connecticut,2016,State Senate,2,"jackson, charles",writein,1.0,False
+Connecticut,2016,State Senate,34,"bedell, david a",writein,11.0,False
+Connecticut,2016,State Senate,34,"rule, andrew",writein,1.0,False
+Florida,2016,State House,4,"schwantz, christopher e",writein,70.0,True
+Florida,2016,State House,6,"wyche, jerry",writein,127.0,True
+Florida,2016,State House,8,"millien, frantz",writein,51.0,True
+Florida,2016,State House,11,"haynes, walter e",writein,46.0,True
+Florida,2016,State House,12,"steckloff, jerry b",writein,59.0,True
+Florida,2016,State House,15,"glidden, timothy s",writein,105.0,True
+Florida,2016,State House,16,"doran, george",writein,69.0,True
+Florida,2016,State House,19,"lowe, charles f",writein,0.0,True
+Florida,2016,State House,19,"mayerlen, thomas s",writein,0.0,True
+Florida,2016,State House,21,"dyson, ryan t",writein,3.0,True
+Florida,2016,State House,43,"soule, gilbert a",writein,30.0,True
+Florida,2016,State House,46,"holmes, treminasha",writein,12.0,True
+Florida,2016,State House,54,"bailey, james c",writein,43.0,True
+Florida,2016,State House,80,"cetrangelo, anthony j",writein,7.0,True
+Florida,2016,State House,91,"howell, kelley",writein,17.0,True
+Florida,2016,State House,106,"maguire, connor",writein,14.0,True
+Florida,2016,State Senate,1,"erskine, aaron m",writein,46.0,False
+Florida,2016,State Senate,1,"woods, miriam",writein,349.0,False
+Florida,2016,State Senate,11,"harris, joseph",writein,141.0,True
+Florida,2016,State Senate,11,"ratcliffe, miranda s",writein,36.0,True
+Florida,2016,State Senate,12,"mcnutt, elizabeth k",writein,392.0,True
+Florida,2016,State Senate,16,"perkins, katherine",writein,452.0,True
+Florida,2016,State Senate,17,"thomas, ronald j",writein,7.0,True
+Florida,2016,State Senate,27,"eads, dakota a",writein,256.0,True
+Florida,2016,State Senate,28,"mazzie, raymond",writein,47.0,True
+Florida,2016,State Senate,34,"saffran, valerie e",writein,4.0,True
+Idaho,2016,State House,11-B,"pruett, greg",writein,201.0,False
+Idaho,2016,State Senate,8,"sifford, william a",writein,30.0,False
+Idaho,2016,State Senate,8,"sifford, william a",writein,22.0,False
+Idaho,2016,State Senate,8,"sifford, william a",writein,89.0,False
+Idaho,2016,State Senate,8,"sifford, william a",writein,56.0,False
+Idaho,2016,State Senate,8,"sifford, william a",writein,180.0,False
+Idaho,2016,State Senate,16,"thompson, ryan",writein,2.0,False
+Idaho,2016,State Senate,33,"francis, jim",writein,1575.0,False
+Indiana,2016,State House,54,"embry, jeff",writeinindependent,0.0,False
+Indiana,2016,State House,54,"embry, jeff",writeinindependent,0.0,False
+Indiana,2016,State House,54,"embry, jeff",writeinindependent,1.0,False
+Indiana,2016,State Senate,28,"coverstone, jerry t",writeinindependent,3.0,False
+Indiana,2016,State Senate,28,"coverstone, jerry t",writeinindependent,3.0,False
+Indiana,2016,State Senate,28,"coverstone, jerry t",writeinindependent,0.0,False
+Maine,2016,State Senate,8,"aiguier, michael a",democraticwritein,27.0,True
+Massachusetts,2016,State Senate,First Suffolk & Middlesex,"livingstone, jay d",writein,16.0,False
+Massachusetts,2016,State Senate,First Suffolk & Middlesex,"edwards, lydia m",writein,27.0,False
+Michigan,2016,State House,2,"simpson, danetta l",writein,3.0,True
+Michigan,2016,State House,8,"wilkins, deshawn",writein,2.0,True
+Michigan,2016,State House,84,"stadler, chuck",writein,1.0,False
+Michigan,2016,State House,84,"stadler, chuck",writein,25.0,False
+Michigan,2016,State House,85,"cottrell, robert",writein,3.0,True
+Michigan,2016,State House,85,"cottrell, robert",writein,0.0,False
+Michigan,2016,State House,106,"caplis, john",writein,0.0,False
+Michigan,2016,State House,106,"caplis, john",writein,3.0,True
+Michigan,2016,State House,106,"caplis, john",writein,0.0,False
+Michigan,2016,State House,106,"caplis, john",writein,0.0,False
+Michigan,2016,State House,106,"caplis, john",writein,0.0,False
+Missouri,2016,State House,110,"nagy, tim",writein,35.0,False
+Missouri,2016,State Senate,15,"magee, richard",writein,33.0,False
+New Hampshire,2016,State House,Cheshire 11,"emerson, susan",writein,40.0,False
+New Hampshire,2016,State House,Cheshire 11,"martin, 5",writein,446.0,False
+North Carolina,2016,State House,87,"johnson, terri m",writein,1279.0,False
+Ohio,2016,State House,2,"grady, timothy p",writein,20.0,True
+Ohio,2016,State House,17,"hatton, keith 2",writein,9.0,True
+Ohio,2016,State House,17,"tunstall, m deborah",writein,7.0,True
+Ohio,2016,State House,25,"brown, jackie",writein,2.0,True
+Ohio,2016,State House,68,"crowl, douglas p",writein,20.0,True
+Ohio,2016,State Senate,22,"kemp, ashley",writein,11.0,True
+Tennessee,2016,State House,12,"huff, john r, sr",writein,339.0,False
+Tennessee,2016,State House,15,"lynnesegallman, rhonda",writein,517.0,False
+Tennessee,2016,State House,28,"newman, andrew",writein,39.0,False
+Tennessee,2016,State House,45,"reagan, sibyl",writein,337.0,False
+Tennessee,2016,State House,53,"brooks, amberlee",writein,3.0,False
+Tennessee,2016,State House,56,"johnston, joseph h",writein,0.0,False
+Tennessee,2016,State Senate,20,"johnston, joseph h",writein,1.0,False
+Texas,2016,State House,117,"raymond, carlos a",writein,78.0,False
+Texas,2016,State House,146,"owens, roy",writein,1159.0,False
+Utah,2016,State House,51,"jones, gordon s",writein,8.0,False
+Utah,2016,State Senate,13,"lifferth, david e (dave)",writein,0.0,False
+Utah,2016,State Senate,13,"lifferth, david e (dave)",writein,10.0,False
+Utah,2016,State Senate,19,"seguin, michael j",writein,0.0,False
+Utah,2016,State Senate,19,"seguin, michael j",writein,0.0,False
+Utah,2016,State Senate,19,"seguin, michael j",writein,1.0,False
+Wisconsin,2016,State House,13,"walzchojnacki, gregory f",writeindemocrat,0.0,False
+Wisconsin,2016,State House,57,"hanke, mitchell",writeinindependent,12.0,False
+Arizona,2018,State House,22,"hao, ron",republicanwritein,11.0,False
+Arizona,2018,State House,24,"karpurk, christopher",libertarianwritein,21.0,False
+Arizona,2018,State House,27,"szymanski, julian (jul)",independentwritein,47.0,False
+Arizona,2018,State Senate,4,"contreraz, julian",republicanwritein,180.0,False
+Arizona,2018,State Senate,29,"carpenter, charles",republicanwritein,124.0,False
+Florida,2018,State House,6,"davis, william",independentwritein,253.0,False
+Florida,2018,State House,61,"joyce, valion",independentwritein,1.0,False
+Florida,2018,State Senate,12,"gray, keasha (kay)",independentwritein,21.0,False
+Florida,2018,State Senate,30,"santos, josh",independentwritein,385.0,False
+Florida,2018,State Senate,34,"sturm, richard h",independentwritein,0.0,False
+Idaho,2018,State House,23-B,"ullrich, tony",independentwritein,220.0,False
+Idaho,2018,State House,32-B,"loertscher, thomas f (tom)",independentwritein,2247.0,False
+Idaho,2018,State House,32-B,"mossman, ralph",independentwritein,370.0,False
+Idaho,2018,State Senate,24,"rickards, peter",independentwritein,67.0,False
+Kentucky,2018,State House,16,"nelson, robert r",independentwritein,1477.0,False
+Kentucky,2018,State House,26,"hrebicik, scott m",independentwritein,65.0,False
+Kentucky,2018,State House,40,"ramirez, richard",independentwritein,0.0,False
+Kentucky,2018,State House,51,"steele, richard",independentwritein,2184.0,False
+Kentucky,2018,State House,54,"coffey, lydia",independentwritein,3041.0,False
+Kentucky,2018,State House,66,"wesseling, brett",independentwritein,5.0,False
+Kentucky,2018,State House,77,"alexander, george, iii",independentwritein,8.0,False
+Kentucky,2018,State House,85,"hamptoneldridge, mona",independentwritein,1340.0,False
+Kentucky,2018,State Senate,16,"britton, nicole",independentwritein,1125.0,False
+Kentucky,2018,State Senate,38,"bailey, andrew",independentwritein,2329.0,False
+Maine,2018,State Senate,11,"greenier, joseph h",democraticwritein,7.0,False
+Maryland,2018,State House,23-A,"ahmed, shabnam",democraticwritein,1642.0,False
+Maryland,2018,State House,26,"henryspires, diedra",democraticwritein,1852.0,False
+Maryland,2018,State House,32,"leegerman, sandra",republicanwritein,38.0,False
+Maryland,2018,State House,34-A,"benn, sarahia",democraticwritein,740.0,False
+Maryland,2018,State House,38-C,"tinus, ed",republicanwritein,335.0,False
+Maryland,2018,State House,40,"hanna, will",independentwritein,148.0,False
+Maryland,2018,State Senate,20,"stpreux, vardly e (north)",independentwritein,5.0,False
+Missouri,2018,State House,66,"brown, theo (ted), sr",independentwritein,2.0,False
+Missouri,2018,State House,116,"willmore, perry d",independentwritein,4.0,False
+Missouri,2018,State Senate,6,"smith, christina",independentwritein,19.0,False
+New Mexico,2018,State House,46,"nordquist, heather",democraticwritein,2865.0,False
+Ohio,2018,State House,28,"collins, regina a",independentwritein,0.0,False
+Ohio,2018,State House,75,"bashore, austin",independentwritein,0.0,False
+Texas,2018,State House,109,"littlejohn, casey",independentwritein,524.0,False
+Texas,2018,State House,138,"walker, demetrius",independentwritein,20.0,False
+Utah,2018,State House,10,"schow, terry",independentwritein,325.0,False
+Utah,2018,State Senate,2,"hansen, vance",independentwritein,1.0,False
+Utah,2018,State Senate,9,"zoltanski, monica",independentwritein,381.0,False
+Wisconsin,2018,State House,22,"divelbiss, michele",republicanwritein,2.0,False
+Wisconsin,2018,State House,32,"sutton, jeremiah",republicanwritein,2.0,False
+Wisconsin,2018,State House,69,"rulka, kathleen m",democraticwritein,1576.0,False
+Wisconsin,2018,State House,73,"monaghan, jeffery l",republicanwritein,16.0,False
+Wisconsin,2018,State House,76,"leager, thomas",libertarianwritein,0.0,False
+Wisconsin,2018,State House,98,"larson, mary",republicanwritein,0.0,False
+Wisconsin,2018,State Senate,11,"johnson, steve m 2",independentwritein,53.0,False
+Wisconsin,2018,State Senate,15,"neumann, gregory a",republicanwritein,4.0,False
+Arizona,2022,State House,3,"flanagan, georgia (gia)",writeinindependent,596.0,True
+Arizona,2022,State House,3,"skirbst, john",writeinindependent,488.0,True
+Arizona,2022,State House,7,"verrill, chris",writeinindependent,1192.0,True
+Arizona,2022,State House,22,"garcia, jeannette",writeinrepublican,1347.0,True
+Arizona,2022,State House,22,"escobedo, roberto (robert)",writeinrepublican,632.0,True
+Arizona,2022,State Senate,6,"king, rich",writeinrepublican,3199.0,True
+Arizona,2022,State Senate,7,"daniels, jeff (jd)",writeinlibertarian,38.0,True
+Arizona,2022,State Senate,14,"clark, kristin",writeindemocrat,1588.0,True
+Arizona,2022,State Senate,20,"howardperkins, eric",writeindemocrat,31.0,False
+Arizona,2022,State Senate,22,"valach, paul",writeindemocrat,7.0,True
+Arizona,2022,State Senate,22,"chapman, steve",writeindemocrat,545.0,True
+Arizona,2022,State Senate,22,"diaz, eva",writeindemocrat,6629.0,True
+Arizona,2022,State Senate,22,"norwood, jeffrey (jeff)",writeinrepublican,76.0,True
+Arizona,2022,State Senate,22,"crawford, justin",writeindemocrat,4.0,True
+Arizona,2022,State Senate,22,"raymond, kenya",writeindemocrat,59.0,True
+Arizona,2022,State Senate,22,"sanchez, marshall j",writeinrepublican,7.0,False
+Arizona,2022,State Senate,22,"seanweed, richard (dick)",writeinrepublican,5.0,False
+Arizona,2022,State Senate,22,"benson, ryan",writeinrepublican,94.0,True
+Arizona,2022,State Senate,22,"diehl, stephen e",writeinindependent,100.0,True
+Arizona,2022,State Senate,22,"robinson, steve",writeinrepublican,3722.0,True
+Connecticut,2022,State House,24,"mayo, alfred p",writein,0.0,False
+Connecticut,2022,State House,49,"marchand, gregg",writein,44.0,True
+Florida,2022,State House,3,"maddox, sandra",writein,203.0,True
+Florida,2022,State House,15,"steckloff, jerry b",writein,733.0,True
+Florida,2022,State House,16,"moore, harley w",writein,61.0,True
+Florida,2022,State House,16,"hartley, richard e",writein,129.0,True
+Florida,2022,State House,30,"baker, vic",writein,125.0,True
+Florida,2022,State Senate,5,"leecooper, patrick",writein,0.0,False
+Florida,2022,State Senate,33,"valenta, robert",writein,1693.0,True
+Illinois,2022,State House,28,"thomas, paris w",writein,37.0,False
+Illinois,2022,State Senate,6,"rowder, frank 2",writein,1.0,False
+Illinois,2022,State Senate,10,"luers, jonathon",writein,515.0,True
+Illinois,2022,State Senate,17,"wilson, anthony",writein,24.0,True
+Illinois,2022,State Senate,50,"rodgers, scott d",writein,1.0,False
+Illinois,2022,State Senate,57,"henderson, b j",writein,8.0,False
+Indiana,2022,State House,81,"norden, abby",writein,38.0,True
+Indiana,2022,State House,90,"leininger, noah",writein,259.0,True
+Kentucky,2022,State House,2,"holloway, kimberly m",writein,2300.0,True
+Kentucky,2022,State House,10,"whipple, john",writein,135.0,True
+Kentucky,2022,State House,29,"sermersheim, ann",writein,66.0,True
+Kentucky,2022,State House,31,"adelmann, chris",writein,2.0,True
+Kentucky,2022,State House,100,"criss, deborah j",writein,5.0,True
+Kentucky,2022,State Senate,6,"easley, brian j",writein,1797.0,True
+Kentucky,2022,State Senate,28,"buckman, j d (jiggs)",writein,551.0,True
+Massachusetts,2022,State House,13th Essex,"bean, michael d",writein,571.0,True
+Massachusetts,2022,State House,11th Plymouth,"fontaine, fred",writein,414.0,False
+Massachusetts,2022,State House,5th Suffolk,"garrison, althea",writein,15.0,False
+Michigan,2022,State House,3,"beasley, shona d",writein,4.0,False
+Michigan,2022,State House,25,"stano, robert r",writein,0.0,False
+Michigan,2022,State House,58,"ndrea, giovanni",writein,5.0,False
+Michigan,2022,State House,67,"lossing, gabriel b",writein,13.0,False
+Michigan,2022,State Senate,2,"beasley, michael l",writein,4.0,False
+Missouri,2022,State House,158,"gundel, jeremy",writein,10.0,True
+Missouri,2022,State Senate,14,"winkler, john",writein,24.0,True
+New Hampshire,2022,State House,Belknap 2,"tofts, jeanne",writein,272.0,False
+New Hampshire,2022,State House,Merrimack 13,"allard, james c",writein,552.0,False
+New Mexico,2022,State House,8,"kinzelman, paul m",writein,160.0,True
+New Mexico,2022,State House,34,"vieth, mark w",writein,162.0,True
+North Carolina,2022,State Senate,26,"robinson, alvin d",writein,1624.0,True
+Ohio,2022,State House,12,"briner, matthew",writein,114.0,True
+Ohio,2022,State House,15,"phillips, nicholas e",writein,4346.0,True
+Ohio,2022,State House,36,"biller, john",writein,53.0,True
+Ohio,2022,State House,37,"overman, megan",writein,4237.0,True
+Ohio,2022,State House,59,"monroe, cecil b",writein,5.0,True
+Ohio,2022,State House,68,"crawford, daniel",writein,595.0,True
+Ohio,2022,State House,79,"williams, john p",writein,33.0,True
+Ohio,2022,State House,80,"vandyke, melissa",writein,606.0,True
+Ohio,2022,State House,98,"homstad, annie",writein,1164.0,True
+Ohio,2022,State Senate,5,"kiehl, nancy",writein,3742.0,True
+Ohio,2022,State Senate,29,"gorman, lynn c",writein,2730.0,True
+Tennessee,2022,State House,1,"alleyleonard, amanda l",writein,96.0,False
+Tennessee,2022,State House,2,"loyd, kelly r",writein,63.0,False
+Tennessee,2022,State House,3,"love, arvil, jr",writein,30.0,False
+Tennessee,2022,State House,8,"dubois, sue",writein,365.0,False
+Tennessee,2022,State House,10,"harbaugh, alex",writein,118.0,False
+Tennessee,2022,State House,11,"winchesterstout, joseph",writein,126.0,False
+Tennessee,2022,State House,12,"bailey, mariah m mercedes",writein,6.0,False
+Tennessee,2022,State Senate,5,"parton, hannah",writein,6.0,False
+Utah,2022,State House,1,"ferry, ben c",writein,40.0,True
+Utah,2022,State House,1,"riser, karson",writein,17.0,True
+Utah,2022,State House,1,"peterson, thomas",writein,128.0,True
+Utah,2022,State House,5,"youmans, cary j",writein,265.0,True
+Utah,2022,State House,16,"handy, stephen g",writein,4630.0,True
+Utah,2022,State Senate,9,"hansen, vance",writein,213.0,True
+Wisconsin,2022,State House,6,"neubert, dean",writeinrepublican,4050.0,True
+Wisconsin,2022,State House,39,"rydzewski, steve",writeinrepublican,412.0,True
+Wisconsin,2022,State House,63,"jacobsen, joel",writeindemocrat,3495.0,True
+Wisconsin,2022,State House,63,"steen, adam",writeinrepublican,2112.0,True
+Wisconsin,2022,State House,82,"roper, zachary",writeinindependent,0.0,True
+Wisconsin,2022,State Senate,9,"schroeder, jarrod",writeindemocrat,1237.0,True

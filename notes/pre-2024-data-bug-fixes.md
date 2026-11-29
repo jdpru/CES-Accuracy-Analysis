@@ -102,7 +102,7 @@ These were items 1, 2, 3, 6 and 7 in `2024-defect-catalog-and-check-plan.md` §5
   - NY 2010 Senate: ours = FEC, and equals the Clerk's combined Schumer total of 3,047,880. NY's archived original return is about 650 votes different.
   - NY 2016 Senate: ours = NY's revised return (Mar 2017). The earlier Clerk report differs by a few votes.
   - NJ 2012: the Clerk has Turkavage at 3,532.
-- **2008 guide RMSEs are NOT in the 2008 guide.** It reports standardized RMSEs (President 0.964, Governor 0.876, Senate 1.256), so our 2.43, 3.22 and 4.65 have no documented source there. The Senate 4.65 newly appears in Table 12 after the whitespace fix. Nov 27: JD believes they came from another source and is checking; do not blank them meanwhile.
+- **2008 guide RMSEs are NOT in the 2008 guide.** It reports standardized RMSEs (President 0.964, Governor 0.876, Senate 1.256), so our 2.43, 3.22 and 4.65 have no documented source there. The Senate 4.65 newly appears in Table 12 after the whitespace fix. Nov 27: JD believes they came from another source and is checking; do not blank them meanwhile. **Resolved Nov 29:** JD found the source: Ansolabehere and Rivers (2013), "Cooperative Survey Research," Table 2, p. 319, "Root mean squared error" (President 2.43, U.S. Senator 4.65, Governor 3.22); BibTeX key `ansolabehere_cooperative_2013`. Values kept; the Table 12 note and the manuscript sentence that calls them guide values need to cite this source.
 - Weighting note for the Table 12 text: the guides' accuracy tables use different weights across years (e.g. vvweight_post and validated voters in 2018–2022), so describe them as the guides' published weighted figures.
 
 ### Corrections to the Nov 15 work
@@ -363,5 +363,28 @@ Output: `notes/agent_outputs/legislative_returns_verification_2026-11-29/` (READ
 
 ### State after both passes
 - 58 of 69 audited chamber-years equal the official totals exactly. The rest: our write-in convention (ID 2020, KY 2020, MA 2020, MT 2020, ME 2016 Aiguier 27 counted as D, AR 2006 Sargent 51), NH 2014 dual nominees (convention; 3-vote residual), AR 2006 Martin (R, confirmed by the official roster), AZ 2016 and MT 2008 (ours right), UT 2006 (1 vote), and SD 2006 Senate (ours 48 above the final 304,939, in SD8 +30 and SD30 +18; the verifier gave district totals only, so the candidate rows are not changed).
-- Not changed and open: SD 2006 SD8/SD30 candidate counts (48 votes).
-- Write-ins (decided by JD, Nov 29): keep the named write-ins already in our file, as before. The official nominee-only totals exclude them; the difference is about 1,900 votes across these chamber-years, under 0.1 point in each.
+- SD 2006 Senate fixed (Nov 29, uncommitted): Toates SD8 4,065 → 4,035 and Lintz SD30 6,942 → 6,924 per the official returns; the chamber now equals the final 304,939. Source: `notes/agent_outputs/election_facts_audit_2026-11-29/`.
+- Also checked there: CT 2016 HD3 had only Gonzalez (4,454), so the file is right. NH 2020 House has no D+R ballot labels (0%); our total equals the official ballot total plus the one named write-in we keep (Devoid, 296).
+- Write-ins (decided by JD, Nov 29): keep the named write-ins already in our file. The official nominee-only totals exclude them; the difference is about 1,900 votes across these chamber-years, under 0.1 point in each. Later the same day JD decided to add all official write-ins as well (next subsection).
+
+### Write-in and scattering votes added (Nov 29, uncommitted)
+- Decisions (JD, Nov 29):
+  - Count every published write-in vote, certified or not, because a CES respondent who wrote in an uncertified name still reports Other. Blanks, overvotes and undervotes are not votes.
+  - The standard is that we read the official documents correctly; a second source is not required.
+  - A partial total is fine when it is what the documents publish.
+- Method: one row per chamber-year ("All districts (write-in and scattering votes)", party Write-in, counted as Other). It holds the published total minus the write-in rows already in the file. A row counts as already in the file if it is a generic write-in, scattering or "all others" row, or if it is a named write-in whose surname and exact votes match an audit list, whatever its party.
+- Applied to 411 chamber-years. Published write-ins total 2,099,609 votes; 174,889 were already in the file, so 1,924,720 were added in 334 rows. Every chamber-year's change equals the plan, and in none do the file's write-in rows exceed the published total.
+- Correction to the first application earlier on Nov 29: it recognized only named write-ins as already in the file. Generic "Write-In" rows (AL 2006 and 2010, ND 2010–2016, and others) were added a second time, about 118,000 votes in total. The file was restored from `_backup_2026-11-29d/` and the corrected plan applied.
+- Basis by type:
+  - Round 1 official figure equal to Klarner, or confirmed by round 2.
+  - Round 2 verifier readings where the first pass misread: AK 2014 Senate 1,945, UT 2022 House 5,450, IL 2014 House 2,309.
+  - Inclusive totals (state-certified named write-ins plus county write-in lines): FL 2014 and 2020, KY 2020, MO 2006/2014/2020, TN 2012/2018/2020, GA 2008, KS 2020, OH 2012. Most are lower bounds, because the verifier inspected only some counties.
+  - State named totals for TX 2006 and 2020, FL 2006 and 2008, and TN 2006 and 2008.
+  - Round 3 official county and district sums: Arizona 2010–2018 (2016 and 2018 complete; 2010–2014 missing a few county portions) and New Hampshire (published scattering only; many towns leave it blank).
+  - Not added: DE 2006 (the proposed figures were printed Independent Party of Delaware votes) and NH 2012 and 2016 Senate (no official document found).
+- Known inconsistency: in states that certify only declared write-ins (FL, OH, MI, TX, TN, GA, KY, MO, IL, KS, AZ and others), only the chamber-years listed above have the uncertified county write-ins. The rest have the certified figure, which in Florida runs about a tenth of the full count. The 2024 file has the same mix: AZ, FL, OH, MI and TN 2024 are near 0%, KY 2024 Senate is 2.4%.
+- Effect on the 707 chamber-years used in the paper: 275 change and 81 move 0.5 point or more. The largest moves are WY 2012 Senate R 86.16 → 82.11, WY 2022 Senate R 78.59 → 75.31 and AK 2018 Senate D 41.82 → 39.78.
+- Second correction (Nov 29, after the independent audit in `notes/agent_outputs/returns_audit_2026-11-29/`): four more chamber-years double-counted declared write-ins entered as ordinary candidates (party labels, no write-in label), which neither name list nor label check caught: OH 2020 House (31,901; 18 candidates such as Conrad, McCaulay, Leist and Clark in HD72), OH 2020 Senate (1,950; Keller, Taylor), IL 2020 House (243; Walker-Thomas) and IL 2022 House (37). Their added rows were removed; the published totals are already in the file. 330 rows now add 1,891,123 votes.
+- Arizona county follow-up (Nov 29): the official county results for the missing portions add Santa Cruz 2010 (Senate 14, House 22) and Navajo 2014 (Senate 145, House 353). The official Graham, Yuma, Cochise and Greenlee county files print no write-in figure, so AZ 2010–2014 stay lower bounds of what is published. File: `notes/verify_writeins_2026-11-29/az_county_followup/`.
+- Per-row basis and source URLs: `notes/verify_writeins_2026-11-29/writein_apply_plan.csv`. Round 1–3 agent outputs are in the same folder.
+- Turnout is not affected: it comes from the VEP file, not from these returns.
