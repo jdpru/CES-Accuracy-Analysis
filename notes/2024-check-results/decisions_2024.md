@@ -53,6 +53,19 @@ These supersede rounds 1 and 2 where they differ. JD accepted the recommendation
   - **ME-1/ME-2:** confirmed as built. ME-2 uses first-choice municipal returns (Golden 196,388; Theriault 194,130; write-ins 421), the same basis as 2018 and 2022. ME-1 uses the certified FINAL-Corrected workbook.
   - **Supplement l.615:** the sentence claimed Table 4 has an "interactions among the above" row, which it never had. It is rewritten to say the table lists main effects only (Sonnet draft).
   - **UT 2024 Governor, Lyman (write-in, 13.6%):** stays Independent/OTHER, following Murkowski in AK 2010 Senate (a registered Republican write-in, coded OTHER). Cox remains the benchmark.
+- **Hispanic origin and turnout recodes (JD, Nov 29, 2026: "Yes, recode both"; found by the 2024 verification, see `verification_2026-11-29.md`).** Implemented in analysisHQ.Rmd, section "Adjust Hispanic origin and turnout". The race and post-election registration items are added to the CES subsets through `ces_race_var` and `ces_post_reg_var`.
+  - **Hispanic origin:**
+    - Respondents who chose Hispanic on the race item (V211 in 2010, `race` in 2012–2024, code 3) are coded Hispanic.
+    - The CES asked the Hispanic-origin item only of the others in 2010–2020, coded them "No" in 2018, left about half missing in 2022, and coded all of them "Yes" in 2024.
+    - Respondents set from race: 2010 3,850; 2012 3,923; 2014 3,638; 2016 4,858; 2018 4,553; 2020 4,846; 2022 2,616; 2024 0.
+    - Unweighted national error before → after: 2010 +6.69 → −0.40; 2012 +8.07 → +0.98; 2014 +8.08 → +1.69; 2016 +8.18 → +0.76; 2018 +9.30 → +1.57; 2020 +10.18 → +2.35; 2022 +4.64 → +0.60; 2024 +1.34 unchanged.
+    - anesrake-Full no longer selects Hispanic origin in 2012–2022.
+  - **Turnout:**
+    - Respondents who report not being registered in the post-election wave (V203_post in 2010, `votereg_post` in 2012–2024, code 2) skip the turnout item, and are now coded "Did not vote". The benchmark denominator, VEP with felons added back, counts all adult citizens.
+    - 2006 and 2008 asked everyone, so they are unchanged. "Don't know" on registration stays missing.
+    - Respondents recoded: 2010 1,403; 2012 2,067; 2014 3,872; 2016 3,105; 2018 3,134; 2020 2,499; 2022 2,714; 2024 1,971.
+    - CES-weighted national error, 2024: +32.69 → +23.92 (97.2% → 88.4%).
+  - **Test:** a full run in a separate worktree at main ddb3adb plus this change. All 176 other national unweighted and CES-weighted rows are identical. The committed input tables were not regenerated (JD will re-run).
 
 ## JD's answers, round 2 (2026-11-27)
 

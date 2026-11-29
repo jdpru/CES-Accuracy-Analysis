@@ -423,9 +423,28 @@ CES_22_subset_vars <- c(
 CES_24_subset_vars <- c(
 "caseid", "inputzip_post", "votereg_f_post", "regzip_post", "commonweight", "commonpostweight", "inputstate", "inputstate_post", "cdid119", "cdid119_post", "gender4", "educ", "birthyr", "cit1", "milstat_1", "milstat_3", "CC24_368", "region", "votereg", "employ", "union", "ownhome", "faminc_new", "immstat", "hispanic", "CC24_401", "CC24_402a", "CC24_403", "CC24_410", "CC24_411", "CC24_365_voted", "CC24_411b", "CC24_365b_voted", "CC24_412", "CC24_413", "CC24_414a", "CC24_414b", "CC24_415c", "CC24_415d", "GovCand1Name_post", "GovCand1Party_post", "GovCand2Name_post", "GovCand2Party_post", "GovCand3Name_post", "GovCand3Party_post", "SenCand1Name_post", "SenCand1Party_post", "SenCand2Name_post", "SenCand2Party_post", "SenCand3Name_post", "SenCand3Party_post", "AttCand1Name", "AttCand1Party", "AttCand2Name", "AttCand2Party", "AttCand3Name", "AttCand3Party", "SecCand1Name", "SecCand1Party", "SecCand2Name", "SecCand2Party", "SecCand3Name", "SecCand3Party", "HouseCand1Name_post", "HouseCand1Party_post", "HouseCand2Name_post", "HouseCand2Party_post", "HouseCand3Name_post", "HouseCand3Party_post", "HouseCand4Name_post", "HouseCand4Party_post", "HouseCand5Name_post", "HouseCand5Party_post")
 
+# Raw items used only by the Hispanic-origin and turnout adjustments after the codebook
+# recode ("Adjust Hispanic origin and turnout"). NA = the year needs no adjustment.
+# Race item: code 3 = "Hispanic". Post-election registration item: code 2 = "No".
+ces_race_var <- c(
+  "06" = NA, "08" = NA, "10" = "V211",
+  "12" = "race", "14" = "race", "16" = "race",
+  "18" = "race", "20" = "race", "22" = "race",
+  "24" = "race"
+)
+ces_post_reg_var <- c(
+  "06" = NA, "08" = NA, "10" = "V203_post",
+  "12" = "votereg_post", "14" = "votereg_post", "16" = "votereg_post",
+  "18" = "votereg_post", "20" = "votereg_post", "22" = "votereg_post",
+  "24" = "votereg_post"
+)
+stopifnot(identical(names(ces_race_var), unname(YY)), identical(names(ces_post_reg_var), unname(YY)))
+
 for (yy in YY) {
+  subset_vars <- unique(c(get(paste0("CES_", yy, "_subset_vars")),
+                          na.omit(c(ces_race_var[[yy]], ces_post_reg_var[[yy]]))))
   assign(paste0("CES_", yy, "_raw_subset"),
-         get(paste0("CES_", yy, "_raw"))[, get(paste0("CES_", yy, "_subset_vars"))])
+         get(paste0("CES_", yy, "_raw"))[, subset_vars])
 }
 
 # Nothing below reads the full CES files, only the subsets; free their memory.
@@ -599,6 +618,43 @@ Recode CES and CPS to have corresponding levels for comparable variables. Ensure
 If alternate recodings are desired, make the change in the CODEBOOK, save it, and re-run the code below.
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE, results='hide'}
 for (y in YEARS) apply_codebook_and_recode(y %% 100)
+```
+
+### Adjust Hispanic origin and turnout
+Two CES items skip respondents whom the benchmarks include, so the codebook recode leaves them missing (JD, Nov 29, 2026).
+
+- Hispanic origin. In 2010–2020 the Hispanic-origin item was asked only of respondents who had not chosen "Hispanic" on the race item; in 2018 the file codes those respondents "No", in 2022 about half are missing, and in 2024 all are coded "Yes". The CPS asks every respondent. Respondents who chose "Hispanic" on the race item are counted as Hispanic in every year. 2006 and 2008 have no separate Hispanic-origin item and are not used for this variable.
+- Turnout. From 2010 on, respondents who say in the post-election wave that they are not registered skip the turnout item. The turnout benchmark divides by the voting-eligible population with ineligible felons added back, which counts adult citizens whether or not they are registered, so these respondents are counted as not having voted. 2006 and 2008 asked the turnout item of everyone. "Don't know" on registration stays missing.
+```{r}
+set_factor_value <- function(x, idx, value) {
+  if (is.factor(x) && !(value %in% levels(x))) levels(x) <- c(levels(x), value)
+  x[idx] <- value
+  x
+}
+is_missing_code <- function(x) is.na(x) | as.character(x) %in% c("NA", "__NA__")
+
+hispanic_turnout_adjustments <- tibble()
+for (yy in YY) {
+  df_name <- paste0("CES_", yy, "_rc")
+  df <- get(df_name)
+  n_hisp <- 0L; n_turnout <- 0L
+  if (!is.na(ces_race_var[[yy]])) {
+    stopifnot("HISPAN_rc" %in% names(df))
+    race_hisp <- as.numeric(df[[ces_race_var[[yy]]]]) %in% 3
+    n_hisp <- sum(race_hisp & !(as.character(df$HISPAN_rc) %in% "Hispanic"))
+    df$HISPAN_rc <- set_factor_value(df$HISPAN_rc, race_hisp, "Hispanic")
+  }
+  if (!is.na(ces_post_reg_var[[yy]])) {
+    stopifnot("VOTED_rc" %in% names(df))
+    not_registered <- as.numeric(df[[ces_post_reg_var[[yy]]]]) %in% 2 & is_missing_code(df$VOTED_rc)
+    n_turnout <- sum(not_registered)
+    df$VOTED_rc <- set_factor_value(df$VOTED_rc, not_registered, "Did not vote")
+  }
+  assign(df_name, df)
+  hispanic_turnout_adjustments <- bind_rows(hispanic_turnout_adjustments,
+    tibble(year = 2000 + as.integer(yy), hispanic_set_from_race = n_hisp, turnout_set_did_not_vote = n_turnout))
+}
+hispanic_turnout_adjustments
 ```
 
 ## Manual recodings
