@@ -1,0 +1,70 @@
+state,year,office,status,ours_total,off_total,dT,dD,dR,ok
+Alaska,2010,State House,checked,226078.0,226078,0.0,0.0,0.0,True
+Alaska,2012,State House,checked,255003.0,255015,-12.0,-5.0,-7.0,False
+Alaska,2012,State Senate,checked,247638.0,247654,-16.0,-12.0,-4.0,False
+Alaska,2022,State House,checked,240152.0,239686,466.0,0.0,0.0,False
+Alaska,2022,State Senate,checked,235822.0,235822,0.0,0.0,0.0,True
+Arizona,2016,State Senate,checked,2199388.0,2148270,51118.0,71500.0,-20382.0,False
+Arkansas,2006,State House,blocked_one_nomination_label,264609.0,264558,51.0,0.0,4715.0,False
+Arkansas,2018,State Senate,checked,270461.0,270461,0.0,0.0,0.0,True
+Colorado,2010,State Senate,checked,898703.0,898703,0.0,0.0,0.0,True
+Georgia,2012,State Senate,checked,3161710.0,3161710,0.0,0.0,0.0,True
+Georgia,2014,State Senate,checked,2204353.0,2204353,0.0,0.0,0.0,True
+Hawaii,2006,State House,checked,293165.0,293165,0.0,0.0,0.0,True
+Hawaii,2008,State House,checked,232473.0,232473,0.0,0.0,0.0,True
+Hawaii,2010,State House,checked,330019.0,330019,0.0,0.0,0.0,True
+Hawaii,2012,State House,checked,254330.0,254330,0.0,0.0,0.0,True
+Hawaii,2016,State House,checked,233207.0,233207,0.0,0.0,0.0,True
+Idaho,2014,State House,checked,802776.0,802776,0.0,0.0,0.0,True
+Idaho,2020,State House,checked,1560558.0,1559447,1111.0,0.0,0.0,False
+Illinois,2014,State House,checked,3175717.0,3175717,0.0,0.0,0.0,True
+Illinois,2014,State Senate,checked,1045787.0,1045787,0.0,0.0,0.0,True
+Indiana,2006,State Senate,checked,796363.0,796363,0.0,0.0,0.0,True
+Indiana,2008,State Senate,checked,1220339.0,1220339,0.0,0.0,0.0,True
+Iowa,2006,State House,checked,927534.0,927534,0.0,0.0,0.0,True
+Iowa,2008,State Senate,checked,690386.0,690386,0.0,0.0,0.0,True
+Kentucky,2006,State Senate,checked,548488.0,548488,0.0,0.0,0.0,True
+Kentucky,2008,State Senate,checked,759438.0,759438,0.0,0.0,0.0,True
+Kentucky,2020,State Senate,checked,901865.0,901597,268.0,0.0,0.0,False
+Maine,2014,State Senate,checked,589605.0,589632,-27.0,-13.0,-14.0,False
+Maine,2016,State Senate,checked,735706.0,735679,27.0,27.0,0.0,False
+Maryland,2010,State House,checked,3820902.0,3820902,0.0,0.0,0.0,True
+Maryland,2010,State Senate,checked,1706908.0,1706908,0.0,0.0,0.0,True
+Maryland,2014,State House,checked,3517194.0,3517194,0.0,0.0,0.0,True
+Maryland,2014,State Senate,checked,1604562.0,1604562,0.0,0.0,0.0,True
+Massachusetts,2006,State Senate,checked,1841784.0,1849888,-8104.0,0.0,0.0,False
+Massachusetts,2020,State Senate,checked,2889024.0,2888557,467.0,0.0,0.0,False
+Missouri,2016,State Senate,checked,1349482.0,1361280,-11798.0,0.0,0.0,False
+Montana,2008,State House,checked,452186.0,449619,2567.0,1750.0,2384.0,False
+Montana,2016,State Senate,checked,234205.0,234205,0.0,0.0,0.0,True
+Montana,2020,State House,checked,556599.0,556593,6.0,0.0,0.0,False
+Nevada,2008,State House,checked,875248.0,875248,0.0,0.0,0.0,True
+Nevada,2008,State Senate,checked,444664.0,444664,0.0,0.0,0.0,True
+Nevada,2016,State Senate,checked,529044.0,529044,0.0,0.0,0.0,True
+New Hampshire,2010,State Senate,checked,438227.0,438227,0.0,0.0,0.0,True
+New Hampshire,2014,State House,checked,1557875.0,1557875,0.0,6961.0,2892.0,False
+North Carolina,2010,State Senate,checked,2490027.0,2490027,0.0,0.0,0.0,True
+Ohio,2010,State Senate,checked,1837268.0,1837268,0.0,0.0,0.0,True
+Oklahoma,2008,State House,checked,841190.0,841190,0.0,0.0,0.0,True
+Oklahoma,2010,State House,checked,457462.0,457462,0.0,0.0,0.0,True
+Oregon,2006,State Senate,checked,643825.0,643825,0.0,0.0,0.0,True
+Oregon,2008,State Senate,blocked_nomination_acceptance,781246.0,781246,0.0,0.0,0.0,True
+Rhode Island,2016,State House,checked,390852.0,390852,0.0,0.0,0.0,True
+South Carolina,2008,State House,checked,1601559.0,1601559,0.0,0.0,0.0,True
+South Carolina,2008,State Senate,checked,1613527.0,1613527,0.0,0.0,0.0,True
+South Dakota,2006,State Senate,checked,304987.0,304942,45.0,-5.0,50.0,False
+South Dakota,2008,State Senate,checked,355220.0,355220,0.0,0.0,0.0,True
+Tennessee,2012,State Senate,checked,1007107.0,1007107,0.0,0.0,0.0,True
+Texas,2020,State Senate,checked,5051757.0,5051757,0.0,0.0,0.0,True
+Utah,2006,State House,checked_with_source_errata,539426.0,539392,34.0,-6.0,0.0,False
+Utah,2006,State Senate,checked,316607.0,316607,0.0,0.0,0.0,True
+Utah,2010,State Senate,checked,324471.0,324471,0.0,0.0,0.0,True
+Utah,2012,State Senate,checked,507955.0,507955,0.0,0.0,0.0,True
+Utah,2016,State Senate,checked,539967.0,539967,0.0,0.0,0.0,True
+West Virginia,2006,State Senate,checked,473129.0,473129,0.0,0.0,0.0,True
+West Virginia,2008,State House,checked,1395185.0,1395185,0.0,0.0,0.0,True
+West Virginia,2010,State Senate,checked,554232.0,554232,0.0,0.0,0.0,True
+West Virginia,2016,State Senate,checked,732035.0,732035,0.0,0.0,0.0,True
+Wisconsin,2008,State Senate,checked,1259324.0,1259324,0.0,0.0,0.0,True
+Wyoming,2008,State Senate,checked,120183.0,120183,0.0,0.0,0.0,True
+Wyoming,2012,State House,checked,215402.0,215429,-27.0,0.0,0.0,False

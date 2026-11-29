@@ -1,0 +1,2 @@
+scope,write_in_votes,treatment,evidence
+"All 42 State Assembly districts","not reported","Excluded from candidate ledger and all named-candidate totals.","The official statewide electronic Assembly return contains no write-in row and no occurrence of “write” in its rendered text; do not interpret blank as zero."

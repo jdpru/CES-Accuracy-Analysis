@@ -1,0 +1,12 @@
+[
+  {
+    "file": "klarner_verify_chamber_years.csv",
+    "bytes": 5161,
+    "sha256": "80a52bd84bf4739e9e54c5bf24c24d03f4e89897cdd8f22bef52d40571eca683"
+  },
+  {
+    "file": "klarner_verify_districts.csv",
+    "bytes": 223059,
+    "sha256": "06125668e5d58e84aa137028811b4ea326817c5aa6b609697cafba3617472c7f"
+  }
+]

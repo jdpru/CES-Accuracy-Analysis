@@ -1,0 +1,6 @@
+"state","year","office","verdict","official_total","our_total","klarner_total","our_minus_official","official_dem_pct","our_dem_pct","klarner_dem_pct","official_rep_pct","our_rep_pct","klarner_rep_pct"
+"Arkansas","2018","State Senate","klarner_correct","270461","290940","270461","20479","32.5252","31.75","32.53","60.1188","61.42","60.12"
+"Georgia","2012","State Senate","klarner_correct","3161710","3161710","3161710","0","38.0376","36.33","38.04","61.9624","61.38","61.96"
+"Georgia","2014","State Senate","klarner_correct","2204353","2204353","2204353","0","37.7929","35.87","37.79","62.2071","64.13","62.21"
+"Iowa","2006","State House","klarner_correct","927534","883719","927534","-43815","52.7145","52.26","52.71","46.5347","47.68","46.53"
+"Iowa","2008","State Senate","klarner_correct","690386","674785","690386","-15601","44.9114","43.64","44.91","53.5648","54.8","53.56"

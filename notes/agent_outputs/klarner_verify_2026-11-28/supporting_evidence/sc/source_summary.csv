@@ -1,0 +1,531 @@
+"line number","contest name","choice name","party name","total votes","percent of votes","registered voters","ballots cast","num County total","num County rptg","over votes","under votes"
+1,"President and Vice President (Vote For 1)","Cynthia McKinney / Rosa Clemente","GRN",4461,0.23,0,1941268,46,0,0,169
+2,"President and Vice President (Vote For 1)","John McCain / Sarah Palin","REP",1034896,53.87,0,1941268,46,0,0,169
+3,"President and Vice President (Vote For 1)","Bob Barr / Wayne A Root","LIB",7283,0.38,0,1941268,46,0,0,169
+4,"President and Vice President (Vote For 1)","Ralph Nader / Matt Gonzalez","PET",5053,0.26,0,1941268,46,0,0,169
+5,"President and Vice President (Vote For 1)","Barack Obama / Joe Biden","DEM",862449,44.90,0,1941268,46,0,0,169
+6,"President and Vice President (Vote For 1)","Chuck Baldwin / Darrell Castle","CON",6827,0.36,0,1941268,46,0,0,169
+7,"U.S. Senate (Vote For 1)","Lindsey Graham","REP",1076534,57.52,0,1941268,46,0,0,379
+8,"U.S. Senate (Vote For 1)","Bob Conley","DEM",790621,42.25,0,1941268,46,0,0,379
+9,"U.S. Senate (Vote For 1)","Write-In","NON",4276,0.23,0,1941268,46,0,0,379
+10,"U.S. House of Representatives District 1 (Vote For 1)","Henry E Brown Jr","REP",177540,51.93,0,373448,5,0,0,0
+11,"U.S. House of Representatives District 1 (Vote For 1)","Linda Ketner","DEM",163724,47.89,0,373448,5,0,0,0
+12,"U.S. House of Representatives District 1 (Vote For 1)","Write-In","NON",615,0.18,0,373448,5,0,0,0
+13,"U.S. House of Representatives District 2 (Vote For 1)","Joe Wilson","REP",184583,53.74,0,397246,10,0,0,613
+14,"U.S. House of Representatives District 2 (Vote For 1)","Rob Miller","DEM",158627,46.18,0,397246,10,0,0,613
+15,"U.S. House of Representatives District 2 (Vote For 1)","WRITE-IN","NON",276,0.08,0,397246,10,0,0,613
+16,"U.S. House of Representatives District 3 (Vote For 1)","J Gresham Barrett","REP",186799,64.69,0,306972,10,0,0,449
+17,"U.S. House of Representatives District 3 (Vote For 1)","Jane Ballard Dyer","DEM",101724,35.23,0,306972,10,0,0,449
+18,"U.S. House of Representatives District 3 (Vote For 1)","Write-In","NON",218,0.08,0,306972,10,0,0,449
+19,"U.S. House of Representatives District 4 (Vote For 1)","C Faye Walters","GRN",7332,2.39,0,322983,4,0,3,6367
+20,"U.S. House of Representatives District 4 (Vote For 1)","Bob Inglis","REP",184440,60.09,0,322983,4,0,3,6367
+21,"U.S. House of Representatives District 4 (Vote For 1)","Paul Corden","DEM",113291,36.91,0,322983,4,0,3,6367
+22,"U.S. House of Representatives District 4 (Vote For 1)","WRITE-IN","NON",1865,0.61,0,322983,4,0,3,6367
+23,"U.S. House of Representatives District 5 (Vote For 1)","Albert F Spencer","REP",113282,36.99,0,339868,14,0,0,878
+24,"U.S. House of Representatives District 5 (Vote For 1)","John Spratt","DEM",188785,61.64,0,339868,14,0,0,878
+25,"U.S. House of Representatives District 5 (Vote For 1)","Frank Waggoner","CON",4093,1.34,0,339868,14,0,0,878
+26,"U.S. House of Representatives District 5 (Vote For 1)","Write-In","NON",125,0.04,0,339868,14,0,0,878
+27,"U.S. House of Representatives  District 6 (Vote For 1)","Nancy Harrelson","REP",93059,32.47,0,400825,15,0,0,256
+28,"U.S. House of Representatives  District 6 (Vote For 1)","James E Jim Clyburn","DEM",193378,67.48,0,400825,15,0,0,256
+29,"U.S. House of Representatives  District 6 (Vote For 1)","WRITE-IN","NON",134,0.05,0,400825,15,0,0,256
+30,"State Senate District 1 (Vote For 1)","Thomas C Alexander","REP",27498,85.17,0,42142,2,0,1,3829
+31,"State Senate District 1 (Vote For 1)","Polly Nicolay","CON",4728,14.64,0,42142,2,0,1,3829
+32,"State Senate District 1 (Vote For 1)","WRITE-IN","NON",60,0.19,0,42142,2,0,1,3829
+33,"State Senate District 2 (Vote For 1)","Larry A Martin","REP",33773,98.97,0,41486,1,0,0,5673
+34,"State Senate District 2 (Vote For 1)","Write-In","NON",350,1.03,0,41486,1,0,0,5673
+35,"State Senate District 3 (Vote For 1)","Kevin L Bryant","REP",25544,55.69,0,51851,1,0,1,1387
+36,"State Senate District 3 (Vote For 1)","Marshall Meadors","DEM",20295,44.24,0,51851,1,0,1,1387
+37,"State Senate District 3 (Vote For 1)","Write-In","NON",32,0.07,0,51851,1,0,1,1387
+38,"State Senate District 4 (Vote For 1)","Billy O'Dell","REP",21676,67.32,0,51317,3,0,0,35
+39,"State Senate District 4 (Vote For 1)","Leonardo Ortiz","DEM",10475,32.53,0,51317,3,0,0,35
+40,"State Senate District 4 (Vote For 1)","Write-In","NON",48,0.15,0,51317,3,0,0,35
+41,"State Senate District 5 (Vote For 1)","Phil Shoopman","REP",38660,99.18,0,65696,1,0,2,10045
+42,"State Senate District 5 (Vote For 1)","WRITE-IN","NON",318,0.82,0,65696,1,0,2,10045
+43,"State Senate District 6 (Vote For 1)","Mike Fair","REP",29280,98.09,0,55595,1,0,0,8752
+44,"State Senate District 6 (Vote For 1)","WRITE-IN","NON",570,1.91,0,55595,1,0,0,8752
+45,"State Senate District 7 (Vote For 1)","Roan Garcia-Quintana","REP",8256,26.72,0,47785,1,0,3,1564
+46,"State Senate District 7 (Vote For 1)","Ralph Anderson","DEM",21652,70.08,0,47785,1,0,3,1564
+47,"State Senate District 7 (Vote For 1)","John Langville","CON",958,3.10,0,47785,1,0,3,1564
+48,"State Senate District 7 (Vote For 1)","WRITE-IN","NON",30,0.10,0,47785,1,0,3,1564
+49,"State Senate District 8 (Vote For 1)","David Thomas","REP",40988,98.81,0,68743,1,0,0,12357
+50,"State Senate District 8 (Vote For 1)","WRITE-IN","NON",494,1.19,0,68743,1,0,0,12357
+51,"State Senate District 9 (Vote For 1)","Danny Verdin","REP",27405,99.04,0,57421,2,0,0,2897
+52,"State Senate District 9 (Vote For 1)","WRITE-IN","NON",265,0.96,0,57421,2,0,0,2897
+53,"State Senate District 10 (Vote For 1)","Dee Compton","REP",16741,48.51,0,42772,3,0,0,354
+54,"State Senate District 10 (Vote For 1)","Floyd Nicholson","DEM",17724,51.36,0,42772,3,0,0,354
+55,"State Senate District 10 (Vote For 1)","Write-In","NON",46,0.13,0,42772,3,0,0,354
+56,"State Senate District 11 (Vote For 1)","Mike Gardner","REP",14390,42.80,0,48521,1,0,0,1149
+57,"State Senate District 11 (Vote For 1)","Glenn Reese","DEM",19187,57.07,0,48521,1,0,0,1149
+58,"State Senate District 11 (Vote For 1)","Write-In","NON",45,0.13,0,48521,1,0,0,1149
+59,"State Senate District 12 (Vote For 1)","Lee Bright","REP",30559,96.88,0,56885,1,0,0,10591
+60,"State Senate District 12 (Vote For 1)","Write-In","NON",983,3.12,0,56885,1,0,0,10591
+61,"State Senate District 13 (Vote For 1)","Shane Martin","REP",26053,67.99,0,78717,3,0,0,293
+62,"State Senate District 13 (Vote For 1)","Jimmy Tobias","DEM",12216,31.88,0,78717,3,0,0,293
+63,"State Senate District 13 (Vote For 1)","WRITE-IN","NON",52,0.14,0,78717,3,0,0,293
+64,"State Senate District 14 (Vote For 1)","Harvey Peeler","REP",29179,99.22,0,71452,4,0,0,5412
+65,"State Senate District 14 (Vote For 1)","Write-In","NON",230,0.78,0,71452,4,0,0,5412
+66,"State Senate District 15 (Vote For 1)","Wes Hayes","REP",38421,99.29,0,60609,1,0,4,12090
+67,"State Senate District 15 (Vote For 1)","Write-in","NON",274,0.71,0,60609,1,0,4,12090
+68,"State Senate District 16 (Vote For 1)","Mick Mulvaney","REP",25225,53.70,0,65187,2,0,0,829
+69,"State Senate District 16 (Vote For 1)","Mandy Powers Norrell","DEM",21711,46.22,0,65187,2,0,0,829
+70,"State Senate District 16 (Vote For 1)","Write-In","NON",37,0.08,0,65187,2,0,0,829
+71,"State Senate District 17 (Vote For 1)","Mark Bennett","REP",9952,26.14,0,57583,4,0,0,645
+72,"State Senate District 17 (Vote For 1)","Creighton B Coleman","DEM",28028,73.62,0,57583,4,0,0,645
+73,"State Senate District 17 (Vote For 1)","WRITE-IN","NON",93,0.24,0,57583,4,0,0,645
+74,"State Senate District 18 (Vote For 1)","Ronnie Cromer","REP",32465,72.15,0,61207,3,0,0,882
+75,"State Senate District 18 (Vote For 1)","Michael Ray Ellisor","DEM",12492,27.76,0,61207,3,0,0,882
+76,"State Senate District 18 (Vote For 1)","Write-In","NON",37,0.08,0,61207,3,0,0,882
+77,"State Senate District 19 (Vote For 1)","John L Scott Jr","DEM",34898,91.11,0,70732,1,0,0,5098
+78,"State Senate District 19 (Vote For 1)","Chris Nelums","UNC",3318,8.66,0,70732,1,0,0,5098
+79,"State Senate District 19 (Vote For 1)","WRITE-IN","NON",88,0.23,0,70732,1,0,0,5098
+80,"State Senate District 20 (Vote For 1)","John Courson","REP",33565,97.17,0,88439,2,0,0,2924
+81,"State Senate District 20 (Vote For 1)","Write-In","NON",977,2.83,0,88439,2,0,0,2924
+82,"State Senate District 21 (Vote For 1)","Darrell Jackson","DEM",31085,99.12,0,67443,1,0,0,6480
+83,"State Senate District 21 (Vote For 1)","WRITE-IN","NON",275,0.88,0,67443,1,0,0,6480
+84,"State Senate District 22 (Vote For 1)","Joel Lourie","DEM",44981,99.25,0,87661,2,0,0,3281
+85,"State Senate District 22 (Vote For 1)","Write-In","NON",341,0.75,0,87661,2,0,0,3281
+86,"State Senate District 23 (Vote For 1)","Jake Knotts","REP",35153,98.03,0,56678,1,0,0,8022
+87,"State Senate District 23 (Vote For 1)","Write-In","NON",708,1.97,0,56678,1,0,0,8022
+88,"State Senate District 24 (Vote For 1)","Greg Ryberg","REP",34833,98.97,0,52871,1,0,0,11684
+89,"State Senate District 24 (Vote For 1)","WRITE-IN","NON",361,1.03,0,52871,1,0,0,11684
+90,"State Senate District 25 (Vote For 1)","Shane Massey","REP",21024,54.15,0,53865,4,0,0,632
+91,"State Senate District 25 (Vote For 1)","Greg Anderson","DEM",17777,45.79,0,53865,4,0,0,632
+92,"State Senate District 25 (Vote For 1)","WRITE-IN","NON",22,0.06,0,53865,4,0,0,632
+93,"State Senate District 26 (Vote For 1)","Margaret J Gamble","REP",12123,36.81,0,63354,3,0,0,147
+94,"State Senate District 26 (Vote For 1)","Nikki Setzler","DEM",20795,63.14,0,63354,3,0,0,147
+95,"State Senate District 26 (Vote For 1)","WRITE-IN","NON",16,0.05,0,63354,3,0,0,147
+96,"State Senate District 27 (Vote For 1)","Vincent Sheheen","DEM",28838,99.55,0,44603,3,0,0,3453
+97,"State Senate District 27 (Vote For 1)","Write-In","NON",129,0.45,0,44603,3,0,0,3453
+98,"State Senate District 28 (Vote For 1)","Bill McKown","REP",16797,42.51,0,61638,4,0,0,376
+99,"State Senate District 28 (Vote For 1)","Dick F Elliott","DEM",22696,57.44,0,61638,4,0,0,376
+100,"State Senate District 28 (Vote For 1)","Write-In","NON",18,0.05,0,61638,4,0,0,376
+101,"State Senate District 29 (Vote For 1)","Gerald Malloy","DEM",26257,99.21,0,43032,4,0,0,83
+102,"State Senate District 29 (Vote For 1)","Write-In","NON",208,0.79,0,43032,4,0,0,83
+103,"State Senate District 30 (Vote For 1)","Kent Williams","DEM",32888,99.52,0,52922,4,0,0,1570
+104,"State Senate District 30 (Vote For 1)","Write-In","NON",158,0.48,0,52922,4,0,0,1570
+105,"State Senate District 31 (Vote For 1)","Hugh Leatherman","REP",31470,99.10,0,53894,2,0,0,1513
+106,"State Senate District 31 (Vote For 1)","Write-In","NON",287,0.90,0,53894,2,0,0,1513
+107,"State Senate District 32 (Vote For 1)","John Yancey McGill","DEM",30180,99.24,0,65500,4,0,0,531
+108,"State Senate District 32 (Vote For 1)","WRITE-IN","NON",232,0.76,0,65500,4,0,0,531
+109,"State Senate District 33 (Vote For 1)","Luke Rankin","REP",30433,72.29,0,55962,1,0,0,1857
+110,"State Senate District 33 (Vote For 1)","Jara Uzenda","DEM",11622,27.61,0,55962,1,0,0,1857
+111,"State Senate District 33 (Vote For 1)","Write-In","NON",41,0.10,0,55962,1,0,0,1857
+112,"State Senate District 34 (Vote For 1)","Raymond Cleary","REP",39527,99.36,0,100594,3,0,0,3554
+113,"State Senate District 34 (Vote For 1)","WRITE-IN","",254,0.64,0,100594,3,0,0,3554
+114,"State Senate District 35 (Vote For 1)","Karen Michalik","REP",13518,38.12,0,41605,2,0,0,142
+115,"State Senate District 35 (Vote For 1)","Phil Leventis","DEM",21931,61.85,0,41605,2,0,0,142
+116,"State Senate District 35 (Vote For 1)","Write-In","NON",12,0.03,0,41605,2,0,0,142
+117,"State Senate District 36 (Vote For 1)","John C Land III","DEM",31083,99.32,0,59051,4,0,0,1518
+118,"State Senate District 36 (Vote For 1)","Write-In","NON",212,0.68,0,59051,4,0,0,1518
+119,"State Senate District 37 (Vote For 1)","Larry Grooms","REP",33385,99.41,0,97012,4,0,0,0
+120,"State Senate District 37 (Vote For 1)","Write-In","NON",199,0.59,0,97012,4,0,0,0
+121,"State Senate District 38 (Vote For 1)","Mike Rose","REP",22708,55.13,0,82287,2,0,0,1051
+122,"State Senate District 38 (Vote For 1)","Bill Collins","PET",18399,44.67,0,82287,2,0,0,1051
+123,"State Senate District 38 (Vote For 1)","WRITE-IN","",80,0.19,0,82287,2,0,0,1051
+124,"State Senate District 39 (Vote For 1)","John Matthews","DEM",30511,99.54,0,54255,5,0,0,156
+125,"State Senate District 39 (Vote For 1)","WRITE-IN","NON",142,0.46,0,54255,5,0,0,156
+126,"State Senate District 40 (Vote For 1)","John E Strickland","REP",9861,27.39,0,40318,4,0,0,262
+127,"State Senate District 40 (Vote For 1)","Brad Hutto","DEM",26124,72.55,0,40318,4,0,0,262
+128,"State Senate District 40 (Vote For 1)","Write-In","NON",23,0.06,0,40318,4,0,0,262
+129,"State Senate District 41 (Vote For 1)","Glenn McConnell","REP",33449,98.78,0,71680,1,0,0,14431
+130,"State Senate District 41 (Vote For 1)","WRITE-IN","",412,1.22,0,71680,1,0,0,14431
+131,"State Senate District 42 (Vote For 1)","Scotty Sheriff","REP",5014,18.11,0,55522,1,0,0,1298
+132,"State Senate District 42 (Vote For 1)","Robert Ford","DEM",22660,81.82,0,55522,1,0,0,1298
+133,"State Senate District 42 (Vote For 1)","WRITE-IN","",20,0.07,0,55522,1,0,0,1298
+134,"State Senate District 43 (Vote For 1)","Chip Campsen","REP",25725,98.73,0,77209,2,0,0,0
+135,"State Senate District 43 (Vote For 1)","Write-In","NON",332,1.27,0,77209,2,0,0,0
+136,"State Senate District 44 (Vote For 1)","Paul G Campbell Jr","REP",28279,99.29,0,46610,1,0,0,0
+137,"State Senate District 44 (Vote For 1)","Write-In","NON",202,0.71,0,46610,1,0,0,0
+138,"State Senate District 45 (Vote For 1)","Clementa Pinckney","DEM",27569,99.37,0,90214,5,0,0,2037
+139,"State Senate District 45 (Vote For 1)","WRITE-IN","NON",175,0.63,0,90214,5,0,0,2037
+140,"State Senate District 46 (Vote For 1)","Tom Davis","REP",37501,65.12,0,64762,1,0,0,1975
+141,"State Senate District 46 (Vote For 1)","Kent D Fletcher","DEM",20019,34.76,0,64762,1,0,0,1975
+142,"State Senate District 46 (Vote For 1)","WRITE-IN","NON",68,0.12,0,64762,1,0,0,1975
+143,"State House of Representatives District 1 (Vote For 1)","Bill Whitmire","REP",11766,99.40,0,17814,1,0,0,2096
+144,"State House of Representatives District 1 (Vote For 1)","WRITE-IN","NON",71,0.60,0,17814,1,0,0,2096
+145,"State House of Representatives District 2 (Vote For 1)","Bill Sandifer","REP",13385,99.16,0,20814,1,0,1,3226
+146,"State House of Representatives District 2 (Vote For 1)","WRITE-IN","NON",114,0.84,0,20814,1,0,1,3226
+147,"State House of Representatives District 3 (Vote For 1)","B R Skelton","REP",6458,63.69,0,15583,1,0,0,448
+148,"State House of Representatives District 3 (Vote For 1)","Jason Gale","DEM",3650,36.00,0,15583,1,0,0,448
+149,"State House of Representatives District 3 (Vote For 1)","Write-In","NON",32,0.32,0,15583,1,0,0,448
+150,"State House of Representatives District 4 (Vote For 1)","Davey Hiott","REP",12226,99.45,0,19568,1,0,0,1808
+151,"State House of Representatives District 4 (Vote For 1)","Write-In","NON",67,0.55,0,19568,1,0,0,1808
+152,"State House of Representatives District 5 (Vote For 1)","Phil Owens","REP",11627,99.50,0,21023,1,0,0,2443
+153,"State House of Representatives District 5 (Vote For 1)","Write-In","NON",59,0.50,0,21023,1,0,0,2443
+154,"State House of Representatives District 6 (Vote For 1)","Brian White","REP",11335,99.20,0,24931,1,0,0,4002
+155,"State House of Representatives District 6 (Vote For 1)","Write-In","NON",91,0.80,0,24931,1,0,0,4002
+156,"State House of Representatives District 7 (Vote For 1)","Michael W Gambrell","REP",8232,70.26,0,26254,2,0,0,0
+157,"State House of Representatives District 7 (Vote For 1)","Richard Kelly","DEM",3478,29.68,0,26254,2,0,0,0
+158,"State House of Representatives District 7 (Vote For 1)","Write-In","NON",7,0.06,0,26254,2,0,0,0
+159,"State House of Representatives District 8 (Vote For 1)","Don C Bowen","REP",7574,53.32,0,31268,2,0,0,529
+160,"State House of Representatives District 8 (Vote For 1)","Tom Dobbins","DEM",6626,46.65,0,31268,2,0,0,529
+161,"State House of Representatives District 8 (Vote For 1)","Write-In","NON",5,0.04,0,31268,2,0,0,529
+162,"State House of Representatives District 9 (Vote For 1)","Michael D Thompson","REP",10019,99.19,0,23331,1,0,0,4082
+163,"State House of Representatives District 9 (Vote For 1)","Write-In","NON",82,0.81,0,23331,1,0,0,4082
+164,"State House of Representatives District 10 (Vote For 1)","Dan Cooper","REP",13814,99.40,0,26658,1,0,0,2563
+165,"State House of Representatives District 10 (Vote For 1)","Write-In","NON",83,0.60,0,26658,1,0,0,2563
+166,"State House of Representatives District 11 (Vote For 1)","Paul L Agnew","DEM",10572,99.44,0,23477,2,0,0,2088
+167,"State House of Representatives District 11 (Vote For 1)","Write-In","NON",60,0.56,0,23477,2,0,0,2088
+168,"State House of Representatives District 12 (Vote For 1)","Anne Parks","DEM",9665,98.97,0,21243,2,0,2,1606
+169,"State House of Representatives District 12 (Vote For 1)","WRITE-IN","NON",101,1.03,0,21243,2,0,2,1606
+170,"State House of Representatives District 13 (Vote For 1)","Gene Pinson","REP",11985,98.58,0,23554,1,0,1,3753
+171,"State House of Representatives District 13 (Vote For 1)","WRITE-IN","NON",173,1.42,0,23554,1,0,1,3753
+172,"State House of Representatives District 14 (Vote For 1)","Mike Pitts","REP",11196,99.26,0,26619,2,0,0,1466
+173,"State House of Representatives District 14 (Vote For 1)","WRITE-IN","NON",83,0.74,0,26619,2,0,0,1466
+174,"State House of Representatives District 15 (Vote For 1)","Jeff Duncan","REP",8128,99.07,0,18721,2,0,0,1659
+175,"State House of Representatives District 15 (Vote For 1)","Write-In","NON",76,0.93,0,18721,2,0,0,1659
+176,"State House of Representatives District 16 (Vote For 1)","Mark N Willis","REP",7085,53.11,0,40528,2,0,0,133
+177,"State House of Representatives District 16 (Vote For 1)","Michael Turner Jr","DEM",6239,46.77,0,40528,2,0,0,133
+178,"State House of Representatives District 16 (Vote For 1)","WRITE-IN","NON",17,0.13,0,40528,2,0,0,133
+179,"State House of Representatives District 17 (Vote For 1)","Harry Cato","REP",12200,98.88,0,37306,1,0,1,2646
+180,"State House of Representatives District 17 (Vote For 1)","WRITE-IN","NON",138,1.12,0,37306,1,0,1,2646
+181,"State House of Representatives District 18 (Vote For 1)","Tommy Stringer","REP",13427,99.30,0,40542,1,0,0,3789
+182,"State House of Representatives District 18 (Vote For 1)","WRITE-IN","NON",95,0.70,0,40542,1,0,0,3789
+183,"State House of Representatives District 19 (Vote For 1)","Dwight A Loftis","REP",9205,98.58,0,35723,1,0,0,2616
+184,"State House of Representatives District 19 (Vote For 1)","WRITE-IN","NON",133,1.42,0,35723,1,0,0,2616
+185,"State House of Representatives District 20 (Vote For 1)","Dan Hamilton","REP",13750,98.98,0,39733,1,0,0,3510
+186,"State House of Representatives District 20 (Vote For 1)","WRITE-IN","NON",142,1.02,0,39733,1,0,0,3510
+187,"State House of Representatives District 21 (Vote For 1)","Bill Wylie","REP",18517,99.17,0,42646,1,0,0,4645
+188,"State House of Representatives District 21 (Vote For 1)","WRITE-IN","NON",155,0.83,0,42646,1,0,0,4645
+189,"State House of Representatives District 22 (Vote For 1)","Wendy Nanney","REP",11268,97.94,0,36768,1,0,0,3641
+190,"State House of Representatives District 22 (Vote For 1)","WRITE-IN","NON",237,2.06,0,36768,1,0,0,3641
+191,"State House of Representatives District 23 (Vote For 1)","Justin Alexander","REP",2492,23.78,0,33401,1,0,1,533
+192,"State House of Representatives District 23 (Vote For 1)","Chandra Dillard","DEM",7976,76.11,0,33401,1,0,1,533
+193,"State House of Representatives District 23 (Vote For 1)","WRITE-IN","NON",12,0.11,0,33401,1,0,1,533
+194,"State House of Representatives District 24 (Vote For 1)","Bruce W Bannister","REP",15064,98.94,0,42716,1,0,0,4303
+195,"State House of Representatives District 24 (Vote For 1)","WRITE-IN","NON",161,1.06,0,42716,1,0,0,4303
+196,"State House of Representatives District 25 (Vote For 1)","Rick Freeman","REP",2980,23.15,0,34587,1,0,0,526
+197,"State House of Representatives District 25 (Vote For 1)","Karl B Allen","DEM",9877,76.73,0,34587,1,0,0,526
+198,"State House of Representatives District 25 (Vote For 1)","WRITE-IN","NON",15,0.12,0,34587,1,0,0,526
+199,"State House of Representatives District 26 (Vote For 1)","Rex F Rice","REP",9371,99.17,0,40607,2,0,0,1814
+200,"State House of Representatives District 26 (Vote For 1)","WRITE-IN","NON",78,0.83,0,40607,2,0,0,1814
+201,"State House of Representatives District 27 (Vote For 1)","Garry R Smith","REP",14859,99.29,0,39113,1,0,0,4078
+202,"State House of Representatives District 27 (Vote For 1)","WRITE-IN","NON",107,0.71,0,39113,1,0,0,4078
+203,"State House of Representatives District 28 (Vote For 1)","Eric M Bedingfield","REP",11195,60.59,0,41938,1,0,0,848
+204,"State House of Representatives District 28 (Vote For 1)","Jonathan David Smith","DEM",7264,39.31,0,41938,1,0,0,848
+205,"State House of Representatives District 28 (Vote For 1)","WRITE-IN","NON",19,0.10,0,41938,1,0,0,848
+206,"State House of Representatives District 29 (Vote For 1)","Danny Stacy","REP",6507,46.63,0,40667,3,0,0,144
+207,"State House of Representatives District 29 (Vote For 1)","Dennis C Moss","DEM",7440,53.32,0,40667,3,0,0,144
+208,"State House of Representatives District 29 (Vote For 1)","Write-In","NON",7,0.05,0,40667,3,0,0,144
+209,"State House of Representatives District 30 (Vote For 1)","Bobby D Beattie","REP",5266,45.26,0,14618,1,0,0,421
+210,"State House of Representatives District 30 (Vote For 1)","Olin Phillips","DEM",6361,54.67,0,14618,1,0,0,421
+211,"State House of Representatives District 30 (Vote For 1)","Write-In","NON",9,0.08,0,14618,1,0,0,421
+212,"State House of Representatives District 31 (Vote For 1)","Harold Mitchell Jr","DEM",8138,99.68,0,27250,1,0,0,1276
+213,"State House of Representatives District 31 (Vote For 1)","Write-In","NON",26,0.32,0,27250,1,0,0,1276
+214,"State House of Representatives District 32 (Vote For 1)","Derham Cole Jr","REP",7505,54.44,0,31787,1,0,0,414
+215,"State House of Representatives District 32 (Vote For 1)","Will Rothschild","DEM",6273,45.50,0,31787,1,0,0,414
+216,"State House of Representatives District 32 (Vote For 1)","Write-In","NON",8,0.06,0,31787,1,0,0,414
+217,"State House of Representatives District 33 (Vote For 1)","Lanny Littlejohn","REP",8685,69.46,0,33867,2,0,0,99
+218,"State House of Representatives District 33 (Vote For 1)","Weldon Davis","DEM",3809,30.46,0,33867,2,0,0,99
+219,"State House of Representatives District 33 (Vote For 1)","Write-In","NON",9,0.07,0,33867,2,0,0,99
+220,"State House of Representatives District 34 (Vote For 1)","Mike Forrester","REP",10797,99.11,0,30057,1,0,0,5189
+221,"State House of Representatives District 34 (Vote For 1)","Write-In","NON",97,0.89,0,30057,1,0,0,5189
+222,"State House of Representatives District 35 (Vote For 1)","Keith Kelly","REP",13524,99.28,0,34012,1,0,0,3241
+223,"State House of Representatives District 35 (Vote For 1)","Write-In","NON",98,0.72,0,34012,1,0,0,3241
+224,"State House of Representatives District 36 (Vote For 1)","Rita Allison","REP",9816,99.14,0,27977,1,0,0,3609
+225,"State House of Representatives District 36 (Vote For 1)","Write-In","NON",85,0.86,0,27977,1,0,0,3609
+226,"State House of Representatives District 37 (Vote For 1)","Steve Parker","REP",7835,58.03,0,26660,1,0,0,431
+227,"State House of Representatives District 37 (Vote For 1)","Eric Hayler","DEM",5634,41.73,0,26660,1,0,0,431
+228,"State House of Representatives District 37 (Vote For 1)","Write-In","NON",32,0.24,0,26660,1,0,0,431
+229,"State House of Representatives District 38 (Vote For 1)","Joey Millwood","REP",8086,60.59,0,27757,1,0,0,563
+230,"State House of Representatives District 38 (Vote For 1)","Mark N Chambers","DEM",3752,28.12,0,27757,1,0,0,563
+231,"State House of Representatives District 38 (Vote For 1)","Write-In","NON",1507,11.29,0,27757,1,0,0,563
+232,"State House of Representatives District 39 (Vote For 1)","Marion B Frye","REP",9092,64.61,0,30669,2,0,0,192
+233,"State House of Representatives District 39 (Vote For 1)","Steve Cain","DEM",4964,35.27,0,30669,2,0,0,192
+234,"State House of Representatives District 39 (Vote For 1)","Write-In","NON",17,0.12,0,30669,2,0,0,192
+235,"State House of Representatives District 40 (Vote For 1)","Walt McLeod","DEM",12669,99.48,0,34024,2,0,0,814
+236,"State House of Representatives District 40 (Vote For 1)","Write-In","NON",66,0.52,0,34024,2,0,0,814
+237,"State House of Representatives District 41 (Vote For 1)","Sean Schaeffner","REP",2806,19.75,0,19582,2,0,0,169
+238,"State House of Representatives District 41 (Vote For 1)","Boyd Brown","DEM",11341,79.80,0,19582,2,0,0,169
+239,"State House of Representatives District 41 (Vote For 1)","WRITE-IN","NON",64,0.45,0,19582,2,0,0,169
+240,"State House of Representatives District 42 (Vote For 1)","Mike Anthony","DEM",11758,98.05,0,29181,2,0,0,307
+241,"State House of Representatives District 42 (Vote For 1)","Write-In","NON",234,1.95,0,29181,2,0,0,307
+242,"State House of Representatives District 43 (Vote For 1)","Greg Delleney","REP",10253,99.46,0,36305,2,0,0,2645
+243,"State House of Representatives District 43 (Vote For 1)","WRITE-IN","NON",56,0.54,0,36305,2,0,0,2645
+244,"State House of Representatives District 44 (Vote For 1)","James M Neal","DEM",10958,99.59,0,17257,1,0,0,2254
+245,"State House of Representatives District 44 (Vote For 1)","Write-In","NON",45,0.41,0,17257,1,0,0,2254
+246,"State House of Representatives District 45 (Vote For 1)","Deborah Long","REP",11071,56.71,0,42818,2,0,2,613
+247,"State House of Representatives District 45 (Vote For 1)","Fred Thomas","DEM",8436,43.21,0,42818,2,0,2,613
+248,"State House of Representatives District 45 (Vote For 1)","Write-In","NON",14,0.07,0,42818,2,0,2,613
+249,"State House of Representatives District 46 (Vote For 1)","Gary Simrill","REP",10864,64.76,0,32605,1,0,2,574
+250,"State House of Representatives District 46 (Vote For 1)","Herb Crump","DEM",5884,35.08,0,32605,1,0,2,574
+251,"State House of Representatives District 46 (Vote For 1)","Write-in","NON",27,0.16,0,32605,1,0,2,574
+252,"State House of Representatives District 47 (Vote For 1)","Herb Kirsh","DEM",11254,98.74,0,31168,1,0,3,4456
+253,"State House of Representatives District 47 (Vote For 1)","Write-in","NON",144,1.26,0,31168,1,0,3,4456
+254,"State House of Representatives District 48 (Vote For 1)","Carl L Gullick","REP",22267,99.30,0,44122,1,0,0,6015
+255,"State House of Representatives District 48 (Vote For 1)","Write-in","NON",158,0.70,0,44122,1,0,0,6015
+256,"State House of Representatives District 49 (Vote For 1)","Marvin Rogers","REP",4429,32.09,0,30044,1,0,0,662
+257,"State House of Representatives District 49 (Vote For 1)","John R King","DEM",9368,67.87,0,30044,1,0,0,662
+258,"State House of Representatives District 49 (Vote For 1)","Write-in","NON",5,0.04,0,30044,1,0,0,662
+259,"State House of Representatives District 50 (Vote For 1)","Grady Brown","DEM",12462,99.43,0,27434,2,0,0,1326
+260,"State House of Representatives District 50 (Vote For 1)","Write-In","NON",72,0.57,0,27434,2,0,0,1326
+261,"State House of Representatives District 51 (Vote For 1)","David Weeks","DEM",11855,99.81,0,22350,1,0,0,1604
+262,"State House of Representatives District 51 (Vote For 1)","Write-In","NON",23,0.19,0,22350,1,0,0,1604
+263,"State House of Representatives District 52 (Vote For 1)","Laurie Slade Funderburk","DEM",13022,99.45,0,19838,1,0,0,3683
+264,"State House of Representatives District 52 (Vote For 1)","Write-In","NON",72,0.55,0,19838,1,0,0,3683
+265,"State House of Representatives District 53 (Vote For 1)","Ted Martin Vick","DEM",9650,99.48,0,14894,1,0,0,2365
+266,"State House of Representatives District 53 (Vote For 1)","Write-In","NON",50,0.52,0,14894,1,0,0,2365
+267,"State House of Representatives District 54 (Vote For 1)","Douglas Jennings Jr","DEM",10535,99.15,0,14541,2,0,0,195
+268,"State House of Representatives District 54 (Vote For 1)","Write-In","NON",90,0.85,0,14541,2,0,0,195
+269,"State House of Representatives District 55 (Vote For 1)","Jackie E Hayes","DEM",11691,98.98,0,27924,2,0,0,2298
+270,"State House of Representatives District 55 (Vote For 1)","Write-In","NON",121,1.02,0,27924,2,0,0,2298
+271,"State House of Representatives District 56 (Vote For 1)","Denny W Neilson","DEM",9952,99.71,0,23412,2,0,0,365
+272,"State House of Representatives District 56 (Vote For 1)","Write-In","NON",29,0.29,0,23412,2,0,0,365
+273,"State House of Representatives District 57 (Vote For 1)","Jim Battle","DEM",12048,99.79,0,14518,1,0,0,1814
+274,"State House of Representatives District 57 (Vote For 1)","Write-In","NON",25,0.21,0,14518,1,0,0,1814
+275,"State House of Representatives District 58 (Vote For 1)","Liston D Barfield","REP",7946,58.13,0,27137,1,0,0,402
+276,"State House of Representatives District 58 (Vote For 1)","Fonzie Lewis","DEM",5716,41.82,0,27137,1,0,0,402
+277,"State House of Representatives District 58 (Vote For 1)","Write-In","NON",7,0.05,0,27137,1,0,0,402
+278,"State House of Representatives District 59 (Vote For 1)","Terry Alexander","DEM",10869,99.62,0,30218,2,0,0,2249
+279,"State House of Representatives District 59 (Vote For 1)","WRITE-IN","NON",41,0.38,0,30218,2,0,0,2249
+280,"State House of Representatives District 60 (Vote For 1)","Phillip Lowe","REP",9095,57.94,0,42088,2,0,0,327
+281,"State House of Representatives District 60 (Vote For 1)","Zackery Cooper","DEM",6596,42.02,0,42088,2,0,0,327
+282,"State House of Representatives District 60 (Vote For 1)","WRITE-IN","NON",7,0.04,0,42088,2,0,0,327
+283,"State House of Representatives District 61 (Vote For 1)","Lester Branham Jr","DEM",9323,99.67,0,25987,1,0,0,3183
+284,"State House of Representatives District 61 (Vote For 1)","WRITE-IN","NON",31,0.33,0,25987,1,0,0,3183
+285,"State House of Representatives District 62 (Vote For 1)","Robert Q Williams","DEM",11222,99.69,0,34262,2,0,1,2494
+286,"State House of Representatives District 62 (Vote For 1)","Write-In","NON",35,0.31,0,34262,2,0,1,2494
+287,"State House of Representatives District 63 (Vote For 1)","Kris Crawford","REP",11941,65.72,0,30097,1,0,0,548
+288,"State House of Representatives District 63 (Vote For 1)","Barry Wingard","DEM",6217,34.22,0,30097,1,0,0,548
+289,"State House of Representatives District 63 (Vote For 1)","WRITE-IN","NON",12,0.07,0,30097,1,0,0,548
+290,"State House of Representatives District 64 (Vote For 1)","Britton S Pruett","REP",3684,24.55,0,21933,2,0,0,425
+291,"State House of Representatives District 64 (Vote For 1)","Cathy Harvin","DEM",11311,75.39,0,21933,2,0,0,425
+292,"State House of Representatives District 64 (Vote For 1)","Write-In","NON",9,0.06,0,21933,2,0,0,425
+293,"State House of Representatives District 65 (Vote For 1)","Jay Lucas","REP",9423,99.62,0,33771,4,0,0,474
+294,"State House of Representatives District 65 (Vote For 1)","Write-In","NON",36,0.38,0,33771,4,0,0,474
+295,"State House of Representatives District 66 (Vote For 1)","Tim Hawkins","REP",3363,23.43,0,19715,1,0,1,568
+296,"State House of Representatives District 66 (Vote For 1)","Gilda Cobb-Hunter","DEM",10986,76.53,0,19715,1,0,1,568
+297,"State House of Representatives District 66 (Vote For 1)","Write-In","NON",6,0.04,0,19715,1,0,1,568
+298,"State House of Representatives District 67 (Vote For 1)","Murrell Smith","REP",11134,99.59,0,29394,2,0,0,499
+299,"State House of Representatives District 67 (Vote For 1)","Write-In","NON",46,0.41,0,29394,2,0,0,499
+300,"State House of Representatives District 68 (Vote For 1)","Thad Viers","REP",12449,98.47,0,31543,1,0,0,4381
+301,"State House of Representatives District 68 (Vote For 1)","Write-In","NON",193,1.53,0,31543,1,0,0,4381
+302,"State House of Representatives District 69 (Vote For 1)","Ted Pitts","REP",15233,99.33,0,36960,1,0,0,3399
+303,"State House of Representatives District 69 (Vote For 1)","Write-In","NON",102,0.67,0,36960,1,0,0,3399
+304,"State House of Representatives District 70 (Vote For 1)","Joe Neal","DEM",10714,99.69,0,58038,2,0,0,419
+305,"State House of Representatives District 70 (Vote For 1)","WRITE-IN","NON",33,0.31,0,58038,2,0,0,419
+306,"State House of Representatives District 71 (Vote For 1)","Nathan Ballentine","REP",17798,99.30,0,70033,2,0,0,80
+307,"State House of Representatives District 71 (Vote For 1)","Write-In","NON",125,0.70,0,70033,2,0,0,80
+308,"State House of Representatives District 72 (Vote For 1)","James Smith","DEM",10028,99.06,0,44571,1,0,0,2335
+309,"State House of Representatives District 72 (Vote For 1)","WRITE-IN","NON",95,0.94,0,44571,1,0,0,2335
+310,"State House of Representatives District 73 (Vote For 1)","Chris Hart","DEM",10608,99.75,0,43597,1,0,0,1216
+311,"State House of Representatives District 73 (Vote For 1)","WRITE-IN","NON",27,0.25,0,43597,1,0,0,1216
+312,"State House of Representatives District 74 (Vote For 1)","Antonio Williams","GRN",1012,9.03,0,46217,1,0,0,1475
+313,"State House of Representatives District 74 (Vote For 1)","J Todd Rutherford","DEM",10154,90.60,0,46217,1,0,0,1475
+314,"State House of Representatives District 74 (Vote For 1)","WRITE-IN","NON",42,0.37,0,46217,1,0,0,1475
+315,"State House of Representatives District 75 (Vote For 1)","Jim Harrison","REP",11696,98.11,0,48607,1,0,0,3551
+316,"State House of Representatives District 75 (Vote For 1)","WRITE-IN","NON",225,1.89,0,48607,1,0,0,3551
+317,"State House of Representatives District 76 (Vote For 1)","Victor Kocher","LIB",1335,9.42,0,52751,1,0,0,2042
+318,"State House of Representatives District 76 (Vote For 1)","Leon Howard","DEM",12810,90.42,0,52751,1,0,0,2042
+319,"State House of Representatives District 76 (Vote For 1)","WRITE-IN","NON",23,0.16,0,52751,1,0,0,2042
+320,"State House of Representatives District 77 (Vote For 1)","Michael Koska","REP",5799,29.77,0,51613,1,0,0,646
+321,"State House of Representatives District 77 (Vote For 1)","Joe McEachern","DEM",13655,70.11,0,51613,1,0,0,646
+322,"State House of Representatives District 77 (Vote For 1)","WRITE-IN","NON",23,0.12,0,51613,1,0,0,646
+323,"State House of Representatives District 78 (Vote For 1)","Joan Brady","REP",11159,98.67,0,48540,1,0,0,5177
+324,"State House of Representatives District 78 (Vote For 1)","WRITE-IN","NON",150,1.33,0,48540,1,0,0,5177
+325,"State House of Representatives District 79 (Vote For 1)","David Herndon","REP",11733,45.95,0,62722,2,0,0,256
+326,"State House of Representatives District 79 (Vote For 1)","Anton Gunn","DEM",13766,53.92,0,62722,2,0,0,256
+327,"State House of Representatives District 79 (Vote For 1)","Write-In","NON",33,0.13,0,62722,2,0,0,256
+328,"State House of Representatives District 80 (Vote For 1)","Jimmy C Bales","DEM",11758,99.41,0,47701,1,0,0,2949
+329,"State House of Representatives District 80 (Vote For 1)","WRITE-IN","NON",70,0.59,0,47701,1,0,0,2949
+330,"State House of Representatives District 81 (Vote For 1)","Tom Young","REP",14187,99.04,0,33247,1,0,0,3823
+331,"State House of Representatives District 81 (Vote For 1)","WRITE-IN","NON",138,0.96,0,33247,1,0,0,3823
+332,"State House of Representatives District 82 (Vote For 1)","William Bill Clyburn","DEM",10965,99.07,0,29647,2,0,0,981
+333,"State House of Representatives District 82 (Vote For 1)","WRITE-IN","NON",103,0.93,0,29647,2,0,0,981
+334,"State House of Representatives District 83 (Vote For 1)","Don Smith","REP",11124,71.56,0,33817,2,0,0,470
+335,"State House of Representatives District 83 (Vote For 1)","Judy Hamilton","DEM",4413,28.39,0,33817,2,0,0,470
+336,"State House of Representatives District 83 (Vote For 1)","WRITE-IN","NON",9,0.06,0,33817,2,0,0,470
+337,"State House of Representatives District 84 (Vote For 1)","James Roland Smith","REP",8875,64.02,0,28187,1,0,0,462
+338,"State House of Representatives District 84 (Vote For 1)","Russell W Curry","DEM",4983,35.94,0,28187,1,0,0,462
+339,"State House of Representatives District 84 (Vote For 1)","WRITE-IN","NON",5,0.04,0,28187,1,0,0,462
+340,"State House of Representatives District 85 (Vote For 1)","Chip Huggins","REP",13122,69.43,0,34786,1,0,0,529
+341,"State House of Representatives District 85 (Vote For 1)","Jim Nelson","DEM",5769,30.52,0,34786,1,0,0,529
+342,"State House of Representatives District 85 (Vote For 1)","Write-In","NON",9,0.05,0,34786,1,0,0,529
+343,"State House of Representatives District 86 (Vote For 1)","Jim Stewart","REP",12271,99.41,0,32726,1,0,0,5165
+344,"State House of Representatives District 86 (Vote For 1)","WRITE-IN","NON",73,0.59,0,32726,1,0,0,5165
+345,"State House of Representatives District 87 (Vote For 1)","Nikki Haley","REP",17043,83.12,0,38885,1,0,0,530
+346,"State House of Representatives District 87 (Vote For 1)","Edgar Gomez","DEM",3446,16.81,0,38885,1,0,0,530
+347,"State House of Representatives District 87 (Vote For 1)","Write-In","NON",16,0.08,0,38885,1,0,0,530
+348,"State House of Representatives District 88 (Vote For 1)","Mac Toole","REP",11438,99.42,0,31844,1,0,0,3057
+349,"State House of Representatives District 88 (Vote For 1)","Write-In","NON",67,0.58,0,31844,1,0,0,3057
+350,"State House of Representatives District 89 (Vote For 1)","Kenny Bingham","REP",10370,99.13,0,31488,1,0,0,3322
+351,"State House of Representatives District 89 (Vote For 1)","Write-In","NON",91,0.87,0,31488,1,0,0,3322
+352,"State House of Representatives District 90 (Vote For 1)","B Sellers","DEM",9708,99.09,0,24387,3,0,0,1335
+353,"State House of Representatives District 90 (Vote For 1)","WRITE-IN","NON",89,0.91,0,24387,3,0,0,1335
+354,"State House of Representatives District 91 (Vote For 1)","Lonnie Hosey","DEM",10241,99.44,0,13998,2,0,0,650
+355,"State House of Representatives District 91 (Vote For 1)","Write-In","NON",58,0.56,0,13998,2,0,0,650
+356,"State House of Representatives District 92 (Vote For 1)","Joe Daning","REP",11996,99.27,0,26415,1,0,0,0
+357,"State House of Representatives District 92 (Vote For 1)","Write-In","NON",88,0.73,0,26415,1,0,0,0
+358,"State House of Representatives District 93 (Vote For 1)","Harry L Ott Jr","DEM",12440,99.31,0,40412,3,0,0,1251
+359,"State House of Representatives District 93 (Vote For 1)","Write-In","NON",86,0.69,0,40412,3,0,0,1251
+360,"State House of Representatives District 94 (Vote For 1)","Jenny Horne","REP",11856,98.95,0,56584,2,0,0,732
+361,"State House of Representatives District 94 (Vote For 1)","WRITE-IN","",126,1.05,0,56584,2,0,0,732
+362,"State House of Representatives District 95 (Vote For 1)","Jerry N Govan Jr","DEM",11394,99.09,0,20620,1,0,0,2352
+363,"State House of Representatives District 95 (Vote For 1)","Write-In","NON",105,0.91,0,20620,1,0,0,2352
+364,"State House of Representatives District 96 (Vote For 1)","Kit Spires","REP",9834,99.23,0,47033,2,0,0,573
+365,"State House of Representatives District 96 (Vote For 1)","WRITE-IN","NON",76,0.77,0,47033,2,0,0,573
+366,"State House of Representatives District 97 (Vote For 1)","George Bailey","REP",7503,45.72,0,21507,1,0,1,522
+367,"State House of Representatives District 97 (Vote For 1)","Patsy G Knight","DEM",8895,54.20,0,21507,1,0,1,522
+368,"State House of Representatives District 97 (Vote For 1)","Write-In","NON",12,0.07,0,21507,1,0,1,522
+369,"State House of Representatives District 98 (Vote For 1)","Annette D Young","REP",14446,99.01,0,26009,1,0,0,5222
+370,"State House of Representatives District 98 (Vote For 1)","Write-In","NON",145,0.99,0,26009,1,0,0,5222
+371,"State House of Representatives District 99 (Vote For 1)","Jim Merrill","REP",11294,99.23,0,60970,2,0,0,0
+372,"State House of Representatives District 99 (Vote For 1)","Write-In","NON",88,0.77,0,60970,2,0,0,0
+373,"State House of Representatives District 100 (Vote For 1)","C David Umphlett Jr","REP",8639,99.48,0,29575,1,0,0,0
+374,"State House of Representatives District 100 (Vote For 1)","Write-In","NON",45,0.52,0,29575,1,0,0,0
+375,"State House of Representatives District 101 (Vote For 1)","Kenneth Ken Kennedy","DEM",11610,99.00,0,15762,1,0,0,2293
+376,"State House of Representatives District 101 (Vote For 1)","Write-In","NON",117,1.00,0,15762,1,0,0,2293
+377,"State House of Representatives District 102 (Vote For 1)","Joe Jefferson Jr","DEM",11447,99.10,0,28158,1,0,0,0
+378,"State House of Representatives District 102 (Vote For 1)","Write-In","NON",104,0.90,0,28158,1,0,0,0
+379,"State House of Representatives District 103 (Vote For 1)","Carl L Anderson","DEM",11064,99.78,0,25292,2,0,0,3041
+380,"State House of Representatives District 103 (Vote For 1)","Write-In","NON",24,0.22,0,25292,2,0,0,3041
+381,"State House of Representatives District 104 (Vote For 1)","Tracy R Edge","REP",12803,81.48,0,32256,1,0,0,3489
+382,"State House of Representatives District 104 (Vote For 1)","Patricia Matthews","CON",2883,18.35,0,32256,1,0,0,3489
+383,"State House of Representatives District 104 (Vote For 1)","Write-In","NON",28,0.18,0,32256,1,0,0,3489
+384,"State House of Representatives District 105 (Vote For 1)","George M Hearn","REP",14831,99.31,0,34272,1,0,0,4953
+385,"State House of Representatives District 105 (Vote For 1)","Write-In","NON",103,0.69,0,34272,1,0,0,4953
+386,"State House of Representatives District 106 (Vote For 1)","Nelson Hardwick","REP",14774,99.47,0,33631,1,0,0,5312
+387,"State House of Representatives District 106 (Vote For 1)","Write-In","NON",79,0.53,0,33631,1,0,0,5312
+388,"State House of Representatives District 107 (Vote For 1)","Alan Clemmons","REP",9975,99.19,0,25549,1,0,0,3658
+389,"State House of Representatives District 107 (Vote For 1)","Write-In","NON",81,0.81,0,25549,1,0,0,3658
+390,"State House of Representatives District 108 (Vote For 1)","Jill Kelso","REP",9391,46.87,0,58673,2,0,0,145
+391,"State House of Representatives District 108 (Vote For 1)","Vida Miller","DEM",10640,53.10,0,58673,2,0,0,145
+392,"State House of Representatives District 108 (Vote For 1)","WRITE-IN","",7,0.03,0,58673,2,0,0,145
+393,"State House of Representatives District 109 (Vote For 1)","Steven Smith","REP",2426,21.53,0,41565,1,0,0,613
+394,"State House of Representatives District 109 (Vote For 1)","David Mack III","DEM",8834,78.41,0,41565,1,0,0,613
+395,"State House of Representatives District 109 (Vote For 1)","WRITE-IN","",6,0.05,0,41565,1,0,0,613
+396,"State House of Representatives District 110 (Vote For 1)","Chip Limehouse","REP",12746,99.07,0,46663,1,0,0,4174
+397,"State House of Representatives District 110 (Vote For 1)","WRITE-IN","",120,0.93,0,46663,1,0,0,4174
+398,"State House of Representatives District 111 (Vote For 1)","Wendell G Gilliard","DEM",10783,99.15,0,41801,1,0,0,2089
+399,"State House of Representatives District 111 (Vote For 1)","WRITE-IN","",92,0.85,0,41801,1,0,0,2089
+400,"State House of Representatives District 112 (Vote For 1)","Mike Sottile","REP",17072,99.04,0,51285,1,0,0,5311
+401,"State House of Representatives District 112 (Vote For 1)","WRITE-IN","",166,0.96,0,51285,1,0,0,5311
+402,"State House of Representatives District 113 (Vote For 1)","J Seth Whipper","DEM",8042,99.41,0,41014,1,0,0,1735
+403,"State House of Representatives District 113 (Vote For 1)","WRITE-IN","",48,0.59,0,41014,1,0,0,1735
+404,"State House of Representatives District 114 (Vote For 1)","Bobby Harrell","REP",12940,99.04,0,53827,2,0,0,4208
+405,"State House of Representatives District 114 (Vote For 1)","WRITE-IN","",126,0.96,0,53827,2,0,0,4208
+406,"State House of Representatives District 115 (Vote For 1)","Wallace B Scarborough","REP",8854,49.32,0,47205,1,0,0,587
+407,"State House of Representatives District 115 (Vote For 1)","Anne Peterson Hutto","DEM",9065,50.49,0,47205,1,0,0,587
+408,"State House of Representatives District 115 (Vote For 1)","WRITE-IN","",34,0.19,0,47205,1,0,0,587
+409,"State House of Representatives District 116 (Vote For 1)","Robert L Brown","DEM",11897,99.17,0,51235,2,0,0,3842
+410,"State House of Representatives District 116 (Vote For 1)","WRITE-IN","",99,0.83,0,51235,2,0,0,3842
+411,"State House of Representatives District 117 (Vote For 1)","Tim Scott","REP",9080,99.27,0,59827,2,0,0,0
+412,"State House of Representatives District 117 (Vote For 1)","Write-In","NON",67,0.73,0,59827,2,0,0,0
+413,"State House of Representatives District 118 (Vote For 1)","Bill Herbkersman","REP",19487,99.24,0,40626,1,0,0,5158
+414,"State House of Representatives District 118 (Vote For 1)","WRITE-IN","NON",150,0.76,0,40626,1,0,0,5158
+415,"State House of Representatives District 119 (Vote For 1)","Chris H Cannon","REP",7251,40.95,0,47000,1,0,0,694
+416,"State House of Representatives District 119 (Vote For 1)","Leon Stavrinakis","DEM",10432,58.92,0,47000,1,0,0,694
+417,"State House of Representatives District 119 (Vote For 1)","WRITE-IN","",22,0.12,0,47000,1,0,0,694
+418,"State House of Representatives District 120 (Vote For 1)","Bill Bowers","DEM",11363,99.55,0,21893,2,0,1,2736
+419,"State House of Representatives District 120 (Vote For 1)","Write-In","NON",51,0.45,0,21893,2,0,1,2736
+420,"State House of Representatives District 121 (Vote For 1)","N Bonnie Adams","REP",3175,28.88,0,34439,2,0,0,347
+421,"State House of Representatives District 121 (Vote For 1)","Kenneth F Hodges","DEM",7808,71.03,0,34439,2,0,0,347
+422,"State House of Representatives District 121 (Vote For 1)","WRITE-IN","NON",10,0.09,0,34439,2,0,0,347
+423,"State House of Representatives District 122 (Vote For 1)","Curtis Brantley","DEM",10665,99.48,0,36329,3,0,0,55
+424,"State House of Representatives District 122 (Vote For 1)","WRITE-IN","NON",56,0.52,0,36329,3,0,0,55
+425,"State House of Representatives District 123 (Vote For 1)","Richard Chalk","REP",13961,98.79,0,33692,1,0,0,2983
+426,"State House of Representatives District 123 (Vote For 1)","WRITE-IN","NON",171,1.21,0,33692,1,0,0,2983
+427,"State House of Representatives District 124 (Vote For 1)","Shannon Erickson","REP",9824,58.00,0,32036,1,0,0,564
+428,"State House of Representatives District 124 (Vote For 1)","Jim Brown","DEM",7089,41.86,0,32036,1,0,0,564
+429,"State House of Representatives District 124 (Vote For 1)","WRITE-IN","NON",24,0.14,0,32036,1,0,0,564
+430,"Solicitor Circuit 1 (Vote For 1)","Benjy Lafond","REP",34645,35.77,0,101309,3,0,0,279
+431,"Solicitor Circuit 1 (Vote For 1)","David M Pascoe","DEM",62159,64.19,0,101309,3,0,0,279
+432,"Solicitor Circuit 1 (Vote For 1)","Write-In","NON",38,0.04,0,101309,3,0,0,279
+433,"Solicitor Circuit 2 (Vote For 1)","Strom Thurmond Jr","REP",60713,99.60,0,87323,3,0,0,18609
+434,"Solicitor Circuit 2 (Vote For 1)","WRITE-IN","NON",241,0.40,0,87323,3,0,0,18609
+435,"Solicitor Circuit 4 (Vote For 1)","Will Rogers","DEM",55918,99.77,0,70789,4,0,0,3010
+436,"Solicitor Circuit 4 (Vote For 1)","Write-In","NON",128,0.23,0,70789,4,0,0,3010
+437,"Solicitor Circuit 7 (Vote For 1)","Trey Gowdy","REP",96956,99.55,0,131263,2,0,0,5278
+438,"Solicitor Circuit 7 (Vote For 1)","Write-In","NON",436,0.45,0,131263,2,0,0,5278
+439,"Solicitor Circuit 8 (Vote For 1)","Jerry W Peace","REP",42840,52.84,0,84400,4,0,0,507
+440,"Solicitor Circuit 8 (Vote For 1)","Robert Tinsley","DEM",38174,47.08,0,84400,4,0,0,507
+441,"Solicitor Circuit 8 (Vote For 1)","Write-In","NON",61,0.08,0,84400,4,0,0,507
+442,"Solicitor Circuit 9 (Vote For 1)","Scarlett A Wilson","REP",142416,99.38,0,221606,2,0,0,0
+443,"Solicitor Circuit 9 (Vote For 1)","Write-In","NON",883,0.62,0,221606,2,0,0,0
+444,"Solicitor Circuit 10 (Vote For 1)","Chrissy Adams","REP",83593,99.39,0,106278,2,0,0,16560
+445,"Solicitor Circuit 10 (Vote For 1)","Write-In","NON",513,0.61,0,106278,2,0,0,16560
+446,"Solicitor Circuit 11 (Vote For 1)","Donald V Myers","REP",104512,99.53,0,136078,4,0,0,4382
+447,"Solicitor Circuit 11 (Vote For 1)","Write-In","NON",491,0.47,0,136078,4,0,0,4382
+448,"Solicitor Circuit 14 (Vote For 1)","Duffie Stone","REP",69071,99.43,0,109480,5,0,0,2383
+449,"Solicitor Circuit 14 (Vote For 1)","Write-In","NON",395,0.57,0,109480,5,0,0,2383
+450,"Solicitor Circuit 16 (Vote For 1)","Kevin Brackett","REP",61243,60.22,0,108108,2,0,0,877
+451,"Solicitor Circuit 16 (Vote For 1)","Phillip W Jamieson","DEM",40409,39.74,0,108108,2,0,0,877
+452,"Solicitor Circuit 16 (Vote For 1)","WRITE-IN","NON",43,0.04,0,108108,2,0,0,877
+453,"Amendment No. 1 (Vote For 1)","Yes","NON",906545,52.40,0,1941268,46,0,45,1724
+454,"Amendment No. 1 (Vote For 1)","No","NON",823599,47.60,0,1941268,46,0,45,1724
+455,"Amendment No. 2 (Vote For 1)","Yes","NON",727918,41.85,0,1941268,46,0,0,1336
+456,"Amendment No. 2 (Vote For 1)","No","NON",1011381,58.15,0,1941268,46,0,0,1336
+457,"Amendment No. 3 (Vote For 1)","Yes","NON",748232,43.58,0,1941268,46,0,0,1467
+458,"Amendment No. 3 (Vote For 1)","No","NON",968853,56.42,0,1941268,46,0,0,1467
+459,"Straight Party (Vote For 1)","Green","GRN",6075,0.79,0,454807,43,0,0,5764
+460,"Straight Party (Vote For 1)","Republican","REP",362980,47.36,0,454807,43,0,0,5764
+461,"Straight Party (Vote For 1)","Libertarian","LIB",3933,0.51,0,454807,43,0,0,5764
+462,"Straight Party (Vote For 1)","Democratic","DEM",390256,50.91,0,454807,43,0,0,5764
+463,"Straight Party (Vote For 1)","Constitution","CON",3262,0.43,0,454807,43,0,0,5764
+464,"Straight Party (Vote For 1)","Independence","IND",1303,3.90,0,454807,1,0,2,41077
+465,"Straight Party (Vote For 1)","Green","GRN",103,0.31,0,454807,1,0,2,41077
+466,"Straight Party (Vote For 1)","Republican","REP",19222,57.61,0,454807,1,0,2,41077
+467,"Straight Party (Vote For 1)","Libertarian","LIB",131,0.39,0,454807,1,0,2,41077
+468,"Straight Party (Vote For 1)","Democratic","DEM",12490,37.43,0,454807,1,0,2,41077
+469,"Straight Party (Vote For 1)","Constitution","CON",119,0.36,0,454807,1,0,2,41077
+470,"Straight Party (Vote For 1)","Green","GRN",448,0.54,0,454807,1,0,0,81774
+471,"Straight Party (Vote For 1)","Republican","REP",21855,26.38,0,454807,1,0,0,81774
+472,"Straight Party (Vote For 1)","Libertarian","LIB",330,0.40,0,454807,1,0,0,81774
+473,"Straight Party (Vote For 1)","Democratic","DEM",59717,72.08,0,454807,1,0,0,81774
+474,"Straight Party (Vote For 1)","Constitution","CON",182,0.22,0,454807,1,0,0,81774
+475,"Straight Party (Vote For 1)","United Citizens","UNC",314,0.38,0,454807,1,0,0,81774
+476,"Straight Party (Vote For 1)","Green","GRN",781,1.02,0,454807,1,0,0,71261
+477,"Straight Party (Vote For 1)","Independence","IND",0,0.00,0,454807,1,0,0,71261
+478,"Straight Party (Vote For 1)","Republican","REP",30900,40.39,0,454807,1,0,0,71261
+479,"Straight Party (Vote For 1)","Libertarian","LIB",400,0.52,0,454807,1,0,0,71261
+480,"Straight Party (Vote For 1)","Democratic","DEM",44239,57.82,0,454807,1,0,0,71261
+481,"Straight Party (Vote For 1)","Constitution","CON",191,0.25,0,454807,1,0,0,71261
+482,"Straight Party (Vote For 1)","United Citizens","UNC",0,0.00,0,454807,1,0,0,71261
+483,"Anderson/Greenville - School Trustee District 2 Area 2 (Vote For 2)","Brenda Page Cooley","NON",4513,51.59,0,40352,2,0,0,8728
+484,"Anderson/Greenville - School Trustee District 2 Area 2 (Vote For 2)","Kenneth B Heller","NON",4202,48.03,0,40352,2,0,0,8728
+485,"Anderson/Greenville - School Trustee District 2 Area 2 (Vote For 2)","Write-In","NON",33,0.38,0,40352,2,0,0,8728
+486,"Greenville/Laurens - School Trustee District 27 (Vote For 1)","Crystal Ball O'Connor","NON",11740,98.70,0,48134,2,0,0,8559
+487,"Greenville/Laurens - School Trustee District 27 (Vote For 1)","WRITE-IN","NON",155,1.30,0,48134,2,0,0,8559
+488,"Lexington/Richland - School District 5 Referendum (Vote For 1)","In favor of the question","NON",26289,57.93,0,89630,2,0,0,1433
+489,"Lexington/Richland - School District 5 Referendum (Vote For 1)","Opposed to the question","NON",19094,42.07,0,89630,2,0,0,1433
+490,"Aiken/Saluda - School Board District Seat 1 (Vote For 1)","John Bass","PET",2620,64.58,0,24437,2,0,0,2373
+491,"Aiken/Saluda - School Board District Seat 1 (Vote For 1)","Frances Alberta Williams","PET",1428,35.20,0,24437,2,0,0,2373
+492,"Aiken/Saluda - School Board District Seat 1 (Vote For 1)","WRITE-IN","NON",9,0.22,0,24437,2,0,0,2373
+493,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Craig A Caughman","NON",2446,17.65,0,25502,2,0,0,6817
+494,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Leon Drafts","NON",2325,16.77,0,25502,2,0,0,6817
+495,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Randy Fox","NON",2486,17.94,0,25502,2,0,0,6817
+496,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Olin E Gambrell III","NON",1184,8.54,0,25502,2,0,0,6817
+497,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Mike Goff","NON",1865,13.46,0,25502,2,0,0,6817
+498,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Ralph Shealy Kennedy Jr","NON",2391,17.25,0,25502,2,0,0,6817
+499,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Larry S Thomas","NON",1135,8.19,0,25502,2,0,0,6817
+500,"Lexington/Saluda - School Trustee 3 District 3 (Vote For 4)","Write-In","NON",29,0.21,0,25502,2,0,0,6817
+501,"Brushy Creek Watershed District Commissioners (Vote For 1)","Adelaide Gantt","NON",1685,42.35,0,30938,2,0,0,1727
+502,"Brushy Creek Watershed District Commissioners (Vote For 1)","Eric McConnell","NON",2289,57.53,0,30938,2,0,0,1727
+503,"Brushy Creek Watershed District Commissioners (Vote For 1)","Write-In","NON",5,0.13,0,30938,2,0,0,1727
+504,"Little Lynches Creek Watershed District Commissioners (Vote For 3)","Ernest Huggins","NON",1299,40.54,0,16748,2,0,0,933
+505,"Little Lynches Creek Watershed District Commissioners (Vote For 3)","Elizabeth M Hunter","NON",1102,34.39,0,16748,2,0,0,933
+506,"Little Lynches Creek Watershed District Commissioners (Vote For 3)","Olin Jones","NON",799,24.94,0,16748,2,0,0,933
+507,"Little Lynches Creek Watershed District Commissioners (Vote For 3)","Write-In","NON",4,0.12,0,16748,2,0,0,933
+508,"Rabon Creek Watershed District Commissioner (Vote For 3)","Bobby L Balcombe","NON",2450,34.02,0,38209,2,0,0,3954
+509,"Rabon Creek Watershed District Commissioner (Vote For 3)","Tommy Huffman","NON",2599,36.09,0,38209,2,0,0,3954
+510,"Rabon Creek Watershed District Commissioner (Vote For 3)","Roosevelt Lancaster","NON",2132,29.60,0,38209,2,0,0,3954
+511,"Rabon Creek Watershed District Commissioner (Vote For 3)","WRITE-IN","NON",21,0.29,0,38209,2,0,0,3954
+512,"Rocky Creek Watershed District Commissioners (Vote For 3)","H Keith McDonald","NON",1553,36.29,0,12384,2,0,0,6521
+513,"Rocky Creek Watershed District Commissioners (Vote For 3)","Oscar L Buddy Peay","NON",1485,34.70,0,12384,2,0,0,6521
+514,"Rocky Creek Watershed District Commissioners (Vote For 3)","Walker A Revels","NON",1235,28.86,0,12384,2,0,0,6521
+515,"Rocky Creek Watershed District Commissioners (Vote For 3)","WRITE-IN","NON",7,0.16,0,12384,2,0,0,6521
+516,"Thicketty Creek Watershed Commissioners (Vote For 3)","Earby Cash","NON",2231,32.31,0,26980,2,0,0,9161
+517,"Thicketty Creek Watershed Commissioners (Vote For 3)","Jack E McAbee","NON",2773,40.15,0,26980,2,0,0,9161
+518,"Thicketty Creek Watershed Commissioners (Vote For 3)","Robert J Perrine","NON",1875,27.15,0,26980,2,0,0,9161
+519,"Thicketty Creek Watershed Commissioners (Vote For 3)","Write-In","NON",27,0.39,0,26980,2,0,0,9161
+520,"Three & Twenty Watershed District Commissioners (Vote For 3)","J Mark Bishop","NON",2040,35.44,0,25135,2,0,0,6510
+521,"Three & Twenty Watershed District Commissioners (Vote For 3)","Phil Tripp","NON",2092,36.34,0,25135,2,0,0,6510
+522,"Three & Twenty Watershed District Commissioners (Vote For 3)","Leonard Allen Williams","NON",1611,27.99,0,25135,2,0,0,6510
+523,"Three & Twenty Watershed District Commissioners (Vote For 3)","Write-In","NON",13,0.23,0,25135,2,0,0,6510
+524,"Willow Swamp Watershed District Commissioners (Vote For 2)","Richard P Carter","NON",102,42.68,0,6805,2,0,0,2
+525,"Willow Swamp Watershed District Commissioners (Vote For 2)","Bryan Crosby","NON",133,55.65,0,6805,2,0,0,2
+526,"Willow Swamp Watershed District Commissioners (Vote For 2)","WRITE-IN","NON",4,1.67,0,6805,2,0,0,2
+527,"Tinkers Creek Watershed District Commissioner (Vote For 3)","Henry  F Allen Jr","NON",666,32.33,0,25472,2,0,0,564
+528,"Tinkers Creek Watershed District Commissioner (Vote For 3)","Jerry L Mozingo Sr","NON",622,30.19,0,25472,2,0,0,564
+529,"Tinkers Creek Watershed District Commissioner (Vote For 3)","Henry T Westbrook","NON",762,36.99,0,25472,2,0,0,564
+530,"Tinkers Creek Watershed District Commissioner (Vote For 3)","WRITE-IN","NON",10,0.49,0,25472,2,0,0,564
