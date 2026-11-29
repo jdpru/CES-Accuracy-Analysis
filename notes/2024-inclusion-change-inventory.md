@@ -67,7 +67,7 @@ A read-only survey of analysisHQ.Rmd and its utilities, CODEBOOK.xlsm, data/misc
 
 | Input | Status / what is needed |
 |---|---|
-| CES 2024 Common Content | DOI 10.7910/DVN/X11EP6. The validated release came out around Aug 2025. File `CCES24_Common_OUTPUT_vv_topost_final` (CSV confirmed; check for a .dta). N ≈ 60,000. If CSV only, replace `read_dta` and recode the CSV missing codes (`-1`, `""`, `__NA__`) to NA. Record the Dataverse version and download date. |
+| CES 2024 Common Content | DOI 10.7910/DVN/X11EP6. The validated release came out around Aug 2025. File used: `US_ces_state_other.dta` (the .dta download of release 9.0, renamed by the collector; MD5 65eacac96ec49f73126411187da0aca7). The Dataverse name was `CCES24_Common_OUTPUT_vv_topost_final`. N ≈ 60,000. If CSV only, replace `read_dta` and recode the CSV missing codes (`-1`, `""`, `__NA__`) to NA. Record the Dataverse version and download date. |
 | CES 2024 Guide + questionnaire | Needed for: the stage CSV rows, Tables 2, 4, 5, S.5, S.6, S.9, section F, value labels, completion rate, field dates, matching pool, max weight, any guide-reported RMSEs (Table 12). |
 | CPS 2024 | New IPUMS extract with the same 30 variables and all 12 months: `cps2024_01s, 02b, 03b, 04b, 05b, 06s, 07s, 08s, 09s, 10s, 11s, 12s`. Pull after IPUMS's 2026-07-13 HRHHID2 revision, which changed the Jan 2024–Jul 2025 files. Check the IPUMS version cited (bib v13.0; README says 12.0). |
 | BLS CPS response rates | Re-download series LNU09300000 through 2024 (feeds Table S.2 and `\CpsRate*`). |

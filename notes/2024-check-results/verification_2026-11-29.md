@@ -60,3 +60,28 @@ See the session report of Nov 29 for the fix list and the decisions needed from 
 - Hispanic-origin universe across years;
 - the break in state-legislative write-ins;
 - the turnout denominator.
+
+## Fix list applied (JD, Nov 29, 2026: "Yes, apply fix list")
+- **Paper:**
+  - Table S.7 has a 2024 column (and both source variables for Hispanic origin and turnout).
+  - IPUMS CPS 13.0 is cited for 2006–2022 and 14.0 for 2024 (new bib entry `flood_ipums_v14`).
+  - Manuscript l.496: "in 2020 and 2024".
+  - D-13: "Self-administered web questionnaires published in English."
+  - The year ranges in Supp B and Supp F items 7 and 8 are updated.
+  - "aged 18 and over" is added to the CPS sample-size sentences.
+  - Supp C exclusions are rewritten with the current rules and counts. The D+R rule excludes 58 chamber-years and the Washington hybrid-label rule 6, plus NH 2006 House, SC 2012 House and Nebraska. This also covers the paper to-do in `pre-2024-data-bug-fixes.md` §11.
+  - D-03: a paragraph on Oklahoma's canceled contests.
+  - D-12: a new Supp F item 18 on the 2024 text repeating 2020's.
+  - A Sonnet subagent drafted the prose.
+- **figuresHQ:**
+  - Table 12's note now states each source's definition (weight, share, validated voters), and its values round half up (2024 guide 2.05 → 2.1, 3.15 → 3.2).
+  - The data-sources note adds Oklahoma's official count and the Pennsylvania/FEC write-in gap (D-08).
+  - The Table S.2 note says "aged 18 and over".
+  - Figure 3 ticks label both end years (2006, 2012, 2018, 2024).
+  - Stale comments are fixed.
+  - A scratch run gave 0 errors.
+- **Lookup:** the 2024 Residence Duration note in `ces_weighting_stage_variables.csv` cites "2024 guide p. 57".
+- **Repo:**
+  - 12 `.pyc` files and 11 broken renv symlinks under `notes/2024-check-results/` are untracked, and that folder now has its own `.gitignore`.
+  - CLAUDE.md "where things stand", `notes/governor-2024-returns.md`, the inventory CES file name, `data/README.md` and the root README are updated.
+- **Deferred to after JD's re-run:** result-dependent sentences, for example manuscript l.692 (anesrake versus matching for the state legislature by year), whose years may change with the Nov 29 recodes.

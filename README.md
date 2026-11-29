@@ -9,7 +9,7 @@
   <h3 align="center">CES Accuracy Analysis</h3>
 
   <p align="center">
-    Accuracy of the Cooperative Election Study (2006–2022) under multiple weighting scenarios, with analysis in R and figures in Python.
+    Accuracy of the Cooperative Election Study (2006–2024) under multiple weighting scenarios, with analysis in R and figures in Python.
     <br /><br />
     <a href="https://github.com/jdpru/CES-Accuracy-Analysis">View Repo</a>
   </p>
@@ -48,7 +48,7 @@
 <!-- OVERVIEW -->
 ## Overview
 
-This project calculated the accuracy of the Cooperative Election Study (CES) from 2006 to 2022 using election returns. It did so under various weighting scenarios: unweighted, using the CES-provided weights, and using a custom set of weights generated with ANESRake according to marginal demographic distributions from the Current Population Survey (CPS). 
+This project calculated the accuracy of the Cooperative Election Study (CES) from 2006 to 2024 using election returns. It did so under various weighting scenarios: unweighted, using the CES-provided weights, and using a custom set of weights generated with ANESRake according to marginal demographic distributions from the Current Population Survey (CPS). 
 
 After cloning the repo (instructions below), you will see a top-level directory with the following sub-directories: `code`, `data`, `tables_and_figures`, and `renv`. The paper itself is two LaTeX documents at the top level, `manuscript.tex` and `supplementary_material.tex`.
 
@@ -165,7 +165,9 @@ Thank you Jon Krosnick for advising on this project.
 Ballotpedia provided a large portion of the state-level election data. 
 
 IPUMS harmonized CPS datasets were used. 
-Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Annie Chen, Grace Cooper, Stephanie Richards, Megan Schouweiler, and Michael Westberry. IPUMS CPS: Version 12.0 [dataset]. Minneapolis, MN: IPUMS, 2024. https://doi.org/10.18128/D030.V12.0
+Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C.W. Williams. IPUMS CPS: Version 13.0 [dataset]. Minneapolis, MN: IPUMS, 2025. https://doi.org/10.18128/D030.V13.0 (2006–2022)
+
+Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C.W. Williams. IPUMS CPS: Version 14.0 [dataset]. Minneapolis, MN: IPUMS, 2026. https://doi.org/10.18128/D030.V14.0 (2024)
 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>

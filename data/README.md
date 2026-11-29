@@ -30,7 +30,7 @@ Cooperative Election Study common-content files, one per year. Required for the 
 | 2018 | `cces18_common_vv.dta` |
 | 2020 | `CES20_Common_OUTPUT_vv.dta` |
 | 2022 | `CCES22_Common_OUTPUT_vv_topost.dta` |
-| 2024 | `US_ces_state_other.dta` (CES 2024 Common Content, Dataverse doi:10.7910/DVN/X11EP6, Release 2) |
+| 2024 | `US_ces_state_other.dta` (CES 2024 Common Content, Dataverse doi:10.7910/DVN/X11EP6, Release 2; the .dta from Dataverse version 9.0, published Sep 5, 2025, saved under this name; MD5 65eacac96ec49f73126411187da0aca7) |
 
 CES sometimes releases updated versions; if filenames change, update the paths in `analysisHQ.Rmd` to match.
 
@@ -51,13 +51,14 @@ Reference data used to compute election accuracy (e.g., vote shares, turnout).
 | `State_Legislative_and_Constitutional_Offices_2006_2023.xlsx` | State legislative and constitutional office returns |
 | `*_2024.xlsx` (President, Governor, US_Senate, US_House, State_Legislative_and_Constitutional_Offices) | 2024 rows for each office, same columns as the multi-year file; `analysisHQ.Rmd` binds each onto its multi-year file |
 
-Loaded in `analysisHQ.Rmd` from `data/Benchmarks/Election Returns/` (and `data/benchmarks/Election Returns/` for the state legislative file—path case may vary).
+Loaded in `analysisHQ.Rmd` from `data/Benchmarks/Election Returns/` (one `returns_dir` for all five offices).
 
 ### Other files in Benchmarks/
 
 | File | Description |
 |------|-------------|
-| `VAP_Turnout_Rates.xlsx` | VAP turnout rates (national and statewide). Sheets: `"National"` and state-level. |
+| `VEP_including_ineligible_felons.xlsx` | Turnout benchmark read by `analysisHQ.Rmd`: ballots counted divided by McDonald's voting-eligible population with ineligible felons added back (UF Election Lab v1.2 for 2006–2022, v0.4 for 2024; official AL, OK and TN numerators for 2024). Sheets `Statewide`, `National`, `Felon Add-Back`, `Sources & Notes`. |
+| `VAP_Turnout_Rates.xlsx` | VAP turnout rates (national and statewide); not read by the current pipeline. |
 | `Historical_State_Population_by_Year.xlsx` | State population by year for benchmarking. |
 
 Sources: Ballotpedia and other providers (see [Acknowledgments](../README.md#acknowledgments) in the main README).
@@ -74,8 +75,12 @@ Auxiliary inputs used for recoding, filtering, or special cases.
 | `mixed_in_special_election_candidates.xlsx` | Candidates to drop from benchmarks when they appear in regular-election context |
 | `NC_responents_incorrect_CD.csv` | North Carolina respondents with incorrect CD (exclusion/flagging) |
 | `2008 CCES Election File (House and Senate).csv` | 2008 CES election file used in the pipeline |
+| `cross_nominee_party.xlsx` | Party assigned to each D+R cross-nominee in kept chamber-years (read by `make_bp_prop_table`) |
+| `ces_weighting_stage_variables.csv` | Stage at which each variable entered the CES sample design and weights, by year (Table 4; read by `analysisHQ.Rmd` and `figuresHQ.ipynb`) |
+| `bls_cps_response_rates.xlsx` | BLS CPS household response rates, series LNU09300000 (Table S.2; read by `figuresHQ.ipynb`) |
+| `CES_Reported_Errors.xlsx` | RMSEs reported in the CES guides (Table 12; read by `figuresHQ.ipynb`) |
 
-Other files in `misc./` (e.g. `CES_Reported_Errors.xlsx`) may be for reference or side analyses and are not necessarily read by `analysisHQ.Rmd`.
+Other files in `misc./` may be for reference or side analyses and are not necessarily read by the pipeline.
 
 ---
 
@@ -83,4 +88,4 @@ Other files in `misc./` (e.g. `CES_Reported_Errors.xlsx`) may be for reference o
 
 Used by the **ipumsr** R package when pulling Current Population Survey data via the IPUMS API. The **CPS Datasets** section of `analysisHQ.Rmd` defines extracts, submits them, and downloads results into `data/IPUMS CPS Artifacts/` when that folder has no extracts; otherwise it reads the files already there. You need a free [IPUMS API key](https://developer.ipums.org/docs/v2/get-started/) in the `IPUMS_API_KEY` environment variable (`ipumsr::set_ipums_api_key("your key", save = TRUE)`). Alternatively, you can download CPS data manually from [IPUMS CPS](https://cps.ipums.org/cps-action/variables/group) and place the `.xml` and `.dat.gz` files in that folder.
 
-Contents of this folder (e.g. `.xml`, `.dat.gz`) are gitignored; only the directory structure is kept in the repo.
+Contents of this folder (e.g. `.xml`, `.dat.gz`) are gitignored; only the directory structure is kept in the repo. Extracts in use: `cps_00367`–`cps_00375` (2006–2022, IPUMS CPS version 13.0) and `cps_00394` (2024, version 14.0; the 12 basic monthly samples `cps2024_01s`, `02b`–`05b`, `06s`–`12s`, extracted Nov 28, 2026).

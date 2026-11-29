@@ -14,7 +14,7 @@ JD Pruett's paper on the accuracy of the Cooperative Election Study (CES), measu
 - `notes/2024-inclusion-change-inventory.md`: everything that must change in the code, notebooks and paper to add 2024, plus the open decisions.
 - `notes/2024-defect-catalog.md`: every type of data defect seen in 2006–2022, with a mechanical check for each, JD's decision rules, the 2024 cases to expect, and the plan for the check agents. **Check agents must read this file.**
 - `notes/2024-election-returns-sources.md`: where the 2024 returns come from, and known problems in each source.
-- `notes/governor-2024-returns.md`: the 2024 governor file. It lives at `~/Downloads/Governor_Returns_2024.xlsx`, outside the repo.
+- `notes/governor-2024-returns.md`: how the 2024 governor file was built. The file is `data/Benchmarks/Election Returns/Governor_Returns_2024.xlsx`.
 - `notes/pre-2024-data-bug-fixes.md`: 2006–2022 fixes from Nov 15, 2026. The commits are on local main, and analysisHQ and figuresHQ need re-running.
 
 These notes are copies of docs in JD's claude.ai Project "CES Accuracy Analysis". If you change one, tell JD, so the Project copy can be updated too.
@@ -37,14 +37,14 @@ These notes are copies of docs in JD's claude.ai Project "CES Accuracy Analysis"
   - For small label fixes in benchmark .xlsx files, editing the sharedStrings XML inside the zip preserves formulas and formatting.
   - New rows in `skip_conditions_final.xlsx` need both CANDIDATE and PARTY rows, the standard reason wording, and the sheet's highlighting.
 
-## Adding 2024: where things stand (Nov 15, 2026)
+## Adding 2024: where things stand (Nov 29, 2026)
 
-- **Done:** 2024 turnout (UF v0.4, with felons added back) is in `data/Benchmarks/VEP_including_ineligible_felons.xlsx`. 2024 state population is in its file but is not used anywhere. The 2024 governor returns are built.
-- **Still needed:**
-  - the 2024 CES file, guide and questionnaire (Dataverse doi:10.7910/DVN/X11EP6);
-  - the remaining 2024 returns, in the formats described in inventory §4;
-  - a 2024 CPS IPUMS extract.
-- **Next step:** when JD supplies the raw 2024 data, run the check plan in `notes/2024-defect-catalog.md` §4. Phase 0 checks the lookup keys; phase 1 runs about 8 parallel agents; phase 2 has independent agents verify the hits; phase 3 produces a single decisions list for JD.
-  - Agents are read-only on the repo and write their results to a scratch folder.
-  - Every hit uses the catalog's row format.
-- **Before the code edits:** consider refactoring the per-year blocks in analysisHQ and figuresHQ into one years vector (inventory decision 9).
+- **Done and on main:**
+  - The 2024 CES file (`data/CES Data/US_ces_state_other.dta`, Dataverse release 9.0, MD5 65eacac96ec49f73126411187da0aca7) and the CPS 2024 extract (`cps_00394`) are in the main checkout. Both are gitignored.
+  - The five `*_2024.xlsx` returns files are tracked in `data/Benchmarks/Election Returns/`. analysisHQ, the utilities, figuresHQ, the sensitivity scripts, the lookups and the paper all include 2024, and analysisHQ runs from one `YEARS` vector.
+  - The 2024 work was verified on Nov 29 by eight independent checks and a second refutation round (`notes/2024-check-results/verification_2026-11-29.md`). JD's decisions are in `notes/2024-check-results/decisions_2024.md`.
+  - Also in, on Nov 29: the recodes for respondents who chose Hispanic on the race item and for non-registrants on turnout, all years.
+- **Still to do:**
+  - Re-run analysisHQ, then figuresHQ, then the sensitivity analyses. The committed input tables and outputs predate the Nov 29 recodes and write-in additions.
+  - Then re-check the sentences that interpret results, for example manuscript l.692 on anesrake and the state legislature by year.
+- **R runs from the shell:** set `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8`; otherwise accented candidate names come out garbled.

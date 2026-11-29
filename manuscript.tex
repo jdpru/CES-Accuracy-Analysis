@@ -493,7 +493,7 @@ Below, we report the root mean squared error (RMSE) for each variable, across st
 Here, $v$ indexes variables, $w$ indexes weighting schemes, and $i$ indexes states or US House districts (state-years or district-years where pooled across years); $\widehat{P}_{\mathrm{CES},i,w}$ and $P_{\mathrm{true},i}$ are the CES and benchmark proportions. $N$ is the number of comparisons. Table~\ref{tab:observation_counts} reports counts by variable and year.
 
 \input{output/main/observation_counts.tex}
-RMSE gives greater weight to large errors, making it a useful summary measure of survey accuracy: surveys that are consistently close to benchmark values across states have lower RMSE than those with similar average accuracy but occasional large errors. Following prior evaluations \parencite{yeager_comparing_2011, macinnis_accuracy_2018}, we distinguish \textit{primary} variables used in sample matching or in either CES weighting step from \textit{secondary} variables used in none of these, assigning status to primary or secondary by year (table~\ref{tab:ces_stages}). Beginning in 2014, Senate and gubernatorial election outcomes were used to compute weights, and in 2020, presidential election outcomes were also used, so those variables in those years were treated as primary variables.
+RMSE gives greater weight to large errors, making it a useful summary measure of survey accuracy: surveys that are consistently close to benchmark values across states have lower RMSE than those with similar average accuracy but occasional large errors. Following prior evaluations \parencite{yeager_comparing_2011, macinnis_accuracy_2018}, we distinguish \textit{primary} variables used in sample matching or in either CES weighting step from \textit{secondary} variables used in none of these, assigning status to primary or secondary by year (table~\ref{tab:ces_stages}). Beginning in 2014, Senate and gubernatorial election outcomes were used to compute weights, and in 2020 and 2024, presidential election outcomes were also used, so those variables in those years were treated as primary variables.
 
 \subsection{Weighting Scenarios}
 Comparing CES accuracy across weighting scenarios allows us to distinguish the error present after sample matching from the effect of post-survey adjustment. Because sample matching is intended to approximate a random sample, error in the unweighted CES reflects the performance of matching alone, whereas differences between weighted and unweighted estimates capture the increment in accuracy provided by weighting.
@@ -787,7 +787,7 @@ This study analyzes three existing data sources and collected no new data.
 
 \item[Methods Used to Generate and Recruit the Sample:] The samples are non-probability samples drawn from opt-in online panels: the Polimetrix/YouGov panel (PollingPoint through 2012) and, from 2008, panels supplied by other companies (table~\ref{tab:externalproviders}). Coverage is limited to people who joined those panels. From 2008, cases were selected from the pool of completed pre-election interviews to resemble a target sample drawn from a sampling frame built from American Community Survey records (a modeled frame in 2022; table~\ref{tab:ces_stages}). In 2006, the survey followed a different procedure. Invitations were allocated by a cross-classification of demographics, geography, and, from 2018, sample source; the guides do not describe how the pool of panelists eligible for invitation was determined. All pre-election respondents were re-invited to the post-election wave. Incentives are largely undocumented. Data collection was not in person. The procedure is described in ``CES Sample Matching and Weighting Procedure'' (sampling frame, panels and invitations, data collection, selection of matched cases from completed interviews, and the two weighting steps) and, year by year, in Supplementary Material section E (frame sources, invitation cross-classifications and incentives, and the 2006 procedure).
 
-\item[Method(s) and Mode(s) of Data Collection:] Self-administered web questionnaires, administered in English.
+\item[Method(s) and Mode(s) of Data Collection:] Self-administered web questionnaires published in English.
 
 \item[Dates of Data Collection:] Field periods for each year are in table~\ref{tab:sample_description}. Guides through 2014 report them only at monthly or relative precision.
 
@@ -815,7 +815,7 @@ This study analyzes three existing data sources and collected no new data.
 \subsection*{Data Source 2: Current Population Survey (CPS)}
 
 \begin{description}[style=unboxed, leftmargin=0pt, font=\normalfont\bfseries]
-\item[Data Source:] Survey data. Secondary analysis of the CPS, obtained through IPUMS CPS \parencite{flood_ipums_2024}, used for demographic and voting-method benchmarks.
+\item[Data Source:] Survey data. Secondary analysis of the CPS, obtained through IPUMS CPS (version 13.0 for 2006--2022, version 14.0 for 2024; \cite{flood_ipums_2024,flood_ipums_v14}), used for demographic and voting-method benchmarks.
 
 \item[Data Collection Strategy, Sponsor, and Conductor:] A monthly household survey sponsored by the US Census Bureau and the Bureau of Labor Statistics and conducted by the Census Bureau. Methodology, questionnaires, and sampling are documented at \url{https://www.bls.gov/cps/documentation.htm} and \url{https://cps.ipums.org/cps/}.
 
@@ -823,7 +823,7 @@ This study analyzes three existing data sources and collected no new data.
 
 \item[Population, Sample, Mode, and Dates:] A monthly probability sample of US households conducted by the US Census Bureau since 1940. Initial interviews were conducted in person, and subsequent interviews were conducted in person or by telephone; proxy reports about other household members were accepted when necessary. Data from \FirstYear{} through \LastYear{} were used. Benchmarks are restricted to respondents ages 18 and older who are US citizens. The rotation pattern is described in Supplementary Material section G.
 
-\item[Sample Sizes, Response Rates, and Weighting:] Annual sample sizes and household response rates are in table~\ref{tab:cps_sample_description}; sample sizes count person-month records, not unique persons. The CPS weights account for sampling design, nonresponse, and undercoverage using population controls derived from the decennial census and updated annually (variable names in Supplementary Material section G).
+\item[Sample Sizes, Response Rates, and Weighting:] Annual sample sizes and household response rates are in table~\ref{tab:cps_sample_description}; sample sizes count person-month records of respondents aged 18 and over, not unique persons. The CPS weights account for sampling design, nonresponse, and undercoverage using population controls derived from the decennial census and updated annually (variable names in Supplementary Material section G).
 
 \item[Other Elements:] Interviewer procedures, screening, processing, and panel rotation are documented by the Census Bureau and BLS at the links above.
 

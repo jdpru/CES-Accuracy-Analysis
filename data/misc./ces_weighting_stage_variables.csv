@@ -88,7 +88,7 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2018,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2020,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
 2022,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
-2024,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). The residence-duration item is in the 2024 file as CC24_368 (Residency; guide2024.txt:2358-2360).
+2024,Residence Duration,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17). The residence-duration item is in the 2024 file as CC24_368 (Residency item, 2024 guide p. 57).
 2006,Voting Turnout,"Turnout, earlier election",FALSE,,,Not documented,,"Matching and weighting stages are not documented for 2006. The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2008,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,TRUE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."
 2010,Voting Turnout,"Turnout, earlier election",FALSE,FALSE,TRUE,Propensity-score weighting,FALSE,"The analysis outcome is mapped to the guide's Turnout, earlier election row."

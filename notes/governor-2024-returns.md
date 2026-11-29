@@ -1,6 +1,6 @@
 # 2024 governor returns (built 2026-10-30)
 
-File: `~/Downloads/Governor_Returns_2024.xlsx`. It is kept locally and is not in the repo: a copy added to `data/Benchmarks/Election Returns/` was removed at JD's request. Same 17 columns as `Governor_Returns_2006_2022.xlsx`. 11 races, 49 rows. Build script logic: candidate votes from official sources; `totalvotes` = sum of candidate + write-in votes (blanks, over/undervotes excluded, same as 2020 rows); `cand_num` 1 = DEM, 2 = REP, NaN otherwise.
+File: `data/Benchmarks/Election Returns/Governor_Returns_2024.xlsx`, tracked since the 2024 build (Nov 28, 2026). It was first built at `~/Downloads/Governor_Returns_2024.xlsx`; an earlier repo copy was removed at JD's request before the build. Indiana and West Virginia were updated from official documents in round 3 (Indiana: House Journal, Jan 9, 2025: Braun 1,566,080, Stried 59; see `notes/2024-check-results/decisions_2024.md`). Same 17 columns as `Governor_Returns_2006_2022.xlsx`. 11 races, 49 rows. Build script logic: candidate votes from official sources; `totalvotes` = sum of candidate + write-in votes (blanks, over/undervotes excluded, same as 2020 rows); `cand_num` 1 = DEM, 2 = REP, NaN otherwise.
 
 | State | Source (official) | Total | Notes |
 |---|---|---|---|
@@ -17,5 +17,5 @@ File: `~/Downloads/Governor_Returns_2024.xlsx`. It is kept locally and is not in
 | WV | SoS Clarity final + write-in PDF | 740,938 | 10 write-ins; their assignment to governor relies on Green Papers |
 
 Open items:
-- `cand_num` for third candidates: the 2006–2022 file sets 3/4 only when the CES listed that candidate. Not set for 2024 because CES 2024 isn't in the repo. Check whether CES 2024 listed Lyman (UT) or any third candidate.
+- `cand_num` for third candidates: the 2006–2022 file sets 3/4 only when the CES listed that candidate. Resolved in the 2024 build: the CES 2024 file did not list Lyman (UT), who stays OTHER (JD, Nov 29).
 - UT Lyman party coding: as a write-in he had no ballot label. Apply the "CES label" rule once the CES 2024 file is in hand.

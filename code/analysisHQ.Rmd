@@ -776,7 +776,7 @@ update_list_all_years()
 ```
 
 # Recode Party and Candidate Vote
-For 2006 and 2008, respondent vote choices could be directly mapped to a party because the response options were simply "Democrat," "Republican," and "Other". However, from 2010 - 2022, the CES changed the response options. Instead of using party names, respondents were provided candidate names. These names were inputted dynamically based for a particular respondent based on their state of residence.
+For 2006 and 2008, respondent vote choices could be directly mapped to a party because the response options were simply "Democrat," "Republican," and "Other". However, from 2010 on, the CES changed the response options. Instead of using party names, respondents were provided candidate names. These names were inputted dynamically based for a particular respondent based on their state of residence.
 
 This means that error can be calculated in two ways: at the party level (by aggregating across all candidates of a particular party), and at the candidate level (by comparing CES votes for a particular candidate to actual votes received by that specific candidate).
 
