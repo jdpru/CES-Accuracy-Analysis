@@ -1,0 +1,29 @@
+year,state,office,n_amb,amb_votes,n_two_row,n_combined,coded,labels,chamber_votes,amb_pct,skip_rows
+2008,Connecticut,State House,1,9150.0,1,0,Democrat/Republican:1,Democratic Party | Republican Party,1384120.0,0.661,Audit sheet shows at least one candidate
+2006,New Hampshire,State House,37,128250.0,0,37,Other:36;Democrat:1,Democratic/Republican,1796483.0,7.139,Party-level benchmark ambiguous: candida
+2006,New York,State House,3,32858.0,3,0,Democrat/Republican:2;Democrat/Other/Republican:1,Conservative Party | Democratic Party | Independence Party | Republican Party;Democratic Party | Republican Party,3904902.0,0.841,Audit sheet shows candidates appearing o
+2008,New York,State House,3,60648.0,3,0,Democrat/Other/Republican:2;Democrat/Republican:1,Conservative Party | Democratic Party | Independence Party | Republican Party;Democratic Party | Republican Party;Democratic Party | Republican Party | Working Families Party,5845442.0,1.038,Audit sheet shows candidates appearing o
+2012,New York,State House,2,80640.0,2,0,Democrat/Other/Republican:2,Conservative Party | Democratic Party | Republican Party | Working Families Party;Democratic Party | Republican Party | Working Families Party,5953988.0,1.354,Audit sheet shows candidates appearing o
+2014,New York,State House,1,32449.0,1,0,Democrat/Other/Republican:1,Conservative Party | Democratic Party | Independence Party | Republican Party,3440653.0,0.943,Audit sheet shows candidates appearing o
+2016,New York,State House,3,110859.0,3,0,Democrat/Other/Republican:3,Conservative Party | Democratic Party | Independence Party | Republican Party;Conservative Party | Democratic Party | Republican Party,6626856.0,1.673,Audit sheet shows candidates appearing o
+2008,New York,State Senate,1,71381.0,1,0,Democrat/Republican:1,Democratic Party | Republican Party,6068866.0,1.176,Audit sheet shows candidates appearing o
+2010,New York,State Senate,1,35266.0,1,0,Democrat/Republican:1,Democratic Party | Republican Party,4378083.0,0.806,Audit sheet shows candidates appearing o
+2012,New York,State Senate,2,153372.0,2,0,Democrat/Other/Republican:2,Conservative Party | Democratic Party | Republican Party;Democratic Party | Independence Party | Republican Party | Working Families Party,6045474.0,2.537,Audit sheet shows candidates appearing o
+2014,New York,State Senate,1,27531.0,1,0,Democrat/Republican:1,Democratic Party | Republican Party,3502774.0,0.786,Audit sheet shows candidates appearing o
+2016,New York,State Senate,1,63002.0,1,0,Democrat/Other/Republican:1,Conservative Party | Democratic Party | Republican Party,6843344.0,0.921,Audit sheet shows candidates appearing o
+2018,New York,State Senate,1,41544.0,1,0,Democrat/Other/Republican:1,Conservative Party | Democratic Party | Independence Party | Republican Party,5794287.0,0.717,Audit sheet shows candidates appearing o
+2020,New York,State Senate,1,78650.0,1,0,Democrat/Other/Republican:1,Conservative Party | Democratic Party | Republican Party,7690972.0,1.023,Audit sheet shows candidates appearing o
+2022,New York,State Senate,1,59534.0,1,0,Democrat/Other/Republican:1,Conservative Party | Democratic Party | Republican Party,5320775.0,1.119,Audit sheet shows candidates appearing o
+2022,Oregon,State House,5,110529.0,0,5,Republican:5,"Democratic Party, Independent Party, Republican Party;Democratic Party, Republican Party",1853751.0,5.962,
+2022,Oregon,State Senate,1,43219.0,0,1,Democrat:1,"Democratic Party, Republican Party",912952.0,4.734,
+2012,South Carolina,State Senate,1,36102.0,1,0,Democrat/Republican:1,Democratic Party | Republican Party,1598529.0,2.258,Audit sheet shows at least one candidate
+2006,Vermont,State House,11,21842.0,0,11,Republican:7;Democrat:4,Dem/Rep,345267.0,6.326,
+2008,Vermont,State House,2,4500.0,0,2,Republican:2,Dem/Rep,414125.0,1.087,
+2014,Vermont,State House,2,3043.0,0,2,Democrat:1;Other:1,Dem/Rep,255475.0,1.191,
+2020,Vermont,State House,12,32125.0,0,12,Republican:12,"Democratic Party, Republican Party",477137.0,6.733,
+2022,Vermont,State House,11,23077.0,0,11,Republican:11,"Democratic Party, Republican Party",367718.0,6.276,
+2006,Vermont,State Senate,3,30216.0,0,3,Democrat:2;Republican:1,Dem/Rep,672592.0,4.492,
+2008,Vermont,State Senate,3,32573.0,0,3,Democrat:2;Republican:1,Dem/Rep,747211.0,4.359,
+2014,Vermont,State Senate,3,20557.0,0,3,Democrat:3,Dem/Rep,454222.0,4.526,
+2020,Vermont,State Senate,4,59477.0,0,4,Republican:4,"Democratic Party, Republican Party",894182.0,6.652,
+2022,Vermont,State Senate,3,26690.0,0,3,Republican:3,"Democratic Party, Republican Party",536483.0,4.975,

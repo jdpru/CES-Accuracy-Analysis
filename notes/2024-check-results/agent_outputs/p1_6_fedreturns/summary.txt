@@ -1,0 +1,303 @@
+p1_6_fedreturns: returns integrity checks on the 2024 federal and governor files
+=================================================================================
+
+(Written as .txt because the harness blocked .md, per the BRIEF fallback.)
+
+Agent: p1_6_fedreturns. Checks run: E1, E5, E7, E8, E9, E10, E14, E15, E16, E18 and E19, plus the inventory section 4 format rules (tagged "FMT(inv §4)"). All files are year == 2024.
+
+Outputs:
+- hits.csv: 354 rows in the contract's columns.
+- hits_raw.csv: the same rows before two manual severity fixes.
+- pres_medsl_vs_fec.csv: a per-state reconciliation of MEDSL against FEC.
+- _senate_side_by_side.txt: every 2024 Senate row from both Senate files.
+
+Scripts are in SCRATCH/scripts/p1_6_fedreturns/: load.py and std.py (loaders), checks.py (all checks), pres_fec.py.
+
+FILES AND HOW THE PIPELINE READS THEM
+
+Files:
+- President: MEDSL federal/US_president_state_medsl.csv (V10.1, version 2025-11-20), 535 rows. FEC federal/US_president_state_fec.xlsx (Jan 16 2025) is the second source.
+- Senate: MEDSL federal/US_senate_us_state_medsl.csv (V8; versions 11/20/25 and 20241212), 148 rows.
+- Senate: ~/Downloads/US_Senate_Returns_2024.xlsx, 143 rows.
+- House: MEDSL federal/US_house_us_district_medsl.tab (V15, version 20250910; comma-separated), 1,353 rows.
+- Governor: ~/Downloads/Governor_Returns_2024.xlsx, 49 rows.
+
+How the pipeline consumes them:
+- AHQ:124-137:
+  - President is read raw.
+  - Senate drops rows where concurrent_special & special, and rows where candidate == "BLANK".
+  - House goes through normalize_cd.
+- Statewide party tables (AHQ:987-1025): recalculate_total_votes sums every row, then calculate_state_level_party_proportions runs. There is no non-vote filter for the House or Senate apart from "BLANK".
+- President (AHQ:1038, 1294):
+  - drop_president_nonvotes drops only the exact strings in president_nonvote_rows. Its leftover guard is BLANK VOTE|UNDER ?VOTE|OVER ?VOTE|VOID.
+  - collapse_fusion_lines follows. Its .has_dem/.has_rep are NA when party_simplified is NA, and both of its filters then drop the row.
+  - calculate_cand_num_proportions follows that.
+- collapse_proportion_table (AHQ:1095) renames DEM, REP and OTHER, so any other party_simplified value is lost or makes the step fail.
+
+Row references: "row" is the 1-based record number with the header as row 1. It equals the physical line in the House, Senate and governor files. In the President CSV, CA record 4318 ("PETER\r\nSONSKI") contains an embedded CRLF, so every later President record sits on physical line row+1.
+
+COUNTS (check_id x severity)
+
+check         blocker  decision  fyi  total
+E1                 78         0   28    106
+E5                  4         0    2      6
+E7                  0         3   43     46
+E8                  0         0    0      0
+E9                  0         0   47     47
+E10                 0         1    8      9
+E14                 0         0   15     15
+E15                 4         0   40     44
+E16                 0         0   50     50
+E18                 0         4    5      9
+E19                 0         4    5      9
+FMT(inv §4)         4         0    9     13
+All                90        12  252    354
+
+The 78 E1 blockers come down to three fixes:
+- drop 69 House non-vote rows;
+- drop 8 MEDSL Senate rows (or use the xlsx);
+- handle one President row, VT SPOILED.
+
+FINDINGS BY CHECK
+
+E1: non-vote rows
+
+President. MEDSL has UNDERVOTES (9 states), OVERVOTES (5), VOID (NY) and SPOILED (VT 268, row 4744).
+- drop_president_nonvotes drops all of them EXCEPT SPOILED.
+- The leftover regex doesn't match SPOILED either, so the row stays in the VT denominator without any message. This is a blocker, though small (0.07%).
+- Fix: add "SPOILED" to president_nonvote_rows, and "SPOIL" to the leftover regex. Alternatively, drop the row at build.
+
+The 0.6-1.4% MEDSL-over-FEC excess is fully explained by non-vote rows. After dropping them, each state's residual is 0, except NY at +105:
+- DC: +2,535 = OVERVOTES 460 + UNDERVOTES 2,075.
+- HI: +5,535 = OVER 525 + UNDER 5,010.
+- ID: +12,409 = OVER 1,215 + UNDER 11,194.
+- MA: +39,262 = UNDERVOTES 39,262 (MA blanks).
+- ME: +11,072 = UNDERVOTES.
+- NH: +4,844 = OVER 362 + UNDER 4,482.
+- NY: +118,060 = UNDER 71,560 + VOID 46,395, residual +105.
+- VT: +3,463 = SPOILED 268 + UNDER 3,195.
+- WY: +2,075 = OVER 76 + UNDER 1,999.
+
+The NY +105 has two parts:
+- MEDSL lists five minor write-ins totalling 100 and also keeps SCATTERING = 100, so the same 100 votes are counted twice (FEC scattered = 100).
+- Stein: MEDSL 46,703 vs FEC 46,698.
+
+Senate (MEDSL). There are 8 non-vote rows the Senate path would keep (blockers):
+- ME: UNDERVOTES 21,375 (2.5%).
+- MA: UNDERVOTES 99,601 (2.8%).
+- NY: UNDERVOTES 365,232 and VOID 4,895.
+- VT: SPOILED 296 and UNDERVOTES 9,336.
+- WY: OVERVOTES 101 and UNDERVOTES 6,860.
+The xlsx has none of these rows, and its totalvotes excludes them.
+
+House (MEDSL). 69 non-vote rows, all blockers, because no House filter exists:
+- BLANK x27 (NY x26, ME-1);
+- VOID x14 (NY);
+- BLANKS x9 (MA);
+- OVER VOTES x9 and UNDER VOTES x6 (DC, ID, NH, WY);
+- BLANK VOTES x3 (HI x2, VT);
+- EXHAUSTED BALLOTS x1 (ME-2).
+MA blanks are large: MA-4 113,853 of 411,578 (27.7%), and MA-3, MA-5 and MA-6 each 23-25%.
+
+"ERIC BLANKENBURG" (NC-4 R) is a regex false positive (fyi). Any House filter must match whole strings.
+
+NV "NONE OF THESE CANDIDATES" is kept per rule 7 (President 19,625; Senate 44,380).
+
+E5: party_simplified
+
+- President MEDSL: uses DEMOCRAT/REPUBLICAN/LIBERTARIAN, so it needs recoding (blocker). Separately, AL "WRITE-IN" (8,738, row 4294) has a blank party_simplified. collapse_fusion_lines would drop it from OTHER while it stays in totalvotes (blocker). Set it to OTHER.
+- Senate MEDSL: uses DEMOCRAT/REPUBLICAN/LIBERTARIAN (blocker). The xlsx is already DEM/REP/OTHER.
+- House MEDSL: has no party_simplified column at all (blocker). Create it from "party":
+  - DEMOCRAT, DEMOCRATIC-FARMER-LABOR (MN x5) and DEMOCRATIC-NONPARTISAN LEAGUE (ND) -> DEM;
+  - REPUBLICAN, and VT "REPUBLICAN, LIBERTARIAN" (Coester, a single combined row) -> REP;
+  - everything else -> OTHER.
+- House write-ins tagged DEMOCRAT: AZ-2 David Alexander (22, row 32480) and CO-1 Norris (88, row 32617). Code them OTHER (fyi).
+- Governor: clean. Values are DEM/REP/OTHER, Piepkorn is DEM, and VT Charlestin is DEM.
+- No OTHER row with a D/R token reaches 1%. NY President rows are pre-collapsed with labels "WORKING FAMILIES / DEMOCRAT" and "CONSTITUTION / REPUBLICAN", coded D/R.
+
+E7: vote values
+
+- Sum vs. total. Every House contest where sum != total (NY x26, ME-1) is fully explained by BLANK/VOID rows that MEDSL excludes from totalvotes (residual 0). DC President is explained the same way. NY President rows fall 874 short of MEDSL totalvotes (fyi).
+- Contests with only one row of 1 vote: FL-20 Cherfilus-McCormick and OK-3 Lucas each have candidatevotes 1 and totalvotes -1 (MEDSL's convention for unopposed races).
+- Other checks with no hits:
+  - no candidate above the total;
+  - nothing above 2x the median House district total;
+  - no contest above 2024 turnout;
+  - no fusion candidate with more votes on a minor line;
+  - no name-string mismatch across NY fusion lines.
+- Digit and ratio checks against prior years:
+  - President vs. 2020: 0.90-1.06.
+  - Senate vs. 2018 (same class): 1.12-1.51.
+  - Governor vs. 2020: 0.95-1.03.
+  No outliers. The House flags are only the FL-20 and OK-3 placeholders and the 2022 placeholders in FL-5 and LA-4.
+- President vs. FEC. Harris and Trump match in every state (MD Harris +2). Totals differ by more than 0.05% in two states (both decisions):
+  - PA -0.35%: MEDSL has no write-ins; FEC scattered = 24,526. Proposed: add a write-in row from FEC (rule 7).
+  - RI -0.058%: Wells, MEDSL 59 vs FEC 359; which is right can't be told from the files.
+  Small cases:
+  - AZ -842: FEC write-ins Ayyadurai 77, De la Cruz 689, Skousen 53, scattered 23.
+  - MT -27: FEC Ayyadurai 21 and scattered 6.
+  - DE +1, WV +2.
+- Senate, MEDSL vs. xlsx. Every candidate matches except:
+  - AZ: the xlsx adds a SCATTERED row of 850, sourced to Wikipedia (decision: an unofficial source).
+  - NY: the xlsx uses NYS BOE certified figures, giving Gillibrand -371, Sapraicone -576, Sare -8 and scattered +2 against MEDSL. All differences are under 0.02% (fyi).
+
+E8: duplicates
+
+None. No duplicates by (state, office, district, special, candidate, party, mode) in any file. Outside NY and CT, no candidate string appears twice in a contest.
+
+E9: garbled names (fyi)
+
+- CA President record 4318: "PETER\r\nSONSKI" has an embedded CRLF.
+- 41 House names contain a literal backslash before quotes (\"CHUCK\"). This is CSV-escaping debris.
+- Lowercase accented letters inside all-caps names: RAúL GRIJALVA, LINDA T. SáNCHEZ, BARRAGáN, ANDRé CARSON, JESúS "CHUY" GARCíA, NYDIA M. VELáZQUEZ. Both Velázquez lines use the identical string, so fusion is not broken.
+
+E10: RCV
+
+- AK-AL House matches the official first-preference summary exactly: Begich 159,550, Peltola 152,828, Howe 13,010, Hafner 3,417, write-in 750 (source: legislature/AK/AK_stateleg_district_sos.pdf p.2).
+- AK President matches the official summary.
+- ME President and Senate show no RCV artifacts. King won outright.
+- ME-2 (decision): the rows are Golden 197,151 and Theriault 194,445 plus an "EXHAUSTED BALLOTS" row of 11,340 (rows 32950-32952). An exhausted row usually comes from a later RCV round. No ME US House source is in the collection, so first-round status can't be verified. Re-pull the ME SoS round-1 counts, and drop the exhausted row in any case (rule 13).
+- ME-1 carries a BLANK row of 14,037 (see E1).
+
+E14: top-two, jungle and runoff races (all fyi, rule 14)
+
+- Same-party races:
+  - CA-12 and CA-34: DEM vs DEM.
+  - CA-16 DEM vs DEM: Liccardo vs Low.
+  - CA-20 REP vs REP.
+  - WA-4 REP vs REP: Newhouse 52.0%.
+  - WA-9 DEM vs DEM.
+- AK-AL has two Democrats (Hafner, a top-four survivor).
+- LA open primary: all six districts have more than one D or R. Every winner is above 50% (lowest LA-6 Fields 50.8%), so there was no December runoff.
+- Stage is GEN on every row and runoff is FALSE everywhere.
+
+E15: top candidate not comparable
+
+ME (King) and VT (Sanders) are blockers until the rows below are added (rule 8). The candidate strings depend on which Senate file is adopted.
+
+  # candidate_benchmark_overrides  (~Year, ~State, ~Office, ~District, ~Candidate)
+  2024, "MAINE",   "US Senate", "statewide", "KOUZOUNAS, DEMI",   # xlsx string; MEDSL string: "DEMI KOUZOUNAS"
+  2024, "VERMONT", "US Senate", "statewide", "MALLOY, GERALD",    # xlsx string; MEDSL string: "GERALD MALLOY"
+  # modal_exceptions  (~Year, ~State, ~Variable, ~Category)
+  2024, "MAINE",   "U.S. Senate", "Republican",
+  2024, "VERMONT", "U.S. Senate", "Republican",
+
+Facts for the two races:
+- ME: King 52.1%, Kouzounas (R) 34.6%, Costello (D) 10.8%.
+- VT: Sanders 63.2%, Malloy (R) 32.1%; no Democrat.
+- The paper's "eight" major-party-nominee contests become ten.
+
+No other 2024 federal or governor contest has an OTHER winner:
+- NE regular: Fischer (R) 53.2% vs Osborn (By Petition/IND) 46.5%, with no D. The benchmark is modal R, so no rows are needed. Describe it in the text.
+- UT governor: Cox wins. Lyman (write-in, 13.6%) is second.
+
+There are 38 House contests with no D or no R; they are uncontested or same-party races, kept under rule 14 (fyi).
+
+E16: winners at 99% or more (fyi, rule 14)
+
+- 100%: KY-5, MS-3, PA-3, TX-1, TX-9, TX-11, TX-13, TX-20, plus FL-20 and OK-3 (placeholder 1 vote).
+- 99-99.9%: IL-15, IL-16, KY-4, TX-25.
+- No Senate or governor contest reaches 99%.
+- 0-vote rows: 36 President write-in rows (mostly WV). They are harmless.
+
+E18: sources and unofficial flags
+
+- MEDSL Senate has unofficial = TRUE on 10 rows:
+  - AZ regular (3);
+  - WA (3);
+  - CA special (2, version 20241212);
+  - NE special (2, version 20241212).
+  The xlsx copies these exact numbers (source = MEDSL DOI), so the AZ and WA regular races (benchmark contests) would rest on rows MEDSL flags unofficial. Verify them against the AZ and WA certified canvasses (decision). The CA and NE specials are dropped by rule 12.
+- The MEDSL President and House rows have no "source" column (fyi; add the DOI and version). The governor and Senate xlsx carry a source on every row.
+
+E19: keys and stray rows
+
+- Keys: no NA keys, and no unexpected office names.
+- Candidate field holds a party name (4 decisions):
+  - CT-1 "WORKING FAMILIES" 10,861 (3.3%, row 32663);
+  - CT-3 "INDEPENDENT" 5,018 (row 32668);
+  - CT-5 "WORKING FAMILIES" 8,931 (row 32680);
+  - NY-5 "CONSERVATIVE" with party COMMON SENSE, 5,840 (row 33256).
+  These are fusion lines with the candidate name missing, so rule 9 can't be applied. Left as they are, the votes go to OTHER. Name the endorsed candidate from the CT SoS and NYS BOE canvasses.
+- The 2022 repo file keeps the same CT lines as OTHER ("FAMILIES, WORKING", "INDEPENDENT"). That is a pre-2024 inconsistency with rule 9, for the E2/E3 agent.
+
+Inventory section 4 format rules
+
+- President:
+  - 51 states, each with exactly one DEM row ("HARRIS, KAMALA D.") and one REP row ("TRUMP, DONALD J.").
+  - NY is pre-collapsed.
+  - There is no "district" column (it must be "nationwide"), and no stage or special.
+- Senate xlsx:
+  - CA and NE regular rows: special = FALSE, concurrent_special = TRUE.
+  - CA and NE special rows: special = TRUE, concurrent_special = TRUE.
+  - Every other state: concurrent_special = FALSE.
+  This is correct. MEDSL has no concurrent_special, so as-is it would merge each regular race with its special.
+- MEDSL Senate flags are stored as the strings "True"/"False" (blocker if used directly).
+- House:
+  - District is an integer, with at-large = 0 for AK, DE, DC, ND, SD, VT and WY.
+  - There are 436 contests, including the DC delegate.
+  - There are no special = TRUE rows. TX-18 is the regular race (Turner, Centonze). WI-8 has one contest (Wied 240,040, Lyerly 178,666); whether it is the regular or the special can't be told from the file.
+- Governor:
+  - cand_num is 1 = DEM and 2 = REP in all 11 states, with no third cand_num.
+  - Booleans are real, and the sums equal totalvotes.
+  - Whether to set cand_num = 3 for Lyman (UT, row 31) depends on whether the CES listed him.
+
+SENATE XLSX: SCHEMA AND PROVENANCE (undocumented file)
+
+- Metadata: ~/Downloads/US_Senate_Returns_2024.xlsx, Sheet1, 143 rows x 16 columns. Created 2026-10-31 03:19:25 UTC with no author, two seconds after Governor_Returns_2024.xlsx (03:19:23), so it was probably made in the same build session.
+- Columns: the exact 16 of US_Senate_Returns_2006_2022.xlsx: year, state, state_abs, state_fips, office, district, stage, special, candidate, party_detailed, writein, candidatevotes, totalvotes, party_simplified, source, concurrent_special.
+- Values:
+  - real booleans;
+  - stage "gen";
+  - party_detailed uses the 2022 file's FEC-style codes (D, R, W, LIB, IND, GRE, WF, CRV, DNL, DFL, IAP, ...);
+  - names are "LAST, FIRST" (for example "KING, ANGUS S., JR.", "CASEY, BOB, JR.");
+  - totalvotes equals the row sum in every contest.
+- Built from MEDSL Senate V8 for 31 states and the CA and NE specials (136 rows, source = the PEJ5QU DOI). It differs from MEDSL as follows:
+  - non-vote rows dropped;
+  - MEDSL "OTHER" renamed "SCATTERED" with writein = TRUE;
+  - NY replaced with NYS BOE certified figures, with the D/WF and R/CRV lines split (6 rows);
+  - an AZ SCATTERED row of 850 added from Wikipedia;
+  - concurrent_special added.
+- It is not documented in notes/.
+
+2024 ROWS READY?
+
+President: not ready, but close (MEDSL). Transforms:
+  1. Rename state_po -> state_abs. Drop state_cen, state_ic, version and notes, or keep them; extra columns are harmless.
+  2. Add district = "nationwide", stage = "gen", special = FALSE, incumbent = NA, and source (MEDSL DOI V10.1).
+  3. Recode party_simplified: DEMOCRAT -> DEM, REPUBLICAN -> REP, everything else -> OTHER. Set the AL WRITE-IN row to OTHER.
+  4. Convert writein to logical.
+  5. Drop VT SPOILED, or add it to president_nonvote_rows.
+  6. Optionally: drop NY SCATTERING (the double count), and add PA's 24,526 and AZ's 842 FEC write-ins.
+  7. Clean the CA "PETER\r\nSONSKI" string.
+  Alternative: build all 51 states from FEC. That is one row per candidate and has no non-vote rows, but needs name strings and party labels added.
+
+Senate: ready once the override rows are added, using the xlsx. It already has the repo schema, DEM/REP/OTHER, real booleans, the correct CA/NE concurrent flags, no non-vote rows and a source on every row. Remaining items:
+  1. Add the ME and VT override and modal-exception rows.
+  2. Verify AZ and WA, which MEDSL flags unofficial, against the certified canvasses. Replace the Wikipedia AZ scattered row with the AZ SoS figure.
+  3. Document the file's provenance.
+  MEDSL as-is is NOT usable. It lacks concurrent_special and source, has text flags and DEMOCRAT/REPUBLICAN coding, and keeps 8 non-vote rows.
+
+House: not ready (MEDSL). Transforms:
+  1. Drop the 69 non-vote rows, matching whole strings: BLANK, BLANKS, BLANK VOTES, VOID, OVER VOTES, UNDER VOTES, EXHAUSTED BALLOTS.
+  2. Rename party -> party_detailed and create party_simplified (mapping in E5; write-ins -> OTHER).
+  3. Rename state_po -> state_abs. Add cand_num (NA), concurrent_special (NA, as in 2008-2022), notes, Incumbent/incumbent (NA) and source. Drop runoff, mode, unofficial, version, fusion_ticket and state_cen/state_ic, or keep them.
+  4. Lowercase stage to "gen" for consistency, and make flags logical.
+  5. Name the 4 unnamed fusion lines (CT-1, CT-3, CT-5, NY-5).
+  6. Replace ME-2 with the round-1 counts.
+  7. Decide on the FL-20 and OK-3 1-vote placeholders. A one-candidate contest gives 100% either way.
+  8. Clean the 41 backslash-quote names.
+  Names are "FIRST LAST" while the 2022 file is mostly "LAST, FIRST". This doesn't matter for the fuzzy matching, but any crosswalk or override must use the exact 2024 strings.
+
+Governor: ready. It has the same 17 columns as the 2006-2022 file. The only open item is cand_num 3 for UT Lyman, depending on the CES list.
+
+NOT CHECKED, AND WHY
+
+- ME-2 first-round counts, and the RI Wells 59-vs-359 figure: no ME US House or RI source is in the collection.
+- CT and NY fusion-line identities: the MEDSL rows carry no name, and the NYS BOE and CT SoS federal canvasses are not in the collection.
+- AZ, WA, CA and NE certified Senate figures: not in the collection.
+- IN governor: it uses a secondary source (governor notes). I could only check internal consistency.
+- WI-8: the file can't show whether the rows are the regular race or the special.
+- Candidate-name agreement with the CES lists: this belongs to the B/D agents.
+- Outside knowledge: used only where marked in the evidence (the TX-18 special winner, and that LA had no December runoffs, which is inferred from the >50% shares in the file).
+- Instruction-like text: none of the data files contained any. NOTES.md line 11 describes the collector's own instructions and was treated as data.

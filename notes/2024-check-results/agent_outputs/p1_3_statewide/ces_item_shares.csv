@@ -1,0 +1,517 @@
+office,state,code,ces_name,ces_party,party_bucket,n,wshare,n_valid,n_any_answer
+President,ALABAMA,1,Kamala Harris,Democratic,Democrat,232,35.33680817315836,599,603
+President,ALABAMA,2,Donald Trump,Republican,Republican,350,63.4577589407299,599,603
+President,ALABAMA,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.04965439490619295,599,603
+President,ALABAMA,4,Jill Stein,Green,Other,4,0.2997214633088322,599,603
+President,ALABAMA,5,Cornel West,Independent,Other,1,0.0382794087640152,599,603
+President,ALABAMA,6,Chase Oliver,Libertarian,Other,4,0.39653678355611466,599,603
+President,ALABAMA,8,Other,,Other,6,0.421240835576591,599,603
+President,ALASKA,1,Kamala Harris,Democratic,Democrat,42,42.58333928349645,92,92
+President,ALASKA,2,Donald Trump,Republican,Republican,41,47.25365555993382,92,92
+President,ALASKA,3,"Robert F. Kennedy, Jr.",Independent,Other,2,3.053972599054342,92,92
+President,ALASKA,4,Jill Stein,Green,Other,2,0.4599866447969341,92,92
+President,ALASKA,5,Cornel West,Independent,Other,1,0.6529643643490897,92,92
+President,ALASKA,6,Chase Oliver,Libertarian,Other,2,2.1103777090457645,92,92
+President,ALASKA,8,Other,,Other,2,3.885703839323605,92,92
+President,ARIZONA,1,Kamala Harris,Democratic,Democrat,536,43.47147241883167,1129,1133
+President,ARIZONA,2,Donald Trump,Republican,Republican,567,55.7840511052745,1129,1133
+President,ARIZONA,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.019137463410563372,1129,1133
+President,ARIZONA,4,Jill Stein,Green,Other,9,0.2160008971449671,1129,1133
+President,ARIZONA,5,Cornel West,Independent,Other,1,7.887971978097162e-05,1129,1133
+President,ARIZONA,6,Chase Oliver,Libertarian,Other,5,0.11978031097646955,1129,1133
+President,ARIZONA,8,Other,,Other,9,0.38947892464204764,1129,1133
+President,ARKANSAS,1,Kamala Harris,Democratic,Democrat,146,35.7624080757701,327,329
+President,ARKANSAS,2,Donald Trump,Republican,Republican,171,62.000467798741596,327,329
+President,ARKANSAS,3,"Robert F. Kennedy, Jr.",Independent,Other,5,0.8091024112597891,327,329
+President,ARKANSAS,6,Chase Oliver,Libertarian,Other,2,0.34048244181830045,327,329
+President,ARKANSAS,8,Other,,Other,3,1.0875392724102049,327,329
+President,CALIFORNIA,1,Kamala Harris,Democratic,Democrat,2150,61.02014009563001,3424,3459
+President,CALIFORNIA,2,Donald Trump,Republican,Republican,1097,36.00969904610338,3424,3459
+President,CALIFORNIA,3,"Robert F. Kennedy, Jr.",Independent,Other,32,0.6223517452769948,3424,3459
+President,CALIFORNIA,4,Jill Stein,Green,Other,55,0.647501261320694,3424,3459
+President,CALIFORNIA,5,Cornel West,Independent,Other,10,0.10011411605644133,3424,3459
+President,CALIFORNIA,6,Chase Oliver,Libertarian,Other,25,0.552288115010372,3424,3459
+President,CALIFORNIA,8,Other,,Other,55,1.0479056206021025,3424,3459
+President,COLORADO,1,Kamala Harris,Democratic,Democrat,470,51.984150452197575,777,781
+President,COLORADO,2,Donald Trump,Republican,Republican,277,44.13528682911166,777,781
+President,COLORADO,3,"Robert F. Kennedy, Jr.",Independent,Other,7,1.7266979627500174,777,781
+President,COLORADO,4,Jill Stein,Green,Other,10,1.2535077437394082,777,781
+President,COLORADO,5,Cornel West,Independent,Other,2,0.06117821426659966,777,781
+President,COLORADO,6,Chase Oliver,Libertarian,Other,4,0.10254035734436559,777,781
+President,COLORADO,8,Other,,Other,7,0.7366384405903811,777,781
+President,CONNECTICUT,1,Kamala Harris,Democratic,Democrat,260,55.19642882208887,423,425
+President,CONNECTICUT,2,Donald Trump,Republican,Republican,148,43.588306334150396,423,425
+President,CONNECTICUT,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.32972043623452313,423,425
+President,CONNECTICUT,4,Jill Stein,Green,Other,6,0.4966024418086289,423,425
+President,CONNECTICUT,6,Chase Oliver,Libertarian,Other,1,0.0003050561979455355,423,425
+President,CONNECTICUT,8,Other,,Other,6,0.38863690951961916,423,425
+President,DELAWARE,1,Kamala Harris,Democratic,Democrat,94,65.81583295233116,155,156
+President,DELAWARE,2,Donald Trump,Republican,Republican,56,32.706494720209214,155,156
+President,DELAWARE,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.4332325498445557,155,156
+President,DELAWARE,4,Jill Stein,Green,Other,1,0.13860624018643927,155,156
+President,DELAWARE,5,Cornel West,Independent,Other,2,0.7815468009572591,155,156
+President,DELAWARE,6,Chase Oliver,Libertarian,Other,1,0.12428673647133653,155,156
+President,DISTRICT OF COLUMBIA,1,Kamala Harris,Democratic,Democrat,100,82.41183746092521,112,114
+President,DISTRICT OF COLUMBIA,2,Donald Trump,Republican,Republican,8,15.997436835416126,112,114
+President,DISTRICT OF COLUMBIA,4,Jill Stein,Green,Other,1,0.705432778511403,112,114
+President,DISTRICT OF COLUMBIA,8,Other,,Other,3,0.8852929251472528,112,114
+President,FLORIDA,1,Kamala Harris,Democratic,Democrat,1604,44.97158714818895,3198,3215
+President,FLORIDA,2,Donald Trump,Republican,Republican,1506,53.958160200307795,3198,3215
+President,FLORIDA,3,"Robert F. Kennedy, Jr.",Independent,Other,11,0.10357562343426328,3198,3215
+President,FLORIDA,4,Jill Stein,Green,Other,16,0.18783350221434475,3198,3215
+President,FLORIDA,5,Cornel West,Independent,Other,2,0.0019692544061682186,3198,3215
+President,FLORIDA,6,Chase Oliver,Libertarian,Other,21,0.21629605884454497,3198,3215
+President,FLORIDA,8,Other,,Other,38,0.5605782126039464,3198,3215
+President,GEORGIA,1,Kamala Harris,Democratic,Democrat,764,46.828314087483804,1414,1420
+President,GEORGIA,2,Donald Trump,Republican,Republican,601,52.42868291909498,1414,1420
+President,GEORGIA,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.0002273828661856891,1414,1420
+President,GEORGIA,4,Jill Stein,Green,Other,11,0.000936012932339982,1414,1420
+President,GEORGIA,5,Cornel West,Independent,Other,3,0.00040809302912483796,1414,1420
+President,GEORGIA,6,Chase Oliver,Libertarian,Other,15,0.009195322401807487,1414,1420
+President,GEORGIA,8,Other,,Other,19,0.7322361821917591,1414,1420
+President,HAWAII,1,Kamala Harris,Democratic,Democrat,92,64.93710084358094,143,143
+President,HAWAII,2,Donald Trump,Republican,Republican,39,29.396389939627227,143,143
+President,HAWAII,4,Jill Stein,Green,Other,4,1.3749813989986792,143,143
+President,HAWAII,5,Cornel West,Independent,Other,1,0.14632685454992292,143,143
+President,HAWAII,6,Chase Oliver,Libertarian,Other,5,1.4353009380761519,143,143
+President,HAWAII,8,Other,,Other,2,2.7099000251670806,143,143
+President,IDAHO,1,Kamala Harris,Democratic,Democrat,89,30.277453226762308,244,246
+President,IDAHO,2,Donald Trump,Republican,Republican,139,64.93439621605778,244,246
+President,IDAHO,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.328032446300341,244,246
+President,IDAHO,4,Jill Stein,Green,Other,1,0.14042765652543368,244,246
+President,IDAHO,6,Chase Oliver,Libertarian,Other,4,1.5049014089701387,244,246
+President,IDAHO,8,Other,,Other,10,2.8147890453839888,244,246
+President,ILLINOIS,1,Kamala Harris,Democratic,Democrat,994,56.494560450441234,1682,1695
+President,ILLINOIS,2,Donald Trump,Republican,Republican,615,42.38582016206561,1682,1695
+President,ILLINOIS,3,"Robert F. Kennedy, Jr.",Independent,Other,13,0.05563753761819604,1682,1695
+President,ILLINOIS,4,Jill Stein,Green,Other,13,0.02439755696451399,1682,1695
+President,ILLINOIS,5,Cornel West,Independent,Other,7,0.004168386184554141,1682,1695
+President,ILLINOIS,6,Chase Oliver,Libertarian,Other,8,0.0026915446735128116,1682,1695
+President,ILLINOIS,8,Other,,Other,32,1.032724362052378,1682,1695
+President,INDIANA,1,Kamala Harris,Democratic,Democrat,456,39.41137652975223,946,948
+President,INDIANA,2,Donald Trump,Republican,Republican,453,58.229504443773386,946,948
+President,INDIANA,3,"Robert F. Kennedy, Jr.",Independent,Other,12,1.8587264884958494,946,948
+President,INDIANA,4,Jill Stein,Green,Other,1,0.04535017261466004,946,948
+President,INDIANA,5,Cornel West,Independent,Other,4,0.2506207283532586,946,948
+President,INDIANA,6,Chase Oliver,Libertarian,Other,11,0.10767138320911104,946,948
+President,INDIANA,8,Other,,Other,9,0.09675025380153789,946,948
+President,IOWA,1,Kamala Harris,Democratic,Democrat,270,41.664377746182716,494,496
+President,IOWA,2,Donald Trump,Republican,Republican,208,57.03092642868454,494,496
+President,IOWA,3,"Robert F. Kennedy, Jr.",Independent,Other,4,0.06224298356730078,494,496
+President,IOWA,6,Chase Oliver,Libertarian,Other,1,0.0005053453440004385,494,496
+President,IOWA,8,Other,,Other,11,1.2419474962214447,494,496
+President,KANSAS,1,Kamala Harris,Democratic,Democrat,208,37.50208119121821,372,373
+President,KANSAS,2,Donald Trump,Republican,Republican,149,61.200551234903436,372,373
+President,KANSAS,3,"Robert F. Kennedy, Jr.",Independent,Other,4,0.14412775232161962,372,373
+President,KANSAS,4,Jill Stein,Green,Other,1,0.05352589775806108,372,373
+President,KANSAS,5,Cornel West,Independent,Other,1,0.6412833212106793,372,373
+President,KANSAS,6,Chase Oliver,Libertarian,Other,3,0.0441916984910775,372,373
+President,KANSAS,8,Other,,Other,6,0.4142389040969138,372,373
+President,KENTUCKY,1,Kamala Harris,Democratic,Democrat,292,33.66279176131571,620,621
+President,KENTUCKY,2,Donald Trump,Republican,Republican,316,65.24654210773609,620,621
+President,KENTUCKY,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.06798430544051082,620,621
+President,KENTUCKY,4,Jill Stein,Green,Other,2,0.13633585411976779,620,621
+President,KENTUCKY,5,Cornel West,Independent,Other,1,0.10266871180541479,620,621
+President,KENTUCKY,8,Other,,Other,6,0.7836772595825223,620,621
+President,LOUISIANA,1,Kamala Harris,Democratic,Democrat,206,39.70321717256301,458,461
+President,LOUISIANA,2,Donald Trump,Republican,Republican,241,59.07102050250855,458,461
+President,LOUISIANA,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.19824754157881835,458,461
+President,LOUISIANA,4,Jill Stein,Green,Other,3,0.4046776831265799,458,461
+President,LOUISIANA,6,Chase Oliver,Libertarian,Other,2,0.14611643203583394,458,461
+President,LOUISIANA,8,Other,,Other,3,0.4767206681872215,458,461
+President,MAINE,1,Kamala Harris,Democratic,Democrat,121,49.65523468300392,240,240
+President,MAINE,2,Donald Trump,Republican,Republican,112,48.5637216772976,240,240
+President,MAINE,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.10151272588059551,240,240
+President,MAINE,6,Chase Oliver,Libertarian,Other,3,0.4674655745002376,240,240
+President,MAINE,8,Other,,Other,3,1.2120653393176464,240,240
+President,MARYLAND,1,Kamala Harris,Democratic,Democrat,498,62.452076345783055,768,774
+President,MARYLAND,2,Donald Trump,Republican,Republican,240,34.27238624241682,768,774
+President,MARYLAND,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.20330995559451623,768,774
+President,MARYLAND,4,Jill Stein,Green,Other,8,0.24356010953833263,768,774
+President,MARYLAND,5,Cornel West,Independent,Other,1,0.020988375445083526,768,774
+President,MARYLAND,6,Chase Oliver,Libertarian,Other,3,0.22260776987401676,768,774
+President,MARYLAND,8,Other,,Other,15,2.585071201348176,768,774
+President,MASSACHUSETTS,1,Kamala Harris,Democratic,Democrat,557,59.70459819773585,869,878
+President,MASSACHUSETTS,2,Donald Trump,Republican,Republican,271,36.775862774491976,869,878
+President,MASSACHUSETTS,4,Jill Stein,Green,Other,9,0.11908836763915549,869,878
+President,MASSACHUSETTS,5,Cornel West,Independent,Other,2,0.8160188144373833,869,878
+President,MASSACHUSETTS,6,Chase Oliver,Libertarian,Other,12,0.5372510190827481,869,878
+President,MASSACHUSETTS,8,Other,,Other,18,2.047180826612888,869,878
+President,MICHIGAN,1,Kamala Harris,Democratic,Democrat,868,45.71600027855817,1506,1511
+President,MICHIGAN,2,Donald Trump,Republican,Republican,598,52.16846938904921,1506,1511
+President,MICHIGAN,3,"Robert F. Kennedy, Jr.",Independent,Other,9,0.1832512270036447,1506,1511
+President,MICHIGAN,4,Jill Stein,Green,Other,15,1.5271640508005642,1506,1511
+President,MICHIGAN,5,Cornel West,Independent,Other,1,0.0005202285912883846,1506,1511
+President,MICHIGAN,6,Chase Oliver,Libertarian,Other,6,0.17439302148082514,1506,1511
+President,MICHIGAN,8,Other,,Other,9,0.2302018045162964,1506,1511
+President,MINNESOTA,1,Kamala Harris,Democratic,Democrat,480,51.14443666420085,822,828
+President,MINNESOTA,2,Donald Trump,Republican,Republican,305,45.43466218888482,822,828
+President,MINNESOTA,3,"Robert F. Kennedy, Jr.",Independent,Other,8,1.7801515741269016,822,828
+President,MINNESOTA,4,Jill Stein,Green,Other,8,0.19600679079288177,822,828
+President,MINNESOTA,5,Cornel West,Independent,Other,1,1.7070379541260648e-05,822,828
+President,MINNESOTA,6,Chase Oliver,Libertarian,Other,8,0.9552900026373381,822,828
+President,MINNESOTA,8,Other,,Other,12,0.48943570897766353,822,828
+President,MISSISSIPPI,1,Kamala Harris,Democratic,Democrat,125,38.49987026087056,296,297
+President,MISSISSIPPI,2,Donald Trump,Republican,Republican,161,60.72036828872075,296,297
+President,MISSISSIPPI,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.013564460013894972,296,297
+President,MISSISSIPPI,4,Jill Stein,Green,Other,3,0.18580587483458746,296,297
+President,MISSISSIPPI,6,Chase Oliver,Libertarian,Other,1,0.04625157847433762,296,297
+President,MISSISSIPPI,8,Other,,Other,5,0.534139537085867,296,297
+President,MISSOURI,1,Kamala Harris,Democratic,Democrat,498,38.4551410753014,1020,1024
+President,MISSOURI,2,Donald Trump,Republican,Republican,499,59.602449786544994,1020,1024
+President,MISSOURI,3,"Robert F. Kennedy, Jr.",Independent,Other,1,1.5632917754275315e-05,1020,1024
+President,MISSOURI,4,Jill Stein,Green,Other,11,1.6479229847273438,1020,1024
+President,MISSOURI,5,Cornel West,Independent,Other,2,0.0031194298878389087,1020,1024
+President,MISSOURI,6,Chase Oliver,Libertarian,Other,4,0.2531214251981685,1020,1024
+President,MISSOURI,8,Other,,Other,5,0.03822966542250242,1020,1024
+President,MONTANA,1,Kamala Harris,Democratic,Democrat,83,37.58560234742851,191,193
+President,MONTANA,2,Donald Trump,Republican,Republican,100,60.556682963759826,191,193
+President,MONTANA,3,"Robert F. Kennedy, Jr.",Independent,Other,5,0.9760870037565477,191,193
+President,MONTANA,4,Jill Stein,Green,Other,1,0.059437854107505746,191,193
+President,MONTANA,6,Chase Oliver,Libertarian,Other,1,0.4636434501088531,191,193
+President,MONTANA,8,Other,,Other,1,0.3585463808387622,191,193
+President,NEBRASKA,1,Kamala Harris,Democratic,Democrat,133,39.367896230681524,265,266
+President,NEBRASKA,2,Donald Trump,Republican,Republican,121,58.27284667277928,265,266
+President,NEBRASKA,4,Jill Stein,Green,Other,3,0.170093427763504,265,266
+President,NEBRASKA,5,Cornel West,Independent,Other,1,0.2893300713479841,265,266
+President,NEBRASKA,6,Chase Oliver,Libertarian,Other,4,1.5821786510451876,265,266
+President,NEBRASKA,8,Other,,Other,3,0.3176549463825364,265,266
+President,NEVADA,1,Kamala Harris,Democratic,Democrat,318,47.878509758411106,541,547
+President,NEVADA,2,Donald Trump,Republican,Republican,209,49.67141180023577,541,547
+President,NEVADA,5,Cornel West,Independent,Other,1,0.050781130057921196,541,547
+President,NEVADA,6,Chase Oliver,Libertarian,Other,5,1.4620554973885143,541,547
+President,NEVADA,8,Other,,Other,8,0.9372418139067035,541,547
+President,NEW HAMPSHIRE,1,Kamala Harris,Democratic,Democrat,147,60.0889100069744,242,242
+President,NEW HAMPSHIRE,2,Donald Trump,Republican,Republican,90,37.8443886057838,242,242
+President,NEW HAMPSHIRE,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.6885406981207628,242,242
+President,NEW HAMPSHIRE,6,Chase Oliver,Libertarian,Other,1,0.3725831683796622,242,242
+President,NEW HAMPSHIRE,8,Other,,Other,3,1.0055775207413769,242,242
+President,NEW JERSEY,1,Kamala Harris,Democratic,Democrat,644,53.49847814258811,1197,1207
+President,NEW JERSEY,2,Donald Trump,Republican,Republican,509,44.45872567137105,1197,1207
+President,NEW JERSEY,3,"Robert F. Kennedy, Jr.",Independent,Other,9,0.5346290860945344,1197,1207
+President,NEW JERSEY,4,Jill Stein,Green,Other,12,0.4341702481453032,1197,1207
+President,NEW JERSEY,5,Cornel West,Independent,Other,1,0.04041300905525733,1197,1207
+President,NEW JERSEY,6,Chase Oliver,Libertarian,Other,6,0.5024542298389357,1197,1207
+President,NEW JERSEY,8,Other,,Other,16,0.5311296129068136,1197,1207
+President,NEW MEXICO,1,Kamala Harris,Democratic,Democrat,162,55.37223525574441,294,295
+President,NEW MEXICO,2,Donald Trump,Republican,Republican,119,42.4491704584924,294,295
+President,NEW MEXICO,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.4086645491986177,294,295
+President,NEW MEXICO,4,Jill Stein,Green,Other,3,0.338592900729384,294,295
+President,NEW MEXICO,6,Chase Oliver,Libertarian,Other,4,1.186262556145913,294,295
+President,NEW MEXICO,8,Other,,Other,3,0.2450742796892904,294,295
+President,NEW YORK,1,Kamala Harris,Democratic,Democrat,1473,57.65117866264697,2425,2432
+President,NEW YORK,2,Donald Trump,Republican,Republican,881,41.535974597340335,2425,2432
+President,NEW YORK,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.03181119872692631,2425,2432
+President,NEW YORK,4,Jill Stein,Green,Other,20,0.18792684241586216,2425,2432
+President,NEW YORK,5,Cornel West,Independent,Other,6,0.08787472333949282,2425,2432
+President,NEW YORK,6,Chase Oliver,Libertarian,Other,5,0.033974964536667984,2425,2432
+President,NEW YORK,8,Other,,Other,38,0.4712590109937553,2425,2432
+President,NORTH CAROLINA,1,Kamala Harris,Democratic,Democrat,729,44.639378339725006,1384,1392
+President,NORTH CAROLINA,2,Donald Trump,Republican,Republican,613,53.213198277456264,1384,1392
+President,NORTH CAROLINA,4,Jill Stein,Green,Other,12,0.10019392547321435,1384,1392
+President,NORTH CAROLINA,5,Cornel West,Independent,Other,5,0.011162775607513985,1384,1392
+President,NORTH CAROLINA,6,Chase Oliver,Libertarian,Other,9,1.1593072321796718,1384,1392
+President,NORTH CAROLINA,8,Other,,Other,16,0.8767594495583311,1384,1392
+President,NORTH DAKOTA,1,Kamala Harris,Democratic,Democrat,45,48.270099212764386,88,89
+President,NORTH DAKOTA,2,Donald Trump,Republican,Republican,38,44.487229924591766,88,89
+President,NORTH DAKOTA,6,Chase Oliver,Libertarian,Other,3,3.782742145314863,88,89
+President,NORTH DAKOTA,8,Other,,Other,2,3.459928717328976,88,89
+President,OHIO,1,Kamala Harris,Democratic,Democrat,1026,44.10781011633308,1876,1888
+President,OHIO,2,Donald Trump,Republican,Republican,805,55.19081265598372,1876,1888
+President,OHIO,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.04430162752367722,1876,1888
+President,OHIO,4,Jill Stein,Green,Other,13,0.19165265071615728,1876,1888
+President,OHIO,5,Cornel West,Independent,Other,3,0.13136213394588098,1876,1888
+President,OHIO,6,Chase Oliver,Libertarian,Other,6,0.07280415094900664,1876,1888
+President,OHIO,8,Other,,Other,20,0.261256664548464,1876,1888
+President,OKLAHOMA,1,Kamala Harris,Democratic,Democrat,202,32.05211747250602,469,473
+President,OKLAHOMA,2,Donald Trump,Republican,Republican,252,66.33723928850836,469,473
+President,OKLAHOMA,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.01694784653609402,469,473
+President,OKLAHOMA,5,Cornel West,Independent,Other,1,0.03277568578220994,469,473
+President,OKLAHOMA,6,Chase Oliver,Libertarian,Other,11,1.472757548547828,469,473
+President,OKLAHOMA,8,Other,,Other,2,0.08816215811949542,469,473
+President,OREGON,1,Kamala Harris,Democratic,Democrat,516,54.74027750096502,813,820
+President,OREGON,2,Donald Trump,Republican,Republican,257,42.142405565877304,813,820
+President,OREGON,3,"Robert F. Kennedy, Jr.",Independent,Other,7,0.24447618299472945,813,820
+President,OREGON,4,Jill Stein,Green,Other,8,1.3260024904331753,813,820
+President,OREGON,5,Cornel West,Independent,Other,3,0.20511857733985953,813,820
+President,OREGON,6,Chase Oliver,Libertarian,Other,7,0.7041788961193255,813,820
+President,OREGON,8,Other,,Other,15,0.637540786270604,813,820
+President,PENNSYLVANIA,1,Kamala Harris,Democratic,Democrat,1216,51.49373383772821,2371,2382
+President,PENNSYLVANIA,2,Donald Trump,Republican,Republican,1091,47.21264074493758,2371,2382
+President,PENNSYLVANIA,3,"Robert F. Kennedy, Jr.",Independent,Other,7,0.14867708355084103,2371,2382
+President,PENNSYLVANIA,4,Jill Stein,Green,Other,19,0.5399856059877013,2371,2382
+President,PENNSYLVANIA,5,Cornel West,Independent,Other,3,0.04281005765824732,2371,2382
+President,PENNSYLVANIA,6,Chase Oliver,Libertarian,Other,15,0.3622732773960778,2371,2382
+President,PENNSYLVANIA,8,Other,,Other,20,0.19987939274136948,2371,2382
+President,RHODE ISLAND,1,Kamala Harris,Democratic,Democrat,101,56.50401017617032,163,165
+President,RHODE ISLAND,2,Donald Trump,Republican,Republican,55,34.02752024852565,163,165
+President,RHODE ISLAND,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.3389255459211156,163,165
+President,RHODE ISLAND,4,Jill Stein,Green,Other,2,5.95820570804858,163,165
+President,RHODE ISLAND,8,Other,,Other,4,3.171338321334352,163,165
+President,SOUTH CAROLINA,1,Kamala Harris,Democratic,Democrat,295,44.212998462777435,686,697
+President,SOUTH CAROLINA,2,Donald Trump,Republican,Republican,365,54.759834885641226,686,697
+President,SOUTH CAROLINA,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.04973383595241066,686,697
+President,SOUTH CAROLINA,4,Jill Stein,Green,Other,8,0.18403129774246854,686,697
+President,SOUTH CAROLINA,5,Cornel West,Independent,Other,2,0.13670754309873062,686,697
+President,SOUTH CAROLINA,6,Chase Oliver,Libertarian,Other,5,0.23937687268845886,686,697
+President,SOUTH CAROLINA,8,Other,,Other,10,0.4173171020992645,686,697
+President,SOUTH DAKOTA,1,Kamala Harris,Democratic,Democrat,57,37.093777985275814,126,129
+President,SOUTH DAKOTA,2,Donald Trump,Republican,Republican,67,60.61335756277965,126,129
+President,SOUTH DAKOTA,6,Chase Oliver,Libertarian,Other,2,2.2928644519445327,126,129
+President,TENNESSEE,1,Kamala Harris,Democratic,Democrat,422,28.20629198837142,1023,1026
+President,TENNESSEE,2,Donald Trump,Republican,Republican,574,70.14236853373392,1023,1026
+President,TENNESSEE,3,"Robert F. Kennedy, Jr.",Independent,Other,3,0.12515617379653968,1023,1026
+President,TENNESSEE,4,Jill Stein,Green,Other,4,0.10450870425216295,1023,1026
+President,TENNESSEE,5,Cornel West,Independent,Other,1,0.0022826082284137282,1023,1026
+President,TENNESSEE,6,Chase Oliver,Libertarian,Other,4,0.08240816696738379,1023,1026
+President,TENNESSEE,8,Other,,Other,15,1.336983824650173,1023,1026
+President,TEXAS,1,Kamala Harris,Democratic,Democrat,1504,40.298910288551156,3080,3097
+President,TEXAS,2,Donald Trump,Republican,Republican,1487,57.6226587424999,3080,3097
+President,TEXAS,3,"Robert F. Kennedy, Jr.",Independent,Other,6,0.021025963895796116,3080,3097
+President,TEXAS,4,Jill Stein,Green,Other,33,0.4045499102386418,3080,3097
+President,TEXAS,5,Cornel West,Independent,Other,5,0.03518782728336244,3080,3097
+President,TEXAS,6,Chase Oliver,Libertarian,Other,20,0.6183397330225535,3080,3097
+President,TEXAS,8,Other,,Other,25,0.999327534508593,3080,3097
+President,UTAH,1,Kamala Harris,Democratic,Democrat,186,41.877421237293575,366,367
+President,UTAH,2,Donald Trump,Republican,Republican,156,54.972136596472524,366,367
+President,UTAH,3,"Robert F. Kennedy, Jr.",Independent,Other,1,0.11096201992112456,366,367
+President,UTAH,4,Jill Stein,Green,Other,3,0.25500148598566386,366,367
+President,UTAH,5,Cornel West,Independent,Other,3,0.1497983965242302,366,367
+President,UTAH,6,Chase Oliver,Libertarian,Other,4,0.27097245548689325,366,367
+President,UTAH,8,Other,,Other,13,2.363707808315986,366,367
+President,VERMONT,1,Kamala Harris,Democratic,Democrat,71,69.68499354536948,106,106
+President,VERMONT,2,Donald Trump,Republican,Republican,25,22.305940928446468,106,106
+President,VERMONT,3,"Robert F. Kennedy, Jr.",Independent,Other,2,2.3245649605668017,106,106
+President,VERMONT,4,Jill Stein,Green,Other,1,0.21280325580817133,106,106
+President,VERMONT,5,Cornel West,Independent,Other,1,0.2980425114975431,106,106
+President,VERMONT,6,Chase Oliver,Libertarian,Other,1,0.6507547755704155,106,106
+President,VERMONT,8,Other,,Other,5,4.52290002274115,106,106
+President,VIRGINIA,1,Kamala Harris,Democratic,Democrat,655,49.45440244372434,1217,1222
+President,VIRGINIA,2,Donald Trump,Republican,Republican,505,47.940650160119986,1217,1222
+President,VIRGINIA,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.019187349383253036,1217,1222
+President,VIRGINIA,4,Jill Stein,Green,Other,12,0.1321821568829723,1217,1222
+President,VIRGINIA,5,Cornel West,Independent,Other,5,0.13328877974902942,1217,1222
+President,VIRGINIA,6,Chase Oliver,Libertarian,Other,10,2.036497610824108,1217,1222
+President,VIRGINIA,8,Other,,Other,28,0.2837914993163189,1217,1222
+President,WASHINGTON,1,Kamala Harris,Democratic,Democrat,666,58.215644201871065,1088,1096
+President,WASHINGTON,2,Donald Trump,Republican,Republican,369,38.13713856229211,1088,1096
+President,WASHINGTON,3,"Robert F. Kennedy, Jr.",Independent,Other,6,0.5907272956971975,1088,1096
+President,WASHINGTON,4,Jill Stein,Green,Other,15,0.4846682796340028,1088,1096
+President,WASHINGTON,5,Cornel West,Independent,Other,4,0.1416441723644622,1088,1096
+President,WASHINGTON,6,Chase Oliver,Libertarian,Other,6,0.2881695142803961,1088,1096
+President,WASHINGTON,8,Other,,Other,22,2.142007973860774,1088,1096
+President,WEST VIRGINIA,1,Kamala Harris,Democratic,Democrat,111,29.734704421032937,302,304
+President,WEST VIRGINIA,2,Donald Trump,Republican,Republican,182,68.87084544654775,302,304
+President,WEST VIRGINIA,3,"Robert F. Kennedy, Jr.",Independent,Other,2,0.10142614166896843,302,304
+President,WEST VIRGINIA,4,Jill Stein,Green,Other,4,1.2089921003517599,302,304
+President,WEST VIRGINIA,6,Chase Oliver,Libertarian,Other,2,0.043775746889606955,302,304
+President,WEST VIRGINIA,8,Other,,Other,1,0.04025614350899188,302,304
+President,WISCONSIN,1,Kamala Harris,Democratic,Democrat,595,48.288547005112605,1044,1050
+President,WISCONSIN,2,Donald Trump,Republican,Republican,418,50.725825844908236,1044,1050
+President,WISCONSIN,3,"Robert F. Kennedy, Jr.",Independent,Other,4,0.0011225169965123256,1044,1050
+President,WISCONSIN,4,Jill Stein,Green,Other,9,0.0021936494881647033,1044,1050
+President,WISCONSIN,5,Cornel West,Independent,Other,4,0.002203663621627514,1044,1050
+President,WISCONSIN,6,Chase Oliver,Libertarian,Other,4,0.0006489318882868715,1044,1050
+President,WISCONSIN,8,Other,,Other,10,0.9794583879845651,1044,1050
+President,WYOMING,1,Kamala Harris,Democratic,Democrat,18,24.668064922867146,65,65
+President,WYOMING,2,Donald Trump,Republican,Republican,45,72.12116675161086,65,65
+President,WYOMING,6,Chase Oliver,Libertarian,Other,2,3.2107683255219994,65,65
+US Senate,ARIZONA,1,Ruben Gallego,Democratic,Democrat,575,45.62585296098124,1115,1133
+US Senate,ARIZONA,2,Kari Lake,Republican,Republican,513,52.52712517653647,1115,1133
+US Senate,ARIZONA,3,Eduardo Heredia-Quintana,Green,Other,20,0.8802186391304596,1115,1133
+US Senate,ARIZONA,5,Other,,Other,7,0.9668032233518293,1115,1133
+US Senate,CALIFORNIA,1,Adam Schiff,Democratic,Democrat,2109,60.239184219662754,3313,3451
+US Senate,CALIFORNIA,2,Steve Garvey,Republican,Republican,1196,39.749994552823615,3313,3451
+US Senate,CALIFORNIA,5,Other,,Other,8,0.010821227513648994,3313,3451
+US Senate,CONNECTICUT,1,Chris Murphy,Democratic,Democrat,268,56.015847668104215,415,424
+US Senate,CONNECTICUT,2,Matthew Corey,Republican,Republican,136,41.927726980172885,415,424
+US Senate,CONNECTICUT,3,Justin Paglino,Green,Other,10,1.754079463176816,415,424
+US Senate,CONNECTICUT,5,Other,,Other,1,0.3023458885460772,415,424
+US Senate,DELAWARE,1,Lisa Blunt Rochester,Democratic,Democrat,98,69.09774852549633,154,156
+US Senate,DELAWARE,2,Eric Hansen,Republican,Republican,51,29.991954174217582,154,156
+US Senate,DELAWARE,5,Other,,Other,5,0.9102973002860951,154,156
+US Senate,FLORIDA,1,Debbie Mucarsel-Powell,Democratic,Democrat,1641,43.521461694953295,3166,3209
+US Senate,FLORIDA,2,Rick Scott,Republican,Republican,1494,54.56597721316496,3166,3209
+US Senate,FLORIDA,5,Other,,Other,31,1.9125610918817422,3166,3209
+US Senate,HAWAII,1,Mazie Hirono,Democratic,Democrat,88,65.5938810001024,133,142
+US Senate,HAWAII,2,Bob McDermott,Republican,Republican,43,34.220433780155766,133,142
+US Senate,HAWAII,5,Other,,Other,2,0.18568521974182123,133,142
+US Senate,INDIANA,1,Valerie McCray,Democratic,Democrat,454,36.89287779831085,921,945
+US Senate,INDIANA,2,Jim Banks,Republican,Republican,435,59.889560149004396,921,945
+US Senate,INDIANA,3,Andy Horning,Libertarian,Other,27,3.1998999300498663,921,945
+US Senate,INDIANA,5,Other,,Other,5,0.017662122634893383,921,945
+US Senate,MAINE,1,Angus King,Independent,Other,131,58.405020279625674,237,240
+US Senate,MAINE,2,Demitroula Kouzounas,Republican,Republican,89,35.16811510808133,237,240
+US Senate,MAINE,3,David Costello,Democratic,Democrat,14,5.23231984626414,237,240
+US Senate,MAINE,5,Other,,Other,3,1.194544766028856,237,240
+US Senate,MARYLAND,1,Angela Alsobrooks,Democratic,Democrat,456,53.56492503157533,759,774
+US Senate,MARYLAND,2,Larry Hogan,Republican,Republican,277,43.45851979642026,759,774
+US Senate,MARYLAND,3,Mike Scott,Libertarian,Other,20,2.4845145013695906,759,774
+US Senate,MARYLAND,5,Other,,Other,6,0.49204067063481366,759,774
+US Senate,MASSACHUSETTS,1,Elizabeth Warren,Democratic,Democrat,544,59.87840209106425,854,877
+US Senate,MASSACHUSETTS,2,John Deaton,Republican,Republican,305,38.941066314160636,854,877
+US Senate,MASSACHUSETTS,5,Other,,Other,5,1.1805315947751025,854,877
+US Senate,MICHIGAN,1,Elissa Slotkin,Democratic,Democrat,899,45.81026246347179,1483,1509
+US Senate,MICHIGAN,2,Mike Rogers,Republican,Republican,566,50.89988051867581,1483,1509
+US Senate,MICHIGAN,5,Other,,Other,18,3.2898570178523956,1483,1509
+US Senate,MINNESOTA,1,Amy Klobuchar,Democratic,Democrat,527,59.387349535128095,813,827
+US Senate,MINNESOTA,2,Royce White,Republican,Republican,275,38.84509415548746,813,827
+US Senate,MINNESOTA,5,Other,,Other,11,1.7675563093844358,813,827
+US Senate,MISSISSIPPI,1,Ty Pinkins,Democratic,Democrat,125,37.92648898379002,288,297
+US Senate,MISSISSIPPI,2,Roger Wicker,Republican,Republican,161,61.945198038854386,288,297
+US Senate,MISSISSIPPI,5,Other,,Other,2,0.12831297735560368,288,297
+US Senate,MISSOURI,1,Lucas Kunce,Democratic,Democrat,513,39.55593664343134,1007,1022
+US Senate,MISSOURI,2,Josh Hawley,Republican,Republican,487,58.42321497523793,1007,1022
+US Senate,MISSOURI,5,Other,,Other,7,2.0208483813307176,1007,1022
+US Senate,MONTANA,1,Jon Tester,Democratic,Democrat,96,46.569635391490344,188,193
+US Senate,MONTANA,2,Tim Sheehy,Republican,Republican,91,52.39065446918024,188,193
+US Senate,MONTANA,5,Other,,Other,1,1.039710139329415,188,193
+US Senate,NEBRASKA,1,Dan Osborn,Independent,Other,143,46.343169407692336,262,265
+US Senate,NEBRASKA,2,Deb Fischer,Republican,Republican,118,53.37191374715891,262,265
+US Senate,NEBRASKA,5,Other,,Other,1,0.2849168451487528,262,265
+US Senate,NEVADA,1,Jacky Rosen,Democratic,Democrat,332,48.26328365134331,533,546
+US Senate,NEVADA,2,Sam Brown,Republican,Republican,194,46.46662993823103,533,546
+US Senate,NEVADA,5,Other,,Other,7,5.270086410425664,533,546
+US Senate,NEW JERSEY,1,Andy Kim,Democratic,Democrat,682,54.749892448286055,1162,1205
+US Senate,NEW JERSEY,2,Curtis Bashaw,Republican,Republican,468,43.04730009663363,1162,1205
+US Senate,NEW JERSEY,5,Other,,Other,12,2.2028074550803423,1162,1205
+US Senate,NEW MEXICO,1,Martin Heinrich,Democratic,Democrat,170,59.58943177264445,286,296
+US Senate,NEW MEXICO,2,Nella Domenici,Republican,Republican,116,40.41056822735554,286,296
+US Senate,NEW YORK,1,Kirsten Gillibrand,Democratic,Democrat,1558,61.18880254435196,2360,2432
+US Senate,NEW YORK,2,Mike Sapraicone,Republican,Republican,784,38.30105844902678,2360,2432
+US Senate,NEW YORK,5,Other,,Other,18,0.510139006621264,2360,2432
+US Senate,NORTH DAKOTA,1,Katrina Christiansen,Democratic,Democrat,45,41.824809146269345,87,88
+US Senate,NORTH DAKOTA,2,Kevin Cramer,Republican,Republican,42,58.17519085373066,87,88
+US Senate,OHIO,1,Sherrod Brown,Democratic,Democrat,1091,47.85003746935665,1851,1885
+US Senate,OHIO,2,Bernie Moreno,Republican,Republican,747,50.91472499897765,1851,1885
+US Senate,OHIO,5,Other,,Other,13,1.2352375316657076,1851,1885
+US Senate,PENNSYLVANIA,1,Bob Casey Jr.,Democratic,Democrat,1243,51.17556596757707,2340,2377
+US Senate,PENNSYLVANIA,2,David McCormick,Republican,Republican,1047,45.232604889804755,2340,2377
+US Senate,PENNSYLVANIA,3,John Thomas,Libertarian,Other,32,2.8065814794782313,2340,2377
+US Senate,PENNSYLVANIA,5,Other,,Other,18,0.785247663139952,2340,2377
+US Senate,RHODE ISLAND,1,Sheldon Whitehouse,Democratic,Democrat,106,66.24146768659045,162,165
+US Senate,RHODE ISLAND,2,Patricia Morgan,Republican,Republican,56,33.75853231340956,162,165
+US Senate,TENNESSEE,1,Gloria Johnson,Democratic,Democrat,426,26.461478506640784,1002,1024
+US Senate,TENNESSEE,2,Marsha Blackburn,Republican,Republican,563,71.28589097751463,1002,1024
+US Senate,TENNESSEE,5,Other,,Other,13,2.252630515844592,1002,1024
+US Senate,TEXAS,1,Colin Allred,Democratic,Democrat,1573,41.05842567308261,3042,3093
+US Senate,TEXAS,2,Ted Cruz,Republican,Republican,1436,55.85481306379386,3042,3093
+US Senate,TEXAS,5,Other,,Other,33,3.0867612631235404,3042,3093
+US Senate,UTAH,1,Caroline Gleich,Democratic,Democrat,164,30.9968876069469,354,367
+US Senate,UTAH,2,John Curtis,Republican,Republican,180,62.19946747097628,354,367
+US Senate,UTAH,5,Other,,Other,10,6.803644922076822,354,367
+US Senate,VERMONT,1,Bernie Sanders,Independent,Other,72,63.57165078855416,103,105
+US Senate,VERMONT,2,Gerald Malloy,Republican,Republican,29,35.80835549195239,103,105
+US Senate,VERMONT,5,Other,,Other,2,0.6199937194934729,103,105
+US Senate,VIRGINIA,1,Tim Kaine,Democratic,Democrat,686,53.261913046458595,1207,1221
+US Senate,VIRGINIA,2,Hung Cao,Republican,Republican,515,46.73775140823187,1207,1221
+US Senate,VIRGINIA,5,Other,,Other,6,0.00033554530952091885,1207,1221
+US Senate,WASHINGTON,1,Maria Cantwell,Democratic,Democrat,687,60.07835166734866,1073,1095
+US Senate,WASHINGTON,2,Raul Garcia,Republican,Republican,380,39.76088240321529,1073,1095
+US Senate,WASHINGTON,5,Other,,Other,6,0.1607659294360457,1073,1095
+US Senate,WEST VIRGINIA,1,Glenn Elliott,Democratic,Democrat,108,24.488806275076378,299,304
+US Senate,WEST VIRGINIA,2,Jim Justice,Republican,Republican,184,72.27812787146965,299,304
+US Senate,WEST VIRGINIA,3,David Moran,Libertarian,Other,6,3.193567828358735,299,304
+US Senate,WEST VIRGINIA,5,Other,,Other,1,0.039498025095243576,299,304
+US Senate,WISCONSIN,1,Tammy Baldwin,Democratic,Democrat,611,49.818982915200955,1037,1049
+US Senate,WISCONSIN,2,Eric Hovde,Republican,Republican,416,48.34615240527936,1037,1049
+US Senate,WISCONSIN,5,Other,,Other,10,1.834864679519681,1037,1049
+US Senate,WYOMING,1,Scott Morrow,Democratic,Democrat,17,23.956633852513935,64,65
+US Senate,WYOMING,2,John Barrasso,Republican,Republican,47,76.04336614748605,64,65
+US Senate 2nd race,NEBRASKA,1,Preston Love Jr.,Democratic,Democrat,126,37.81665871969991,259,266
+US Senate 2nd race,NEBRASKA,2,Pete Ricketts,Republican,Republican,131,61.75751665912814,259,266
+US Senate 2nd race,NEBRASKA,7,Other,,Other,2,0.4258246211719545,259,266
+Governor,DELAWARE,1,Matt Meyer,Democratic,Democrat,97,66.65797954227396,154,156
+Governor,DELAWARE,2,Michael Ramone,Republican,Republican,57,33.34202045772604,154,156
+Governor,INDIANA,1,Jennifer McCormick,Democratic,Democrat,460,40.07511586856038,932,947
+Governor,INDIANA,2,Mike Braun,Republican,Republican,421,59.68745142080414,932,947
+Governor,INDIANA,3,Donald Rainwater,Libertarian,Other,47,0.2209201985260667,932,947
+Governor,INDIANA,4,Other,,Other,4,0.016512512109418395,932,947
+Governor,MISSOURI,1,Crystal Quade,Democratic,Democrat,495,38.435536359860876,1005,1022
+Governor,MISSOURI,2,Mike Kehoe,Republican,Republican,490,61.50925623217677,1005,1022
+Governor,MISSOURI,3,Bill Slantz,Libertarian,Other,17,0.014581170664342495,1005,1022
+Governor,MISSOURI,4,Other,,Other,3,0.04062623729801106,1005,1022
+Governor,MONTANA,1,Ryan Busse,Democratic,Democrat,86,39.61127869331229,189,193
+Governor,MONTANA,2,Greg Gianforte,Republican,Republican,99,57.786781978362534,189,193
+Governor,MONTANA,3,Kaiser Leib,Libertarian,Other,3,2.4473321485217894,189,193
+Governor,MONTANA,4,Other,,Other,1,0.15460717980337707,189,193
+Governor,NEW HAMPSHIRE,1,Joyce Craig,Democratic,Democrat,132,57.425333516108836,237,241
+Governor,NEW HAMPSHIRE,2,Kelly Ayotte,Republican,Republican,100,41.264176498296465,237,241
+Governor,NEW HAMPSHIRE,4,Other,,Other,5,1.3104899855946788,237,241
+Governor,NORTH CAROLINA,1,Josh Stein,Democratic,Democrat,840,53.76232881654553,1352,1389
+Governor,NORTH CAROLINA,2,Mark Robinson,Republican,Republican,441,44.116134913066524,1352,1389
+Governor,NORTH CAROLINA,3,Mike Ross,Libertarian,Other,53,1.220585943189138,1352,1389
+Governor,NORTH CAROLINA,4,Other,,Other,18,0.900950327198815,1352,1389
+Governor,NORTH DAKOTA,1,Merrill Piepkorn,Democratic,Democrat,41,42.65020803921099,88,89
+Governor,NORTH DAKOTA,2,Kelly Armstrong,Republican,Republican,46,56.285929701409756,88,89
+Governor,NORTH DAKOTA,3,Michael Coachman,Independent,Other,1,1.063862259379258,88,89
+Governor,UTAH,1,Brian King,Democratic,Democrat,157,31.005013333039333,349,367
+Governor,UTAH,2,Spencer Cox,Republican,Republican,152,59.387850972836766,349,367
+Governor,UTAH,4,Other,,Other,40,9.607135694123913,349,367
+Governor,VERMONT,1,Esther Charlestin,Democratic,Democrat,38,39.80100985154086,102,106
+Governor,VERMONT,2,Phil Scott,Republican,Republican,58,57.40685429996972,102,106
+Governor,VERMONT,4,Other,,Other,6,2.792135848489415,102,106
+Governor,WASHINGTON,1,Bob Ferguson,Democratic,Democrat,656,56.137984658781704,1069,1096
+Governor,WASHINGTON,2,Dave Reichert,Republican,Republican,408,43.853330908493824,1069,1096
+Governor,WASHINGTON,4,Other,,Other,5,0.008684432724451987,1069,1096
+Governor,WEST VIRGINIA,1,Steve Williams,Democratic,Democrat,124,34.1169198526794,300,303
+Governor,WEST VIRGINIA,2,Patrick Morrisey,Republican,Republican,167,65.31291777323092,300,303
+Governor,WEST VIRGINIA,3,Erika Kolenich,Libertarian,Other,6,0.42058550060100747,300,303
+Governor,WEST VIRGINIA,4,Other,,Other,3,0.14957687348868404,300,303
+Attorney General,INDIANA,1,Destiny Scott Wells,Democratic,Democrat,464,38.46251566152121,954,1079
+Attorney General,INDIANA,2,Todd Rokita,Republican,Republican,471,59.83663819039696,954,1079
+Attorney General,INDIANA,4,Other,,Other,19,1.7008461480818364,954,1079
+Attorney General,MISSOURI,1,Elad Gross,Democratic,Democrat,484,37.413345102422994,1031,1133
+Attorney General,MISSOURI,2,Andrew Bailey,Republican,Republican,503,58.68182365584801,1031,1133
+Attorney General,MISSOURI,3,Ryan Munro,Libertarian,Other,35,3.756385724468539,1031,1133
+Attorney General,MISSOURI,4,Other,,Other,9,0.14844551726044952,1031,1133
+Attorney General,MONTANA,1,Ben Alke,Democratic,Democrat,80,38.762903233892764,183,202
+Attorney General,MONTANA,2,Austin Knudsen,Republican,Republican,101,60.80779912375056,183,202
+Attorney General,MONTANA,4,Other,,Other,2,0.4292976423566873,183,202
+Attorney General,NORTH CAROLINA,1,Jeff Jackson,Democratic,Democrat,797,46.68629238871633,1417,1553
+Attorney General,NORTH CAROLINA,2,Dan Bishop,Republican,Republican,602,50.77530048648591,1417,1553
+Attorney General,NORTH CAROLINA,4,Other,,Other,18,2.538407124797756,1417,1553
+Attorney General,OREGON,1,Dan Rayfield,Democratic,Democrat,493,53.19917907785572,799,879
+Attorney General,OREGON,2,Will Lathrop,Republican,Republican,284,44.94448681361959,799,879
+Attorney General,OREGON,4,Other,,Other,22,1.856334108524687,799,879
+Attorney General,PENNSYLVANIA,1,Eugene DePasquale,Democratic,Democrat,1195,51.10500150968166,2358,2609
+Attorney General,PENNSYLVANIA,2,Dave Sunday,Republican,Republican,1085,44.637167877177944,2358,2609
+Attorney General,PENNSYLVANIA,3,Justin Magill,Constitution,Other,35,2.1253140171504987,2358,2609
+Attorney General,PENNSYLVANIA,4,Other,,Other,43,2.132516595989893,2358,2609
+Attorney General,UTAH,1,Rudy Bautista,Democratic,Democrat,157,34.07517859927795,364,421
+Attorney General,UTAH,2,Derek Brown,Republican,Republican,176,57.82679636311311,364,421
+Attorney General,UTAH,4,Other,,Other,31,8.098025037608933,364,421
+Attorney General,VERMONT,1,Charity Clark,Democratic,Democrat,62,71.15878185442503,94,114
+Attorney General,VERMONT,2,Ture Nelson,Republican,Republican,19,17.783593344330683,94,114
+Attorney General,VERMONT,3,Kevin Gustafson,Green Mountain Peace and Justice Party of Vermont,Other,8,6.685457227241069,94,114
+Attorney General,VERMONT,4,Other,,Other,5,4.372167574003216,94,114
+Attorney General,WASHINGTON,1,Nick Brown,Democratic,Democrat,667,59.95764697113184,1082,1204
+Attorney General,WASHINGTON,2,Pete Serrano,Republican,Republican,389,38.76536917574024,1082,1204
+Attorney General,WASHINGTON,4,Other,,Other,26,1.276983853127934,1082,1204
+Attorney General,WEST VIRGINIA,1,Teresa Toriseva,Democratic,Democrat,109,26.031052552697414,298,361
+Attorney General,WEST VIRGINIA,2,John B. McCuskey,Republican,Republican,180,72.20001742975849,298,361
+Attorney General,WEST VIRGINIA,4,Other,,Other,9,1.7689300175441014,298,361
+Secretary of State,MISSOURI,1,Barbara Phifer,Democratic,Democrat,491,36.82362948799694,1024,1129
+Secretary of State,MISSOURI,2,Denny Hoskins,Republican,Republican,499,60.75500499417787,1024,1129
+Secretary of State,MISSOURI,3,Jerome H. Bauer,Green,Other,21,1.22035466167375,1024,1129
+Secretary of State,MISSOURI,4,Other,,Other,13,1.2010108561514414,1024,1129
+Secretary of State,MONTANA,1,Jesse James Mullen,Democratic,Democrat,75,32.288692468129305,184,202
+Secretary of State,MONTANA,2,Christi Jacobsen,Republican,Republican,104,64.12714627137754,184,202
+Secretary of State,MONTANA,3,John Lamb,Libertarian,Other,4,1.4006265511995695,184,202
+Secretary of State,MONTANA,4,Other,,Other,1,2.1835347092935757,184,202
+Secretary of State,NORTH CAROLINA,1,Elaine Marshall,Democratic,Democrat,779,46.91597127774998,1400,1554
+Secretary of State,NORTH CAROLINA,2,Chad Brown,Republican,Republican,603,50.040358826224576,1400,1554
+Secretary of State,NORTH CAROLINA,4,Other,,Other,18,3.0436698960254587,1400,1554
+Secretary of State,OREGON,1,Tobias Read,Democratic,Democrat,516,56.985630939453046,796,877
+Secretary of State,OREGON,2,Dennis Linthicum,Republican,Republican,241,39.70542996357614,796,877
+Secretary of State,OREGON,3,Liam Keel,No party affiliation,Other,17,1.2494099603796918,796,877
+Secretary of State,OREGON,4,Other,,Other,22,2.059529136591137,796,877
+Secretary of State,VERMONT,1,Sarah Copeland Hanzas,Democratic,Democrat,67,64.84718248906573,98,113
+Secretary of State,VERMONT,2,H. Brooke Paige,Republican,Republican,27,31.853921595484984,98,113
+Secretary of State,VERMONT,4,Other,,Other,4,3.2988959154492807,98,113
+Secretary of State,WASHINGTON,1,Steve Hobbs,Democratic,Democrat,682,62.76543959522116,1080,1202
+Secretary of State,WASHINGTON,2,Dale Whitaker,Republican,Republican,382,36.557610269746604,1080,1202
+Secretary of State,WASHINGTON,4,Other,,Other,16,0.6769501350322278,1080,1202
+Secretary of State,WEST VIRGINIA,1,Thornton Cooper,Democratic,Democrat,111,26.786758810867546,309,362
+Secretary of State,WEST VIRGINIA,2,Kris Warner,Republican,Republican,192,72.2393773051187,309,362
+Secretary of State,WEST VIRGINIA,4,Other,,Other,6,0.9738638840137858,309,362

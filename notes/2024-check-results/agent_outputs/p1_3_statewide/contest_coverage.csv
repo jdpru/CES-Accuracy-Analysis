@@ -1,0 +1,256 @@
+office,state,returns_up,ces_listed,n_any_answer,ces_names,returns_top
+President,ALABAMA,True,6,603,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 64.57%; KAMALA D. HARRIS [DEM] 34.10%; ROBERT F. KENNEDY JR [OTHER] 0.53%; WRITE-IN [OTHER] 0.39%
+President,ALASKA,True,6,92,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 54.54%; KAMALA D. HARRIS [DEM] 41.41%; ROBERT F. KENNEDY JR [OTHER] 1.68%; CHASE OLIVER [OTHER] 0.90%
+President,ARIZONA,True,6,1133,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 52.23%; KAMALA D. HARRIS [DEM] 46.70%; JILL STEIN [OTHER] 0.54%; CHASE OLIVER [OTHER] 0.53%
+President,ARKANSAS,True,6,329,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 64.20%; KAMALA D. HARRIS [DEM] 33.56%; ROBERT F. KENNEDY JR [OTHER] 1.12%; CHASE OLIVER [OTHER] 0.48%
+President,CALIFORNIA,True,6,3459,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 58.47%; DONALD J. TRUMP [REP] 38.33%; ROBERT F. KENNEDY JR [OTHER] 1.25%; JILL STEIN [OTHER] 1.06%
+President,COLORADO,True,6,781,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 54.13%; DONALD J. TRUMP [REP] 43.14%; ROBERT F. KENNEDY JR [OTHER] 1.12%; CHASE OLIVER [OTHER] 0.67%
+President,CONNECTICUT,True,6,425,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 56.40%; DONALD J. TRUMP [REP] 41.89%; JILL STEIN [OTHER] 0.81%; ROBERT F. KENNEDY JR [OTHER] 0.48%
+President,DELAWARE,True,6,156,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 56.49%; DONALD J. TRUMP [REP] 41.79%; ROBERT F. KENNEDY JR [OTHER] 0.90%; CHASE OLIVER [OTHER] 0.40%
+President,DISTRICT OF COLUMBIA,True,6,114,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 90.28%; DONALD J. TRUMP [REP] 6.47%; WRITE-IN [OTHER] 2.40%; ROBERT F. KENNEDY JR [OTHER] 0.85%
+President,FLORIDA,True,6,3215,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 56.09%; KAMALA D. HARRIS [DEM] 42.99%; JILL STEIN [OTHER] 0.40%; CHASE OLIVER [OTHER] 0.29%
+President,GEORGIA,True,6,1420,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 50.72%; KAMALA D. HARRIS [DEM] 48.53%; CHASE OLIVER [OTHER] 0.39%; JILL STEIN [OTHER] 0.35%
+President,HAWAII,True,6,143,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 60.59%; DONALD J. TRUMP [REP] 37.48%; JILL STEIN [OTHER] 0.85%; CHASE OLIVER [OTHER] 0.53%
+President,IDAHO,True,6,246,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 66.87%; KAMALA D. HARRIS [DEM] 30.38%; ROBERT F. KENNEDY JR [OTHER] 1.42%; CHASE OLIVER [OTHER] 0.49%
+President,ILLINOIS,True,6,1695,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 54.37%; DONALD J. TRUMP [REP] 43.47%; ROBERT F. KENNEDY JR [OTHER] 1.43%; JILL STEIN [OTHER] 0.55%
+President,INDIANA,True,6,948,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 58.58%; KAMALA D. HARRIS [DEM] 39.62%; ROBERT F. KENNEDY JR [OTHER] 1.00%; CHASE OLIVER [OTHER] 0.70%
+President,IOWA,True,6,496,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 55.73%; KAMALA D. HARRIS [DEM] 42.52%; ROBERT F. KENNEDY JR [OTHER] 0.79%; CHASE OLIVER [OTHER] 0.43%
+President,KANSAS,True,6,373,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 57.16%; KAMALA D. HARRIS [DEM] 41.04%; ROBERT F. KENNEDY JR [OTHER] 1.23%; CHASE OLIVER [OTHER] 0.57%
+President,KENTUCKY,True,6,621,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 64.47%; KAMALA D. HARRIS [DEM] 33.94%; ROBERT F. KENNEDY JR [OTHER] 0.81%; JILL STEIN [OTHER] 0.36%
+President,LOUISIANA,True,6,461,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 60.22%; KAMALA D. HARRIS [DEM] 38.21%; JILL STEIN [OTHER] 0.36%; CHASE OLIVER [OTHER] 0.34%
+President,MAINE,True,6,240,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 52.40%; DONALD J. TRUMP [REP] 45.46%; JILL STEIN [OTHER] 1.08%; CHASE OLIVER [OTHER] 0.64%
+President,MARYLAND,True,6,774,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 62.62%; DONALD J. TRUMP [REP] 34.08%; JILL STEIN [OTHER] 1.09%; ROBERT F. KENNEDY JR [OTHER] 0.95%
+President,MASSACHUSETTS,True,6,878,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 61.22%; DONALD J. TRUMP [REP] 36.02%; JILL STEIN [OTHER] 0.76%; WRITE-IN [OTHER] 0.57%
+President,MICHIGAN,True,6,1511,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 49.73%; KAMALA D. HARRIS [DEM] 48.31%; JILL STEIN [OTHER] 0.79%; ROBERT F. KENNEDY JR [OTHER] 0.47%
+President,MINNESOTA,True,6,828,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 50.92%; DONALD J. TRUMP [REP] 46.68%; ROBERT F. KENNEDY JR [OTHER] 0.74%; JILL STEIN [OTHER] 0.50%
+President,MISSISSIPPI,True,6,297,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 60.89%; KAMALA D. HARRIS [DEM] 38.00%; ROBERT F. KENNEDY JR [OTHER] 0.44%; CHASE OLIVER [OTHER] 0.21%
+President,MISSOURI,True,6,1024,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 58.49%; KAMALA D. HARRIS [DEM] 40.08%; CHASE OLIVER [OTHER] 0.80%; JILL STEIN [OTHER] 0.57%
+President,MONTANA,True,6,193,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 58.39%; KAMALA D. HARRIS [DEM] 38.46%; ROBERT F. KENNEDY JR [OTHER] 1.96%; CHASE OLIVER [OTHER] 0.71%
+President,NEBRASKA,True,6,266,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 59.32%; KAMALA D. HARRIS [DEM] 38.86%; CHASE OLIVER [OTHER] 0.67%; WRITE-IN [OTHER] 0.53%
+President,NEVADA,True,6,547,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 50.59%; KAMALA D. HARRIS [DEM] 47.49%; NONE OF THESE CANDIDATES [OTHER] 1.32%; CHASE OLIVER [OTHER] 0.41%
+President,NEW HAMPSHIRE,True,6,242,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 50.65%; DONALD J. TRUMP [REP] 47.87%; CHASE OLIVER [OTHER] 0.54%; WRITE-IN [OTHER] 0.49%
+President,NEW JERSEY,True,6,1207,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 51.97%; DONALD J. TRUMP [REP] 46.06%; JILL STEIN [OTHER] 0.91%; ROBERT F. KENNEDY JR [OTHER] 0.55%
+President,NEW MEXICO,True,6,295,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 51.85%; DONALD J. TRUMP [REP] 45.85%; ROBERT F. KENNEDY JR [OTHER] 1.03%; JILL STEIN [OTHER] 0.50%
+President,NEW YORK,True,6,2432,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 55.90%; DONALD J. TRUMP [REP] 43.31%; JILL STEIN [OTHER] 0.57%; CLAUDIA DE LA CRUZ [OTHER] 0.08%
+President,NORTH CAROLINA,True,6,1392,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 50.86%; KAMALA D. HARRIS [DEM] 47.65%; JILL STEIN [OTHER] 0.43%; CHASE OLIVER [OTHER] 0.39%
+President,NORTH DAKOTA,True,6,89,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 66.96%; KAMALA D. HARRIS [DEM] 30.51%; CHASE OLIVER [OTHER] 1.69%; WRITE-IN [OTHER] 0.84%
+President,OHIO,True,6,1888,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 55.14%; KAMALA D. HARRIS [DEM] 43.93%; CHASE OLIVER [OTHER] 0.49%; RICHARD DUNCAN [OTHER] 0.22%
+President,OKLAHOMA,True,6,473,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 66.16%; KAMALA D. HARRIS [DEM] 31.90%; ROBERT F. KENNEDY JR [OTHER] 1.02%; CHASE OLIVER [OTHER] 0.59%
+President,OREGON,True,6,820,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 55.27%; DONALD J. TRUMP [REP] 40.97%; ROBERT F. KENNEDY JR [OTHER] 1.50%; JILL STEIN [OTHER] 0.85%
+President,PENNSYLVANIA,True,6,2382,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 50.37%; KAMALA D. HARRIS [DEM] 48.66%; JILL STEIN [OTHER] 0.49%; CHASE OLIVER [OTHER] 0.47%
+President,RHODE ISLAND,True,6,165,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 55.58%; DONALD J. TRUMP [REP] 41.79%; ROBERT F. KENNEDY JR [OTHER] 0.98%; JILL STEIN [OTHER] 0.57%
+President,SOUTH CAROLINA,True,6,697,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 58.23%; KAMALA D. HARRIS [DEM] 40.36%; CHASE OLIVER [OTHER] 0.50%; JILL STEIN [OTHER] 0.32%
+President,SOUTH DAKOTA,True,6,129,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 63.43%; KAMALA D. HARRIS [DEM] 34.24%; ROBERT F. KENNEDY JR [OTHER] 1.68%; CHASE OLIVER [OTHER] 0.65%
+President,TENNESSEE,True,6,1026,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 64.19%; KAMALA D. HARRIS [DEM] 34.47%; ROBERT F. KENNEDY JR [OTHER] 0.70%; JILL STEIN [OTHER] 0.29%
+President,TEXAS,True,6,3097,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 56.14%; KAMALA D. HARRIS [DEM] 42.46%; JILL STEIN [OTHER] 0.73%; CHASE OLIVER [OTHER] 0.60%
+President,UTAH,True,6,367,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 59.38%; KAMALA D. HARRIS [DEM] 37.79%; CHASE OLIVER [OTHER] 1.14%; JOEL SKOUSEN [OTHER] 0.56%
+President,VERMONT,True,6,106,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 63.83%; DONALD J. TRUMP [REP] 32.32%; ROBERT F. KENNEDY JR [OTHER] 1.60%; WRITE-IN [OTHER] 0.82%
+President,VIRGINIA,True,6,1222,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 51.82%; DONALD J. TRUMP [REP] 46.06%; JILL STEIN [OTHER] 0.77%; WRITE-IN [OTHER] 0.52%
+President,WASHINGTON,True,6,1096,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",KAMALA D. HARRIS [DEM] 57.23%; DONALD J. TRUMP [REP] 39.01%; ROBERT F. KENNEDY JR [OTHER] 1.40%; JILL STEIN [OTHER] 0.76%
+President,WEST VIRGINIA,True,6,304,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 69.97%; KAMALA D. HARRIS [DEM] 28.10%; ROBERT F. KENNEDY JR [OTHER] 1.17%; CHASE OLIVER [OTHER] 0.40%
+President,WISCONSIN,True,6,1050,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 49.60%; KAMALA D. HARRIS [DEM] 48.74%; ROBERT F. KENNEDY JR [OTHER] 0.52%; JILL STEIN [OTHER] 0.36%
+President,WYOMING,True,6,65,"Kamala Harris (Democratic); Donald Trump (Republican); Robert F. Kennedy, Jr. (Independent); Jill Stein (Green); Cornel West (Independent); Chase Oliver (Libertarian)",DONALD J. TRUMP [REP] 71.60%; KAMALA D. HARRIS [DEM] 25.84%; CHASE OLIVER [OTHER] 1.56%; WRITE-IN [OTHER] 1.00%
+US Senate,ALABAMA,False,0,0,,
+US Senate,ALASKA,False,0,0,,
+US Senate,ARIZONA,True,3,1133,Ruben Gallego (Democratic); Kari Lake (Republican); Eduardo Heredia-Quintana (Green),RUBEN GALLEGO [DEM] 50.06%; KARI LAKE [REP] 47.65%; EDUARDO QUINTANA [OTHER] 2.27%; SCATTERED [OTHER] 0.03%
+US Senate,ARKANSAS,False,0,0,,
+US Senate,CALIFORNIA,True,2,3451,Adam Schiff (Democratic); Steve Garvey (Republican),ADAM B. SCHIFF [DEM] 58.87%; STEVE GARVEY [REP] 41.13%
+US Senate,COLORADO,False,0,0,,
+US Senate,CONNECTICUT,True,3,424,Chris Murphy (Democratic); Matthew Corey (Republican); Justin Paglino (Green),CHRISTOPHER S. MURPHY [DEM] 55.83%; MATTHEW COREY [REP] 39.70%; CHRISTOPHER S. MURPHY [OTHER] 2.75%; ROBERT FINLEY HYDE [OTHER] 0.87%
+US Senate,DELAWARE,True,2,156,Lisa Blunt Rochester (Democratic); Eric Hansen (Republican),"LISA BLUNT ROCHESTER [DEM] 56.59%; ERIC HANSEN [REP] 39.50%; MICHAEL ""DR. MIKE"" KATZ [OTHER] 3.91%"
+US Senate,DISTRICT OF COLUMBIA,False,0,0,,
+US Senate,FLORIDA,True,2,3209,Debbie Mucarsel-Powell (Democratic); Rick Scott (Republican),RICK SCOTT [REP] 55.57%; DEBBIE MUCARSEL-POWELL [DEM] 42.79%; BEN EVERIDGE [OTHER] 0.58%; FEENA BONOAN [OTHER] 0.53%
+US Senate,GEORGIA,False,0,0,,
+US Senate,HAWAII,True,2,142,Mazie Hirono (Democratic); Bob McDermott (Republican),MAZIE K. HIRONO [DEM] 64.61%; BOB MCDERMOTT [REP] 31.90%; SHELBY PIKACHU BILLIONAIRE [OTHER] 1.84%; EMMA JANE AVILA POHLMAN [OTHER] 1.65%
+US Senate,IDAHO,False,0,0,,
+US Senate,ILLINOIS,False,0,0,,
+US Senate,INDIANA,True,3,945,Valerie McCray (Democratic); Jim Banks (Republican); Andy Horning (Libertarian),JIM BANKS [REP] 58.64%; VALERIE MCCRAY [DEM] 38.77%; ANDREW HORNING [OTHER] 2.59%; SCATTERED [OTHER] 0.01%
+US Senate,IOWA,False,0,0,,
+US Senate,KANSAS,False,0,0,,
+US Senate,KENTUCKY,False,0,0,,
+US Senate,LOUISIANA,False,0,0,,
+US Senate,MAINE,True,3,240,Angus King (Independent); Demitroula Kouzounas (Republican); David Costello (Democratic),ANGUS S. KING JR. [OTHER] 52.07%; DEMI KOUZOUNAS [REP] 34.64%; DAVID ALLEN COSTELLO [DEM] 10.82%; JASON S. CHERRY [OTHER] 2.46%
+US Senate,MARYLAND,True,3,774,Angela Alsobrooks (Democratic); Larry Hogan (Republican); Mike Scott (Libertarian),ANGELA ALSOBROOKS [DEM] 54.64%; LARRY HOGAN [REP] 42.84%; MIKE SCOTT [OTHER] 2.30%; SCATTERED [OTHER] 0.22%
+US Senate,MASSACHUSETTS,True,2,877,Elizabeth Warren (Democratic); John Deaton (Republican),ELIZABETH A. WARREN [DEM] 59.81%; JOHN DEATON [REP] 40.00%; SCATTERED [OTHER] 0.18%
+US Senate,MICHIGAN,True,2,1509,Elissa Slotkin (Democratic); Mike Rogers (Republican),ELISSA SLOTKIN [DEM] 48.64%; MIKE ROGERS [REP] 48.30%; JOSEPH SOLIS-MULLEN [OTHER] 1.02%; DOUGLAS P. MARSH [OTHER] 0.97%
+US Senate,MINNESOTA,True,2,827,Amy Klobuchar (Democratic); Royce White (Republican),AMY KLOBUCHAR [DEM] 56.20%; ROYCE WHITE [REP] 40.50%; REBECCA WHITING [OTHER] 1.73%; JOYCE LYNNE LACEY [OTHER] 1.45%
+US Senate,MISSISSIPPI,True,2,297,Ty Pinkins (Democratic); Roger Wicker (Republican),ROGER F. WICKER [REP] 62.81%; TY PINKINS [DEM] 37.19%
+US Senate,MISSOURI,True,2,1022,Lucas Kunce (Democratic); Josh Hawley (Republican),JOSH HAWLEY [REP] 55.57%; LUCAS KUNCE [DEM] 41.84%; W. C. YOUNG [OTHER] 1.20%; JARED YOUNG [OTHER] 0.71%
+US Senate,MONTANA,True,2,193,Jon Tester (Democratic); Tim Sheehy (Republican),TIM SHEEHY [REP] 52.64%; JON TESTER [DEM] 45.50%; SID DAOUD [OTHER] 1.20%; ROBERT BARB [OTHER] 0.66%
+US Senate,NEBRASKA,True,2,265,Dan Osborn (Independent); Deb Fischer (Republican),DEB FISCHER [REP] 53.19%; DAN OSBORN [OTHER] 46.52%; SCATTERED [OTHER] 0.29%
+US Senate,NEVADA,True,2,546,Jacky Rosen (Democratic); Sam Brown (Republican),JACKY ROSEN [DEM] 47.87%; SAM BROWN [REP] 46.22%; NONE OF THESE CANDIDATES [OTHER] 3.03%; JANINE HANSEN [OTHER] 1.46%
+US Senate,NEW HAMPSHIRE,False,0,0,,
+US Senate,NEW JERSEY,True,2,1205,Andy Kim (Democratic); Curtis Bashaw (Republican),ANDY KIM [DEM] 53.61%; CURTIS BASHAW [REP] 43.99%; CHRISTINA KHALIL [OTHER] 1.13%; KENNETH R. KAPLAN [OTHER] 0.60%
+US Senate,NEW MEXICO,True,2,296,Martin Heinrich (Democratic); Nella Domenici (Republican),MARTIN T. HEINRICH [DEM] 55.06%; NELLA LOUISE DOMENICI [REP] 44.94%
+US Senate,NEW YORK,True,2,2432,Kirsten Gillibrand (Democratic); Mike Sapraicone (Republican),KIRSTEN E. GILLIBRAND [DEM] 53.92%; MICHAEL D. SAPRAICONE [REP] 36.42%; KIRSTEN E. GILLIBRAND [OTHER] 4.90%; MICHAEL D. SAPRAICONE [OTHER] 4.11%
+US Senate,NORTH CAROLINA,False,0,0,,
+US Senate,NORTH DAKOTA,True,2,88,Katrina Christiansen (Democratic); Kevin Cramer (Republican),KEVIN CRAMER [REP] 66.31%; KATRINA CHRISTIANSEN [DEM] 33.38%; SCATTERED [OTHER] 0.32%
+US Senate,OHIO,True,2,1885,Sherrod Brown (Democratic); Bernie Moreno (Republican),BERNIE MORENO [REP] 50.09%; SHERROD BROWN [DEM] 46.47%; DON KISSICK [OTHER] 3.43%; SCATTERED [OTHER] 0.01%
+US Senate,OKLAHOMA,False,0,0,,
+US Senate,OREGON,False,0,0,,
+US Senate,PENNSYLVANIA,True,3,2377,Bob Casey Jr. (Democratic); David McCormick (Republican); John Thomas (Libertarian),DAVE MCCORMICK [REP] 48.82%; BOB CASEY JR. [DEM] 48.60%; JOHN C. THOMAS [OTHER] 1.29%; LEILA HAZOU [OTHER] 0.95%
+US Senate,RHODE ISLAND,True,2,165,Sheldon Whitehouse (Democratic); Patricia Morgan (Republican),SHELDON WHITEHOUSE [DEM] 59.90%; PATRICIA MORGAN [REP] 39.85%; SCATTERED [OTHER] 0.25%
+US Senate,SOUTH CAROLINA,False,0,0,,
+US Senate,SOUTH DAKOTA,False,0,0,,
+US Senate,TENNESSEE,True,2,1024,Gloria Johnson (Democratic); Marsha Blackburn (Republican),"MARSHA BLACKBURN [REP] 63.80%; GLORIA JOHNSON [DEM] 34.16%; THARON CHANDLER [OTHER] 0.95%; PAMELA JEANINE ""P."" MOSES [OTHER] 0.82%"
+US Senate,TEXAS,True,2,3093,Colin Allred (Democratic); Ted Cruz (Republican),TED CRUZ [REP] 53.05%; COLIN ALLRED [DEM] 44.56%; TED BROWN [OTHER] 2.36%; SCATTERED [OTHER] 0.03%
+US Senate,UTAH,True,2,367,Caroline Gleich (Democratic); John Curtis (Republican),JOHN CURTIS [REP] 62.50%; CAROLINE GLEICH [DEM] 31.74%; CARLTON E. BOWEN [OTHER] 5.74%; SCATTERED [OTHER] 0.02%
+US Senate,VERMONT,True,2,105,Bernie Sanders (Independent); Gerald Malloy (Republican),BERNIE SANDERS [OTHER] 63.16%; GERALD MALLOY [REP] 32.07%; STEVE BERRY [OTHER] 2.19%; MATT HILL [OTHER] 1.25%
+US Senate,VIRGINIA,True,2,1221,Tim Kaine (Democratic); Hung Cao (Republican),TIMOTHY M. KAINE [DEM] 54.37%; HUNG CAO [REP] 45.44%; SCATTERED [OTHER] 0.19%
+US Senate,WASHINGTON,True,2,1095,Maria Cantwell (Democratic); Raul Garcia (Republican),MARIA CANTWELL [DEM] 59.09%; RAUL GARCIA [REP] 40.64%; SCATTERED [OTHER] 0.28%
+US Senate,WEST VIRGINIA,True,3,304,Glenn Elliott (Democratic); Jim Justice (Republican); David Moran (Libertarian),JIM JUSTICE [REP] 68.75%; GLENN ELLIOTT [DEM] 27.76%; DAVID MORAN [OTHER] 3.49%; SCATTERED [OTHER] 0.00%
+US Senate,WISCONSIN,True,2,1049,Tammy Baldwin (Democratic); Eric Hovde (Republican),TAMMY BALDWIN [DEM] 49.33%; ERIC HOVDE [REP] 48.48%; PHIL ANDERSON [OTHER] 1.25%; THOMAS LEAGER [OTHER] 0.85%
+US Senate,WYOMING,True,2,65,Scott Morrow (Democratic); John Barrasso (Republican),JOHN BARRASSO [REP] 75.11%; SCOTT D. MORROW [DEM] 24.12%; SCATTERED [OTHER] 0.76%
+Governor,ALABAMA,False,0,0,,
+Governor,ALASKA,False,0,0,,
+Governor,ARIZONA,False,0,0,,
+Governor,ARKANSAS,False,0,0,,
+Governor,CALIFORNIA,False,0,0,,
+Governor,COLORADO,False,0,0,,
+Governor,CONNECTICUT,False,0,0,,
+Governor,DELAWARE,True,2,156,Matt Meyer (Democratic); Michael Ramone (Republican),Matt Meyer [DEM] 56.07%; Mike Ramone [REP] 43.93%
+Governor,DISTRICT OF COLUMBIA,False,0,0,,
+Governor,FLORIDA,False,0,0,,
+Governor,GEORGIA,False,0,0,,
+Governor,HAWAII,False,0,0,,
+Governor,IDAHO,False,0,0,,
+Governor,ILLINOIS,False,0,0,,
+Governor,INDIANA,True,3,947,Jennifer McCormick (Democratic); Mike Braun (Republican); Donald Rainwater (Libertarian),Mike Braun [REP] 54.38%; Jennifer McCormick [DEM] 41.11%; Donald Rainwater [OTHER] 4.51%; Christopher Ryan Stried [OTHER] 0.00%
+Governor,IOWA,False,0,0,,
+Governor,KANSAS,False,0,0,,
+Governor,KENTUCKY,False,0,0,,
+Governor,LOUISIANA,False,0,0,,
+Governor,MAINE,False,0,0,,
+Governor,MARYLAND,False,0,0,,
+Governor,MASSACHUSETTS,False,0,0,,
+Governor,MICHIGAN,False,0,0,,
+Governor,MINNESOTA,False,0,0,,
+Governor,MISSISSIPPI,False,0,0,,
+Governor,MISSOURI,True,3,1022,Crystal Quade (Democratic); Mike Kehoe (Republican); Bill Slantz (Libertarian),Mike Kehoe [REP] 59.14%; Crystal Quade [DEM] 38.72%; Bill Slantz [OTHER] 1.38%; Paul Lehmann [OTHER] 0.76%
+Governor,MONTANA,True,3,193,Ryan Busse (Democratic); Greg Gianforte (Republican); Kaiser Leib (Libertarian),Greg Gianforte [REP] 58.86%; Ryan Busse [DEM] 38.62%; Kaiser Leib [OTHER] 2.52%
+Governor,NEBRASKA,False,0,0,,
+Governor,NEVADA,False,0,0,,
+Governor,NEW HAMPSHIRE,True,2,241,Joyce Craig (Democratic); Kelly Ayotte (Republican),Kelly Ayotte [REP] 53.61%; Joyce Craig [DEM] 44.27%; Stephen Villee [OTHER] 1.99%; Write-Ins [OTHER] 0.13%
+Governor,NEW JERSEY,False,0,0,,
+Governor,NEW MEXICO,False,0,0,,
+Governor,NEW YORK,False,0,0,,
+Governor,NORTH CAROLINA,True,3,1389,Josh Stein (Democratic); Mark Robinson (Republican); Mike Ross (Libertarian),Josh Stein [DEM] 54.90%; Mark Robinson [REP] 40.08%; Mike Ross [OTHER] 3.15%; Vinny Smith [OTHER] 0.98%
+Governor,NORTH DAKOTA,True,3,89,Merrill Piepkorn (Democratic); Kelly Armstrong (Republican); Michael Coachman (Independent),Kelly Armstrong [REP] 68.26%; Merrill Piepkorn [DEM] 25.98%; Michael Coachman [OTHER] 5.61%; Write-Ins [OTHER] 0.15%
+Governor,OHIO,False,0,0,,
+Governor,OKLAHOMA,False,0,0,,
+Governor,OREGON,False,0,0,,
+Governor,PENNSYLVANIA,False,0,0,,
+Governor,RHODE ISLAND,False,0,0,,
+Governor,SOUTH CAROLINA,False,0,0,,
+Governor,SOUTH DAKOTA,False,0,0,,
+Governor,TENNESSEE,False,0,0,,
+Governor,TEXAS,False,0,0,,
+Governor,UTAH,True,2,367,Brian King (Democratic); Spencer Cox (Republican),Spencer J. Cox [REP] 52.89%; Brian Smith King [DEM] 28.46%; Phil Lyman [OTHER] 13.57%; J. Robert Latham [OTHER] 2.79%
+Governor,VERMONT,True,2,106,Esther Charlestin (Democratic); Phil Scott (Republican),Phil Scott [REP] 73.43%; Esther Charlestin [DEM] 21.83%; Kevin Hoyt [OTHER] 2.58%; June Goodband [OTHER] 1.24%
+Governor,VIRGINIA,False,0,0,,
+Governor,WASHINGTON,True,2,1096,Bob Ferguson (Democratic); Dave Reichert (Republican),Bob Ferguson [DEM] 55.51%; Dave Reichert [REP] 44.28%; Write-Ins [OTHER] 0.21%
+Governor,WEST VIRGINIA,True,3,303,Steve Williams (Democratic); Patrick Morrisey (Republican); Erika Kolenich (Libertarian),Patrick Morrisey [REP] 61.99%; Steve Williams [DEM] 31.58%; Erika Klie Kolenich [OTHER] 2.87%; S. Marshall Wilson [OTHER] 2.27%
+Governor,WISCONSIN,False,0,0,,
+Governor,WYOMING,False,0,0,,
+Attorney General,ALABAMA,False,0,0,,
+Attorney General,ALASKA,False,0,0,,
+Attorney General,ARIZONA,False,0,0,,
+Attorney General,ARKANSAS,False,0,0,,
+Attorney General,CALIFORNIA,False,0,0,,
+Attorney General,COLORADO,False,0,0,,
+Attorney General,CONNECTICUT,False,0,0,,
+Attorney General,DELAWARE,False,0,0,,
+Attorney General,DISTRICT OF COLUMBIA,False,0,0,,
+Attorney General,FLORIDA,False,0,0,,
+Attorney General,GEORGIA,False,0,0,,
+Attorney General,HAWAII,False,0,0,,
+Attorney General,IDAHO,False,0,0,,
+Attorney General,ILLINOIS,False,0,0,,
+Attorney General,INDIANA,True,2,1079,Destiny Scott Wells (Democratic); Todd Rokita (Republican),Todd Rokita [REP] 58.83%; Destiny Wells [DEM] 41.17%
+Attorney General,IOWA,False,0,0,,
+Attorney General,KANSAS,False,0,0,,
+Attorney General,KENTUCKY,False,0,0,,
+Attorney General,LOUISIANA,False,0,0,,
+Attorney General,MAINE,False,0,0,,
+Attorney General,MARYLAND,False,0,0,,
+Attorney General,MASSACHUSETTS,False,0,0,,
+Attorney General,MICHIGAN,False,0,0,,
+Attorney General,MINNESOTA,False,0,0,,
+Attorney General,MISSISSIPPI,False,0,0,,
+Attorney General,MISSOURI,True,3,1133,Elad Gross (Democratic); Andrew Bailey (Republican); Ryan Munro (Libertarian),Andrew Bailey [REP] 59.78%; Elad Jonathan Gross [DEM] 37.92%; Ryan L. Munro [OTHER] 2.30%
+Attorney General,MONTANA,True,2,202,Ben Alke (Democratic); Austin Knudsen (Republican),Austin Knudsen [REP] 59.71%; Ben Alke [DEM] 40.29%
+Attorney General,NEBRASKA,False,0,0,,
+Attorney General,NEVADA,False,0,0,,
+Attorney General,NEW HAMPSHIRE,False,0,0,,
+Attorney General,NEW JERSEY,False,0,0,,
+Attorney General,NEW MEXICO,False,0,0,,
+Attorney General,NEW YORK,False,0,0,,
+Attorney General,NORTH CAROLINA,True,2,1553,Jeff Jackson (Democratic); Dan Bishop (Republican),Jeff Jackson [DEM] 51.43%; Dan Bishop [REP] 48.57%
+Attorney General,NORTH DAKOTA,False,0,0,,
+Attorney General,OHIO,False,0,0,,
+Attorney General,OKLAHOMA,False,0,0,,
+Attorney General,OREGON,True,2,879,Dan Rayfield (Democratic); Will Lathrop (Republican),Dan Rayfield [DEM] 54.37%; Will Lathrop [REP] 45.51%; Miscellaneous [OTHER] 0.12%
+Attorney General,PENNSYLVANIA,True,3,2609,Eugene DePasquale (Democratic); Dave Sunday (Republican); Justin Magill (Constitution),Dave Sunday [REP] 50.81%; Eugene DePasquale [DEM] 46.20%; Robert Cowburn [OTHER] 1.29%; Richard L Weiss [OTHER] 0.99%
+Attorney General,RHODE ISLAND,False,0,0,,
+Attorney General,SOUTH CAROLINA,False,0,0,,
+Attorney General,SOUTH DAKOTA,False,0,0,,
+Attorney General,TENNESSEE,False,0,0,,
+Attorney General,TEXAS,False,0,0,,
+Attorney General,UTAH,True,2,421,Rudy Bautista (Democratic); Derek Brown (Republican),Derek Brown [REP] 57.84%; Rudy J Bautista [DEM] 27.68%; Michelle Quist [OTHER] 7.16%; W. Andrew McCullough [OTHER] 3.86%
+Attorney General,VERMONT,True,3,114,Charity Clark (Democratic); Ture Nelson (Republican); Kevin Gustafson (Green Mountain Peace and Justice Party of Vermont),Charity R. Clark [DEM] 57.82%; Ture Nelson [REP] 37.10%; Kevin Gustafson [OTHER] 4.94%; Write-In [OTHER] 0.14%
+Attorney General,VIRGINIA,False,0,0,,
+Attorney General,WASHINGTON,True,2,1204,Nick Brown (Democratic); Pete Serrano (Republican),Nick Brown [DEM] 55.58%; Pete Serrano [REP] 44.33%; WRITE-IN [OTHER] 0.10%
+Attorney General,WEST VIRGINIA,True,2,361,Teresa Toriseva (Democratic); John B. McCuskey (Republican),"John ""JB"" McCuskey [REP] 70.02%; Teresa Toriseva [DEM] 29.98%"
+Attorney General,WISCONSIN,False,0,0,,
+Attorney General,WYOMING,False,0,0,,
+Secretary of State,ALABAMA,False,0,0,,
+Secretary of State,ALASKA,False,0,0,,
+Secretary of State,ARIZONA,False,0,0,,
+Secretary of State,ARKANSAS,False,0,0,,
+Secretary of State,CALIFORNIA,False,0,0,,
+Secretary of State,COLORADO,False,0,0,,
+Secretary of State,CONNECTICUT,False,0,0,,
+Secretary of State,DELAWARE,False,0,0,,
+Secretary of State,DISTRICT OF COLUMBIA,False,0,0,,
+Secretary of State,FLORIDA,False,0,0,,
+Secretary of State,GEORGIA,False,0,0,,
+Secretary of State,HAWAII,False,0,0,,
+Secretary of State,IDAHO,False,0,0,,
+Secretary of State,ILLINOIS,False,0,0,,
+Secretary of State,INDIANA,False,0,0,,
+Secretary of State,IOWA,False,0,0,,
+Secretary of State,KANSAS,False,0,0,,
+Secretary of State,KENTUCKY,False,0,0,,
+Secretary of State,LOUISIANA,False,0,0,,
+Secretary of State,MAINE,False,0,0,,
+Secretary of State,MARYLAND,False,0,0,,
+Secretary of State,MASSACHUSETTS,False,0,0,,
+Secretary of State,MICHIGAN,False,0,0,,
+Secretary of State,MINNESOTA,False,0,0,,
+Secretary of State,MISSISSIPPI,False,0,0,,
+Secretary of State,MISSOURI,True,3,1129,Barbara Phifer (Democratic); Denny Hoskins (Republican); Jerome H. Bauer (Green),Denny Hoskins [REP] 57.66%; Barbara Phifer [DEM] 39.66%; Carl Herman Freese [OTHER] 1.69%; Jerome Bauer [OTHER] 1.00%
+Secretary of State,MONTANA,True,3,202,Jesse James Mullen (Democratic); Christi Jacobsen (Republican); John Lamb (Libertarian),Christi Jacobsen [REP] 61.39%; Jesse James Mullen [DEM] 35.49%; John Lamb [OTHER] 3.12%
+Secretary of State,NEBRASKA,False,0,0,,
+Secretary of State,NEVADA,False,0,0,,
+Secretary of State,NEW HAMPSHIRE,False,0,0,,
+Secretary of State,NEW JERSEY,False,0,0,,
+Secretary of State,NEW MEXICO,False,0,0,,
+Secretary of State,NEW YORK,False,0,0,,
+Secretary of State,NORTH CAROLINA,True,2,1554,Elaine Marshall (Democratic); Chad Brown (Republican),Elaine Marshall [DEM] 51.04%; Chad Brown [REP] 48.96%
+Secretary of State,NORTH DAKOTA,False,0,0,,
+Secretary of State,OHIO,False,0,0,,
+Secretary of State,OKLAHOMA,False,0,0,,
+Secretary of State,OREGON,True,3,877,Tobias Read (Democratic); Dennis Linthicum (Republican); Liam Keel (No party affiliation),Tobias Read [DEM] 54.45%; Dennis Linthicum [REP] 41.90%; Nathalie Paravicini [OTHER] 3.56%; Miscellaneous [OTHER] 0.09%
+Secretary of State,PENNSYLVANIA,False,0,0,,
+Secretary of State,RHODE ISLAND,False,0,0,,
+Secretary of State,SOUTH CAROLINA,False,0,0,,
+Secretary of State,SOUTH DAKOTA,False,0,0,,
+Secretary of State,TENNESSEE,False,0,0,,
+Secretary of State,TEXAS,False,0,0,,
+Secretary of State,UTAH,False,0,0,,
+Secretary of State,VERMONT,True,2,113,Sarah Copeland Hanzas (Democratic); H. Brooke Paige (Republican),Sarah Copeland Hanzas [DEM] 59.61%; H. Brooke Paige [REP] 40.25%; Write-In [OTHER] 0.14%
+Secretary of State,VIRGINIA,False,0,0,,
+Secretary of State,WASHINGTON,True,2,1202,Steve Hobbs (Democratic); Dale Whitaker (Republican),Steve Hobbs [DEM] 59.20%; Dale Whitaker [REP] 40.70%; WRITE-IN [OTHER] 0.10%
+Secretary of State,WEST VIRGINIA,True,2,362,Thornton Cooper (Democratic); Kris Warner (Republican),Kris Warner [REP] 71.15%; Thornton Cooper [DEM] 28.85%
+Secretary of State,WISCONSIN,False,0,0,,
+Secretary of State,WYOMING,False,0,0,,

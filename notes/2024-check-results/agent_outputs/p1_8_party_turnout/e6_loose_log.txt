@@ -1,0 +1,341 @@
+               state     office_24 district_24                               cand_24 cat_24     y           office_pr district_pr                       cand_pr                        psimp_pr
+29            ALASKA      US HOUSE           0                           NICK BEGICH    REP  2018            GOVERNOR         nan                   Mark Begich                             DEM
+30            ALASKA      US HOUSE           0                           NICK BEGICH    REP  2018            GOVERNOR   statewide                  Begich, Mark                             DEM
+44           ARIZONA      US HOUSE           2                          ELIJAH CRANE    REP  2022            US HOUSE           2                    CRANE, ELI                             REP
+68           ARIZONA      US HOUSE           9                           QUACY SMITH    DEM  2022            US HOUSE           5                  SMITH, CLINT                           OTHER
+80          ARKANSAS      US HOUSE           1             ERIC A. \"RICK\" CRAWFORD    REP  2018            US HOUSE           1                Crawford, Rick                             REP
+82          ARKANSAS      US HOUSE           1             ERIC A. \"RICK\" CRAWFORD    REP  2020            US HOUSE           1                Crawford, Rick                             REP
+89          ARKANSAS      US HOUSE           2                        J. FRENCH HILL    REP  2018            US HOUSE           2                  Hill, French                             REP
+91          ARKANSAS      US HOUSE           2                        J. FRENCH HILL    REP  2020            US HOUSE           2                  Hill, French                             REP
+98          ARKANSAS      US HOUSE           2                       MARCUS A. JONES    DEM  2022            GOVERNOR         nan                   Chris Jones                             DEM
+99          ARKANSAS      US HOUSE           2                       MARCUS A. JONES    DEM  2022            GOVERNOR   statewide                  Jones, Chris                             DEM
+140       CALIFORNIA      US HOUSE          17                            ANITA CHEN    REP  2022            US HOUSE          45                  CHEN, JAY F.                             DEM
+192       CALIFORNIA      US HOUSE          27                           MIKE GARCIA    REP  2022            US HOUSE          42                GARCIA, ROBERT                             DEM
+219       CALIFORNIA      US HOUSE          31            DANIEL JOSE BOCIC MARTINEZ    REP  2021            GOVERNOR         nan                Diego Martinez                             REP
+226       CALIFORNIA      US HOUSE          32                        LARRY THOMPSON    REP  2018            US HOUSE           5                Thompson, Mike                             DEM
+227       CALIFORNIA      US HOUSE          32                        LARRY THOMPSON    REP  2020            US HOUSE           5                Thompson, Mike                             DEM
+228       CALIFORNIA      US HOUSE          32                        LARRY THOMPSON    REP  2022            US HOUSE           4                THOMPSON, MIKE                             DEM
+234       CALIFORNIA      US HOUSE          34                           JIMMY GOMEZ    DEM  2020            US HOUSE          53              Gómez, Georgette                             DEM
+238       CALIFORNIA      US HOUSE          34                             DAVID KIM    DEM  2018            US HOUSE          39                    Kim, Young                             REP
+240       CALIFORNIA      US HOUSE          34                             DAVID KIM    DEM  2020            US HOUSE          39                    Kim, Young                             REP
+242       CALIFORNIA      US HOUSE          34                             DAVID KIM    DEM  2022            US HOUSE          40                    KIM, YOUNG                             REP
+264       CALIFORNIA      US HOUSE          40                              JOE KERR    DEM  2022            US HOUSE          10          KERR, MICHAEL ERNEST                           OTHER
+267       CALIFORNIA      US HOUSE          40                             YOUNG KIM    REP  2020            US HOUSE          34                    Kim, David                             DEM
+269       CALIFORNIA      US HOUSE          40                             YOUNG KIM    REP  2022            US HOUSE          34                    KIM, DAVID                             DEM
+283       CALIFORNIA      US HOUSE          42                         ROBERT GARCIA    DEM  2020            US HOUSE          25                  Garcia, Mike                             REP
+285       CALIFORNIA      US HOUSE          42                         ROBERT GARCIA    DEM  2022            US HOUSE          27                  GARCIA, MIKE                             REP
+289       CALIFORNIA      US HOUSE          43                         MAXINE WATERS    DEM  2020            US HOUSE          46              Waters, James S.                             REP
+291       CALIFORNIA      US HOUSE          43                        STEVE WILLIAMS    REP  2021            GOVERNOR         nan                Major Williams                             REP
+292       CALIFORNIA      US HOUSE          44                 NANETTE DIAZ BARRAGáN    DEM  2018            US HOUSE          40      Barragan, Rodolfo Cortes                           OTHER
+298       CALIFORNIA      US HOUSE          46                        J. LUIS CORREA    DEM  2018            US HOUSE          46                   Correa, Lou                             DEM
+299       CALIFORNIA      US HOUSE          46                        J. LUIS CORREA    DEM  2020            US HOUSE          46                   Correa, Lou                             DEM
+315       CALIFORNIA      US HOUSE          50                       SCOTT H. PETERS    DEM  2018            US HOUSE          15           Peters, Rudy L. Jr.                             REP
+320       CALIFORNIA      US HOUSE          51                           SARA JACOBS    DEM  2022            US HOUSE          26                  JACOBS, MATT                             REP
+322       CALIFORNIA      US HOUSE          51                            BILL WELLS    REP  2018            US HOUSE          13                  Wells, Laura                           OTHER
+323       CALIFORNIA      US HOUSE          52                            JUSTIN LEE    REP  2018            US HOUSE          13                  Lee, Barbara                             DEM
+325       CALIFORNIA      US HOUSE          52                            JUSTIN LEE    REP  2020            US HOUSE          13                  Lee, Barbara                             DEM
+327       CALIFORNIA      US HOUSE          52                            JUSTIN LEE    REP  2022            US HOUSE          12                  LEE, BARBARA                             DEM
+336       CALIFORNIA      US HOUSE           6                        CHRISTINE BISH    REP  2020            US HOUSE           6                   Bish, Chris                             REP
+348       CALIFORNIA  US PRESIDENT   statewide                   DE LA CRUZ, CLAUDIA  OTHER  2020            US HOUSE          36                    Cruz, Erin                             REP
+350       CALIFORNIA  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020            US HOUSE           4            Kennedy, Brynne S.                             DEM
+371         COLORADO      US HOUSE           1                        CRITTER MILTON  OTHER  2020            US HOUSE           3   Milton, Christopher Hawkins                           OTHER
+380         COLORADO      US HOUSE           2                           MIKE WATSON  OTHER  2018           TREASURER         nan                  Brian Watson                             REP
+399         COLORADO      US HOUSE           8                            GABE EVANS    REP  2020           US SENATE   statewide         EVANS, STEPHEN "SEKU"                           OTHER
+410         COLORADO  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+413         COLORADO  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+431      CONNECTICUT      US HOUSE           2                       JEFFERY RUSSELL  OTHER  2018           US SENATE   statewide                 RUSSELL, JEFF                           OTHER
+434      CONNECTICUT      US HOUSE           2                       JEFFERY RUSSELL  OTHER  2022           TREASURER         nan                 Erick Russell                             DEM
+481         DELAWARE  US PRESIDENT   statewide                          JAMES WALKER  OTHER  2018            US HOUSE           0                 Walker, Scott                             REP
+526          FLORIDA      US HOUSE          17                     W. GREGORY STEUBE    REP  2018            US HOUSE          17                  Steube, Greg                             REP
+527          FLORIDA      US HOUSE          17                     W. GREGORY STEUBE    REP  2020            US HOUSE          17                  Steube, Greg                             REP
+531          FLORIDA      US HOUSE          18                        SCOTT FRANKLIN    REP  2022            US HOUSE          18             FRANKLIN, C SCOTT                             REP
+564          FLORIDA      US HOUSE          28                     CARLOS A. GIMENEZ    REP  2022            GOVERNOR         nan                Carmen Gimenez     OTHER(No Party Affiliation)
+565          FLORIDA      US HOUSE          28                     CARLOS A. GIMENEZ    REP  2022            GOVERNOR   statewide      Gimenez, \tCarmen Jackie                           OTHER
+569          FLORIDA      US HOUSE           3                             TOM WELLS    DEM  2020        US PRESIDENT   statewide                  WELLS, KASEY                           OTHER
+586          FLORIDA      US HOUSE           8                         SANDY KENNEDY    DEM  2020            US HOUSE           8                  Kennedy, Jim                             DEM
+596          FLORIDA  US PRESIDENT   statewide                        TERRY, RANDALL  OTHER  2022            US HOUSE           8                 TERRY, JOANNE                             DEM
+602          FLORIDA     US SENATE   statewide                            RICK SCOTT    REP  2022            US HOUSE          23              SCOTT, CHRISTINE                           OTHER
+612          GEORGIA      US HOUSE          10                          MIKE COLLINS    REP  2018            US HOUSE           9                 Collins, Doug                             REP
+614          GEORGIA      US HOUSE          10                          MIKE COLLINS    REP  2020        US PRESIDENT   statewide                COLLINS, LOREN                           OTHER
+615          GEORGIA      US HOUSE          10                          MIKE COLLINS    REP  2020           US SENATE   statewide                 COLLINS, DOUG                             REP
+630          GEORGIA      US HOUSE          12             ELIZABETH \"LIZ\" JOHNSON    DEM  2018            US HOUSE          12              Johnson, Francys                             DEM
+631          GEORGIA      US HOUSE          12             ELIZABETH \"LIZ\" JOHNSON    DEM  2018            US HOUSE           4         Johnson, Henry C. Jr.                             DEM
+639          GEORGIA      US HOUSE          12             ELIZABETH \"LIZ\" JOHNSON    DEM  2020            US HOUSE           4         Johnson, Henry C. Jr.                             DEM
+640          GEORGIA      US HOUSE          12             ELIZABETH \"LIZ\" JOHNSON    DEM  2020           US SENATE   statewide             JOHNSON, A. WAYNE                             REP
+643          GEORGIA      US HOUSE          12             ELIZABETH \"LIZ\" JOHNSON    DEM  2022            US HOUSE           4    JOHNSON, HENRY HANK C. JR.                             DEM
+648          GEORGIA      US HOUSE          13                           DAVID SCOTT    DEM  2018            US HOUSE           8                 Scott, Austin                             REP
+651          GEORGIA      US HOUSE          13                           DAVID SCOTT    DEM  2020            US HOUSE           8                 Scott, Austin                             REP
+655          GEORGIA      US HOUSE          13                           DAVID SCOTT    DEM  2022            US HOUSE           8                 SCOTT, AUSTIN                             REP
+659          GEORGIA      US HOUSE          14                MARJORIE TAYLOR GREENE    REP  2020           US SENATE   statewide          GREENE, MICHAEL TODD                           OTHER
+672          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2018            US HOUSE          12              Johnson, Francys                             DEM
+673          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2018            US HOUSE           4         Johnson, Henry C. Jr.                             DEM
+680          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2020            US HOUSE          12                  Johnson, Liz                             DEM
+681          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2020            US HOUSE           4         Johnson, Henry C. Jr.                             DEM
+684          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2022            US HOUSE          12      JOHNSON, ELIZABETH "LIZ"                             DEM
+685          GEORGIA      US HOUSE           2                      A. WAYNE JOHNSON    REP  2022            US HOUSE           4    JOHNSON, HENRY HANK C. JR.                             DEM
+688          GEORGIA      US HOUSE           4        HENRY C. \"HANK\" JOHNSON, JR.    DEM  2018            US HOUSE          12              Johnson, Francys                             DEM
+696          GEORGIA      US HOUSE           4        HENRY C. \"HANK\" JOHNSON, JR.    DEM  2020            US HOUSE          12                  Johnson, Liz                             DEM
+698          GEORGIA      US HOUSE           4        HENRY C. \"HANK\" JOHNSON, JR.    DEM  2020           US SENATE   statewide             JOHNSON, A. WAYNE                             REP
+700          GEORGIA      US HOUSE           4        HENRY C. \"HANK\" JOHNSON, JR.    DEM  2022            US HOUSE          12      JOHNSON, ELIZABETH "LIZ"                             DEM
+735          GEORGIA      US HOUSE           8                          AUSTIN SCOTT    REP  2018            US HOUSE          13                  Scott, David                             DEM
+738          GEORGIA      US HOUSE           8                          AUSTIN SCOTT    REP  2020            US HOUSE          13                  Scott, David                             DEM
+742          GEORGIA      US HOUSE           8                          AUSTIN SCOTT    REP  2022            US HOUSE          13                  SCOTT, DAVID                             DEM
+816         ILLINOIS      US HOUSE           1                   JONATHAN L. JACKSON    DEM  2018            GOVERNOR         nan               Grayson Jackson              OTHER(Libertarian)
+817         ILLINOIS      US HOUSE           1                   JONATHAN L. JACKSON    DEM  2018            GOVERNOR   statewide         Jackson, Grayson Kash                           OTHER
+834         ILLINOIS      US HOUSE          11                           BILL FOSTER    DEM  2022            US HOUSE          12                 FOSTER, NANCY                           OTHER
+835         ILLINOIS      US HOUSE          11                           BILL FOSTER    DEM  2022            US HOUSE          13                 FOSTER, NANCY                           OTHER
+844         ILLINOIS      US HOUSE          14                             ROY JONES  OTHER  2018            US HOUSE           3              Jones, Arthur J.                             REP
+849         ILLINOIS      US HOUSE          14                             ROY JONES  OTHER  2022            US HOUSE           6                    JONES, ART                           OTHER
+863         ILLINOIS      US HOUSE           2                        ROBIN L. KELLY    DEM  2018            US HOUSE          12                Kelly, Brendan                             DEM
+879         ILLINOIS      US HOUSE           5                          TOMMY HANSON    REP  2018            US HOUSE           3                Hanson, Justin                           OTHER
+894         ILLINOIS      US HOUSE           7                        DANNY K. DAVIS    DEM  2018            US HOUSE          13                 Davis, Rodney                             REP
+897         ILLINOIS      US HOUSE           7                        DANNY K. DAVIS    DEM  2020            US HOUSE          13                 Davis, Rodney                             REP
+908         ILLINOIS      US HOUSE           8                             MARK RICE    REP  2022            US HOUSE           9           RICE, MAXWELL "MAX"                             REP
+914         ILLINOIS  US PRESIDENT   statewide                    CLAUDIA DE LA CRUZ  OTHER  2022            US HOUSE           5           CRUZ, JERICO MATIAS                           OTHER
+931         ILLINOIS  US PRESIDENT   statewide                           JERRY WHITE  OTHER  2018  SECRETARY OF STATE         nan                   Jesse White                             DEM
+932         ILLINOIS  US PRESIDENT   statewide                           JERRY WHITE  OTHER  2020            US HOUSE           1              White, Philanise                             REP
+933         ILLINOIS  US PRESIDENT   statewide                           JERRY WHITE  OTHER  2022  SECRETARY OF STATE         nan                   Jesse White              OTHER(Libertarian)
+935          INDIANA      GOVERNOR   statewide                   McCormick, Jennifer    DEM  2022            US HOUSE           8                MCCORMICK, RAY                             DEM
+949          INDIANA      US HOUSE           2                        RUDY YAKYM III    REP  2022            US HOUSE           2    YAKYM, RUDOLPH "RUDY"  III                             REP
+968          INDIANA      US HOUSE           7                         RUSTY JOHNSON  OTHER  2018           US SENATE   statewide        JOHNSON, JAMES L., JR.                           OTHER
+985          INDIANA  US PRESIDENT   statewide          NALA BAOZUN SCOTT JOHNSON JR  OTHER  2018           US SENATE   statewide        JOHNSON, JAMES L., JR.                           OTHER
+1013          KANSAS      US HOUSE           1                           TRACEY MANN    REP  2022    ATTORNEY GENERAL         nan                    Chris Mann                             DEM
+1019          KANSAS      US HOUSE           2                         DEREK SCHMIDT    REP  2022            US HOUSE           2              SCHMIDT, PATRICK                             DEM
+1055        KENTUCKY      US HOUSE           6                         RANDY CRAVENS    DEM  2022            US HOUSE           6  CRAVENS, MAURICE RANDALL  II                           OTHER
+1056        KENTUCKY  US PRESIDENT   statewide             JAY J. BOWMAN / DE BOWMAN  OTHER  2019           TREASURER         nan                Michael Bowman                             DEM
+1059        KENTUCKY  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2018            US HOUSE           6                 Harris, Frank                           OTHER
+1060        KENTUCKY  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           6                 Harris, Frank                           OTHER
+1082       LOUISIANA      US HOUSE           5                          JULIA LETLOW    REP  2020            US HOUSE           5               Letlow, Luke J.                             REP
+1085       LOUISIANA      US HOUSE           5               M. V. \"VINNY\" MENDOZA    REP  2022           US SENATE   statewide           MENDOZA, MV "VINNY"                             DEM
+1086       LOUISIANA      US HOUSE           6              QUENTIN ANTHONY ANDERSON    DEM  2018            US HOUSE           3                 Anderson, Rob                             DEM
+1087       LOUISIANA      US HOUSE           6              QUENTIN ANTHONY ANDERSON    DEM  2020            US HOUSE           3                 Anderson, Rob                             DEM
+1088       LOUISIANA      US HOUSE           6                       ELBERT GUILLORY    REP  2018            US HOUSE           3                Guillory, Josh                             REP
+1089       LOUISIANA      US HOUSE           6                       ELBERT GUILLORY    REP  2020            US HOUSE           5           Guillory, Allen Sr.                             REP
+1090       LOUISIANA      US HOUSE           6                       ELBERT GUILLORY    REP  2022            US HOUSE           5               GUILLORY, ALLEN                             REP
+1091       LOUISIANA      US HOUSE           6                     WILKEN JONES, JR.    DEM  2018            US HOUSE           1              Jones, Frederick                           OTHER
+1092       LOUISIANA      US HOUSE           6                        PETER WILLIAMS    DEM  2020            US HOUSE           6           Williams, Dartanyon                             DEM
+1094       LOUISIANA  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           2          Harris, Glenn Adrian                             DEM
+1095       LOUISIANA  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           3               Harris, Braylon                             DEM
+1096       LOUISIANA  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           5                 Harris, Lance                             REP
+1097       LOUISIANA  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2018  SECRETARY OF STATE         nan            Thomas Kennedy III                             REP
+1098       LOUISIANA  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+1099       LOUISIANA  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2022           US SENATE   statewide                 KENNEDY, JOHN                             REP
+1101       LOUISIANA  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+1133        MARYLAND      US HOUSE           2                            KIM KLACIK    REP  2020            US HOUSE           7              Klacik, Kimberly                             REP
+1217        MARYLAND  US PRESIDENT   statewide                       THEO BROWN, SR.  OTHER  2018            US HOUSE           4             Brown, Anthony G.                             DEM
+1218        MARYLAND  US PRESIDENT   statewide                       THEO BROWN, SR.  OTHER  2020            US HOUSE           4             Brown, Anthony G.                             DEM
+1219        MARYLAND  US PRESIDENT   statewide                       THEO BROWN, SR.  OTHER  2022    ATTORNEY GENERAL         nan              Anthony G. Brown                             DEM
+1225        MARYLAND  US PRESIDENT   statewide  CLAUDIA DE LA CRUZ AND KARINA GARCIA  OTHER  2022            US HOUSE           8                GARCIA, ANDRÉS                           OTHER
+1228        MARYLAND  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2018            US HOUSE           1                  Harris, Andy                             REP
+1229        MARYLAND  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           1                  Harris, Andy                             REP
+1231        MARYLAND  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2022            US HOUSE           1                  HARRIS, ANDY                             REP
+1234        MARYLAND  US PRESIDENT   statewide                       SHARON E HARRIS  OTHER  2018            US HOUSE           1                  Harris, Andy                             REP
+1235        MARYLAND  US PRESIDENT   statewide                       SHARON E HARRIS  OTHER  2020            US HOUSE           1                  Harris, Andy                             REP
+1237        MARYLAND  US PRESIDENT   statewide                       SHARON E HARRIS  OTHER  2022            US HOUSE           1                  HARRIS, ANDY                             REP
+1286        MICHIGAN      US HOUSE           1                           ANDREW GALE  OTHER  2018  SECRETARY OF STATE         nan                   Robert Gale            OTHER(U S Taxpayers)
+1312        MICHIGAN      US HOUSE          12                        GARY WALKOWICZ  OTHER  2022            US HOUSE           9                WALKOWICZ, JIM                           OTHER
+1315        MICHIGAN      US HOUSE          13                           CHRIS CLARK  OTHER  2022            US HOUSE           4         CLARK, CURTIS MICHAEL                           OTHER
+1325        MICHIGAN      US HOUSE          13               SHAKIRA LYNETTE HAWKINS  OTHER  2020        US PRESIDENT   statewide                HAWKINS, HOWIE                           OTHER
+1329        MICHIGAN      US HOUSE          13                DANETTA LYNESE SIMPSON  OTHER  2022            GOVERNOR         nan                 Daryl Simpson              OTHER(Natural Law)
+1330        MICHIGAN      US HOUSE          13                DANETTA LYNESE SIMPSON  OTHER  2022            GOVERNOR   statewide             Simpson, Daryl M.                           OTHER
+1365        MICHIGAN      US HOUSE           7                      L. RACHEL DAILEY  OTHER  2022            US HOUSE           7               DAILEY, LEAH R.                           OTHER
+1379        MICHIGAN      US HOUSE           9                         JIM WALKOWICZ  OTHER  2018            US HOUSE          12               Walkowicz, Gary                           OTHER
+1380        MICHIGAN      US HOUSE           9                         JIM WALKOWICZ  OTHER  2020            US HOUSE          12               Walkowicz, Gary                           OTHER
+1381        MICHIGAN      US HOUSE           9                         JIM WALKOWICZ  OTHER  2022            US HOUSE          12               WALKOWICZ, GARY                           OTHER
+1385        MICHIGAN  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2020            US HOUSE           5                 Harris, James                           OTHER
+1428       MINNESOTA      US HOUSE           8                           JEN SCHULTZ    DEM  2022    ATTORNEY GENERAL         nan                   Jim Schultz                             REP
+1434       MINNESOTA  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+1438       MINNESOTA  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+1457     MISSISSIPPI  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2018            US HOUSE           2                Harris, Irving                           OTHER
+1472        MISSOURI      US HOUSE           2                          SHELBY DAVIS  OTHER  2020            US HOUSE           7                 Davis, Dennis                           OTHER
+1491        MISSOURI      US HOUSE           5                         SEAN E. SMITH    REP  2018            US HOUSE           8                  Smith, Jason                             REP
+1497        MISSOURI      US HOUSE           5                         SEAN E. SMITH    REP  2020            US HOUSE           8                  Smith, Jason                             REP
+1503        MISSOURI      US HOUSE           5                         SEAN E. SMITH    REP  2022            US HOUSE           8                  SMITH, JASON                             REP
+1510        MISSOURI      US HOUSE           6                         ANDY MAIDMENT  OTHER  2022            US HOUSE           6           MAIDMENT, EDWARD A.                           OTHER
+1535        MISSOURI  US PRESIDENT   statewide         SHIVA AYYADURAI CRYSTAL ELLIS  OTHER  2018            US HOUSE           8                  Ellis, Kathy                             DEM
+1536        MISSOURI  US PRESIDENT   statewide         SHIVA AYYADURAI CRYSTAL ELLIS  OTHER  2020            US HOUSE           8                  Ellis, Kathy                             DEM
+1599          NEVADA      US HOUSE           4                              JOHN LEE    REP  2018            US HOUSE           3                    Lee, Susie                             DEM
+1600          NEVADA      US HOUSE           4                              JOHN LEE    REP  2020            US HOUSE           3                    Lee, Susie                             DEM
+1601          NEVADA      US HOUSE           4                              JOHN LEE    REP  2022            US HOUSE           3                    LEE, SUSIE                             DEM
+1604          NEVADA     US SENATE   statewide                             SAM BROWN    REP  2018            US HOUSE           3                  Brown, Steve                           OTHER
+1605          NEVADA     US SENATE   statewide                             SAM BROWN    REP  2020            US HOUSE           3                  Brown, Steve                           OTHER
+1609          NEVADA     US SENATE   statewide                         JANINE HANSEN  OTHER  2018    ATTORNEY GENERAL         nan                   Joel Hansen     OTHER(Independent American)
+1633      NEW JERSEY      US HOUSE           1                        AUSTIN JOHNSON  OTHER  2018            US HOUSE          10              Johnson, Cynthia                           OTHER
+1638      NEW JERSEY      US HOUSE           1                        AUSTIN JOHNSON  OTHER  2022            US HOUSE          10           JOHNSON, CYNTHIA A.                           OTHER
+1658      NEW JERSEY      US HOUSE           2                    JEFFERSON VAN DREW    REP  2018            US HOUSE           2                Van Drew, Jeff                             DEM
+1659      NEW JERSEY      US HOUSE           2                    JEFFERSON VAN DREW    REP  2020            US HOUSE           2                Van Drew, Jeff                             REP
+1692      NEW JERSEY  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020            US HOUSE           2                  Kennedy, Amy                             DEM
+1717      NEW MEXICO  US PRESIDENT   statewide                         OLIVER, CHASE  OTHER  2018  SECRETARY OF STATE         nan        Maggie Toulouse Oliver                             DEM
+1718      NEW MEXICO  US PRESIDENT   statewide                         OLIVER, CHASE  OTHER  2022  SECRETARY OF STATE         nan        Maggie Toulouse Oliver                             DEM
+1753        NEW YORK      US HOUSE          18                       ALISON ESPOSITO    REP  2022            GOVERNOR         nan    Lee Zeldin/Alison Esposito                             REP
+1767        NEW YORK      US HOUSE          21                         PAULA COLLINS    DEM  2018            US HOUSE          27       Collins, Christopher C.                             REP
+1769        NEW YORK      US HOUSE          21                         PAULA COLLINS    DEM  2020        US PRESIDENT   statewide                 COLLINS, PHIL                           OTHER
+1781        NEW YORK      US HOUSE          22                      BRANDON WILLIAMS    REP  2020            US HOUSE          24              Williams, Steven                           OTHER
+1799        NEW YORK      US HOUSE           4                    ANTHONY D’ESPOSITO    REP  2022            GOVERNOR         nan    Lee Zeldin/Alison Esposito                             REP
+1801        NEW YORK      US HOUSE           5                             PAUL KING    REP  2018            US HOUSE           2                King, Peter T.                             REP
+1831        NEW YORK  US PRESIDENT   statewide                      ANDREW O'DONNELL  OTHER  2018            US HOUSE          18           O'Donnell, James D.                             REP
+1834        NEW YORK  US PRESIDENT   statewide                           CORNEL WEST  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+1845  NORTH CAROLINA      GOVERNOR   statewide                            Ross, Mike  OTHER  2020            US HOUSE           2              Ross, Deborah K.                             DEM
+1847  NORTH CAROLINA      GOVERNOR   statewide                            Ross, Mike  OTHER  2022            US HOUSE           2              ROSS, DEBORAH K.                             DEM
+1861  NORTH CAROLINA      GOVERNOR   statewide                          Smith, Vinny  OTHER  2020            US HOUSE           1                  Smith, Sandy                             REP
+1866  NORTH CAROLINA      GOVERNOR   statewide                          Smith, Vinny  OTHER  2022            US HOUSE           1                  SMITH, SANDY                             REP
+1879  NORTH CAROLINA      US HOUSE           1                       DONALD G. DAVIS    DEM  2020            US HOUSE          11                    Davis, Moe                             DEM
+1885  NORTH CAROLINA      US HOUSE          10                   RALPH R. SCOTT, JR.    DEM  2018            US HOUSE           9                   Scott, Jeff                           OTHER
+1896  NORTH CAROLINA      US HOUSE          12                         ALMA S. ADAMS    DEM  2018            US HOUSE           5                     Adams, DD                             DEM
+1950  NORTH CAROLINA  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2018            US HOUSE           9                  Harris, Mark                             REP
+1956  NORTH CAROLINA  US PRESIDENT   statewide                           STEIN, JILL  OTHER  2020    ATTORNEY GENERAL         nan                    Josh Stein                             DEM
+1976            OHIO      US HOUSE          10                      MICHAEL HARBAUGH  OTHER  2018            US HOUSE           7                 Harbaugh, Ken                             DEM
+1977            OHIO      US HOUSE          10                     MICHAEL R. TURNER    REP  2018            GOVERNOR         nan                  Renea Turner  OTHER(Independent/Nonpartisan)
+1980            OHIO      US HOUSE          10                     MICHAEL R. TURNER    REP  2022            GOVERNOR         nan                  Renea Turner  OTHER(Independent/Nonpartisan)
+1983            OHIO      US HOUSE          11                      SHONTEL M. BROWN    DEM  2018           US SENATE   statewide                BROWN, SHERROD                             DEM
+2004            OHIO      US HOUSE          15                           ADAM MILLER    DEM  2018            US HOUSE          15             Miller, Johnathan                           OTHER
+2012            OHIO      US HOUSE          15                           ADAM MILLER    DEM  2022            US HOUSE           7                   MILLER, MAX                             REP
+2044            OHIO      US HOUSE           7                         MAX L. MILLER    REP  2018            US HOUSE          15             Miller, Johnathan                           OTHER
+2077            OHIO     US SENATE   statewide                         SHERROD BROWN    DEM  2022            US HOUSE          11             BROWN, SHONTEL M.                             DEM
+2101        OKLAHOMA      US HOUSE           5                          MADISON HORN    DEM  2018            US HOUSE           5                  Horn, Kendra                             DEM
+2102        OKLAHOMA      US HOUSE           5                          MADISON HORN    DEM  2020            US HOUSE           5               Horn, Kendra S.                             DEM
+2103        OKLAHOMA      US HOUSE           5                          MADISON HORN    DEM  2022           US SENATE   statewide                  HORN, KENDRA                             DEM
+2160          OREGON      US HOUSE           5                           BRETT SMITH  OTHER  2022            GOVERNOR         nan                  Donice Smith             OTHER(Constitution)
+2161          OREGON      US HOUSE           5                           BRETT SMITH  OTHER  2022            GOVERNOR   statewide          Smith, Noelle Donice                           OTHER
+2263    RHODE ISLAND      US HOUSE           1                        C. D. REYNOLDS  OTHER  2022            GOVERNOR         nan          Christopher Reynolds  OTHER(Independent/Nonpartisan)
+2287  SOUTH CAROLINA      US HOUSE           1                      MICHAEL B. MOORE    DEM  2018            US HOUSE           3                   Moore, Dave                           OTHER
+2293  SOUTH CAROLINA      US HOUSE           2                            JOE WILSON    REP  2018    ATTORNEY GENERAL         nan                   Alan Wilson                             REP
+2298  SOUTH CAROLINA      US HOUSE           2                            JOE WILSON    REP  2022    ATTORNEY GENERAL         nan                   Alan Wilson                             REP
+2328    SOUTH DAKOTA      US HOUSE           0                         DUSTY JOHNSON    REP  2018            US HOUSE           0               Johnson, Dustin                             REP
+2333    SOUTH DAKOTA      US HOUSE           0                         DUSTY JOHNSON    REP  2022  SECRETARY OF STATE         nan                 Monae Johnson                             REP
+2340    SOUTH DAKOTA      US HOUSE           0                        SHERYL JOHNSON    DEM  2018            US HOUSE           0               Johnson, Dustin                             REP
+2344    SOUTH DAKOTA      US HOUSE           0                        SHERYL JOHNSON    DEM  2020            US HOUSE           0                Johnson, Dusty                             REP
+2345    SOUTH DAKOTA      US HOUSE           0                        SHERYL JOHNSON    DEM  2022  SECRETARY OF STATE         nan                 Monae Johnson                             REP
+2348    SOUTH DAKOTA      US HOUSE           0                        SHERYL JOHNSON    DEM  2022            US HOUSE           0                JOHNSON, DUSTY                             REP
+2361       TENNESSEE      US HOUSE           3              STEPHEN \"SCOOTER\" KING  OTHER  2018            GOVERNOR         nan                     Cory King  OTHER(Independent/Nonpartisan)
+2394       TENNESSEE      US HOUSE           9                          DENNIS CLARK  OTHER  2018            GOVERNOR         nan                  Sherry Clark  OTHER(Independent/Nonpartisan)
+2406       TENNESSEE  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+2440           TEXAS      US HOUSE          12                          TREY J. HUNT    DEM  2020            US HOUSE           7                  Hunt, Wesley                             REP
+2442           TEXAS      US HOUSE          12                          TREY J. HUNT    DEM  2022            US HOUSE          38                  HUNT, WESLEY                             REP
+2445           TEXAS      US HOUSE          13                         RONNY JACKSON    REP  2022            US HOUSE          16     JACKSON, IRENE ARMENDARIZ                             REP
+2449           TEXAS      US HOUSE          15                     MONICA DE LA CRUZ    REP  2018           US SENATE   statewide                     CRUZ, TED                             REP
+2455           TEXAS      US HOUSE          16              IRENE ARMENDARIZ JACKSON    REP  2020            US HOUSE          13                Jackson, Ronny                             REP
+2456           TEXAS      US HOUSE          16              IRENE ARMENDARIZ JACKSON    REP  2022            US HOUSE          13                JACKSON, RONNY                             REP
+2462           TEXAS      US HOUSE          18                          VINCE DUNCAN  OTHER  2018            US HOUSE           8                 Duncan, Chris                           OTHER
+2464           TEXAS      US HOUSE          18                          VINCE DUNCAN  OTHER  2020            US HOUSE           8                 Duncan, Chris                           OTHER
+2480           TEXAS      US HOUSE          19                       BERNARD JOHNSON  OTHER  2018            US HOUSE          30        Johnson, Eddie Bernice                             DEM
+2485           TEXAS      US HOUSE          19                       BERNARD JOHNSON  OTHER  2020            US HOUSE          30        Johnson, Eddie Bernice                             DEM
+2492           TEXAS      US HOUSE          19                          NATHAN LEWIS  OTHER  2020            US HOUSE          36                 Lewis, Rashad                             DEM
+2523           TEXAS      US HOUSE          25                        ROGER WILLIAMS    REP  2018            US HOUSE          16                 Williams, Sam                           OTHER
+2528           TEXAS      US HOUSE          25                        ROGER WILLIAMS    REP  2020            US HOUSE          30                Williams, Eric                           OTHER
+2529           TEXAS      US HOUSE          25                        ROGER WILLIAMS    REP  2022            US HOUSE          14               WILLIAMS, MIKAL                             DEM
+2539           TEXAS      US HOUSE          28                         HENRY CUELLAR    DEM  2020        US PRESIDENT   statewide                CUELLAR, JESSE                           OTHER
+2546           TEXAS      US HOUSE          29                      SYLVIA R. GARCIA    DEM  2022            US HOUSE          28                 GARCIA, CASSY                             REP
+2549           TEXAS      US HOUSE          29                            ALAN GARZA    REP  2018            US HOUSE          29              Garza, Johnathan                           OTHER
+2552           TEXAS      US HOUSE          29                            ALAN GARZA    REP  2020            US HOUSE          20                  Garza, Mauro                             REP
+2553           TEXAS      US HOUSE          29                            ALAN GARZA    REP  2022    ATTORNEY GENERAL         nan                Rochelle Garza                             DEM
+2574           TEXAS      US HOUSE          32                         JULIE JOHNSON    DEM  2018            US HOUSE          30        Johnson, Eddie Bernice                             DEM
+2579           TEXAS      US HOUSE          32                         JULIE JOHNSON    DEM  2020            US HOUSE          30        Johnson, Eddie Bernice                             DEM
+2592           TEXAS      US HOUSE          34                          MAYRA FLORES    REP  2018            US HOUSE          17                  Flores, Bill                             REP
+2600           TEXAS      US HOUSE          34                      VICENTE GONZALEZ    DEM  2018            US HOUSE          34                 Gonzalez, Rey                             REP
+2604           TEXAS      US HOUSE          34                      VICENTE GONZALEZ    DEM  2020            US HOUSE          34                 Gonzalez, Rey                             REP
+2610           TEXAS      US HOUSE          35                         STEVEN WRIGHT    REP  2018            US HOUSE           6                   Wright, Ron                             REP
+2611           TEXAS      US HOUSE          35                         STEVEN WRIGHT    REP  2020            US HOUSE           6                   Wright, Ron                             REP
+2625           TEXAS      US HOUSE          38                           WESLEY HUNT    REP  2022            US HOUSE          12                 HUNT, TREY J.                             DEM
+2641           TEXAS      US HOUSE           8                           LAURA JONES    DEM  2018            US HOUSE          23             Jones, Gina Ortiz                             DEM
+2642           TEXAS      US HOUSE           8                           LAURA JONES    DEM  2018            US HOUSE          30                  Jones, Shawn                           OTHER
+2644           TEXAS      US HOUSE           8                           LAURA JONES    DEM  2020            US HOUSE          23             Jones, Gina Ortiz                             DEM
+2645           TEXAS      US HOUSE           8                           LAURA JONES    DEM  2020            US HOUSE           4                  Jones, Tracy                           OTHER
+2654           TEXAS  US PRESIDENT   statewide      CLAUDIA DE LA CRUZ/KARINA GARCIA  OTHER  2018            US HOUSE          29             Garcia, Sylvia R.                             DEM
+2656           TEXAS  US PRESIDENT   statewide      CLAUDIA DE LA CRUZ/KARINA GARCIA  OTHER  2020            US HOUSE          29                Garcia, Sylvia                             DEM
+2659           TEXAS  US PRESIDENT   statewide      CLAUDIA DE LA CRUZ/KARINA GARCIA  OTHER  2022            US HOUSE          28                 GARCIA, CASSY                             REP
+2660           TEXAS  US PRESIDENT   statewide      CLAUDIA DE LA CRUZ/KARINA GARCIA  OTHER  2022            US HOUSE          29             GARCIA, SYLVIA R.                             DEM
+2661           TEXAS  US PRESIDENT   statewide                     HARRIS, KAMALA D.    DEM  2018    ATTORNEY GENERAL         nan            Michael Ray Harris              OTHER(Libertarian)
+2666           TEXAS  US PRESIDENT   statewide                         OLIVER, CHASE  OTHER  2018            US HOUSE          25                 Oliver, Julie                             DEM
+2667           TEXAS  US PRESIDENT   statewide                         OLIVER, CHASE  OTHER  2020            US HOUSE          25                 Oliver, Julie                             DEM
+2675           TEXAS     US SENATE   statewide                             TED BROWN  OTHER  2022            US HOUSE          13               BROWN, KATHLEEN                             DEM
+2677           TEXAS     US SENATE   statewide                              TED CRUZ    REP  2022            US HOUSE          15            DE LA CRUZ, MONICA                             REP
+2685            UTAH      GOVERNOR   statewide                     Latham, J. Robert  OTHER  2020            US HOUSE           2             Latham, Robert J.                           OTHER
+2723            UTAH  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+2749         VERMONT  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+2752         VERMONT  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+2753         VERMONT     US SENATE   statewide                           STEVE BERRY  OTHER  2020            US HOUSE           0                 Berry, Miriam                             REP
+2787        VIRGINIA      US HOUSE           6        ROBERT C. \"ROBBY\" WELLS, JR.  OTHER  2018            US HOUSE           4               Wells, Peter J.                           OTHER
+2795        VIRGINIA      US HOUSE           9                    H. MORGAN GRIFFITH    REP  2018            US HOUSE           9           Griffith, Morgan H.                             REP
+2796        VIRGINIA      US HOUSE           9                    H. MORGAN GRIFFITH    REP  2020            US HOUSE           9           Griffith, Morgan H.                             REP
+2834      WASHINGTON      US HOUSE           9                            ADAM SMITH    DEM  2018            US HOUSE           9                  Smith, Sarah                             DEM
+2847      WASHINGTON  US PRESIDENT   statewide                 KENNEDY, ROBERT F. JR  OTHER  2020        US PRESIDENT   statewide               KENNEDY, ALYSON                           OTHER
+2915       WISCONSIN  US PRESIDENT   statewide                   DE LA CRUZ, CLAUDIA  OTHER  2018            US HOUSE           2                    Cruz, Rick                           OTHER
+2918       WISCONSIN  US PRESIDENT   statewide                          WEST, CORNEL  OTHER  2020        US PRESIDENT   statewide                   WEST, KANYE                           OTHER
+== ALASKA
+      office_24 district_24               cand_24 psimp_24            lines_24     y     office_pr district_pr                cand_pr            psimp_pr                              lines_pr
+0      US HOUSE           0           NICK BEGICH      REP      REPUBLICAN=REP  2018      GOVERNOR         nan            Mark Begich                 DEM                  Democratic Party=DEM
+1      US HOUSE           0           NICK BEGICH      REP      REPUBLICAN=REP  2018      GOVERNOR   statewide           Begich, Mark                 DEM                          DEMOCRAT=DEM
+2      US HOUSE           0           NICK BEGICH      REP      REPUBLICAN=REP  2020  STATE SENATE         nan             Tom Begich                 DEM                  Democratic Party=DEM
+3      US HOUSE           0           NICK BEGICH      REP      REPUBLICAN=REP  2022      US HOUSE           0           BEGICH, NICK                 REP                        REPUBLICAN=REP
+4      US HOUSE           0       JOHN WAYNE HOWE    OTHER  INDEPENDENCE=OTHER  2020     US SENATE   statewide       HOWE, JOHN WAYNE               OTHER                             AKI=OTHER
+5      US HOUSE           0  MARY SATTLER PELTOLA      DEM        DEMOCRAT=DEM  2022      US HOUSE           0  PELTOLA, MARY SATTLER                 DEM                          DEMOCRAT=DEM
+6  US PRESIDENT   statewide     HARRIS, KAMALA D.      DEM        DEMOCRAT=DEM  2018   STATE HOUSE        32.0          Dennis Harris                 DEM                  Democratic Party=DEM
+7  US PRESIDENT   statewide      TRUMP, DONALD J.      REP      REPUBLICAN=REP  2020  US PRESIDENT   statewide       TRUMP, DONALD J.                 REP                        REPUBLICAN=REP
+8  US PRESIDENT   statewide          WEST, CORNEL    OTHER        AURORA=OTHER  2018   STATE HOUSE        20.0            Warren West  OTHER(Libertarian)  Libertarian Party=OTHER(Libertarian)
+== MAINE
+       office_24 district_24            cand_24 psimp_24                      lines_24     y     office_pr district_pr              cand_pr                        psimp_pr                                 lines_pr
+0       US HOUSE           1  ETHAN WELD ALCORN    OTHER  UNENROLLED INDEPENDENT=OTHER  2018      GOVERNOR         nan         Ethan Alcorn  OTHER(Independent/Nonpartisan)  Independent=OTHER(Independent/Nonpar...
+1       US HOUSE           1    CHELLIE PINGREE      DEM                  DEMOCRAT=DEM  2018      US HOUSE           1     Pingree, Chellie                             DEM                                    D=DEM
+2       US HOUSE           1    CHELLIE PINGREE      DEM                  DEMOCRAT=DEM  2020      US HOUSE           1  Pingree, Chellie M.                             DEM                                    D=DEM
+3       US HOUSE           1    CHELLIE PINGREE      DEM                  DEMOCRAT=DEM  2022      US HOUSE           1     PINGREE, CHELLIE                             DEM                             DEMOCRAT=DEM
+4       US HOUSE           1  RONALD C. RUSSELL      REP                REPUBLICAN=REP  2022   STATE HOUSE        17.0    Ronald B. Russell                             DEM                     Democratic Party=DEM
+5       US HOUSE           2    JARED F. GOLDEN      DEM                  DEMOCRAT=DEM  2018      US HOUSE           2     Golden, Jared F.                             DEM                                    D=DEM
+6       US HOUSE           2    JARED F. GOLDEN      DEM                  DEMOCRAT=DEM  2020      US HOUSE           2     Golden, Jared F.                             DEM                                    D=DEM
+7       US HOUSE           2    JARED F. GOLDEN      DEM                  DEMOCRAT=DEM  2022      US HOUSE           2     GOLDEN, JARED F.                             DEM                             DEMOCRAT=DEM
+8       US HOUSE           2   AUSTIN THERIAULT      REP                REPUBLICAN=REP  2018   STATE HOUSE        79.0    Timothy Theriault                             REP                     Republican Party=REP
+9       US HOUSE           2   AUSTIN THERIAULT      REP                REPUBLICAN=REP  2020   STATE HOUSE        79.0    Timothy Theriault                             REP                     Republican Party=REP
+10      US HOUSE           2   AUSTIN THERIAULT      REP                REPUBLICAN=REP  2022   STATE HOUSE         1.0     Austin Theriault                             REP                     Republican Party=REP
+11  US PRESIDENT   statewide   TRUMP, DONALD J.      REP                REPUBLICAN=REP  2020  US PRESIDENT   statewide     TRUMP, DONALD J.                             REP                           REPUBLICAN=REP
+12     US SENATE   statewide  ANGUS S. KING JR.    OTHER             INDEPENDENT=OTHER  2018     US SENATE   statewide  KING, ANGUS S., JR.                           OTHER                                IND=OTHER
+== VERMONT
+       office_24 district_24                      cand_24 psimp_24                                lines_24     y     office_pr district_pr             cand_pr                        psimp_pr                                 lines_pr
+0       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2018   STATE HOUSE         2.0          Kevin Hoyt                             REP                     Republican Party=REP
+1       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2020      GOVERNOR         nan          Kevin Hoyt  OTHER(Independent/Nonpartisan)  Independent=OTHER(Independent/Nonpar...
+2       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2020      GOVERNOR   statewide         Hoyt, Kevin                           OTHER                        INDEPENDENT=OTHER
+3       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2020  STATE SENATE         nan          Kevin Hoyt  OTHER(Independent/Nonpartisan)  Independent=OTHER(Independent/Nonpar...
+4       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2022      GOVERNOR         nan          Kevin Hoyt  OTHER(Independent/Nonpartisan)  Independent=OTHER(Independent/Nonpar...
+5       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2022      GOVERNOR   statewide         Hoyt, Kevin                           OTHER                        INDEPENDENT=OTHER
+6       GOVERNOR   statewide                  Hoyt, Kevin    OTHER                       INDEPENDENT=OTHER  2022   STATE HOUSE         nan    Christopher Hoyt                             DEM                     Democratic Party=DEM
+7       GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2018      GOVERNOR         nan          Phil Scott                             REP                     Republican Party=REP
+8       GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2018      GOVERNOR   statewide         Scott, Phil                             REP                           REPUBLICAN=REP
+9       GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2020      GOVERNOR         nan          Phil Scott                             REP                     Republican Party=REP
+10      GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2020      GOVERNOR   statewide         Scott, Phil                             REP                           REPUBLICAN=REP
+11      GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2020   STATE HOUSE         5.0      Jennifer Scott                             DEM                     Democratic Party=DEM
+12      GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2022      GOVERNOR         nan          Phil Scott                             REP                     Republican Party=REP
+13      GOVERNOR   statewide                  Scott, Phil      REP                          REPUBLICAN=REP  2022      GOVERNOR   statewide         Scott, Phil                             REP                           REPUBLICAN=REP
+14      US HOUSE           0                 BECCA BALINT      DEM                            DEMOCRAT=DEM  2018  STATE SENATE         nan        Becca Balint                             DEM                     Democratic Party=DEM
+15      US HOUSE           0                 BECCA BALINT      DEM                            DEMOCRAT=DEM  2020  STATE SENATE         nan        Becca Balint                             DEM                     Democratic Party=DEM
+16      US HOUSE           0                 BECCA BALINT      DEM                            DEMOCRAT=DEM  2022      US HOUSE           0       BALINT, BECCA                             DEM                             DEMOCRAT=DEM
+17      US HOUSE           0                 MARK COESTER    OTHER           REPUBLICAN, LIBERTARIAN=OTHER  2022  STATE SENATE         nan        Mark Coester  OTHER(Independent/Nonpartisan)  Independent=OTHER(Independent/Nonpar...
+18      US HOUSE           0                 MARK COESTER    OTHER           REPUBLICAN, LIBERTARIAN=OTHER  2022     US SENATE   statewide       COESTER, MARK                           OTHER                                IND=OTHER
+19      US HOUSE           0  JILL \"JESSY\" DIAMONDSTONE    OTHER  GREEN MOUNTAIN PEACE AND JUSTICE=OTHER  2018  STATE SENATE         nan  Aaron Diamondstone            OTHER(Liberty Union)  Liberty Union Party=OTHER(Liberty Un...
+20      US HOUSE           0                   ADAM ORTIZ    OTHER                       INDEPENDENT=OTHER  2022      US HOUSE           0         ORTIZ, ADAM                           OTHER                        INDEPENDENT=OTHER
+21  US PRESIDENT   statewide        KENNEDY, ROBERT F. JR    OTHER                               nan=OTHER  2020  US PRESIDENT   statewide     KENNEDY, ALYSON                           OTHER                  SOCIALIST WORKERS=OTHER
+22  US PRESIDENT   statewide                OLIVER, CHASE    OTHER                               nan=OTHER  2022   STATE HOUSE         4.0       Thomas Oliver                             REP   Democratic Party, Republican Party=REP
+23  US PRESIDENT   statewide             TRUMP, DONALD J.      REP                                 nan=REP  2020  US PRESIDENT   statewide    TRUMP, DONALD J.                             REP                           REPUBLICAN=REP
+24  US PRESIDENT   statewide                 WEST, CORNEL    OTHER                               nan=OTHER  2020  US PRESIDENT   statewide         WEST, KANYE                           OTHER                        INDEPENDENT=OTHER
+25     US SENATE   statewide                  STEVE BERRY    OTHER                       INDEPENDENT=OTHER  2020      US HOUSE           0       Berry, Miriam                             REP                                    R=REP
+26     US SENATE   statewide                    MATT HILL    OTHER                       LIBERTARIAN=OTHER  2018   STATE HOUSE         2.0        Matthew Hill                             DEM                     Democratic Party=DEM
+27     US SENATE   statewide                GERALD MALLOY      REP                          REPUBLICAN=REP  2022     US SENATE   statewide      MALLOY, GERALD                             REP                                    R=REP
+28     US SENATE   statewide               BERNIE SANDERS    OTHER                       INDEPENDENT=OTHER  2018     US SENATE   statewide     SANDERS, BERNIE                           OTHER                                IND=OTHER
+== NEBRASKA
+            office_24 district_24           cand_24 psimp_24        lines_24     y     office_pr district_pr             cand_pr                        psimp_pr                                 lines_pr
+0            US HOUSE           1       CAROL BLOOD      DEM    DEMOCRAT=DEM  2020  STATE SENATE         3.0         Carol Blood  OTHER(Independent/Nonpartisan)  Nonpartisan=OTHER(Independent/Nonpar...
+1            US HOUSE           1       CAROL BLOOD      DEM    DEMOCRAT=DEM  2022      GOVERNOR         nan         Carol Blood                             DEM                     Democratic Party=DEM
+2            US HOUSE           1       CAROL BLOOD      DEM    DEMOCRAT=DEM  2022      GOVERNOR   statewide        Blood, Carol                             DEM                             DEMOCRAT=DEM
+3            US HOUSE           1        MIKE FLOOD      REP  REPUBLICAN=REP  2020  STATE SENATE        19.0          Mike Flood  OTHER(Independent/Nonpartisan)  Nonpartisan=OTHER(Independent/Nonpar...
+4            US HOUSE           1        MIKE FLOOD      REP  REPUBLICAN=REP  2022      US HOUSE           1         FLOOD, MIKE                             REP                           REPUBLICAN=REP
+5            US HOUSE           2         DON BACON      REP  REPUBLICAN=REP  2018      US HOUSE           2          Bacon, Don                             REP                                    R=REP
+6            US HOUSE           2         DON BACON      REP  REPUBLICAN=REP  2020      US HOUSE           2       Bacon, Donald                             REP                                    R=REP
+7            US HOUSE           2         DON BACON      REP  REPUBLICAN=REP  2022      US HOUSE           2          BACON, DON                             REP                           REPUBLICAN=REP
+8            US HOUSE           2       TONY VARGAS      DEM    DEMOCRAT=DEM  2020  STATE SENATE         7.0         Tony Vargas  OTHER(Independent/Nonpartisan)  Nonpartisan=OTHER(Independent/Nonpar...
+9            US HOUSE           2       TONY VARGAS      DEM    DEMOCRAT=DEM  2022      US HOUSE           2        VARGAS, TONY                             DEM                             DEMOCRAT=DEM
+10           US HOUSE           3      ADRIAN SMITH      REP  REPUBLICAN=REP  2018      US HOUSE           3       Smith, Adrian                             REP                                    R=REP
+11           US HOUSE           3      ADRIAN SMITH      REP  REPUBLICAN=REP  2020      US HOUSE           3       Smith, Adrian                             REP                                    R=REP
+12           US HOUSE           3      ADRIAN SMITH      REP  REPUBLICAN=REP  2022      US HOUSE           3       SMITH, ADRIAN                             REP                           REPUBLICAN=REP
+13       US PRESIDENT   statewide  TRUMP, DONALD J.      REP  REPUBLICAN=REP  2020  US PRESIDENT   statewide    TRUMP, DONALD J.                             REP                           REPUBLICAN=REP
+14          US SENATE   statewide       DEB FISCHER      REP  REPUBLICAN=REP  2018     US SENATE   statewide        FISCHER, DEB                             REP                                    R=REP
+15  US SENATE SPECIAL   statewide  PRESTON LOVE JR.      DEM    DEMOCRAT=DEM  2020     US SENATE   statewide  LOVE, PRESTON, JR.                           OTHER                                  W=OTHER
+16  US SENATE SPECIAL   statewide     PETE RICKETTS      REP  REPUBLICAN=REP  2018      GOVERNOR         nan       Pete Ricketts                             REP                     Republican Party=REP
+17  US SENATE SPECIAL   statewide     PETE RICKETTS      REP  REPUBLICAN=REP  2018      GOVERNOR   statewide      Ricketts, Pete                             REP                           REPUBLICAN=REP

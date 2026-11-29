@@ -114,13 +114,13 @@ clean_NAs <- function(df) {
   for (var in names(df)) {
     if (is.factor(df[[var]])) {
       # For factors, replace NA-like values with actual NA in levels
-      levels(df[[var]])[levels(df[[var]]) %in% c("NA", "", "_NA_")] <- NA
+      levels(df[[var]])[levels(df[[var]]) %in% c("NA", "", "_NA_", "__NA__", "-1")] <- NA
       
       # Drop unused levels
       df[[var]] <- droplevels(df[[var]])
     } else {
       # For non-factors, directly replace NA-like values with actual NA
-      df[[var]][df[[var]] %in% c("NA", "", "_NA_")] <- NA
+      df[[var]][df[[var]] %in% c("NA", "", "_NA_", "__NA__", "-1")] <- NA
       
       # If it's numeric, also replace -1 with NA
       if (is.numeric(df[[var]])) {

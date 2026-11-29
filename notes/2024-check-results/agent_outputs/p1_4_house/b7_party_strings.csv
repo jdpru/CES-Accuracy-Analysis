@@ -1,0 +1,11 @@
+value,bucket,total,by_var
+'Democratic',Democrat,106171,"{'HouseCand1Party': 57316, 'HouseCand1Party_post': 47217, 'HouseCand2Party': 361, 'HouseCand2Party_post': 281, 'HouseCand3Party': 247, 'HouseCand3Party_post': 190, 'HouseCand4Party': 211, 'HouseCand4Party_post': 159, 'HouseCand5Party': 107, 'HouseCand5Party_post': 82}"
+'',,301577,"{'HouseCand1Party': 1999, 'HouseCand1Party_post': 1649, 'HouseCand2Party': 1514, 'HouseCand2Party_post': 1199, 'HouseCand3Party': 43908, 'HouseCand3Party_post': 36040, 'HouseCand4Party': 58814, 'HouseCand4Party_post': 48454, 'HouseCand5Party': 59211, 'HouseCand5Party_post': 48789}"
+'Independent',Other,11169,"{'HouseCand1Party': 311, 'HouseCand1Party_post': 265, 'HouseCand3Party': 5626, 'HouseCand3Party_post': 4670, 'HouseCand4Party': 158, 'HouseCand4Party_post': 139}"
+'Republican',Republican,107470,"{'HouseCand1Party': 230, 'HouseCand1Party_post': 186, 'HouseCand2Party': 57906, 'HouseCand2Party_post': 47805, 'HouseCand3Party': 214, 'HouseCand3Party_post': 161, 'HouseCand4Party': 272, 'HouseCand4Party_post': 212, 'HouseCand5Party': 272, 'HouseCand5Party_post': 212}"
+'Libertarian',Other,16113,"{'HouseCand1Party': 144, 'HouseCand1Party_post': 114, 'HouseCand2Party': 126, 'HouseCand2Party_post': 81, 'HouseCand3Party': 7963, 'HouseCand3Party_post': 6673, 'HouseCand4Party': 545, 'HouseCand4Party_post': 467}"
+'-1',,52840,"{'HouseCand1Party_post': 10568, 'HouseCand2Party_post': 10568, 'HouseCand3Party_post': 10568, 'HouseCand4Party_post': 10568, 'HouseCand5Party_post': 10568}"
+'__NA__',,5,"{'HouseCand1Party_post': 1, 'HouseCand2Party_post': 1, 'HouseCand3Party_post': 1, 'HouseCand4Party_post': 1, 'HouseCand5Party_post': 1}"
+'No Party Preference',Other,158,"{'HouseCand2Party': 93, 'HouseCand2Party_post': 65}"
+'Green',Other,3812,"{'HouseCand3Party': 1664, 'HouseCand3Party_post': 1390, 'HouseCand5Party': 410, 'HouseCand5Party_post': 348}"
+'Unity',Other,685,"{'HouseCand3Party': 378, 'HouseCand3Party_post': 307}"

@@ -35,6 +35,10 @@ pre_post_location_vars <- list(
   "2022" = list(
     pre_state = "inputstate",
     post_state = "inputstate_post"
+  ),
+  "2024" = list(
+    pre_state = "inputstate",
+    post_state = "inputstate_post"
   )
 )
 

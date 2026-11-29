@@ -36,6 +36,13 @@ invisible(sapply(pckgs, FUN = require, character.only = TRUE))
 
 # current project root as identified by {here}
 set_here()
+
+# Study years. Every per-year step loops over YEARS. To add a year, add it here,
+# then fill in each per-year table this stops on (CES file, subset variables,
+# citizenship item, CPS samples, age/region/district lines, weight variables),
+# data_structures.R pre_post_location_vars, CODEBOOK.xlsm and the data/misc. lookups.
+YEARS <- seq(2006, 2024, by = 2)
+YY    <- setNames(sprintf("%02d", YEARS %% 100), YEARS)   # "06", "08", ...
 ```
 
 # Read-in Data ----------------------------------------------
@@ -46,18 +53,26 @@ set_here()
 # NOTE TO USER: The CES occasionally updates metadata and changes the filename on the Dataverse, you may need to update the file names below to whatever they are when you download them.
 ######
 
-CES_06_raw <- read_dta(here("data/CES Data/cces_2006_common.dta"))
-CES_08_raw <- read_dta(here("data/CES Data/cces_2008_common.dta")) %>% 
+ces_files <- c(
+  "06" = "cces_2006_common.dta",
+  "08" = "cces_2008_common.dta",
+  "10" = "cces_2010_common_validated.dta",
+  "12" = "commoncontent2012.dta",
+  "14" = "CCES14_Common_Content_Validated.dta",
+  "16" = "CCES16_Common_OUTPUT_Feb2018_VV.dta",
+  "18" = "cces18_common_vv.dta",
+  "20" = "CES20_Common_OUTPUT_vv.dta",
+  "22" = "CCES22_Common_OUTPUT_vv_topost.dta",
+  "24" = "US_ces_state_other.dta"
+)
+stopifnot(identical(names(ces_files), unname(YY)))
+for (yy in YY) {
+  assign(paste0("CES_", yy, "_raw"), read_dta(here("data/CES Data", ces_files[[yy]])))
+}
+CES_08_raw <- CES_08_raw %>% 
   mutate(StateFIPS = as.numeric(V265),
         Congressional_District = na_if(V264, "") %>% 
         str_pad(width = 2, pad = "0"))
-CES_10_raw <- read_dta(here("data/CES Data/cces_2010_common_validated.dta"))
-CES_12_raw <- read_dta(here("data/CES Data/commoncontent2012.dta"))
-CES_14_raw <- read_dta(here("data/CES Data/CCES14_Common_Content_Validated.dta"))
-CES_16_raw <- read_dta(here("data/CES Data/CCES16_Common_OUTPUT_Feb2018_VV.dta"))
-CES_18_raw <- read_dta(here("data/CES Data/cces18_common_vv.dta"))
-CES_20_raw <- read_dta(here("data/CES Data/CES20_Common_OUTPUT_vv.dta"))
-CES_22_raw <- read_dta(here("data/CES Data/CCES22_Common_OUTPUT_vv_topost.dta"))
 ```
 
 ## Augment 2008 with Candidate File
@@ -120,21 +135,32 @@ CES_08_raw <- CES_08_raw %>%
 
 ## Election Returns
 ```{r}
+# Each office's 2006-2022 file plus its 2024 file, which has the same columns.
+# (Object names keep their original year ranges.)
+returns_dir <- "data/Benchmarks/Election Returns"
+read_returns <- function(files, ...) {
+  parts <- lapply(file.path(returns_dir, files), read_excel, ...)
+  for (p in parts[-1]) {
+    if (!identical(names(p), names(parts[[1]]))) stop("Column mismatch between ", paste(files, collapse = " and "))
+  }
+  bind_rows(parts)
+}
+
 # President, Governor, U.S. Senate, U.S. House
-President_0820 <- read_excel("data/Benchmarks/Election Returns/President_Returns_2008_2020.xlsx")
-Governor_0622 <- read_excel("data/Benchmarks/Election Returns/Governor_Returns_2006_2022.xlsx")
-Senate_0622 <- read_excel("data/Benchmarks/Election Returns/US_Senate_Returns_2006_2022.xlsx") %>% 
+President_0820 <- read_returns(c("President_Returns_2008_2020.xlsx", "President_Returns_2024.xlsx"))
+Governor_0622 <- read_returns(c("Governor_Returns_2006_2022.xlsx", "Governor_Returns_2024.xlsx"))
+Senate_0622 <- read_returns(c("US_Senate_Returns_2006_2022.xlsx", "US_Senate_Returns_2024.xlsx")) %>% 
   filter(!(concurrent_special == TRUE & special == TRUE)) %>% 
   filter(!candidate %in% "BLANK") %>% # RI 2008: 67 blank write-in lines, not votes for a candidate
   select(-concurrent_special) # concurrent_special == TRUE indicates a state/year with both a regular and a special Senate election.
 # These cases are excluded because the CES typically asks about only one Senate race, 
 # making it ambiguous which election respondents are reporting on.
 # If there was only a single election (even if special), it would still be captured.
-House_0622 <- read_excel("data/Benchmarks/Election Returns/US_House_Returns_2006_2022.xlsx", guess_max = 20000) %>%
+House_0622 <- read_returns(c("US_House_Returns_2006_2022.xlsx", "US_House_Returns_2024.xlsx"), guess_max = 20000) %>%
   mutate(district = normalize_cd(district))
 
 # State Senate, State House, Attorney General, Secretary of State
-State_legislative_0623_raw <- read_excel("data/Benchmarks/Election Returns/State_Legislative_and_Constitutional_Offices_2006_2023.xlsx", guess_max = 20000) %>% mutate(year = year(election_date))
+State_legislative_0623_raw <- read_returns(c("State_Legislative_and_Constitutional_Offices_2006_2023.xlsx", "State_Legislative_and_Constitutional_Offices_2024.xlsx"), guess_max = 20000) %>% mutate(year = year(election_date))
 # Ballotpedia mislabeled some elections as general elections that were actually special in their initial data query. This is a list of candidates that should be removed from State_legislative_0623 to avoid mixing in special general elections.
 special_candidates_to_remove <- read_excel("data/misc./mixed_in_special_election_candidates.xlsx")
 State_legislative_0623 <- State_legislative_0623_raw %>%
@@ -262,51 +288,18 @@ cps_sample_2018 = c('cps2018_01s', 'cps2018_02s', 'cps2018_03b', 'cps2018_04b', 
 cps_sample_2020 = c('cps2020_01s', 'cps2020_02s', 'cps2020_03b', 'cps2020_04b', 'cps2020_05b', 'cps2020_06s', 'cps2020_07b', 'cps2020_08s', 'cps2020_09b', 'cps2020_10s', 'cps2020_11s', 'cps2020_12s')
 # 2022
 cps_sample_2022 = c('cps2022_01s', 'cps2022_02s', 'cps2022_03b', 'cps2022_04s', 'cps2022_05s', 'cps2022_06s', 'cps2022_07s', 'cps2022_08s', 'cps2022_09s', 'cps2022_10s', 'cps2022_11s', 'cps2022_12s')
+# 2024 (the monthly IDs from ipumsr::get_sample_info("cps"); the download step checks each one)
+cps_sample_2024 = c('cps2024_01s', 'cps2024_02b', 'cps2024_03b', 'cps2024_04b', 'cps2024_05b', 'cps2024_06s', 'cps2024_07s', 'cps2024_08s', 'cps2024_09s', 'cps2024_10s', 'cps2024_11s', 'cps2024_12s')
 ```
 
-### Download CPS extracts
-If `data/IPUMS CPS Artifacts` has no extracts yet, this submits one IPUMS extract
-per year and downloads the xml (metadata) and .dat.gz (compressed raw data) files
-there. Later runs skip this and read the local files. Delete the folder's contents
-to download fresh extracts.
+### Download and read CPS extracts
+Reads every extract in `data/IPUMS CPS Artifacts`. For any study year with no
+extract there, it submits one IPUMS extract per missing year, downloads the xml
+(metadata) and .dat.gz (compressed raw data) files there, and reads them.
+Delete the folder's contents to download fresh extracts.
 ```{r}
 cps_artifact_dir <- here("data/IPUMS CPS Artifacts")
-target_years <- seq(2006, 2022, by = 2)
-
-if (length(list.files(cps_artifact_dir, pattern = "\\.xml$")) == 0) {
-  if (!nzchar(Sys.getenv("IPUMS_API_KEY"))) {
-    stop(
-      "IPUMS_API_KEY is not set and data/IPUMS CPS Artifacts is empty. Create a free IPUMS API key at https://developer.ipums.org/docs/v2/get-started/, then run ipumsr::set_ipums_api_key(\"your key\", save = TRUE) and restart R.",
-      call. = FALSE
-    )
-  }
-
-  # Submit every year first so IPUMS processes them in parallel, then wait for each.
-  cps_extracts <- map(target_years, function(year) {
-    define_extract_micro(
-      collection = "cps",
-      description = paste("CPS Extract for", year),
-      samples = get(paste0("cps_sample_", year)),
-      variables = cps_vars_all
-    ) %>%
-      submit_extract()
-  })
-
-  walk(cps_extracts, function(extract) {
-    extract %>%
-      wait_for_extract() %>%
-      download_extract(download_dir = cps_artifact_dir)
-  })
-}
-```
-
-### Read in CPS datasets to global environment
-```{r}
-ddi_files <- list.files(
-  cps_artifact_dir,
-  pattern = "\\.xml$",
-  full.names = TRUE
-)
+target_years <- YEARS
 
 read_cps_extract <- function(ddi_file) {
   message("Reading: ", basename(ddi_file))
@@ -336,18 +329,54 @@ read_cps_extract <- function(ddi_file) {
   )
 }
 
+ddi_files <- list.files(cps_artifact_dir, pattern = "\\.xml$", full.names = TRUE)
 cps_loaded <- map(ddi_files, read_cps_extract) %>%
   keep(~ .x$year %in% target_years)
+
+missing_cps_years <- setdiff(target_years, map_dbl(cps_loaded, "year"))
+if (length(missing_cps_years)) {
+  if (!nzchar(Sys.getenv("IPUMS_API_KEY"))) {
+    stop(
+      "No CPS extract in data/IPUMS CPS Artifacts for ", paste(missing_cps_years, collapse = ", "),
+      " and IPUMS_API_KEY is not set. Create a free IPUMS API key at https://developer.ipums.org/docs/v2/get-started/, then run ipumsr::set_ipums_api_key(\"your key\", save = TRUE) and restart R.",
+      call. = FALSE
+    )
+  }
+  known_samples <- get_sample_info("cps")$name
+  for (year in missing_cps_years) {
+    bad <- setdiff(get(paste0("cps_sample_", year)), known_samples)
+    if (length(bad)) stop("Unknown IPUMS CPS sample IDs for ", year, ": ", paste(bad, collapse = ", "), call. = FALSE)
+  }
+
+  # Submit every missing year first so IPUMS processes them in parallel, then wait for each.
+  cps_extracts <- map(missing_cps_years, function(year) {
+    define_extract_micro(
+      collection = "cps",
+      description = paste("CPS Extract for", year),
+      samples = get(paste0("cps_sample_", year)),
+      variables = cps_vars_all
+    ) %>%
+      submit_extract()
+  })
+
+  walk(cps_extracts, function(extract) {
+    extract %>%
+      wait_for_extract() %>%
+      download_extract(download_dir = cps_artifact_dir)
+  })
+
+  new_ddi_files <- setdiff(list.files(cps_artifact_dir, pattern = "\\.xml$", full.names = TRUE), ddi_files)
+  cps_loaded <- c(cps_loaded, map(new_ddi_files, read_cps_extract) %>% keep(~ .x$year %in% target_years))
+  missing_cps_years <- setdiff(target_years, map_dbl(cps_loaded, "year"))
+  if (length(missing_cps_years)) {
+    stop("Still no CPS extract for: ", paste(missing_cps_years, collapse = ", "), call. = FALSE)
+  }
+}
 
 cps_raw_list <- setNames(
   map(cps_loaded, "data"),
   map_chr(cps_loaded, "name")
 )
-
-missing_cps_years <- setdiff(target_years, map_dbl(cps_loaded, "year"))
-if (length(missing_cps_years)) {
-  stop("No CPS extract in data/IPUMS CPS Artifacts for: ", paste(missing_cps_years, collapse = ", "), call. = FALSE)
-}
 
 list2env(cps_raw_list, envir = .GlobalEnv)
 # CPS_XX_raw now holds the data; drop the lists so they don't keep a second reference to it.
@@ -390,15 +419,14 @@ CES_20_subset_vars <- c(
 CES_22_subset_vars <- c(
 "caseid", "inputzip_post", "votereg_f_post", "regzip_post", "commonweight", "commonpostweight", "inputstate", "inputstate_post", "cdid118", "cdid118_post", "gender4", "educ", "birthyr", "cit1", "milstat_1", "milstat_3", "CC22_361", "region", "votereg", "employ", "union", "ownhome", "faminc_new", "immstat", "hispanic", "CC22_401", "CC22_402a", "CC22_403", "CC22_411", "CC22_365_voted", "CC22_411b", "CC22_365b_voted", "CC22_412", "CC22_413", "CC22_414a", "CC22_414b", "CC22_415c", "CC22_415d", "GovCand1Name_post", "GovCand1Party_post", "GovCand2Name_post", "GovCand2Party_post", "GovCand3Name_post", "GovCand3Party_post", "SenCand1Name_post", "SenCand1Party_post", "SenCand2Name_post", "SenCand2Party_post", "SenCand3Name_post", "SenCand3Party_post", "SenCand4Name_post", "SenCand4Party_post", "AttCand1Name", "AttCand1Party", "AttCand2Name", "AttCand2Party", "AttCand3Name", "AttCand3Party", "SecCand1Name", "SecCand1Party", "SecCand2Name", "SecCand2Party", "SecCand3Name", "SecCand3Party", "HouseCand1Name_post", "HouseCand1Party_post", "HouseCand2Name_post", "HouseCand2Party_post", "HouseCand3Name_post", "HouseCand3Party_post", "HouseCand4Name_post", "HouseCand4Party_post", "HouseCand5Name_post", "HouseCand5Party_post", "HouseCand6Name_post", "HouseCand6Party_post", "HouseCand7Name_post", "HouseCand7Party_post", "HouseCand8Name_post", "HouseCand8Party_post")
 
-CES_06_raw_subset <- CES_06_raw[, CES_06_subset_vars]
-CES_08_raw_subset <- CES_08_raw[, CES_08_subset_vars]
-CES_10_raw_subset <- CES_10_raw[, CES_10_subset_vars]
-CES_12_raw_subset <- CES_12_raw[, CES_12_subset_vars]
-CES_14_raw_subset <- CES_14_raw[, CES_14_subset_vars]
-CES_16_raw_subset <- CES_16_raw[, CES_16_subset_vars]
-CES_18_raw_subset <- CES_18_raw[, CES_18_subset_vars]
-CES_20_raw_subset <- CES_20_raw[, CES_20_subset_vars]
-CES_22_raw_subset <- CES_22_raw[, CES_22_subset_vars]
+# 2024: residence is CC24_368 (CC24_361b is party registration); districts are cdid119.
+CES_24_subset_vars <- c(
+"caseid", "inputzip_post", "votereg_f_post", "regzip_post", "commonweight", "commonpostweight", "inputstate", "inputstate_post", "cdid119", "cdid119_post", "gender4", "educ", "birthyr", "cit1", "milstat_1", "milstat_3", "CC24_368", "region", "votereg", "employ", "union", "ownhome", "faminc_new", "immstat", "hispanic", "CC24_401", "CC24_402a", "CC24_403", "CC24_410", "CC24_411", "CC24_365_voted", "CC24_411b", "CC24_365b_voted", "CC24_412", "CC24_413", "CC24_414a", "CC24_414b", "CC24_415c", "CC24_415d", "GovCand1Name_post", "GovCand1Party_post", "GovCand2Name_post", "GovCand2Party_post", "GovCand3Name_post", "GovCand3Party_post", "SenCand1Name_post", "SenCand1Party_post", "SenCand2Name_post", "SenCand2Party_post", "SenCand3Name_post", "SenCand3Party_post", "AttCand1Name", "AttCand1Party", "AttCand2Name", "AttCand2Party", "AttCand3Name", "AttCand3Party", "SecCand1Name", "SecCand1Party", "SecCand2Name", "SecCand2Party", "SecCand3Name", "SecCand3Party", "HouseCand1Name_post", "HouseCand1Party_post", "HouseCand2Name_post", "HouseCand2Party_post", "HouseCand3Name_post", "HouseCand3Party_post", "HouseCand4Name_post", "HouseCand4Party_post", "HouseCand5Name_post", "HouseCand5Party_post")
+
+for (yy in YY) {
+  assign(paste0("CES_", yy, "_raw_subset"),
+         get(paste0("CES_", yy, "_raw"))[, get(paste0("CES_", yy, "_subset_vars"))])
+}
 
 # Nothing below reads the full CES files, only the subsets; free their memory.
 rm(list = ls(pattern = "^CES_\\d{2}_raw$")); invisible(gc())
@@ -452,8 +480,10 @@ EXCLUDE_NONCITIZENS <- TRUE
 ces_citizenship_var <- c(
   "06" = "v3086", "08" = "CC332", "10" = "V263",
   "12" = "immstat", "14" = "immstat", "16" = "immstat",
-  "18" = "immstat", "20" = "immstat", "22" = "immstat"
+  "18" = "immstat", "20" = "immstat", "22" = "immstat",
+  "24" = "immstat"
 )
+stopifnot(identical(names(ces_citizenship_var), unname(YY)))
 noncitizen_counts <- tibble()
 
 for (yy in names(ces_citizenship_var)) {
@@ -487,7 +517,7 @@ noncitizen_counts
 Subset CPS to exclude respondents below 18 because the CES is limited to 18+
 ```{r}
 # Define the years range
-years <- seq(2006, 2022, by = 2)
+years <- YEARS
 
 # Iterate over the years
 for (year in years) {
@@ -526,17 +556,12 @@ Sometimes I make changes to one year individually, and other times I make change
 ```{r}
 # list_all_years contains a list of all CES and CPS datasets, organized by year. As changes are made to these datasets, update_list_all_years updates list_all_years with the current versions of each df in the global environment.
 update_list_all_years <- function() {
-  list_all_years <- list(
-  list(CPS = CPS_06_rc_clean, CES = CES_06_rc_clean, year = 2006),
-  list(CPS = CPS_08_rc_clean, CES = CES_08_rc_clean, year = 2008),
-  list(CPS = CPS_10_rc_clean, CES = CES_10_rc_clean, year = 2010),
-  list(CPS = CPS_12_rc_clean, CES = CES_12_rc_clean, year = 2012),
-  list(CPS = CPS_14_rc_clean, CES = CES_14_rc_clean, year = 2014),
-  list(CPS = CPS_16_rc_clean, CES = CES_16_rc_clean, year = 2016),
-  list(CPS = CPS_18_rc_clean, CES = CES_18_rc_clean, year = 2018),
-  list(CPS = CPS_20_rc_clean, CES = CES_20_rc_clean, year = 2020),
-  list(CPS = CPS_22_rc_clean, CES = CES_22_rc_clean, year = 2022)
-  )
+  list_all_years <- lapply(YEARS, function(y) {
+    yy <- YY[[as.character(y)]]
+    list(CPS = get(paste0("CPS_", yy, "_rc_clean")),
+         CES = get(paste0("CES_", yy, "_rc_clean")),
+         year = y)
+  })
   
   assign("list_all_years", list_all_years, envir = .GlobalEnv)
 }
@@ -560,9 +585,9 @@ push_list_all_years_to_env <- function() {
 
 update_ces_rc_datasets <- function() {
   ces_rc_datasets <- setNames(
-  list(CES_06_rc, CES_08_rc, CES_10_rc, CES_12_rc, CES_14_rc, CES_16_rc, CES_18_rc, CES_20_rc, CES_22_rc),
-  c("2006", "2008", "2010", "2012", "2014", "2016", "2018", "2020", "2022")
-)
+    mget(paste0("CES_", YY, "_rc"), inherits = TRUE),
+    as.character(YEARS)
+  )
   assign("ces_rc_datasets", ces_rc_datasets, envir = .GlobalEnv)
 }
 ```
@@ -573,15 +598,7 @@ Recode CES and CPS to have corresponding levels for comparable variables. Ensure
 
 If alternate recodings are desired, make the change in the CODEBOOK, save it, and re-run the code below.
 ```{r message=FALSE, warning=FALSE, include=FALSE, paged.print=FALSE, results='hide'}
-apply_codebook_and_recode(6)
-apply_codebook_and_recode(8)
-apply_codebook_and_recode(10)
-apply_codebook_and_recode(12)
-apply_codebook_and_recode(14)
-apply_codebook_and_recode(16)
-apply_codebook_and_recode(18)
-apply_codebook_and_recode(20)
-apply_codebook_and_recode(22)
+for (y in YEARS) apply_codebook_and_recode(y %% 100)
 ```
 
 ## Manual recodings
@@ -603,7 +620,7 @@ state_to_region <- make_state_to_region()
 ```
 
 ```{r warning=FALSE}
-year_mapping <- c("2006" = 1, "2008" = 2, "2010" = 3, "2012" = 4, "2014" = 5, "2016" = 6, "2018" = 7, "2020" = 8, "2022" = 9)
+year_mapping <- setNames(seq_along(YEARS), YEARS)
 
 # Apply age groups to CES data frames
 CES_06_rc$AGE_GROUP_rc <- calculate_age_groups(2006 - CES_06_rc$v2020)
@@ -615,17 +632,15 @@ CES_16_rc$AGE_GROUP_rc <- calculate_age_groups(2016 - CES_16_rc$birthyr)
 CES_18_rc$AGE_GROUP_rc <- calculate_age_groups(2018 - CES_18_rc$birthyr)
 CES_20_rc$AGE_GROUP_rc <- calculate_age_groups(2020 - CES_20_rc$birthyr)
 CES_22_rc$AGE_GROUP_rc <- calculate_age_groups(2022 - CES_22_rc$birthyr)
+CES_24_rc$AGE_GROUP_rc <- calculate_age_groups(2024 - CES_24_rc$birthyr)
 
 # Apply age groups to CPS data frames
-CPS_06_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_06_rc$AGE)
-CPS_08_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_08_rc$AGE)
-CPS_10_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_10_rc$AGE)
-CPS_12_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_12_rc$AGE)
-CPS_14_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_14_rc$AGE)
-CPS_16_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_16_rc$AGE)
-CPS_18_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_18_rc$AGE)
-CPS_20_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_20_rc$AGE)
-CPS_22_rc$AGE_GROUP_rc <- calculate_age_groups(CPS_22_rc$AGE)
+for (yy in YY) {
+  df_name <- paste0("CPS_", yy, "_rc")
+  df <- get(df_name)
+  df$AGE_GROUP_rc <- calculate_age_groups(df$AGE)
+  assign(df_name, df)
+}
 
 # Add POST_STATE_rc to CPS data frames (have to include the 'post' so it aligns with CES)
 data("fips_codes")
@@ -637,7 +652,7 @@ state_lookup <- fips_codes %>%
     state_name = toupper(state_name)
   )
 
-for (yr in c("06", "08", "10", "12", "14", "16", "18", "20", "22")) {
+for (yr in YY) {
   df_name <- paste0("CPS_", yr, "_rc")
   df <- get(df_name)
 
@@ -659,6 +674,7 @@ CES_16_rc$REGION_rc <- as.factor(state_to_region[fips(CES_16_rc$inputstate, to =
 CES_18_rc$REGION_rc <- as.factor(state_to_region[fips(CES_18_rc$inputstate, to = "abbreviation")])
 CES_20_rc$REGION_rc <- as.factor(state_to_region[fips(CES_20_rc$inputstate, to = "abbreviation")])
 CES_22_rc$REGION_rc <- as.factor(state_to_region[fips(CES_22_rc$inputstate, to = "abbreviation")])
+CES_24_rc$REGION_rc <- as.factor(state_to_region[fips(CES_24_rc$inputstate, to = "abbreviation")])
 
 # Rename congressional district column
 CES_06_rc$CDID_post_rc <- normalize_cd(CES_06_rc$v1003)
@@ -670,6 +686,13 @@ CES_16_rc$CDID_post_rc <- normalize_cd(CES_16_rc$cdid115_post)
 CES_18_rc$CDID_post_rc <- normalize_cd(CES_18_rc$cdid116_post)
 CES_20_rc$CDID_post_rc <- normalize_cd(CES_20_rc$cdid116_post)
 CES_22_rc$CDID_post_rc <- normalize_cd(CES_22_rc$cdid118_post)
+CES_24_rc$CDID_post_rc <- normalize_cd(CES_24_rc$cdid119_post)  # 119th-Congress lines (AL, GA, LA, NC, NY redrew)
+for (yy in YY) {
+  needed <- c("AGE_GROUP_rc", "REGION_rc", "CDID_post_rc")
+  if (!all(needed %in% names(get(paste0("CES_", yy, "_rc"))))) {
+    stop("Add the age, region and district lines for CES_", yy, "_rc")
+  }
+}
 
 # Add pre- and post- questionnaire state
 update_ces_rc_datasets()
@@ -677,59 +700,21 @@ add_location_vars(ces_rc_datasets, pre_post_location_vars)
 update_ces_rc_datasets()
 
 # Ensure POST_STATE_rc is a factor
-CES_06_rc$POST_STATE_rc <- as.factor(CES_06_rc$POST_STATE_rc)
-CES_08_rc$POST_STATE_rc <- as.factor(CES_08_rc$POST_STATE_rc)
-CES_10_rc$POST_STATE_rc <- as.factor(CES_10_rc$POST_STATE_rc)
-CES_12_rc$POST_STATE_rc <- as.factor(CES_12_rc$POST_STATE_rc)
-CES_14_rc$POST_STATE_rc <- as.factor(CES_14_rc$POST_STATE_rc)
-CES_16_rc$POST_STATE_rc <- as.factor(CES_16_rc$POST_STATE_rc)
-CES_18_rc$POST_STATE_rc <- as.factor(CES_18_rc$POST_STATE_rc)
-CES_20_rc$POST_STATE_rc <- as.factor(CES_20_rc$POST_STATE_rc)
-CES_22_rc$POST_STATE_rc <- as.factor(CES_22_rc$POST_STATE_rc)
+for (yy in YY) {
+  df_name <- paste0("CES_", yy, "_rc")
+  df <- get(df_name)
+  df$POST_STATE_rc <- as.factor(df$POST_STATE_rc)
+  assign(df_name, df)
+}
                                   
                                      
-cps_rc_datasets <- list(CPS_06_rc, CPS_08_rc, CPS_10_rc, CPS_12_rc, CPS_14_rc, CPS_16_rc, CPS_18_rc, CPS_20_rc, CPS_22_rc)
-
-list2env(setNames(cps_rc_datasets, c("CPS_06_rc", "CPS_08_rc", "CPS_10_rc", "CPS_12_rc", "CPS_14_rc", "CPS_16_rc", "CPS_18_rc", "CPS_20_rc", "CPS_22_rc")), envir = .GlobalEnv)
 
 
 # Clean up NAs (ie. make sure "NA", __NA__, "NA_char" are all treated as data type NA)
-CES_06_rc_clean <- clean_NAs(CES_06_rc)
-CPS_06_rc_clean <- clean_NAs(CPS_06_rc)
-
-CES_08_rc_clean <- clean_NAs(CES_08_rc)
-CPS_08_rc_clean <- clean_NAs(CPS_08_rc)
-
-CES_10_rc_clean <- clean_NAs(CES_10_rc)
-CPS_10_rc_clean <- clean_NAs(CPS_10_rc)
-
-CES_12_rc_clean <- clean_NAs(CES_12_rc)
-CPS_12_rc_clean <- clean_NAs(CPS_12_rc)
-
-CES_14_rc_clean <- clean_NAs(CES_14_rc)
-CPS_14_rc_clean <- clean_NAs(CPS_14_rc)
-
-CES_16_rc_clean <- clean_NAs(CES_16_rc)
-CPS_16_rc_clean <- clean_NAs(CPS_16_rc)
-
-CES_18_rc_clean <- clean_NAs(CES_18_rc)
-CPS_18_rc_clean <- clean_NAs(CPS_18_rc)
-
-CES_20_rc_clean <- clean_NAs(CES_20_rc)
-CPS_20_rc_clean <- clean_NAs(CPS_20_rc)
-
-CES_22_rc_clean <- clean_NAs(CES_22_rc)
-CPS_22_rc_clean <- clean_NAs(CPS_22_rc)
-
-CES_06_rc_clean <- as.data.frame(CES_06_rc_clean)
-CES_08_rc_clean <- as.data.frame(CES_08_rc_clean)
-CES_10_rc_clean <- as.data.frame(CES_10_rc_clean)
-CES_12_rc_clean <- as.data.frame(CES_12_rc_clean)
-CES_14_rc_clean <- as.data.frame(CES_14_rc_clean)
-CES_16_rc_clean <- as.data.frame(CES_16_rc_clean)
-CES_18_rc_clean <- as.data.frame(CES_18_rc_clean)
-CES_20_rc_clean <- as.data.frame(CES_20_rc_clean)
-CES_22_rc_clean <- as.data.frame(CES_22_rc_clean)
+for (yy in YY) {
+  assign(paste0("CES_", yy, "_rc_clean"), as.data.frame(clean_NAs(get(paste0("CES_", yy, "_rc")))))
+  assign(paste0("CPS_", yy, "_rc_clean"), clean_NAs(get(paste0("CPS_", yy, "_rc"))))
+}
 
 update_list_all_years()
 ```
@@ -1486,7 +1471,7 @@ run_weighting <- function(year_list,
 
 Create weights for all years
 ```{r}
-weighting_results_all <- run_weighting(c(2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022), demographic_targets)
+weighting_results_all <- run_weighting(YEARS, demographic_targets)
 ```
 
 
@@ -1528,15 +1513,10 @@ add_weights_to_df <- function(df, year, weighting_results, col_name) {
 
 Add new weighting column to each CES df
 ```{r}
-CES_06_rc_clean <- add_weights_to_df(CES_06_rc_clean, 2006, weighting_results_all, "anesrake_weight_full")
-CES_08_rc_clean <- add_weights_to_df(CES_08_rc_clean, 2008, weighting_results_all, "anesrake_weight_full")
-CES_10_rc_clean <- add_weights_to_df(CES_10_rc_clean, 2010, weighting_results_all, "anesrake_weight_full")
-CES_12_rc_clean <- add_weights_to_df(CES_12_rc_clean, 2012, weighting_results_all, "anesrake_weight_full")
-CES_14_rc_clean <- add_weights_to_df(CES_14_rc_clean, 2014, weighting_results_all, "anesrake_weight_full")
-CES_16_rc_clean <- add_weights_to_df(CES_16_rc_clean, 2016, weighting_results_all, "anesrake_weight_full")
-CES_18_rc_clean <- add_weights_to_df(CES_18_rc_clean, 2018, weighting_results_all, "anesrake_weight_full")
-CES_20_rc_clean <- add_weights_to_df(CES_20_rc_clean, 2020, weighting_results_all, "anesrake_weight_full")
-CES_22_rc_clean <- add_weights_to_df(CES_22_rc_clean, 2022, weighting_results_all, "anesrake_weight_full")
+for (y in YEARS) {
+  df_name <- paste0("CES_", YY[[as.character(y)]], "_rc_clean")
+  assign(df_name, add_weights_to_df(get(df_name), y, weighting_results_all, "anesrake_weight_full"))
+}
 ```
 Table shows which variables were selected by anesrake for weighting in each year
 ```{r}
@@ -1618,7 +1598,7 @@ compute_year_discrepancies <- function(year,
 }
 
 discrepancy_long <- map_dfr(
-  c(2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022),
+  YEARS,
   compute_year_discrepancies,
   targets = all_targets,
   year_data_list = list_all_years,
@@ -1657,17 +1637,12 @@ restricted_targets <- lapply(all_targets, function(year_targets) {
 
 Created restricted weights and add to df
 ```{r}
-weighting_results_restricted <- run_weighting(c(2006, 2008, 2010, 2012, 2014, 2016, 2018, 2020, 2022), restricted_targets)
+weighting_results_restricted <- run_weighting(YEARS, restricted_targets)
 
-CES_06_rc_clean <- add_weights_to_df(CES_06_rc_clean, 2006, weighting_results_restricted, "anesrake_weight_restricted")
-CES_08_rc_clean <- add_weights_to_df(CES_08_rc_clean, 2008, weighting_results_restricted, "anesrake_weight_restricted")
-CES_10_rc_clean <- add_weights_to_df(CES_10_rc_clean, 2010, weighting_results_restricted, "anesrake_weight_restricted")
-CES_12_rc_clean <- add_weights_to_df(CES_12_rc_clean, 2012, weighting_results_restricted, "anesrake_weight_restricted")
-CES_14_rc_clean <- add_weights_to_df(CES_14_rc_clean, 2014, weighting_results_restricted, "anesrake_weight_restricted")
-CES_16_rc_clean <- add_weights_to_df(CES_16_rc_clean, 2016, weighting_results_restricted, "anesrake_weight_restricted")
-CES_18_rc_clean <- add_weights_to_df(CES_18_rc_clean, 2018, weighting_results_restricted, "anesrake_weight_restricted")
-CES_20_rc_clean <- add_weights_to_df(CES_20_rc_clean, 2020, weighting_results_restricted, "anesrake_weight_restricted")
-CES_22_rc_clean <- add_weights_to_df(CES_22_rc_clean, 2022, weighting_results_restricted, "anesrake_weight_restricted")
+for (y in YEARS) {
+  df_name <- paste0("CES_", YY[[as.character(y)]], "_rc_clean")
+  assign(df_name, add_weights_to_df(get(df_name), y, weighting_results_restricted, "anesrake_weight_restricted"))
+}
 update_list_all_years()
 ```
 
@@ -1688,7 +1663,9 @@ yearly_ces_wt_vars <- list(
   "2016" = c("commonweight_post", "anesrake_weight_full", "anesrake_weight_restricted"),
   "2018" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"),
   "2020" = c("commonpostweight",  "anesrake_weight_full", "anesrake_weight_restricted"),
-  "2022" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"))
+  "2022" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"),
+  "2024" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"))
+stopifnot(identical(names(yearly_ces_wt_vars), as.character(YEARS)))
 ```
 
 ```{r}

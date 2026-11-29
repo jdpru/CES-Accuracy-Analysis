@@ -1,0 +1,105 @@
+state,office,office_district
+Alabama,State House,105
+Alabama,State Senate,35
+Alaska,State House,41
+Alaska,State Senate,19
+American Samoa,State House,17
+Arizona,State House,30
+Arizona,State Senate,30
+Arkansas,State House,100
+Arkansas,State Senate,35
+California,State House,80
+California,State Senate,21
+Colorado,State House,65
+Colorado,State Senate,20
+Connecticut,State House,151
+Connecticut,State Senate,36
+Delaware,State House,41
+Delaware,State Senate,21
+Florida,State House,120
+Florida,State Senate,40
+Georgia,State House,180
+Georgia,State Senate,56
+Guam,State Senate,1
+Hawaii,State House,51
+Hawaii,State Senate,21
+Idaho,State House,70
+Idaho,State Senate,35
+Illinois,State House,118
+Illinois,State Senate,59
+Indiana,State House,100
+Indiana,State Senate,25
+Iowa,State House,100
+Iowa,State Senate,34
+Kansas,State House,125
+Kansas,State Senate,40
+Kentucky,State House,100
+Kentucky,State Senate,21
+Louisiana,State House,1
+Maine,State House,151
+Maine,State Senate,35
+Maryland,State House,71
+Maryland,State Senate,47
+Massachusetts,State House,160
+Massachusetts,State Senate,41
+Michigan,State House,110
+Michigan,State Senate,38
+Minnesota,State House,134
+Minnesota,State Senate,67
+Mississippi,State House,4
+Mississippi,State Senate,2
+Missouri,State House,163
+Missouri,State Senate,18
+Montana,State House,100
+Montana,State Senate,27
+Nebraska,State Senate,25
+Nevada,State House,42
+Nevada,State Senate,12
+New Hampshire,State House,208
+New Hampshire,State Senate,24
+New Jersey,State House,7
+New Jersey,State Senate,1
+New Mexico,State House,70
+New Mexico,State Senate,42
+New York,State House,150
+New York,State Senate,63
+North Carolina,State House,120
+North Carolina,State Senate,50
+North Dakota,State House,35
+North Dakota,State Senate,32
+Northern Mariana Islands,State House,7
+Northern Mariana Islands,State Senate,3
+Ohio,State House,99
+Ohio,State Senate,18
+Oklahoma,State House,101
+Oklahoma,State Senate,25
+Oregon,State House,60
+Oregon,State Senate,18
+Pennsylvania,State House,203
+Pennsylvania,State Senate,26
+Puerto Rico,State House,41
+Puerto Rico,State Senate,9
+Rhode Island,State House,75
+Rhode Island,State Senate,38
+South Carolina,State House,124
+South Carolina,State Senate,46
+South Dakota,State House,37
+South Dakota,State Senate,35
+Tennessee,State House,99
+Tennessee,State Senate,19
+Texas,State House,150
+Texas,State Senate,31
+Utah,State House,75
+Utah,State Senate,16
+Vermont,State House,109
+Vermont,State Senate,16
+Virgin Islands,State Senate,3
+Virginia,State House,2
+Washington,State House,98
+Washington,State Senate,26
+West Virginia,State House,100
+West Virginia,State Senate,17
+Wisconsin,State House,99
+Wisconsin,State Senate,18
+Wyoming,State House,62
+Wyoming,State Senate,16

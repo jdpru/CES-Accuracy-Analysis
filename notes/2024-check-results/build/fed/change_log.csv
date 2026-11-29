@@ -1,0 +1,195 @@
+office,state,district,candidate,field,before,after,reason
+President,CA,nationwide,'PETER\r\nSONSKI',candidate,'PETER\r\nSONSKI',PETER SONSKI,rule 19 / F-08 name cleaning
+President,AL,nationwide,WRITE-IN,party_simplified,NA,OTHER,B-09 NA -> OTHER
+President,VT,nationwide,SPOILED,(row),268,dropped,B-10 non-vote row (rule 7)
+President,NY,nationwide,SCATTERING,(row),100,dropped,B-12 double-counts itemized NY write-ins (rule 7)
+President,RI,nationwide,"WELLS, ROBERT",candidatevotes,59,359,"B-11 RI official report, ascertainment and FEC = 359"
+President,PA,nationwide,(all PA rows),source,https://doi.org/10.7910/DVN/42MVDX,MEDSL DOI + note,D-08 JD: leave PA FEC-only write-ins out; note it
+President,AZ,nationwide,"AYYADURAI, SHIVA",(new row),,77,D-08 write-in verified against state canvass
+President,AZ,nationwide,"DE LA CRUZ, CLAUDIA",(new row),,689,D-08 write-in verified against state canvass
+President,AZ,nationwide,"SKOUSEN, JOEL",(new row),,53,D-08 write-in verified against state canvass
+President,AZ,nationwide,WRITE-IN,(new row),,23,D-08 write-in verified against state canvass
+President,MT,nationwide,"AYYADURAI, SHIVA",(new row),,21,D-08 write-in verified against state canvass
+President,MT,nationwide,WRITE-IN,(new row),,6,D-08 write-in verified against state canvass
+President,AZ,nationwide,(all rows),totalvotes,3389319,3390161,recomputed as sum of the state's rows (2008-2020 convention)
+President,DC,nationwide,(all rows),totalvotes,325869,328404,recomputed as sum of the state's rows (2008-2020 convention)
+President,MT,nationwide,(all rows),totalvotes,602963,602990,recomputed as sum of the state's rows (2008-2020 convention)
+President,NY,nationwide,(all rows),totalvotes,8381429,8380455,recomputed as sum of the state's rows (2008-2020 convention)
+President,RI,nationwide,(all rows),totalvotes,513086,513386,recomputed as sum of the state's rows (2008-2020 convention)
+President,VT,nationwide,(all rows),totalvotes,372885,372617,recomputed as sum of the state's rows (2008-2020 convention)
+Senate,AZ,statewide,"GALLEGO, RUBEN",source,https://doi.org/10.7910/DVN/PEJ5QU,https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf (p.5),D-09 certified AZ canvass (signed 2024-11-25)
+Senate,AZ,statewide,"LAKE, KARI",source,https://doi.org/10.7910/DVN/PEJ5QU,https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf (p.5),D-09 certified AZ canvass (signed 2024-11-25)
+Senate,AZ,statewide,"QUINTANA, EDUARDO",source,https://doi.org/10.7910/DVN/PEJ5QU,https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf (p.5),D-09 certified AZ canvass (signed 2024-11-25)
+Senate,AZ,statewide,SCATTERED,source,https://en.wikipedia.org/wiki/2024_United_States_Senate_election_in_Arizona,"https://apps.azsos.gov/election/2024/ge/canvass/20241105_GeneralCanvass_Signed.pdf (p.5; SCATTERED 850 = sum of the 7 certified named write-ins: Prosser 82, Williams 535, Beckett 103, Bozic 12, Petty 24, Rodriguez 2, Sanders 92)",D-09 certified AZ canvass (signed 2024-11-25)
+Senate,WA,statewide,"CANTWELL, MARIA",source,https://doi.org/10.7910/DVN/PEJ5QU,https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf (p.2),D-09 certified WA canvass (2024-12-04)
+Senate,WA,statewide,"GARCIA, RAUL",source,https://doi.org/10.7910/DVN/PEJ5QU,https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf (p.2),D-09 certified WA canvass (2024-12-04)
+Senate,WA,statewide,SCATTERED,source,https://doi.org/10.7910/DVN/PEJ5QU,https://www.sos.wa.gov/sites/default/files/2024-12/Official%20Canvass%20of%20the%20Returns%20G2024_%20Certification%2012%2004%202024.pdf (p.2),D-09 certified WA canvass (2024-12-04)
+House,DC,0,OVER VOTES,(row),561,dropped,"B-15/B-18 non-vote row (rule 7), line 32687"
+House,DC,0,UNDER VOTES,(row),13774,dropped,"B-15/B-18 non-vote row (rule 7), line 32688"
+House,HI,1,BLANK VOTES,(row),22669,dropped,"B-15/B-18 non-vote row (rule 7), line 32784"
+House,HI,1,OVER VOTES,(row),153,dropped,"B-15/B-18 non-vote row (rule 7), line 32786"
+House,HI,2,BLANK VOTES,(row),20266,dropped,"B-15/B-18 non-vote row (rule 7), line 32789"
+House,HI,2,OVER VOTES,(row),382,dropped,"B-15/B-18 non-vote row (rule 7), line 32791"
+House,ID,1,OVER VOTES,(row),246,dropped,"B-15/B-18 non-vote row (rule 7), line 32799"
+House,ID,1,UNDER VOTES,(row),22598,dropped,"B-15/B-18 non-vote row (rule 7), line 32801"
+House,ID,2,OVER VOTES,(row),552,dropped,"B-15/B-18 non-vote row (rule 7), line 32805"
+House,ID,2,UNDER VOTES,(row),20500,dropped,"B-15/B-18 non-vote row (rule 7), line 32807"
+House,ME,1,BLANK,(row),14037,dropped,"B-15/B-18 non-vote row (rule 7), line 32946"
+House,ME,2,EXHAUSTED BALLOTS,(row),11340,dropped,"B-15/B-18 non-vote row (rule 7), line 32951"
+House,MA,1,BLANKS,(row),26947,dropped,"B-15/B-18 non-vote row (rule 7), line 32983"
+House,MA,2,BLANKS,(row),23009,dropped,"B-15/B-18 non-vote row (rule 7), line 32987"
+House,MA,3,BLANKS,(row),91119,dropped,"B-15/B-18 non-vote row (rule 7), line 32991"
+House,MA,4,BLANKS,(row),113853,dropped,"B-15/B-18 non-vote row (rule 7), line 32994"
+House,MA,5,BLANKS,(row),87811,dropped,"B-15/B-18 non-vote row (rule 7), line 32998"
+House,MA,6,BLANKS,(row),110196,dropped,"B-15/B-18 non-vote row (rule 7), line 33001"
+House,MA,7,BLANKS,(row),44193,dropped,"B-15/B-18 non-vote row (rule 7), line 33005"
+House,MA,8,BLANKS,(row),20937,dropped,"B-15/B-18 non-vote row (rule 7), line 33007"
+House,MA,9,BLANKS,(row),18702,dropped,"B-15/B-18 non-vote row (rule 7), line 33011"
+House,NH,1,OVER VOTES,(row),76,dropped,"B-15/B-18 non-vote row (rule 7), line 33158"
+House,NH,1,UNDER VOTES,(row),11678,dropped,"B-15/B-18 non-vote row (rule 7), line 33160"
+House,NH,2,OVER VOTES,(row),58,dropped,"B-15/B-18 non-vote row (rule 7), line 33164"
+House,NH,2,UNDER VOTES,(row),14548,dropped,"B-15/B-18 non-vote row (rule 7), line 33165"
+House,NY,1,BLANK,(row),19984,dropped,"B-15/B-18 non-vote row (rule 7), line 33227"
+House,NY,1,VOID,(row),376,dropped,"B-15/B-18 non-vote row (rule 7), line 33233"
+House,NY,2,BLANK,(row),23708,dropped,"B-15/B-18 non-vote row (rule 7), line 33235"
+House,NY,2,VOID,(row),251,dropped,"B-15/B-18 non-vote row (rule 7), line 33239"
+House,NY,3,BLANK,(row),18315,dropped,"B-15/B-18 non-vote row (rule 7), line 33241"
+House,NY,3,VOID,(row),443,dropped,"B-15/B-18 non-vote row (rule 7), line 33247"
+House,NY,4,BLANK,(row),16465,dropped,"B-15/B-18 non-vote row (rule 7), line 33249"
+House,NY,4,VOID,(row),347,dropped,"B-15/B-18 non-vote row (rule 7), line 33254"
+House,NY,5,BLANK,(row),12060,dropped,"B-15/B-18 non-vote row (rule 7), line 33255"
+House,NY,6,BLANK,(row),12467,dropped,"B-15/B-18 non-vote row (rule 7), line 33260"
+House,NY,7,BLANK,(row),15556,dropped,"B-15/B-18 non-vote row (rule 7), line 33267"
+House,NY,8,BLANK,(row),17346,dropped,"B-15/B-18 non-vote row (rule 7), line 33272"
+House,NY,9,BLANK,(row),17562,dropped,"B-15/B-18 non-vote row (rule 7), line 33277"
+House,NY,10,BLANK,(row),24718,dropped,"B-15/B-18 non-vote row (rule 7), line 33283"
+House,NY,11,BLANK,(row),12861,dropped,"B-15/B-18 non-vote row (rule 7), line 33288"
+House,NY,12,BLANK,(row),17949,dropped,"B-15/B-18 non-vote row (rule 7), line 33292"
+House,NY,13,BLANK,(row),22917,dropped,"B-15/B-18 non-vote row (rule 7), line 33298"
+House,NY,14,BLANK,(row),12366,dropped,"B-15/B-18 non-vote row (rule 7), line 33303"
+House,NY,15,BLANK,(row),17450,dropped,"B-15/B-18 non-vote row (rule 7), line 33308"
+House,NY,16,BLANK,(row),26008,dropped,"B-15/B-18 non-vote row (rule 7), line 33314"
+House,NY,17,BLANK,(row),13917,dropped,"B-15/B-18 non-vote row (rule 7), line 33319"
+House,NY,17,VOID,(row),535,dropped,"B-15/B-18 non-vote row (rule 7), line 33324"
+House,NY,18,BLANK,(row),13490,dropped,"B-15/B-18 non-vote row (rule 7), line 33326"
+House,NY,18,VOID,(row),289,dropped,"B-15/B-18 non-vote row (rule 7), line 33330"
+House,NY,19,BLANK,(row),11862,dropped,"B-15/B-18 non-vote row (rule 7), line 33332"
+House,NY,19,VOID,(row),121,dropped,"B-15/B-18 non-vote row (rule 7), line 33337"
+House,NY,20,BLANK,(row),14140,dropped,"B-15/B-18 non-vote row (rule 7), line 33339"
+House,NY,20,VOID,(row),163,dropped,"B-15/B-18 non-vote row (rule 7), line 33344"
+House,NY,21,BLANK,(row),11688,dropped,"B-15/B-18 non-vote row (rule 7), line 33346"
+House,NY,21,VOID,(row),130,dropped,"B-15/B-18 non-vote row (rule 7), line 33351"
+House,NY,22,BLANK,(row),10310,dropped,"B-15/B-18 non-vote row (rule 7), line 33353"
+House,NY,22,VOID,(row),161,dropped,"B-15/B-18 non-vote row (rule 7), line 33358"
+House,NY,23,BLANK,(row),21881,dropped,"B-15/B-18 non-vote row (rule 7), line 33360"
+House,NY,23,VOID,(row),146,dropped,"B-15/B-18 non-vote row (rule 7), line 33365"
+House,NY,24,BLANK,(row),19371,dropped,"B-15/B-18 non-vote row (rule 7), line 33366"
+House,NY,24,VOID,(row),133,dropped,"B-15/B-18 non-vote row (rule 7), line 33371"
+House,NY,25,BLANK,(row),18899,dropped,"B-15/B-18 non-vote row (rule 7), line 33372"
+House,NY,25,VOID,(row),84,dropped,"B-15/B-18 non-vote row (rule 7), line 33376"
+House,NY,26,BLANK,(row),20903,dropped,"B-15/B-18 non-vote row (rule 7), line 33379"
+House,NY,26,VOID,(row),197,dropped,"B-15/B-18 non-vote row (rule 7), line 33383"
+House,VT,0,BLANK VOTES,(row),21982,dropped,"B-15/B-18 non-vote row (rule 7), line 33694"
+House,VT,0,OVER VOTES,(row),287,dropped,"B-15/B-18 non-vote row (rule 7), line 33697"
+House,WY,0,OVER VOTES,(row),1576,dropped,"B-15/B-18 non-vote row (rule 7), line 33803"
+House,WY,0,UNDER VOTES,(row),7999,dropped,"B-15/B-18 non-vote row (rule 7), line 33805"
+House,CT,1,WORKING FAMILIES,candidate,WORKING FAMILIES,JOHN B. LARSON,B-17 rule 9: fusion line named by party; major-line string
+House,CT,1,JOHN B. LARSON,party_detailed,NA,WORKING FAMILIES,B-17 party line label (MEDSL put it in candidate)
+House,CT,3,INDEPENDENT,candidate,INDEPENDENT,MICHAEL MASSEY,B-17 rule 9: fusion line named by party; major-line string
+House,CT,3,MICHAEL MASSEY,party_detailed,NA,INDEPENDENT,B-17 party line label (MEDSL put it in candidate)
+House,CT,5,WORKING FAMILIES,candidate,WORKING FAMILIES,JAHANA HAYES,B-17 rule 9: fusion line named by party; major-line string
+House,CT,5,JAHANA HAYES,party_detailed,NA,WORKING FAMILIES,B-17 party line label (MEDSL put it in candidate)
+House,NY,5,CONSERVATIVE,candidate,CONSERVATIVE,PAUL KING,B-17 rule 9: fusion line named by party; major-line string
+House,AZ,2,"CHARLES \""CHARLIE\"" EVERETTE HOLT, JR.",candidate,"CHARLES \""CHARLIE\"" EVERETTE HOLT, JR.","CHARLES ""CHARLIE"" EVERETTE HOLT, JR.",F-08 backslash quotes / curly apostrophes / case
+House,AZ,7,RAúL M. GRIJALVA,candidate,RAúL M. GRIJALVA,RAÚL M. GRIJALVA,F-08 backslash quotes / curly apostrophes / case
+House,AZ,8,"ABRAHAM \""ABE\"" HAMADEH",candidate,"ABRAHAM \""ABE\"" HAMADEH","ABRAHAM ""ABE"" HAMADEH",F-08 backslash quotes / curly apostrophes / case
+House,AR,1,"ERIC A. \""RICK\"" CRAWFORD",candidate,"ERIC A. \""RICK\"" CRAWFORD","ERIC A. ""RICK"" CRAWFORD",F-08 backslash quotes / curly apostrophes / case
+House,CA,5,"MICHAEL J. \""MIKE\"" BARKLEY",candidate,"MICHAEL J. \""MIKE\"" BARKLEY","MICHAEL J. ""MIKE"" BARKLEY",F-08 backslash quotes / curly apostrophes / case
+House,CA,38,LINDA T. SáNCHEZ,candidate,LINDA T. SáNCHEZ,LINDA T. SÁNCHEZ,F-08 backslash quotes / curly apostrophes / case
+House,CA,44,NANETTE DIAZ BARRAGáN,candidate,NANETTE DIAZ BARRAGáN,NANETTE DIAZ BARRAGÁN,F-08 backslash quotes / curly apostrophes / case
+House,CO,1,"CHARLES H. \""CHUCK\"" NORRIS",candidate,"CHARLES H. \""CHUCK\"" NORRIS","CHARLES H. ""CHUCK"" NORRIS",F-08 backslash quotes / curly apostrophes / case
+House,FL,4,"LASHONDA \""L. J.\"" HOLLOWAY",candidate,"LASHONDA \""L. J.\"" HOLLOWAY","LASHONDA ""L. J."" HOLLOWAY",F-08 backslash quotes / curly apostrophes / case
+House,FL,13,TONY D’ARRIGO,candidate,TONY D’ARRIGO,TONY D'ARRIGO,F-08 backslash quotes / curly apostrophes / case
+House,FL,14,"ROBERT \""ROCKY\"" ROCHFORD",candidate,"ROBERT \""ROCKY\"" ROCHFORD","ROBERT ""ROCKY"" ROCHFORD",F-08 backslash quotes / curly apostrophes / case
+House,FL,15,"PATRICIA \""PAT\"" KEMP",candidate,"PATRICIA \""PAT\"" KEMP","PATRICIA ""PAT"" KEMP",F-08 backslash quotes / curly apostrophes / case
+House,FL,23,"JOSEPH \""JOE\"" KAUFMAN",candidate,"JOSEPH \""JOE\"" KAUFMAN","JOSEPH ""JOE"" KAUFMAN",F-08 backslash quotes / curly apostrophes / case
+House,GA,1,"EARL L. \""BUDDY\"" CARTER",candidate,"EARL L. \""BUDDY\"" CARTER","EARL L. ""BUDDY"" CARTER",F-08 backslash quotes / curly apostrophes / case
+House,GA,4,"HENRY C. \""HANK\"" JOHNSON, JR.",candidate,"HENRY C. \""HANK\"" JOHNSON, JR.","HENRY C. ""HANK"" JOHNSON, JR.",F-08 backslash quotes / curly apostrophes / case
+House,GA,5,"JOHN \""BONGO\"" SALVESEN",candidate,"JOHN \""BONGO\"" SALVESEN","JOHN ""BONGO"" SALVESEN",F-08 backslash quotes / curly apostrophes / case
+House,GA,10,"ALEXANDRA \""LEXY\"" DOHERTY",candidate,"ALEXANDRA \""LEXY\"" DOHERTY","ALEXANDRA ""LEXY"" DOHERTY",F-08 backslash quotes / curly apostrophes / case
+House,GA,11,"KATY \""KATE\"" L. STAMPER",candidate,"KATY \""KATE\"" L. STAMPER","KATY ""KATE"" L. STAMPER",F-08 backslash quotes / curly apostrophes / case
+House,GA,12,"ELIZABETH \""LIZ\"" JOHNSON",candidate,"ELIZABETH \""LIZ\"" JOHNSON","ELIZABETH ""LIZ"" JOHNSON",F-08 backslash quotes / curly apostrophes / case
+House,IL,4,"JESúS G. \""CHUY\"" GARCíA",candidate,"JESúS G. \""CHUY\"" GARCíA","JESÚS G. ""CHUY"" GARCÍA",F-08 backslash quotes / curly apostrophes / case
+House,IL,14,"JAMES T. \""JIM\"" MARTER",candidate,"JAMES T. \""JIM\"" MARTER","JAMES T. ""JIM"" MARTER",F-08 backslash quotes / curly apostrophes / case
+House,IN,6,"CYNTHIA \""CINDE\"" WIRTH",candidate,"CYNTHIA \""CINDE\"" WIRTH","CYNTHIA ""CINDE"" WIRTH",F-08 backslash quotes / curly apostrophes / case
+House,IN,7,ANDRé CARSON,candidate,ANDRé CARSON,ANDRÉ CARSON,F-08 backslash quotes / curly apostrophes / case
+House,IN,9,"RUSSELL \""RUSS\"" BROOKSBANK",candidate,"RUSSELL \""RUSS\"" BROOKSBANK","RUSSELL ""RUSS"" BROOKSBANK",F-08 backslash quotes / curly apostrophes / case
+House,IN,9,"TIMOTHY \""TIM\"" PECK",candidate,"TIMOTHY \""TIM\"" PECK","TIMOTHY ""TIM"" PECK",F-08 backslash quotes / curly apostrophes / case
+House,LA,1,"J. \""FRANKIE\"" HYERS",candidate,"J. \""FRANKIE\"" HYERS","J. ""FRANKIE"" HYERS",F-08 backslash quotes / curly apostrophes / case
+House,LA,3,"\""XAN\"" JOHN",candidate,"\""XAN\"" JOHN","""XAN"" JOHN",F-08 backslash quotes / curly apostrophes / case
+House,LA,5,"M. V. \""VINNY\"" MENDOZA",candidate,"M. V. \""VINNY\"" MENDOZA","M. V. ""VINNY"" MENDOZA",F-08 backslash quotes / curly apostrophes / case
+House,MD,1,JOSHUA W. O’BRIEN,candidate,JOSHUA W. O’BRIEN,JOSHUA W. O'BRIEN,F-08 backslash quotes / curly apostrophes / case
+House,MD,2,"JOHN \""JOHNNY O\"" OLSZEWSKI, JR.",candidate,"JOHN \""JOHNNY O\"" OLSZEWSKI, JR.","JOHN ""JOHNNY O"" OLSZEWSKI, JR.",F-08 backslash quotes / curly apostrophes / case
+House,MN,7,"A J \""JOHN\"" PETERS",candidate,"A J \""JOHN\"" PETERS","A J ""JOHN"" PETERS",F-08 backslash quotes / curly apostrophes / case
+House,MO,5,"WILLIAM TRUMAN \""BILL\"" WAYNE",candidate,"WILLIAM TRUMAN \""BILL\"" WAYNE","WILLIAM TRUMAN ""BILL"" WAYNE",F-08 backslash quotes / curly apostrophes / case
+House,NV,1,"RON \""RON Q.\"" QUINCE",candidate,"RON \""RON Q.\"" QUINCE","RON ""RON Q."" QUINCE",F-08 backslash quotes / curly apostrophes / case
+House,NV,2,"JAVI \""TRUJILLO\"" TACHIQUIN",candidate,"JAVI \""TRUJILLO\"" TACHIQUIN","JAVI ""TRUJILLO"" TACHIQUIN",F-08 backslash quotes / curly apostrophes / case
+House,NV,4,"TIM \""T J\"" FERREIRA",candidate,"TIM \""T J\"" FERREIRA","TIM ""T J"" FERREIRA",F-08 backslash quotes / curly apostrophes / case
+House,NJ,1,"THEODORE \""TEDDY\"" LIDDELL",candidate,"THEODORE \""TEDDY\"" LIDDELL","THEODORE ""TEDDY"" LIDDELL",F-08 backslash quotes / curly apostrophes / case
+House,NY,4,ANTHONY D’ESPOSITO,candidate,ANTHONY D’ESPOSITO,ANTHONY D'ESPOSITO,F-08 backslash quotes / curly apostrophes / case
+House,NY,4,ANTHONY D’ESPOSITO,candidate,ANTHONY D’ESPOSITO,ANTHONY D'ESPOSITO,F-08 backslash quotes / curly apostrophes / case
+House,NY,7,NYDIA M. VELáZQUEZ,candidate,NYDIA M. VELáZQUEZ,NYDIA M. VELÁZQUEZ,F-08 backslash quotes / curly apostrophes / case
+House,NY,7,NYDIA M. VELáZQUEZ,candidate,NYDIA M. VELáZQUEZ,NYDIA M. VELÁZQUEZ,F-08 backslash quotes / curly apostrophes / case
+House,TN,3,"CHARLES J. \""CHUCK\"" FLEISCHMANN",candidate,"CHARLES J. \""CHUCK\"" FLEISCHMANN","CHARLES J. ""CHUCK"" FLEISCHMANN",F-08 backslash quotes / curly apostrophes / case
+House,TN,3,"STEPHEN \""SCOOTER\"" KING",candidate,"STEPHEN \""SCOOTER\"" KING","STEPHEN ""SCOOTER"" KING",F-08 backslash quotes / curly apostrophes / case
+House,TN,5,"YOMI \""FAPAS\"" FAPARUSI",candidate,"YOMI \""FAPAS\"" FAPARUSI","YOMI ""FAPAS"" FAPARUSI",F-08 backslash quotes / curly apostrophes / case
+House,TX,5,"RUTH \""TRUTH\"" TORRES",candidate,"RUTH \""TRUTH\"" TORRES","RUTH ""TRUTH"" TORRES",F-08 backslash quotes / curly apostrophes / case
+House,TX,16,"D. \""DMB\"" MONTANEZ",candidate,"D. \""DMB\"" MONTANEZ","D. ""DMB"" MONTANEZ",F-08 backslash quotes / curly apostrophes / case
+House,TX,30,"JRMAR \""J J\"" JEFFERSON",candidate,"JRMAR \""J J\"" JEFFERSON","JRMAR ""J J"" JEFFERSON",F-08 backslash quotes / curly apostrophes / case
+House,VT,0,"JILL \""JESSY\"" DIAMONDSTONE",candidate,"JILL \""JESSY\"" DIAMONDSTONE","JILL ""JESSY"" DIAMONDSTONE",F-08 backslash quotes / curly apostrophes / case
+House,VA,3,"ROBERT C. \""BOBBY\"" SCOTT",candidate,"ROBERT C. \""BOBBY\"" SCOTT","ROBERT C. ""BOBBY"" SCOTT",F-08 backslash quotes / curly apostrophes / case
+House,VA,4,"WILLIAM J. \""BILL\"" MOHER III",candidate,"WILLIAM J. \""BILL\"" MOHER III","WILLIAM J. ""BILL"" MOHER III",F-08 backslash quotes / curly apostrophes / case
+House,VA,6,"ROBERT C. \""ROBBY\"" WELLS, JR.",candidate,"ROBERT C. \""ROBBY\"" WELLS, JR.","ROBERT C. ""ROBBY"" WELLS, JR.",F-08 backslash quotes / curly apostrophes / case
+House,AZ,2,DAVID ALEXANDER,party_simplified,DEM,OTHER,B-16 write-in tagged DEMOCRAT -> OTHER
+House,CO,1,"CHARLES H. ""CHUCK"" NORRIS",party_simplified,DEM,OTHER,B-16 write-in tagged DEMOCRAT -> OTHER
+House,MN,1,RACHEL BOHMAN,party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-FARMER-LABOR
+House,MN,3,KELLY MORRISON,party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-FARMER-LABOR
+House,MN,6,JEANNE HENDRICKS,party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-FARMER-LABOR
+House,MN,7,"A J ""JOHN"" PETERS",party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-FARMER-LABOR
+House,MN,8,JEN SCHULTZ,party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-FARMER-LABOR
+House,ND,0,TRYGVE HAMMER,party_simplified,(OTHER under exact map),DEM,B-16 DEMOCRATIC-NONPARTISAN LEAGUE
+House,VT,0,MARK COESTER,party_simplified,(OTHER under exact map),REP,"B-16 REPUBLICAN, LIBERTARIAN"
+House,ME,2,JARED F. GOLDEN,candidatevotes,197151,196388,B-18 rule 13: Maine SoS round-1 (first-choice) count replaces MEDSL final-round count
+House,ME,2,AUSTIN THERIAULT,candidatevotes,194445,194130,B-18 rule 13: Maine SoS round-1 (first-choice) count replaces MEDSL final-round count
+House,ME,1,ETHAN WELD ALCORN,candidatevotes,20883,20889,certified ME SoS 'FINAL-Corrected 20241206' replaces MEDSL's pre-correction count
+House,ME,1,CHELLIE PINGREE,candidatevotes,249798,249948,certified ME SoS 'FINAL-Corrected 20241206' replaces MEDSL's pre-correction count
+House,ME,1,RONALD C. RUSSELL,candidatevotes,154849,155076,certified ME SoS 'FINAL-Corrected 20241206' replaces MEDSL's pre-correction count
+House,ME,2,WRITEIN,(new row),,421,B-18 round-1 'Others' (write-ins) from Maine SoS first-choice file
+House,DC,0,(all rows),totalvotes,328404,314069,recomputed as sum of the district's candidate rows
+House,FL,20,(all rows),totalvotes,-1,1,recomputed as sum of the district's candidate rows
+House,HI,1,(all rows),totalvotes,251432,228610,recomputed as sum of the district's candidate rows
+House,HI,2,(all rows),totalvotes,270804,250156,recomputed as sum of the district's candidate rows
+House,ID,1,(all rows),totalvotes,489086,466242,recomputed as sum of the district's candidate rows
+House,ID,2,(all rows),totalvotes,428514,407462,recomputed as sum of the district's candidate rows
+House,MA,1,(all rows),totalvotes,385005,358058,recomputed as sum of the district's candidate rows
+House,MA,2,(all rows),totalvotes,389337,366328,recomputed as sum of the district's candidate rows
+House,MA,3,(all rows),totalvotes,362678,271559,recomputed as sum of the district's candidate rows
+House,MA,4,(all rows),totalvotes,411578,297725,recomputed as sum of the district's candidate rows
+House,MA,5,(all rows),totalvotes,379701,291890,recomputed as sum of the district's candidate rows
+House,MA,6,(all rows),totalvotes,438573,328377,recomputed as sum of the district's candidate rows
+House,MA,7,(all rows),totalvotes,283194,239001,recomputed as sum of the district's candidate rows
+House,MA,8,(all rows),totalvotes,397767,376830,recomputed as sum of the district's candidate rows
+House,MA,9,(all rows),totalvotes,465097,446395,recomputed as sum of the district's candidate rows
+House,ME,1,(all rows),totalvotes,425530,425913,recomputed as sum of the district's candidate rows
+House,ME,2,(all rows),totalvotes,402936,390939,recomputed as sum of the district's candidate rows
+House,NH,1,(all rows),totalvotes,416562,404808,recomputed as sum of the district's candidate rows
+House,NH,2,(all rows),totalvotes,414424,399818,recomputed as sum of the district's candidate rows
+House,OK,3,(all rows),totalvotes,-1,1,recomputed as sum of the district's candidate rows
+House,VT,0,(all rows),totalvotes,372885,350616,recomputed as sum of the district's candidate rows
+House,WY,0,(all rows),totalvotes,271123,261548,recomputed as sum of the district's candidate rows
+Governor,IN,statewide,"Rainwater, Donald",cand_num,NA,3,A-01 CES listed this third candidate (Donald Rainwater (Libertarian))
+Governor,MO,statewide,"Slantz, Bill",cand_num,NA,3,A-01 CES listed this third candidate (Bill Slantz (Libertarian))
+Governor,MT,statewide,"Leib, Kaiser",cand_num,NA,3,A-01 CES listed this third candidate (Kaiser Leib (Libertarian))
+Governor,NC,statewide,"Ross, Mike",cand_num,NA,3,A-01 CES listed this third candidate (Mike Ross (Libertarian))
+Governor,ND,statewide,"Coachman, Michael",cand_num,NA,3,A-01 CES listed this third candidate (Michael Coachman (Independent))
+Governor,WV,statewide,"Kolenich, Erika Klie",cand_num,NA,3,A-01 CES listed this third candidate (Erika Kolenich (Libertarian))

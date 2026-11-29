@@ -1,0 +1,135 @@
+office,state,slot,ces_name,ces_party,returns_raw,returns_candidate,returns_party,returns_pct,how,jaro_dist,lastname,lastname_in_returns,n_choose,src
+Secretary of State,OREGON,3,Liam Keel,No party affiliation,Miscellaneous,Miscellaneous,OTHER,0.094,jaro,0.3708,Keel,False,17,ag_sos_2024_parsed.csv:row26 (raw/2024_returns/statewide/OR/OR_sos_state_sos.pdf p.2 (text line 81))
+Attorney General,MISSOURI,1,Elad Gross,Democratic,Elad Jonathan Gross,Elad Jonathan Gross,DEM,37.921,jaro,0.3105,Gross,True,484,ag_sos_2024_parsed.csv:row5 (raw/2024_returns/statewide/MO/MO_statewide_state_sos.pdf p.2 (text line 64))
+US Senate,NEW YORK,2,Mike Sapraicone,Republican,"SAPRAICONE, MICHAEL D.",MICHAEL D. SAPRAICONE,REP,36.416,jaro,0.2405,Sapraicone,True,784,US_Senate_Returns_2024.xlsx:row87
+US Senate,CONNECTICUT,1,Chris Murphy,Democratic,"MURPHY, CHRISTOPHER S.",CHRISTOPHER S. MURPHY,DEM,55.826,jaro,0.2262,Murphy,True,268,US_Senate_Returns_2024.xlsx:row10
+US Senate,NEW MEXICO,2,Nella Domenici,Republican,"DOMENICI, NELLA LOUISE",NELLA LOUISE DOMENICI,REP,44.943,jaro,0.2063,Domenici,True,116,US_Senate_Returns_2024.xlsx:row85
+US Senate,ARIZONA,3,Eduardo Heredia-Quintana,Green,"QUINTANA, EDUARDO",EDUARDO QUINTANA,OTHER,2.266,jaro,0.1944,Heredia-Quintana,False,20,US_Senate_Returns_2024.xlsx:row4
+Governor,DELAWARE,2,Michael Ramone,Republican,"Ramone, Mike",Mike Ramone,REP,43.93,jaro,0.1922,Ramone,True,57,Governor_Returns_2024.xlsx:row3
+US Senate,MAINE,2,Demitroula Kouzounas,Republican,"KOUZOUNAS, DEMI",DEMI KOUZOUNAS,REP,34.642,jaro,0.1833,Kouzounas,True,89,US_Senate_Returns_2024.xlsx:row34
+US Senate,MAINE,3,David Costello,Democratic,"COSTELLO, DAVID ALLEN",DAVID ALLEN COSTELLO,DEM,10.824,jaro,0.1833,Costello,True,14,US_Senate_Returns_2024.xlsx:row35
+US Senate,INDIANA,3,Andy Horning,Libertarian,"HORNING, ANDREW",ANDREW HORNING,OTHER,2.588,jaro,0.1598,Horning,True,27,US_Senate_Returns_2024.xlsx:row31
+Governor,UTAH,1,Brian King,Democratic,"King, Brian Smith",Brian Smith King,DEM,28.462,jaro,0.1583,King,True,157,Governor_Returns_2024.xlsx:row30
+Attorney General,INDIANA,1,Destiny Scott Wells,Democratic,Destiny Wells,Destiny Wells,DEM,41.172,jaro,0.1565,Wells,True,464,ag_sos_2024_parsed.csv:row3 (raw/2024_returns/statewide/IN/IN_ag_county_sos.csv Office=='Attorney General' (6192 rows summed))
+US Senate,VIRGINIA,1,Tim Kaine,Democratic,"KAINE, TIMOTHY M.",TIMOTHY M. KAINE,DEM,54.372,jaro,0.1458,Kaine,True,686,US_Senate_Returns_2024.xlsx:row127
+US Senate,MAINE,1,Angus King,Independent,"KING, ANGUS S., JR.",ANGUS S. KING JR.,OTHER,52.075,jaro,0.1373,King,True,131,US_Senate_Returns_2024.xlsx:row33
+Governor,WEST VIRGINIA,3,Erika Kolenich,Libertarian,"Kolenich, Erika Klie",Erika Klie Kolenich,OTHER,2.865,jaro,0.1353,Kolenich,True,6,Governor_Returns_2024.xlsx:row47
+Attorney General,VERMONT,1,Charity Clark,Democratic,Charity R. Clark,Charity R. Clark,DEM,57.815,jaro,0.1138,Clark,True,62,ag_sos_2024_parsed.csv:row38 (raw/2024_returns/statewide/VT/VT_ag_state_sos.pdf p.3 (text line 111); also VT_ag_state_sos.xlsx WinnerListing row 33)
+Attorney General,PENNSYLVANIA,3,Justin Magill,Constitution,Justin L Magill,Justin L Magill,OTHER,0.455,jaro,0.1085,Magill,True,35,"ag_sos_2024_parsed.csv:row31 (raw/2024_returns/statewide/PA/PA_ag_county_sos.xlsx sheet Official, Office Name=='Attorney General' (67 counties summed))"
+Attorney General,MISSOURI,3,Ryan Munro,Libertarian,Ryan L. Munro,Ryan L. Munro,OTHER,2.298,jaro,0.0769,Munro,True,35,ag_sos_2024_parsed.csv:row6 (raw/2024_returns/statewide/MO/MO_statewide_state_sos.pdf p.2 (text line 65))
+Attorney General,WEST VIRGINIA,2,John B. McCuskey,Republican,"John ""JB"" McCuskey","John ""JB"" McCuskey",REP,70.025,jaro,0.0764,McCuskey,True,180,"ag_sos_2024_parsed.csv:row51 (raw/wv_unzipped/ag/detail.xls (from WV_ag_state_sos.zip) worksheet 11 'ATTORNEY GENERAL ( 1)', row 59 Total)"
+US Senate,MASSACHUSETTS,1,Elizabeth Warren,Democratic,"WARREN, ELIZABETH A.",ELIZABETH A. WARREN,DEM,59.815,jaro,0.0735,Warren,True,544,US_Senate_Returns_2024.xlsx:row41
+US Senate,CALIFORNIA,1,Adam Schiff,Democratic,"SCHIFF, ADAM B.",ADAM B. SCHIFF,DEM,58.873,jaro,0.0714,Schiff,True,2109,US_Senate_Returns_2024.xlsx:row6
+US Senate,PENNSYLVANIA,3,John Thomas,Libertarian,"THOMAS, JOHN C.",JOHN C. THOMAS,OTHER,1.288,jaro,0.0714,Thomas,True,32,US_Senate_Returns_2024.xlsx:row101
+Governor,UTAH,2,Spencer Cox,Republican,"Cox, Spencer J.",Spencer J. Cox,REP,52.89,jaro,0.0714,Cox,True,152,Governor_Returns_2024.xlsx:row29
+US Senate,PENNSYLVANIA,2,David McCormick,Republican,"MCCORMICK, DAVE",DAVE MCCORMICK,REP,48.818,jaro,0.0683,McCormick,True,1047,US_Senate_Returns_2024.xlsx:row99
+President,NEW HAMPSHIRE,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,47.873,lastname,0.0667,Trump,True,90,US_president_state_medsl.csv:row4608
+President,NEW JERSEY,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,46.065,lastname,0.0667,Trump,True,509,US_president_state_medsl.csv:row4619
+President,NEW MEXICO,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,45.851,lastname,0.0667,Trump,True,119,US_president_state_medsl.csv:row4626
+President,SOUTH DAKOTA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,63.434,lastname,0.0667,Trump,True,67,US_president_state_medsl.csv:row4706
+President,NEVADA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,50.592,lastname,0.0667,Trump,True,209,US_president_state_medsl.csv:row4603
+President,NEW YORK,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,43.314,lastname,0.0667,Trump,True,881,US_president_state_medsl.csv:row4641
+President,ALABAMA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,64.572,lastname,0.0667,Trump,True,350,US_president_state_medsl.csv:row4293
+President,NORTH DAKOTA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,66.957,lastname,0.0667,Trump,True,38,US_president_state_medsl.csv:row4655
+President,OHIO,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,55.136,lastname,0.0667,Trump,True,805,US_president_state_medsl.csv:row4669
+President,OKLAHOMA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,66.162,lastname,0.0667,Trump,True,252,US_president_state_medsl.csv:row4675
+President,OREGON,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,40.966,lastname,0.0667,Trump,True,257,US_president_state_medsl.csv:row4681
+President,PENNSYLVANIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,50.373,lastname,0.0667,Trump,True,1091,US_president_state_medsl.csv:row4687
+President,RHODE ISLAND,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,41.788,lastname,0.0667,Trump,True,55,US_president_state_medsl.csv:row4693
+President,SOUTH CAROLINA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,58.229,lastname,0.0667,Trump,True,365,US_president_state_medsl.csv:row4701
+President,VERMONT,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,32.319,lastname,0.0667,Trump,True,25,US_president_state_medsl.csv:row4745
+President,TENNESSEE,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,64.194,lastname,0.0667,Trump,True,574,US_president_state_medsl.csv:row4713
+President,TEXAS,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,56.14,lastname,0.0667,Trump,True,1487,US_president_state_medsl.csv:row4723
+President,UTAH,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,59.377,lastname,0.0667,Trump,True,156,US_president_state_medsl.csv:row4737
+Secretary of State,MISSOURI,3,Jerome H. Bauer,Green,Jerome Bauer,Jerome Bauer,OTHER,0.997,jaro,0.0667,Bauer,True,21,ag_sos_2024_parsed.csv:row10 (raw/2024_returns/statewide/MO/MO_statewide_state_sos.pdf p.2 (text line 50))
+President,VIRGINIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,46.057,lastname,0.0667,Trump,True,505,US_president_state_medsl.csv:row4753
+President,WASHINGTON,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,39.012,lastname,0.0667,Trump,True,369,US_president_state_medsl.csv:row4764
+President,WEST VIRGINIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,69.967,lastname,0.0667,Trump,True,182,US_president_state_medsl.csv:row4801
+President,WISCONSIN,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,49.596,lastname,0.0667,Trump,True,418,US_president_state_medsl.csv:row4816
+President,WYOMING,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,71.598,lastname,0.0667,Trump,True,45,US_president_state_medsl.csv:row4821
+President,MONTANA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,58.391,lastname,0.0667,Trump,True,100,US_president_state_medsl.csv:row4592
+US Senate,HAWAII,1,Mazie Hirono,Democratic,"HIRONO, MAZIE K.",MAZIE K. HIRONO,DEM,64.611,jaro,0.0667,Hirono,True,88,US_Senate_Returns_2024.xlsx:row25
+US Senate,WYOMING,1,Scott Morrow,Democratic,"MORROW, SCOTT D.",SCOTT D. MORROW,DEM,24.124,jaro,0.0667,Morrow,True,17,US_Senate_Returns_2024.xlsx:row143
+US Senate,MISSISSIPPI,2,Roger Wicker,Republican,"WICKER, ROGER F.",ROGER F. WICKER,REP,62.812,jaro,0.0667,Wicker,True,161,US_Senate_Returns_2024.xlsx:row56
+President,NEBRASKA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,59.318,lastname,0.0667,Trump,True,121,US_president_state_medsl.csv:row4596
+President,NORTH CAROLINA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,50.857,lastname,0.0667,Trump,True,613,US_president_state_medsl.csv:row4650
+President,MICHIGAN,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,49.727,lastname,0.0667,Trump,True,598,US_president_state_medsl.csv:row4559
+President,LOUISIANA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,60.215,lastname,0.0667,Trump,True,241,US_president_state_medsl.csv:row4496
+President,GEORGIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,50.717,lastname,0.0667,Trump,True,601,US_president_state_medsl.csv:row4390
+President,MAINE,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,45.464,lastname,0.0667,Trump,True,112,US_president_state_medsl.csv:row4501
+President,IDAHO,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,66.874,lastname,0.0667,Trump,True,139,US_president_state_medsl.csv:row4410
+President,FLORIDA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,56.088,lastname,0.0667,Trump,True,1506,US_president_state_medsl.csv:row4377
+President,MARYLAND,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,34.083,lastname,0.0667,Trump,True,240,US_president_state_medsl.csv:row4536
+President,DISTRICT OF COLUMBIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,6.468,lastname,0.0667,Trump,True,8,US_president_state_medsl.csv:row4366
+President,IOWA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,55.727,lastname,0.0667,Trump,True,208,US_president_state_medsl.csv:row4464
+President,DELAWARE,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,41.791,lastname,0.0667,Trump,True,56,US_president_state_medsl.csv:row4362
+President,MASSACHUSETTS,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,36.023,lastname,0.0667,Trump,True,271,US_president_state_medsl.csv:row4545
+President,KENTUCKY,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,64.472,lastname,0.0667,Trump,True,316,US_president_state_medsl.csv:row4486
+President,CONNECTICUT,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,41.894,lastname,0.0667,Trump,True,148,US_president_state_medsl.csv:row4345
+President,ILLINOIS,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,43.475,lastname,0.0667,Trump,True,615,US_president_state_medsl.csv:row4440
+President,HAWAII,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,37.48,lastname,0.0667,Trump,True,39,US_president_state_medsl.csv:row4397
+President,COLORADO,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,43.143,lastname,0.0667,Trump,True,277,US_president_state_medsl.csv:row4333
+President,CALIFORNIA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,38.333,lastname,0.0667,Trump,True,1097,US_president_state_medsl.csv:row4320
+President,MINNESOTA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,46.683,lastname,0.0667,Trump,True,305,US_president_state_medsl.csv:row4568
+President,INDIANA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,58.581,lastname,0.0667,Trump,True,453,US_president_state_medsl.csv:row4456
+President,ARKANSAS,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,64.197,lastname,0.0667,Trump,True,171,US_president_state_medsl.csv:row4312
+President,KANSAS,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,57.156,lastname,0.0667,Trump,True,149,US_president_state_medsl.csv:row4469
+President,MISSISSIPPI,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,60.891,lastname,0.0667,Trump,True,161,US_president_state_medsl.csv:row4579
+President,ARIZONA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,52.23,lastname,0.0667,Trump,True,567,US_president_state_medsl.csv:row4306
+President,ALASKA,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,54.545,lastname,0.0667,Trump,True,41,US_president_state_medsl.csv:row4301
+President,MISSOURI,2,Donald Trump,Republican,"TRUMP, DONALD J.",DONALD J. TRUMP,REP,58.491,lastname,0.0667,Trump,True,499,US_president_state_medsl.csv:row4587
+President,INDIANA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,39.623,lastname,0.0625,Harris,True,456,US_president_state_medsl.csv:row4447
+President,ILLINOIS,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,54.371,lastname,0.0625,Harris,True,994,US_president_state_medsl.csv:row4422
+President,WYOMING,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,25.842,lastname,0.0625,Harris,True,18,US_president_state_medsl.csv:row4818
+President,IOWA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,42.517,lastname,0.0625,Harris,True,270,US_president_state_medsl.csv:row4460
+President,IDAHO,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,30.382,lastname,0.0625,Harris,True,89,US_president_state_medsl.csv:row4402
+President,NEBRASKA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,38.858,lastname,0.0625,Harris,True,133,US_president_state_medsl.csv:row4593
+President,DISTRICT OF COLUMBIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,90.277,lastname,0.0625,Harris,True,100,US_president_state_medsl.csv:row4363
+President,HAWAII,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,60.585,lastname,0.0625,Harris,True,92,US_president_state_medsl.csv:row4392
+President,GEORGIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,48.525,lastname,0.0625,Harris,True,764,US_president_state_medsl.csv:row4381
+President,FLORIDA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,42.988,lastname,0.0625,Harris,True,1604,US_president_state_medsl.csv:row4372
+President,DELAWARE,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,56.493,lastname,0.0625,Harris,True,94,US_president_state_medsl.csv:row4354
+President,CONNECTICUT,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,56.398,lastname,0.0625,Harris,True,260,US_president_state_medsl.csv:row4338
+President,COLORADO,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,54.128,lastname,0.0625,Harris,True,470,US_president_state_medsl.csv:row4325
+President,CALIFORNIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,58.468,lastname,0.0625,Harris,True,2150,US_president_state_medsl.csv:row4315
+President,ARKANSAS,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,33.56,lastname,0.0625,Harris,True,146,US_president_state_medsl.csv:row4307
+President,ARIZONA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,46.701,lastname,0.0625,Harris,True,536,US_president_state_medsl.csv:row4303
+President,ALASKA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,41.406,lastname,0.0625,Harris,True,42,US_president_state_medsl.csv:row4295
+President,WISCONSIN,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,48.737,lastname,0.0625,Harris,True,595,US_president_state_medsl.csv:row4809
+President,WASHINGTON,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,57.23,lastname,0.0625,Harris,True,666,US_president_state_medsl.csv:row4759
+President,WEST VIRGINIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,28.103,lastname,0.0625,Harris,True,111,US_president_state_medsl.csv:row4785
+President,NORTH CAROLINA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,47.645,lastname,0.0625,Harris,True,729,US_president_state_medsl.csv:row4645
+President,OREGON,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,55.273,lastname,0.0625,Harris,True,516,US_president_state_medsl.csv:row4676
+President,OKLAHOMA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,31.899,lastname,0.0625,Harris,True,202,US_president_state_medsl.csv:row4672
+President,MICHIGAN,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,48.313,lastname,0.0625,Harris,True,868,US_president_state_medsl.csv:row4551
+President,OHIO,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,43.928,lastname,0.0625,Harris,True,1026,US_president_state_medsl.csv:row4663
+President,NORTH DAKOTA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,30.511,lastname,0.0625,Harris,True,45,US_president_state_medsl.csv:row4653
+President,MINNESOTA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,50.923,lastname,0.0625,Harris,True,480,US_president_state_medsl.csv:row4564
+President,NEW YORK,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,55.905,lastname,0.0625,Harris,True,1473,US_president_state_medsl.csv:row4635
+President,KANSAS,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,41.041,lastname,0.0625,Harris,True,208,US_president_state_medsl.csv:row4466
+President,MISSISSIPPI,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,38.002,lastname,0.0625,Harris,True,125,US_president_state_medsl.csv:row4573
+President,NEW MEXICO,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,51.852,lastname,0.0625,Harris,True,162,US_president_state_medsl.csv:row4622
+President,NEW JERSEY,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,51.974,lastname,0.0625,Harris,True,644,US_president_state_medsl.csv:row4613
+President,MISSOURI,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,40.082,lastname,0.0625,Harris,True,498,US_president_state_medsl.csv:row4582
+President,NEW HAMPSHIRE,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,50.653,lastname,0.0625,Harris,True,147,US_president_state_medsl.csv:row4604
+President,NEVADA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,47.493,lastname,0.0625,Harris,True,318,US_president_state_medsl.csv:row4599
+President,MASSACHUSETTS,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,61.218,lastname,0.0625,Harris,True,557,US_president_state_medsl.csv:row4541
+President,PENNSYLVANIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,48.663,lastname,0.0625,Harris,True,1216,US_president_state_medsl.csv:row4684
+President,LOUISIANA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,38.21,lastname,0.0625,Harris,True,206,US_president_state_medsl.csv:row4489
+President,TEXAS,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,42.457,lastname,0.0625,Harris,True,1504,US_president_state_medsl.csv:row4717
+President,MONTANA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,38.461,lastname,0.0625,Harris,True,83,US_president_state_medsl.csv:row4588
+President,VIRGINIA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,51.824,lastname,0.0625,Harris,True,655,US_president_state_medsl.csv:row4750
+President,KENTUCKY,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,33.937,lastname,0.0625,Harris,True,292,US_president_state_medsl.csv:row4477
+President,VERMONT,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,63.827,lastname,0.0625,Harris,True,71,US_president_state_medsl.csv:row4741
+President,UTAH,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,37.794,lastname,0.0625,Harris,True,186,US_president_state_medsl.csv:row4729
+President,RHODE ISLAND,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,55.577,lastname,0.0625,Harris,True,101,US_president_state_medsl.csv:row4689
+President,ALABAMA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,34.101,lastname,0.0625,Harris,True,232,US_president_state_medsl.csv:row4289
+President,TENNESSEE,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,34.474,lastname,0.0625,Harris,True,422,US_president_state_medsl.csv:row4710
+President,MAINE,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,52.401,lastname,0.0625,Harris,True,121,US_president_state_medsl.csv:row4498
+President,SOUTH DAKOTA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,34.239,lastname,0.0625,Harris,True,57,US_president_state_medsl.csv:row4703
+President,SOUTH CAROLINA,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,40.361,lastname,0.0625,Harris,True,295,US_president_state_medsl.csv:row4697
+President,MARYLAND,1,Kamala Harris,Democratic,"HARRIS, KAMALA D.",KAMALA D. HARRIS,DEM,62.619,lastname,0.0625,Harris,True,498,US_president_state_medsl.csv:row4515
+US Senate,CONNECTICUT,3,Justin Paglino,Green,"PAGLINO, JUSTIN C.",JUSTIN C. PAGLINO,OTHER,0.844,jaro,0.0588,Paglino,True,10,US_Senate_Returns_2024.xlsx:row14
+US Senate,NEW MEXICO,1,Martin Heinrich,Democratic,"HEINRICH, MARTIN T.",MARTIN T. HEINRICH,DEM,55.057,jaro,0.0556,Heinrich,True,170,US_Senate_Returns_2024.xlsx:row84
+US Senate,NEW YORK,1,Kirsten Gillibrand,Democratic,"GILLIBRAND, KIRSTEN E.",KIRSTEN E. GILLIBRAND,DEM,53.917,jaro,0.0476,Gillibrand,True,1558,US_Senate_Returns_2024.xlsx:row86
+Attorney General,UTAH,1,Rudy Bautista,Democratic,Rudy J Bautista,Rudy J Bautista,DEM,27.681,jaro,0.0444,Bautista,True,157,ag_sos_2024_parsed.csv:row34 (raw/2024_returns/statewide/UT/UT_ag_state_sos.pdf p.10)

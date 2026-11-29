@@ -1,0 +1,150 @@
+Mother.variable,Variable.name,Variable.label,Codes,Existing.labels,New.labels
+CC24_410,PRES_CANDIDATE_rc,Pres vote post,"1,2,3,4,5,6,8,9",,"Kamala D. Harris,Donald J. Trump,Other,Other,Other,Other,Other,NA"
+,,,1,Kamala Harris,Kamala D. Harris
+,,,2,Donald Trump,Donald J. Trump
+,,,3,"Robert F. Kennedy, Jr.",Other
+,,,4,Jill Stein,Other
+,,,5,Cornel West,Other
+,,,6,Chase Oliver,Other
+,,,8,Other,Other
+,,,9,Did not vote for President,NA
+CC24_410,PRES_PARTY_rc,Pres vote post,"1,2,3,4,5,6,8,9",,"Democrat,Republican,Other,Other,Other,Other,Other,NA"
+,,,1,Kamala Harris,Democrat
+,,,2,Donald Trump,Republican
+,,,3,"Robert F. Kennedy, Jr.",Other
+,,,4,Jill Stein,Other
+,,,5,Cornel West,Other
+,,,6,Chase Oliver,Other
+,,,8,Other,Other
+,,,9,Did not vote for President,NA
+CC24_411,SENATOR_CANDIDATE_rc,Senate vote post,"1,2,3,5,6,7,8",,"SenCand1Name_post,SenCand2Name_post,SenCand3Name_post,Other,NA,NA,NA"
+,,,1,$SenCand1Name ($SenCand1Party),SenCand1Name_post
+,,,2,$SenCand2Name ($SenCand2Party),SenCand2Name_post
+,,,3,$SenCand3Name ($SenCand3Party),SenCand3Name_post
+,,,5,Other,Other
+,,,6,I did not vote in this race,NA
+,,,7,I did not vote,NA
+,,,8,Not sure,NA
+CC24_411,SENATOR_PARTY_rc,Senate vote post,"1,2,3,5,6,7,8",,"SenCand1Party_post,SenCand2Party_post,SenCand3Party_post,Other,NA,NA,NA"
+,,,1,$SenCand1Name ($SenCand1Party),SenCand1Party_post
+,,,2,$SenCand2Name ($SenCand2Party),SenCand2Party_post
+,,,3,$SenCand3Name ($SenCand3Party),SenCand3Party_post
+,,,5,Other,Other
+,,,6,I did not vote in this race,NA
+,,,7,I did not vote,NA
+,,,8,Not sure,NA
+CC24_365_voted,SENATOREARLY_rc,Senate vote,"1,2,3,7,8,9",,"Cand1,Cand2,Cand3,Other,NA,NA"
+,,,1,$SenCand1Name ($SenCand1Party),Cand1
+,,,2,$SenCand2Name ($SenCand2Party),Cand2
+,,,3,$SenCand3Name ($SenCand3Party),Cand3
+,,,7,Other,Other
+,,,8,I'm not sure,NA
+,,,9,I didn't vote in this election,NA
+CC24_411b,SENATOR2_rc,Senate vote 2nd race post,"1,2,7,8,9,10",,"Cand1,Cand2,Other,NA,NA,NA"
+,,,1,$SenCand1Name2 ($SenCand1Party2),Cand1
+,,,2,$SenCand2Name2 ($SenCand2Party2),Cand2
+,,,7,Other,Other
+,,,8,I did not vote in this race,NA
+,,,9,I did not vote,NA
+,,,10,Not sure,NA
+CC24_365b_voted,SENATOR2EARLY_rc,Senate vote 2nd race,"1,2,7,8,9",,"Cand1,Cand2,Other,NA,NA"
+,,,1,$SenCand1Name2 ($SenCand1Party2),Cand1
+,,,2,$SenCand2Name2 ($SenCand2Party2),Cand2
+,,,7,Other,Other
+,,,8,I'm not sure,NA
+,,,9,I didn't vote in this election,NA
+CC24_412,HOUSE_rc,House vote post,"1,2,3,4,5,10,11,12,13",,"HouseCand1Name_post,HouseCand2Name_post,HouseCand3Name_post,HouseCand4Name_post,HouseCand5Name_post,Other,NA,NA,NA"
+,,,1,$HouseCand1Name ($HouseCand1Party),HouseCand1Name_post
+,,,2,$HouseCand2Name ($HouseCand2Party),HouseCand2Name_post
+,,,3,$HouseCand3Name ($HouseCand3Party),HouseCand3Name_post
+,,,4,$HouseCand4Name ($HouseCand4Party),HouseCand4Name_post
+,,,5,$HouseCand5Name ($HouseCand5Party),HouseCand5Name_post
+,,,10,Other,Other
+,,,11,I did not vote in this race,NA
+,,,12,I did not vote,NA
+,,,13,Not sure,NA
+CC24_412,HOUSE_CANDIDATE_rc,House vote post,"1,2,3,4,5,10,11,12,13",,"HouseCand1Name_post,HouseCand2Name_post,HouseCand3Name_post,HouseCand4Name_post,HouseCand5Name_post,Other,NA,NA,NA"
+,,,1,$HouseCand1Name ($HouseCand1Party),HouseCand1Name_post
+,,,2,$HouseCand2Name ($HouseCand2Party),HouseCand2Name_post
+,,,3,$HouseCand3Name ($HouseCand3Party),HouseCand3Name_post
+,,,4,$HouseCand4Name ($HouseCand4Party),HouseCand4Name_post
+,,,5,$HouseCand5Name ($HouseCand5Party),HouseCand5Name_post
+,,,10,Other,Other
+,,,11,I did not vote in this race,NA
+,,,12,I did not vote,NA
+,,,13,Not sure,NA
+CC24_412,HOUSE_PARTY_rc,House vote post,"1,2,3,4,5,10,11,12,13",,"HouseCand1Party_post,HouseCand2Party_post,HouseCand3Party_post,HouseCand4Party_post,HouseCand5Party_post,Other,NA,NA,NA"
+,,,1,$HouseCand1Name ($HouseCand1Party),HouseCand1Party_post
+,,,2,$HouseCand2Name ($HouseCand2Party),HouseCand2Party_post
+,,,3,$HouseCand3Name ($HouseCand3Party),HouseCand3Party_post
+,,,4,$HouseCand4Name ($HouseCand4Party),HouseCand4Party_post
+,,,5,$HouseCand5Name ($HouseCand5Party),HouseCand5Party_post
+,,,10,Other,Other
+,,,11,I did not vote in this race,NA
+,,,12,I did not vote,NA
+,,,13,Not sure,NA
+CC24_413,GOV_CANDIDATE_rc,Governor vote post,"1,2,3,4,5,6,7",,"GovCand1Name_post,GovCand2Name_post,GovCand3Name_post,Other,NA,NA,NA"
+,,,1,$GovCand1Name ($GovCand1Party),GovCand1Name_post
+,,,2,$GovCand2Name ($GovCand2Party),GovCand2Name_post
+,,,3,$GovCand3Name ($GovCand3Party),GovCand3Name_post
+,,,4,Other,Other
+,,,5,I did not vote in this race,NA
+,,,6,I did not vote,NA
+,,,7,Not sure,NA
+CC24_413,GOV_PARTY_rc,Governor vote post,"1,2,3,4,5,6,7",,"GovCand1Party_post,GovCand2Party_post,GovCand3Party_post,Other,NA,NA,NA"
+,,,1,$GovCand1Name ($GovCand1Party),GovCand1Party_post
+,,,2,$GovCand2Name ($GovCand2Party),GovCand2Party_post
+,,,3,$GovCand3Name ($GovCand3Party),GovCand3Party_post
+,,,4,Other,Other
+,,,5,I did not vote in this race,NA
+,,,6,I did not vote,NA
+,,,7,Not sure,NA
+CC24_414a,AG_CANDIDATE_rc,State Vote - AG,"1,2,3,4,5",,"AttCand1Name,AttCand2Name,AttCand3Name,Other,NA"
+,,,1,$AttCand1Name ($AttCand1Party),AttCand1Name
+,,,2,$AttCand2Name ($AttCand2Party),AttCand2Name
+,,,3,$AttCand3Name ($AttCand3Party),AttCand3Name
+,,,4,Other,Other
+,,,5,Not sure,NA
+CC24_414a,AG_PARTY_rc,State Vote - AG,"1,2,3,4,5",,"AttCand1Party,AttCand2Party,AttCand3Party,Other,NA"
+,,,1,$AttCand1Name ($AttCand1Party),AttCand1Party
+,,,2,$AttCand2Name ($AttCand2Party),AttCand2Party
+,,,3,$AttCand3Name ($AttCand3Party),AttCand3Party
+,,,4,Other,Other
+,,,5,Not sure,NA
+CC24_414b,SECSTATE_CANDIDATE_rc,State Vote - SOS,"1,2,3,4,5",,"SecCand1Name,SecCand2Name,SecCand3Name,Other,NA"
+,,,1,$SecCand1Name ($SecCand1Party),SecCand1Name
+,,,2,$SecCand2Name ($SecCand2Party),SecCand2Name
+,,,3,$SecCand3Name ($SecCand3Party),SecCand3Name
+,,,4,Other,Other
+,,,5,Not sure,NA
+CC24_414b,SECSTATE_PARTY_rc,State Vote - SOS,"1,2,3,4,5",,"SecCand1Party,SecCand2Party,SecCand3Party,Other,NA"
+,,,1,$SecCand1Name ($SecCand1Party),SecCand1Party
+,,,2,$SecCand2Name ($SecCand2Party),SecCand2Party
+,,,3,$SecCand3Name ($SecCand3Party),SecCand3Party
+,,,4,Other,Other
+,,,5,Not sure,NA
+CC24_415c,ST_SENATOR_PARTY_rc,Vote State legislature -- $inputstate State Senate,"1,2,3,4,5",,"Democrat,Republican,Other,NA,NA"
+,,,1,Democratic candidate,Democrat
+,,,2,Republican candidate,Republican
+,,,3,Other candidate,Other
+,,,4,Did not vote in this race,NA
+,,,5,There was no race for this office,NA
+CC24_415d,ST_REP_PARTY_rc,Vote State legislature -- $LowerChamberName,"1,2,3,4,5",,"Democrat,Republican,Other,NA,NA"
+,,,1,Democratic candidate,Democrat
+,,,2,Republican candidate,Republican
+,,,3,Other candidate,Other
+,,,4,Did not vote in this race,NA
+,,,5,There was no race for this office,NA
+CC24_368,VOTERES_rc,Residency,"1,2,3,4,5,6",,"Less than 1 year,Less than 1 year,Less than 1 year,1-2 years,3-4 years,5 years or longer"
+,,,1,Less than 1 month,Less than 1 year
+,,,2,2 to 6 months,Less than 1 year
+,,,3,7 to 11 months,Less than 1 year
+,,,4,1 to 2 years,1-2 years
+,,,5,3 to 4 years,3-4 years
+,,,6,5 or more years,5 years or longer
+CC24_401,VOTED_rc,Voted in 2024 General election,"1,2,3,4,5",,"Did not vote,Did not vote,Did not vote,Did not vote,Voted"
+,,,1,I did not vote in the election this November.,Did not vote
+,,,2,I thought about voting this time – but didn't.,Did not vote
+,,,3,"I usually vote, but didn't this time.",Did not vote
+,,,4,I attempted to vote but did not or could not.,Did not vote
+,,,5,I definitely voted in the November 2024 General Election.,Voted

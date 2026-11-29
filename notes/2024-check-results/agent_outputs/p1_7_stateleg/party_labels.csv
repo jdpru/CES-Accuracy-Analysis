@@ -1,0 +1,155 @@
+state,label,pclass,rows,votes,example
+AR,D,D,2,6769.0,Jill Summerford
+AR,DEM,D,68,390207.0,Rick Delaney
+AR,LIB,O,9,27555.0,Dakota Logan
+AR,R,R,4,55615.0,State Representative Les Warren
+AR,REP,R,98,1143127.0,State Representative Jeremy Wooldridge
+CA,AI,O,2,88152.0,Tami Nobriga
+CA,DEM,D,105,13350416.0,Christopher Cabaldon
+CA,REP,R,92,8758680.0,Megan Dahle
+CT,Democratic Party,D,172,1710361.0,John W. Fonfara
+CT,Green Party,O,3,3964.0,Luis R. Delgado
+CT,Independent Party,O,84,46412.0,John A. Kissel
+CT,New Movement Party,O,2,1093.0,"Ernest E. Newton, II"
+CT,Petitioning Candidate,O,5,1784.0,Alyssa Peterson
+CT,Republican Party,R,152,1378306.0,Kristin Hoffman
+CT,United Community Party,O,1,358.0,Marek Kozikowski
+CT,We the People Party,O,1,698.0,Robert Kyle Hoggard
+CT,Working Families Party,O,80,50803.0,Saud Anwar
+CT,Write In,WI,4,12.0,Gwen Samuel
+CT,Write-In,WI,1,0.0,Louis Anthony Bevilacqua
+DE,Conservative Party,O,1,1080.0,JON ROE
+DE,Democratic Party,D,40,361751.0,DARIUS BROWN
+DE,Republican Party,R,33,275499.0,KIM HOEY STEVENSON
+FL,Democrat,D,123,5815552.0,Franscine C. Mathis
+FL,IND,O,1,10022.0,John Houman
+FL,Libertarian Party of Florida,O,5,21131.0,Dennis M. Simpson
+FL,No Party Affiliation,O,5,14944.0,Kim Kline
+FL,Republican,R,119,8432602.0,Michelle Salzman
+FL,Write-In,WI,5,1162.0,Terrance Jordan
+GA,Dem,D,171,4231838.0,Derek Mallow (I) (Dem)
+GA,Rep,R,178,5241743.0,Ben Watson (I) (Rep)
+IN,Democratic,D,89,1362816.0,Carolyn B Jackson
+IN,Independent,O,1,10367.0,John Woodard
+IN,Libertarian,O,8,35450.0,Charlie Florance
+IN,Republican,R,106,2458632.0,Ben Ruiz
+MA,Democratic,D,182,4280043.0,Mark David Sylvia
+MA,Pirate,O,1,2802.0,Joseph Paul Onoroski
+MA,Republican,R,60,1223857.0,Joseph M. Pires
+MA,Unenrolled,O,21,113297.0,Andrew M. Pepoli
+MA,Workers Party,O,2,26201.0,Andrew Nelson
+MA,Write-in,WI,200,67252.0,All Others
+ME,,WI,2,5314.0,TBD
+ME,A True Independent,O,1,977.0,"Barden, Michael Thomas"
+ME,Common Sense Independent,O,1,2557.0,"Bond, Tiffany"
+ME,Democratic,D,166,794582.0,"Martin, John L."
+ME,Independent,O,4,6877.0,"Joyce, Jason  M."
+ME,Independent For Maine,O,2,5113.0,"Pluecker, William D."
+ME,Maine Independent,O,1,2019.0,"Girardin, Scott"
+ME,Non Party Candidate,O,1,1324.0,"Soma-Hernandez, Cynthia J."
+ME,Republican,R,166,733838.0,"Daigle, Lucien J.B."
+ME,Unenrolled,O,4,15238.0,"Frost, Sharon C."
+ME,Wicked Thrifty Independent,O,1,2558.0,"Ackley, Kent F."
+MI,DEMOCRATIC,D,110,2644918.0,TYRONE CARTER
+MI,GREEN,O,4,4711.0,CHRISTINA MARUDAS
+MI,LIBERTARIAN,O,5,5092.0,JAMES K. YOUNG
+MI,NO PARTY AFFILIATION,O,1,3800.0,CATHY ALBRO
+MI,REPUBLICAN,R,109,2777472.0,VALERIE WHITTAKER
+MI,WORKING CLASS PARTY,O,6,10184.0,MARK DASACCO
+MI,WRITE-IN,WI,2,187.0,DANETTA LYNESE SIMPSON
+MN,AF,O,1,848.0,Troy Kenneth Scheffler
+MN,DFL,D,133,1545212.0,James Sceville
+MN,FPI,O,1,712.0,Rich Tru
+MN,G,O,1,3284.0,Toya López
+MN,IA,O,1,3517.0,Creedence Matthew Petroff
+MN,LIB,O,1,1298.0,TJ Hawthorne
+MN,R,R,128,1530797.0,John Burkel
+MN,WI,WI,134,7814.0,WRITE-IN
+NC,,O,1,7.0,Teresa Hopper Prizer (Write-In)
+NC,,WI,5,8242.0,Wallace West (Write-In)
+NC,CST,O,1,6007.0,Alvin Robinson
+NC,DEM,D,167,5442450.0,Susan A. Sawin
+NC,GRE,O,1,546.0,Adrien Meadows
+NC,LIB,O,28,136431.0,Gavin Bell
+NC,REP,R,135,5128438.0,Edward C. Goodwin
+NC,WTP,O,1,17569.0,Jeff Scott
+ND,DEM,D,42,106206.0,Lisa Finley-DeVille
+ND,IND,O,1,1533.0,Robert Tolar
+ND,NON,WI,52,4368.0,write-in
+ND,REP,R,73,363766.0,Ronald Brugh
+NH,d,D,398,2128325.0,Rusty Talbot
+NH,i,O,2,1692.0,James C. Allard
+NH,i&d,FUS_D,1,2862.0,Kayla Hewitt
+NH,i&r,FUS_R,1,5007.0,Janet Larsen
+NH,r,R,285,1205406.0,David Rochefort
+NH,write-in,WI,230,3334.0,Write-Ins
+NV,DEM,D,46,934855.0,"CRAWFORD, MICHELEE ""Shelly"""
+NV,IAP,O,1,2017.0,"BARNHILL, BRAD Lee"
+NV,LPN,O,5,15058.0,"MORGAN, RONALD"
+NV,NPP,O,2,3972.0,"JONES, KEYA ""KJ"""
+NV,REP,R,46,1041269.0,"BRINKLEY, PATRICIA"
+NY,CON,O,147,778245.0,Anthony H. Palumbo
+NY,CSP,O,5,1955.0,Michael A. OReilly
+NY,CSS,O,1,979.0,Sarah S. Anker
+NY,DEM,D,190,7740374.0,Sarah S. Anker
+NY,ER,O,1,275.0,Lisa M. OKeefe
+NY,LOC,O,1,2068.0,Michael J. Sigler
+NY,MVF,O,1,1110.0,Marianne Buttenschon
+NY,PFP,O,2,2319.0,Misbaah U. Mahmood
+NY,POP,O,1,2557.0,Paula Elaine Kay
+NY,REP,R,157,5671075.0,Anthony H. Palumbo
+NY,RF,O,1,167.0,Mike Bobseine
+NY,TRU,O,1,195.0,Jonathan D. Rinaldi
+NY,WOR,O,91,442569.0,Monica R. Martinez
+NY,WTP,O,2,1649.0,Stacey G. Pheffer Amato
+NY,Write-in,WI,213,53215.0,Scattering
+OH,,O,1,12120.0,Scott Wilson
+OH,,WI,7,239.0,Tyler Rice (WI)*
+OH,D,D,108,3397018.0,Paloma De La Fuente
+OH,L,O,2,16256.0,Eric Terford
+OH,R,R,107,4817287.0,Theresa Gavarone
+OK,DEM,D,36,297346.0,JERRY L. DONATHAN
+OK,IND,O,7,32246.0,MARGARET COOK
+OK,LIB,O,4,10907.0,VICTORIA LAWHORN
+OK,REP,R,43,559846.0,JULIE McINTOSH
+PA,Constitution Party,O,1,3814.0,RON JOHNSON
+PA,Democratic,D,178,4374797.0,NATE DAVIDSON
+PA,Democratic / Republican,AMB_DR,1,31207.0,JOE MCANDREW
+PA,Libertarian,O,5,15618.0,JUSTIN KONCHAR
+PA,Republican,R,173,5038938.0,BRYAN D CUTLER
+SC,ALN,O,2,14759.0,ALN Sarah Work
+SC,DEM,D,100,1415882.0,DEM Jessicka Spearman
+SC,LIB,O,6,23488.0,LIB Kendal Ludden
+SC,NON,WI,170,34515.0,Write-In
+SC,REP,R,139,2895621.0,REP Thomas C Alexander
+SC,UNC,O,1,4779.0,UNC Chris Nelums
+SC,WRK,O,3,13419.0,WRK Kiral Mace
+TN,,WI,5,293.0,Write-In - James Gray
+TN,Democratic,D,85,1199423.0,Joel Derek Hawn
+TN,Independent,O,19,109521.0,"William ""Jay"" Jenkins"
+TN,Republican,R,100,2823664.0,Ed Butler
+VT,COMMON SENSE,O,1,1039.0,Eugene Bifano
+VT,Democratic,D,135,530141.0,Amy Sheldon
+VT,Democratic/Progressive,FUS_D,8,67195.0,Barbara Rachelson
+VT,Independent,O,15,37818.0,Jed Lipsky
+VT,Progressive,O,1,935.0,Missa Aloisi
+VT,Progressive/Democratic,FUS_D,6,24842.0,Brian Cina
+VT,Republican,R,106,375689.0,Jim Casey
+VT,Republican/Democratic,AMB_DR,13,69906.0,Carolyn Branagan
+VT,Republican/Libertarian,FUS_R,1,934.0,Spencer Sherman
+VT,Write-in,WI,125,8542.0,Write-Ins
+WA,,WI,123,87223.0,WRITE-IN
+WA,(Prefers Conservative Party),O,1,22579.0,Kristina Mitchell
+WA,(Prefers Culture Republican Party),AMB_R,1,8295.0,Melvin Kaleolani Apana
+WA,(Prefers Democratic Party),D,112,4766826.0,Derek Stanford
+WA,(Prefers GOP Party),VAR_R,3,174612.0,Mark G. Schoesler
+WA,(Prefers Libertarian Party),O,2,18623.0,Justin Greywolf
+WA,(Prefers Republican Party),R,100,3712121.0,Mark Davies
+WA,(States No Party Preference),O,4,83236.0,Kristopher Pockell
+WV,,O,1,399.0,SCOTTY BOWMAN
+WV,CST,O,1,1860.0,RICK THOMSON
+WV,DEM,D,67,286811.0,DWAYNE RUSSELL
+WV,IND,O,1,1765.0,DAVE SARTIN
+WV,LBN,O,1,288.0,CRAIG CARPENTER II
+WV,MTN,O,1,5594.0,BETSY ORNDOFF-SAYERS
+WV,REP,R,115,1067798.0,RYAN W. WELD

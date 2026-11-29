@@ -1080,6 +1080,8 @@ keep_modal_only <- function(error_df, group_vars = c("Year", "State", "Variable"
     2018,  "MAINE",  "U.S. Senate",  "Republican",
     2018,  "VERMONT",  "U.S. Senate",  "Republican",
     2018,  "NORTH DAKOTA",  "Secretary of State",  "Democrat",
+    2024,  "MAINE",  "U.S. Senate",  "Republican",
+    2024,  "VERMONT",  "U.S. Senate",  "Republican",
     # Foster Campbell is picked at candidate level, who's a Dem, so we force Dem at party level even thuogh it's as jungle primary
     2016, "LOUISIANA", "U.S. Senate", "Democrat"
   )
@@ -1468,7 +1470,9 @@ candidate_benchmark_overrides <- tibble::tribble(
   2012, "MAINE",        "US Senate", "statewide", "CHARLES E. SUMMERS JR.",
   2012, "VERMONT",      "US Senate", "statewide", "JOHN MACGOVERN",
   2018, "MAINE",        "US Senate", "statewide", "ERIC L. BRAKEY",
-  2018, "VERMONT",      "US Senate", "statewide", "LAWRENCE ZUPAN"
+  2018, "VERMONT",      "US Senate", "statewide", "LAWRENCE ZUPAN",
+  2024, "MAINE",        "US Senate", "statewide", "DEMI KOUZOUNAS",
+  2024, "VERMONT",      "US Senate", "statewide", "GERALD MALLOY"
 )
 
 # -------------------------------------------------------------------

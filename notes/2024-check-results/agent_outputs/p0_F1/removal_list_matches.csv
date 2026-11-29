@@ -1,0 +1,275 @@
+state,year,office_district,candidate,party_original,votes,special_election,stage,.row,n_match
+Alabama,2018,Alabama House of Representatives District 4,Juanita Allen Healy,Democratic Party,532,Special,General,2,1
+Alabama,2020,Alabama House of Representatives District 49,Russell Bedsole,Republican Party,1599,Special,General,3,1
+Alabama,2020,Alabama House of Representatives District 49,Cheryl Patton,Democratic Party,930,Special,General,4,1
+Alaska,2020,Alaska State Senate District M,Anita Thorne,Democratic Party,NA,Special,General,5,1
+Alaska,2020,Alaska State Senate District M,Josh Revak,Republican Party,10410,Special,General,6,1
+Alaska,2020,Alaska State Senate District M,Andy Holleman,Independent,7607,Special,General,7,1
+Arkansas,2020,Arkansas House of Representatives District 96,Jill Bryant,Republican Party,10444,Special,General,8,1
+Arkansas,2018,Arkansas State Senate District 16,Teresa Gallegos,Democratic Party,2788,Special,General,9,1
+Arkansas,2018,Arkansas State Senate District 16,Breanne Davis,Republican Party,9165,Special,General,10,1
+Arkansas,2018,Arkansas State Senate District 29,Ricky Hill,Republican Party,6921,Special,General,11,1
+Arkansas,2018,Arkansas State Senate District 29,Steven McNeely,Democratic Party,1605,Special,General,12,1
+Arkansas,2022,Arkansas State Senate District 7,Colby Fulfer,Republican Party,2033,Special,General,13,1
+Arkansas,2022,Arkansas State Senate District 7,Lisa Parks,Democratic Party,2001,Special,General,14,1
+Arkansas,2018,Arkansas State Senate District 8,Frank Glidewell,Republican Party,4807,Special,General,15,1
+California,2020,California State Senate District 28,Elizabeth Romero,Democratic Party,85311,Special,General,16,1
+California,2020,California State Senate District 28,Melissa Melendez,Republican Party,105940,Special,General,17,1
+California,2018,California State Senate District 29,Josh Ferguson,Democratic Party,17745,Special,General,18,1
+California,2018,California State Senate District 29,Kevin Carr,Democratic Party,12713,Special,General,19,1
+California,2018,California State Senate District 29,Joseph Cho,Democratic Party,31726,Special,General,20,1
+California,2018,California State Senate District 29,George C. Shen,Republican Party,7442,Special,General,21,1
+California,2018,California State Senate District 29,Ling Ling Chang,Republican Party,50215,Special,General,22,1
+California,2018,California State Senate District 29,Bruce Whitaker,Republican Party,28704,Special,General,23,1
+California,2018,California State Senate District 32,Vanessa Delgado,Democratic Party,26635,Special,General,24,1
+Connecticut,2018,Connecticut House of Representatives District 120,Bill Cabral,Republican Party,1552,Special,General,25,1
+Connecticut,2022,Connecticut House of Representatives District 144,Danny Melchionne,Republican Party,1323,Special,General,26,1
+Connecticut,2020,Connecticut House of Representatives District 151,Cheryl Moss,Democratic Party,1965,Special,General,27,1
+Connecticut,2018,Connecticut House of Representatives District 4,Jessica Inacio,Democratic Party,206,Special,General,28,1
+Connecticut,2020,Connecticut House of Representatives District 48,Mark DeCaprio,"Republican Party,Independent Party",2237,Special,General,29,1
+Connecticut,2022,Connecticut House of Representatives District 5,Lawrence Jaggon,Independent,104,Special,General,30,1
+Connecticut,2022,Connecticut House of Representatives District 5,Dean Jones,Independent,NA,Special,General,31,1
+Connecticut,2022,Connecticut House of Representatives District 71,John M. Egan,Democratic Party,512,Special,General,32,1
+Connecticut,2022,Connecticut House of Representatives District 71,William Pizzuto,Republican Party,1430,Special,General,33,1
+Delaware,2022,Delaware House of Representatives District 4,Ted Kittila,Republican Party,1015,Special,General,34,1
+Delaware,2022,Delaware House of Representatives District 4,Charles Freel,Democratic Party,2210,Special,General,35,1
+Florida,2018,Florida House of Representatives District 114,Andrew Vargas,Republican Party,7895,Special,General,36,1
+Florida,2018,Florida House of Representatives District 114,Liz de las Cuevas,No Party Affiliation,414,Special,General,37,1
+Florida,2018,Florida House of Representatives District 72,Alison Foxall,Libertarian Party,1339,Special,General,38,1
+Florida,2018,Florida House of Representatives District 72,James Buchanan,Republican Party,19816,Special,General,39,1
+Florida,2022,Florida House of Representatives District 88,Guarina Torres,Republican Party,2879,Special,General,40,1
+Florida,2022,Florida House of Representatives District 94,Daryl Campbell,Democratic Party,NA,Special,General,41,1
+Florida,2020,Florida State Senate District 20,Daniel Burgess,Republican Party,141607,Special,General,42,1
+Florida,2020,Florida State Senate District 20,Kathy Lewis,Democratic Party,116685,Special,General,43,1
+Florida,2018,Florida State Senate District 31,Tami Donnally,Republican Party,7704,Special,General,44,1
+Florida,2018,Florida State Senate District 31,Lori Berman,Democratic Party,22872,Special,General,45,1
+Florida,2022,Florida State Senate District 33,Joseph Carter,Republican Party,7319,Special,General,46,1
+Florida,2022,Florida State Senate District 33,Rosalind Osgood,Democratic Party,30717,Special,General,47,1
+Georgia,2020,Georgia House of Representatives District 171,Tommy Akridge,Republican Party,407,Special,General,48,1
+Georgia,2020,Georgia House of Representatives District 171,Jewell Howard,Democratic Party,1624,Special,General,49,1
+Georgia,2018,Georgia House of Representatives District 175,Coy Reaves,Republican Party,117,Special,General,50,1
+Georgia,2018,Georgia House of Representatives District 175,Bruce Phelps,Republican Party,75,Special,General,51,1
+Georgia,2022,Georgia House of Representatives District 45,Darryl Wilson,Republican Party,242,Special,General,52,1
+Georgia,2022,Georgia House of Representatives District 45,Pamela Alayon,Republican Party,737,Special,General,53,1
+Georgia,2022,Georgia House of Representatives District 45,Mitchell Kaye,Republican Party,2274,Special,General,54,1
+Georgia,2020,Georgia State Senate District 13,Jim Quinn,Republican Party,5048,Special,General,55,1
+Georgia,2018,Georgia State Senate District 17,Nelva Lee,Republican Party,97,Special,General,56,1
+Georgia,2018,Georgia State Senate District 17,Ed Toney,Republican Party,198,Special,General,57,1
+Georgia,2020,Georgia State Senate District 4,Stephen Sammons,Independent,5892,Special,General,58,1
+Georgia,2020,Georgia State Senate District 4,Kathy Palmer,Republican Party,5490,Special,General,59,1
+Georgia,2020,Georgia State Senate District 4,Neil Singleton,Republican Party,1064,Special,General,60,1
+Georgia,2020,Georgia State Senate District 4,Scott Bohlke,Republican Party,11493,Special,General,61,1
+Hawaii,2020,Hawaii State Senate District 16,Bennette Misalucha,Democratic Party,11508,Special,General,62,1
+Hawaii,2020,Hawaii State Senate District 16,Lance Tashima,Nonpartisan,NA,Special,General,63,1
+Hawaii,2020,Hawaii State Senate District 16,Kelly Puamailani Kitashima,Republican Party,10335,Special,General,64,1
+Illinois,2020,Illinois State Senate District 11,Mary Ellen Brown,Democracy in America,11916,Special,General,65,1
+Illinois,2020,Illinois State Senate District 11,Richard Mayers,Independent,2,Special,General,66,1
+Illinois,2020,Illinois State Senate District 11,Celina Villanueva,Democratic Party,46700,Special,General,67,1
+Illinois,2020,Illinois State Senate District 6,Sara Feigenholtz,Democratic Party,106220,Special,General,68,1
+Kansas,2018,Kansas State Senate District 13,Sam Habjan,Libertarian Party,1261,Special,General,69,1
+Kansas,2018,Kansas State Senate District 13,Richard Hilderbrand,Republican Party,12836,Special,General,70,1
+Kansas,2018,Kansas State Senate District 13,Bryan Hoffman,Democratic Party,9310,Special,General,71,1
+Kansas,2022,Kansas State Senate District 38,Jose Lara,Democratic Party,3307,Special,General,72,1
+Kansas,2022,Kansas State Senate District 38,Ronald Ryckman,Republican Party,10067,Special,General,73,1
+Kentucky,2022,Kentucky House of Representatives District 42,Judy Stallard,Republican Party,119,Special,General,74,1
+Kentucky,2018,Kentucky House of Representatives District 49,Rebecca Johnson,Republican Party,1561,Special,General,75,1
+Kentucky,2020,Kentucky House of Representatives District 67,Mary Jo Wedding,Republican Party,1649,Special,General,76,1
+Kentucky,2020,Kentucky State Senate District 26,Bill Ferko,Republican Party,18705,Special,General,77,1
+Kentucky,2020,Kentucky State Senate District 26,Karen Berg,Democratic Party,24771,Special,General,78,1
+Kentucky,2020,Kentucky State Senate District 38,Mike Nemes,Republican Party,8637,Special,General,79,1
+Kentucky,2020,Kentucky State Senate District 38,Andrew Bailey,Democratic Party,4943,Special,General,80,1
+Louisiana,2018,Louisiana House of Representatives District 86,Nicholas Muscarello Jr.,Republican Party,2524,Special,General,81,0
+Louisiana,2018,Louisiana House of Representatives District 86,David Vial,Republican Party,2279,Special,General,82,0
+Louisiana,2018,Louisiana House of Representatives District 90,John Raymond,Republican Party,2485,Special,General,83,1
+Louisiana,2018,Louisiana House of Representatives District 90,Mary DuBuisson,Republican Party,3868,Special,General,84,1
+Maine,2022,Maine House of Representatives District 27,Suzanne Phillips,Unenrolled,70,Special,General,85,1
+Maine,2022,Maine House of Representatives District 27,Timothy Thorsen,Republican Party,593,Special,General,86,1
+Maine,2022,Maine House of Representatives District 27,James Boyle,Democratic Party,879,Special,General,87,1
+Maine,2022,Maine State Senate District 7,Benjamin Meiklejohn,Green Independent Party,115,Special,General,88,1
+Maine,2022,Maine State Senate District 7,Genevieve McDonald,Democratic Party,NA,Special,General,89,1
+Massachusetts,2020,Massachusetts House of Representatives 32nd Middlesex District,Brandon Reid,Republican Party,2464,Special,General,90,1
+Massachusetts,2022,Massachusetts State Senate 1st Suffolk and Middlesex District (Historical),Lydia Edwards,Democratic Party,1764,Special,General,91,0
+Massachusetts,2018,Massachusetts State Senate 1st Suffolk District,Althea Garrison,Independent,NA,Special,General,92,1
+Massachusetts,2018,Massachusetts State Senate 1st Suffolk District,Nick Collins,Democratic Party,50180,Special,General,93,1
+Massachusetts,2018,Massachusetts State Senate 1st Suffolk District,Donald Osgood Sr.,Independent,22,Special,General,94,1
+Michigan,2022,Michigan House of Representatives District 15,Ginger Shearer,Republican Party,1748,Special,General,95,1
+Michigan,2022,Michigan House of Representatives District 15,Jeffrey Pepper,Democratic Party,4628,Special,General,96,1
+Michigan,2020,Michigan House of Representatives District 34,Adam Ford,Republican Party,914,Special,General,97,1
+Michigan,2022,Michigan House of Representatives District 36,Terence Mekoski,Republican Party,7834,Special,General,98,1
+Michigan,2022,Michigan House of Representatives District 36,James Diez,Democratic Party,5316,Special,General,99,1
+Michigan,2022,Michigan House of Representatives District 43,Mike R. Harris,Republican Party,7583,Special,General,100,1
+Michigan,2022,Michigan House of Representatives District 43,Kent Douglas,Democratic Party,5799,Special,General,101,1
+Michigan,2022,Michigan House of Representatives District 74,Carol Glanville,Democratic Party,7288,Special,General,102,1
+Michigan,2022,Michigan House of Representatives District 74,Mike Milanowski Jr.,Republican Party,1062,Special,General,103,1
+Michigan,2022,Michigan House of Representatives District 74,Robert Regan,Republican Party,5697,Special,General,104,1
+Minnesota,2018,Minnesota House of Representatives District 23B,Melissa Wagner,Democratic Party,2658,Special,General,105,1
+Minnesota,2020,Minnesota House of Representatives District 60A,Martin Super,Legal Marijuana Now Party,247,Special,General,106,1
+Minnesota,2018,Minnesota State Senate District 13,Jeff Howe,Republican Party,21714,Special,General,107,1
+Minnesota,2018,Minnesota State Senate District 13,Joe Perske,Democratic Party,16108,Special,General,108,1
+Minnesota,2018,Minnesota State Senate District 54,Karla Bigham,Democratic Party,7343,Special,General,109,1
+Minnesota,2018,Minnesota State Senate District 54,Denny McNamara,Republican Party,6813,Special,General,110,1
+Minnesota,2018,Minnesota State Senate District 54,Emily Mellingen,Libertarian Party,313,Special,General,111,1
+Mississippi,2022,Mississippi House of Representatives District 119,Gary Fredericks,Nonpartisan,432,Special,General,112,1
+Mississippi,2022,Mississippi House of Representatives District 119,Jeffrey Hulum III,Nonpartisan,899,Special,General,113,1
+Mississippi,2018,Mississippi House of Representatives District 31,Jeanette Knighten-Washington,Nonpartisan,483,Special,General,114,1
+Mississippi,2018,Mississippi House of Representatives District 31,Shannon Brown,Nonpartisan,1458,Special,General,115,1
+Mississippi,2018,Mississippi House of Representatives District 31,Carolyn Steele Johnson,Nonpartisan,948,Special,General,116,1
+Mississippi,2018,Mississippi House of Representatives District 31,Barbara Rose Brooks,Nonpartisan,1510,Special,General,117,1
+Mississippi,2018,Mississippi House of Representatives District 31,Otis Anthony,Nonpartisan,1710,Special,General,118,1
+Mississippi,2018,Mississippi House of Representatives District 31,Ada Lindsey,Nonpartisan,524,Special,General,119,1
+Mississippi,2018,Mississippi House of Representatives District 31,Charles Modley,Nonpartisan,691,Special,General,120,1
+Mississippi,2018,Mississippi House of Representatives District 31,B.C. Hammond,Nonpartisan,554,Special,General,121,1
+Mississippi,2022,Mississippi House of Representatives District 37,David Chism,Nonpartisan,3245,Special,General,122,1
+Mississippi,2022,Mississippi House of Representatives District 37,Andy Boyd,Nonpartisan,4384,Special,General,123,1
+Mississippi,2020,Mississippi House of Representatives District 37,David Chism,Nonpartisan,920,Special,General,124,1
+Mississippi,2020,Mississippi House of Representatives District 37,Vicky Rose,Nonpartisan,531,Special,General,125,1
+Mississippi,2020,Mississippi House of Representatives District 37,Lynn Wright,Nonpartisan,1411,Special,General,126,1
+Mississippi,2018,Mississippi House of Representatives District 60,Jim Giles,Nonpartisan,31,Special,General,127,1
+Mississippi,2018,Mississippi House of Representatives District 60,Bob Morrow,Nonpartisan,754,Special,General,128,1
+Mississippi,2018,Mississippi House of Representatives District 60,Morris Mock Jr.,Nonpartisan,326,Special,General,129,1
+Mississippi,2018,Mississippi House of Representatives District 60,Fred Shanks,Nonpartisan,838,Special,General,130,1
+Mississippi,2020,Mississippi House of Representatives District 66,Gregory Divinity,Nonpartisan,457,Special,General,131,1
+Mississippi,2020,Mississippi House of Representatives District 66,Bob Lee Jr.,Nonpartisan,494,Special,General,132,1
+Mississippi,2020,Mississippi House of Representatives District 66,De'Keither Stamps,Nonpartisan,762,Special,General,133,1
+Mississippi,2020,Mississippi House of Representatives District 66,Kathryn Perry,Nonpartisan,45,Special,General,134,1
+Mississippi,2020,Mississippi House of Representatives District 66,Calvin Williams,Nonpartisan,116,Special,General,135,1
+Mississippi,2020,Mississippi House of Representatives District 66,Fabian Nelson,Nonpartisan,33,Special,General,136,1
+Mississippi,2018,Mississippi House of Representatives District 77,Cemper Scott,Nonpartisan,440,Special,General,137,1
+Mississippi,2018,Mississippi House of Representatives District 77,Hayes Patrick,Nonpartisan,872,Special,General,138,1
+Mississippi,2018,Mississippi House of Representatives District 77,Chris Purdum,Nonpartisan,479,Special,General,139,1
+Mississippi,2018,Mississippi House of Representatives District 77,Cliff Brown,Nonpartisan,61,Special,General,140,1
+Mississippi,2018,Mississippi House of Representatives District 77,Price Wallace,Nonpartisan,758,Special,General,141,1
+Mississippi,2018,Mississippi House of Representatives District 85,Maurice Hudson,Nonpartisan,1360,Special,General,142,1
+Mississippi,2018,Mississippi House of Representatives District 85,JoAnn Collins-Smith,Nonpartisan,1938,Special,General,143,1
+Mississippi,2018,Mississippi House of Representatives District 85,Tyler Doss,Nonpartisan,1233,Special,General,144,1
+Mississippi,2018,Mississippi House of Representatives District 85,Jeffery Harness,Nonpartisan,2630,Special,General,145,1
+Mississippi,2020,Mississippi House of Representatives District 87,Matthew Conoly,Nonpartisan,3565,Special,General,146,1
+Mississippi,2020,Mississippi House of Representatives District 87,Joseph Tubb,Nonpartisan,4239,Special,General,147,1
+Mississippi,2020,Mississippi House of Representatives District 87,David Wayne Morgan,Nonpartisan,1648,Special,General,148,1
+Mississippi,2020,Mississippi House of Representatives District 88,Jason Dykes,Nonpartisan,43,Special,General,149,1
+Mississippi,2020,Mississippi House of Representatives District 88,Michael Walker,Nonpartisan,745,Special,General,150,1
+Mississippi,2020,Mississippi House of Representatives District 88,Robin Robinson,Nonpartisan,1471,Special,General,151,1
+Mississippi,2020,Mississippi State Senate District 15,Bart Williams,Nonpartisan,2967,Special,General,152,1
+Mississippi,2020,Mississippi State Senate District 15,Levon Murphy Jr.,Nonpartisan,1222,Special,General,153,1
+Mississippi,2020,Mississippi State Senate District 15,Bricklee Miller,Nonpartisan,2170,Special,General,154,1
+Mississippi,2020,Mississippi State Senate District 15,Joyce Meek Yates,Nonpartisan,2460,Special,General,155,1
+Mississippi,2020,Mississippi State Senate District 39,Bill Sones,Nonpartisan,2847,Special,General,156,1
+Mississippi,2020,Mississippi State Senate District 39,Ben Johnson,Nonpartisan,675,Special,General,157,1
+Mississippi,2020,Mississippi State Senate District 39,Mike Campbell,Nonpartisan,347,Special,General,158,1
+Mississippi,2020,Mississippi State Senate District 39,Beth Brown,Nonpartisan,1465,Special,General,159,1
+Mississippi,2020,Mississippi State Senate District 39,Michael Smith,Nonpartisan,1430,Special,General,160,1
+Mississippi,2020,Mississippi State Senate District 39,Cindy Bryan,Nonpartisan,432,Special,General,161,1
+Mississippi,2020,Mississippi State Senate District 39,Jason Barrett,Nonpartisan,2627,Special,General,162,1
+Mississippi,2020,Mississippi State Senate District 39,Josh Davis,Nonpartisan,291,Special,General,163,1
+Mississippi,2020,Mississippi State Senate District 39,Prentiss Smith,Nonpartisan,838,Special,General,164,1
+Missouri,2018,Missouri House of Representatives District 144,Jim Scaggs,Democratic Party,2704,Special,General,165,1
+Missouri,2018,Missouri House of Representatives District 39,Ethan Perkinson,Democratic Party,1081,Special,General,166,1
+Missouri,2018,Missouri House of Representatives District 97,David Linton,Republican Party,1680,Special,General,167,1
+Missouri,2018,Missouri State Senate District 17,Lauren Arthur,Democratic Party,14675,Special,General,168,1
+Missouri,2018,Missouri State Senate District 17,Kevin Corlew,Republican Party,9923,Special,General,169,1
+Montana,2022,Montana State Senate District 15,Cindy Palmer,Democratic Party,1883,Special,General,170,1
+Montana,2022,Montana State Senate District 15,Dan Bartel,Republican Party,7504,Special,General,171,1
+Montana,2022,Montana State Senate District 39,Terry Vermeire,Republican Party,4491,Special,General,172,1
+Nebraska,2022,Nebraska State Senate District 31,Kathleen Kauth,Nonpartisan,8076,Special,General,173,1
+Nebraska,2022,Nebraska State Senate District 31,Tim Royers,Nonpartisan,7306,Special,General,174,1
+New Hampshire,2018,New Hampshire House of Representatives Belknap 3,Les Cartier,Republican Party,840,Special,General,175,1
+New Hampshire,2020,New Hampshire House of Representatives Merrimack 24,Elliot Axelman,Republican Party,961,Special,General,176,1
+New Jersey,2020,New Jersey State Senate District 25,Anthony M. Bucco,Republican Party,67142,Special,General,177,1
+New Jersey,2020,New Jersey State Senate District 25,Rupande Mehta,Democratic Party,57192,Special,General,178,1
+New Jersey,2022,New Jersey State Senate District 28,Joy Bembry-Freeman,Republican Party,9116,Special,General,179,1
+New Jersey,2022,New Jersey State Senate District 28,Renee Burgess,Democratic Party,32450,Special,General,180,1
+New Jersey,2018,New Jersey State Senate District 38,Daisy Ortiz Berger,Republican Party,32140,Special,General,181,1
+New Jersey,2018,New Jersey State Senate District 38,Joseph Lagana,Democratic Party,48451,Special,General,182,1
+Oklahoma,2018,Oklahoma House of Representatives District 51,Brad Boles,Republican Party,1501,Special,General,183,1
+Oklahoma,2018,Oklahoma House of Representatives District 51,Charles Murdock,Democratic Party,580,Special,General,184,1
+Oklahoma,2018,Oklahoma State Senate District 27,Amber Jensen,Democratic Party,2918,Special,General,185,1
+Oklahoma,2018,Oklahoma State Senate District 27,Casey Murdock,Republican Party,6190,Special,General,186,1
+Oregon,2020,Oregon State Senate District 10,Deb Patterson,"Democratic Party,Working Families Party",37725,Special,General,187,1
+Oregon,2020,Oregon State Senate District 10,Denyc Boles,Republican Party,37149,Special,General,188,1
+Oregon,2020,Oregon State Senate District 10,Taylor Rickey,Libertarian Party,2775,Special,General,189,1
+Oregon,2022,Oregon State Senate District 18,Rich Vial,Independent,4956,Special,General,190,1
+Oregon,2022,Oregon State Senate District 18,Kimberly Rice,"Republican Party,Constitution Party",17848,Special,General,191,1
+Oregon,2022,Oregon State Senate District 18,Wlnsvey Campos,"Democratic Party,Working Families Party",30534,Special,General,192,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 116,Paul Cwalina,Libertarian Party,211,Special,General,193,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 116,Amilcar Arroyo,Democratic Party,1262,Special,General,194,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 116,Robert Schnee,Republican Party,2797,Special,General,195,1
+Pennsylvania,2020,Pennsylvania House of Representatives District 190,G. Roni Green,Democratic Party,2651,Special,General,196,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 24,Martell Covington,Democratic Party,5101,Special,General,197,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 24,NaTisha Washington,Democratic Party,NA,Special,General,198,1
+Pennsylvania,2022,Pennsylvania House of Representatives District 24,Todd Kroger,Republican Party,313,Special,General,199,1
+Pennsylvania,2018,Pennsylvania House of Representatives District 48,Demosthenes Agoris,Libertarian Party,162,Special,General,200,1
+Pennsylvania,2020,Pennsylvania House of Representatives District 58,Ken Bach,Libertarian Party,556,Special,General,201,1
+Pennsylvania,2020,Pennsylvania State Senate District 48,Michael Schroeder,Democratic Party,9950,Special,General,202,1
+Pennsylvania,2020,Pennsylvania State Senate District 48,David Arnold,Republican Party,18234,Special,General,203,1
+Pennsylvania,2022,Pennsylvania State Senate District 5,Shawn Dillon,Democratic Party,NA,Special,General,204,1
+Pennsylvania,2022,Pennsylvania State Senate District 5,Sam Oropeza,Republican Party,13246,Special,General,205,1
+Pennsylvania,2022,Pennsylvania State Senate District 5,Jimmy Dillon,Democratic Party,17339,Special,General,206,1
+NA,2022,Puerto Rico House of Representatives District 3,Christopher Rios Aponte,New Progressive Party,830,Special,General,207,1
+NA,2020,Puerto Rico Senate At-Large District,Eugenio Matías Pérez,New Progressive Party,56078,Special,General,208,0
+NA,2020,Puerto Rico Senate At-Large District,Wilson Colón Rivera,New Progressive Party,22373,Special,General,209,0
+NA,2022,Puerto Rico Senate District 1,Juan Morales Rodríguez,New Progressive Party,3400,Special,General,210,0
+NA,2022,Puerto Rico Senate District 1,Segismundo Gutiérrez Jovet,New Progressive Party,1174,Special,General,211,0
+Rhode Island,2018,Rhode Island State Senate District 8,Nathan Luciano,Republican Party,128,Special,General,212,1
+Rhode Island,2018,Rhode Island State Senate District 8,Pamela Braman,Independent,NA,Special,General,213,1
+South Carolina,2020,South Carolina House of Representatives District 107,Wm Dettmering III,Libertarian Party,427,Special,General,214,1
+South Carolina,2020,South Carolina House of Representatives District 107,Case Brittain,Republican Party,15956,Special,General,215,1
+South Carolina,2020,South Carolina House of Representatives District 107,Tony Cahill,Democratic Party,7963,Special,General,216,1
+South Carolina,2020,South Carolina House of Representatives District 115,Eugene Platt,Green Party,71,Special,General,217,1
+South Carolina,2018,South Carolina House of Representatives District 28,Ashley Trantham,Republican Party,11804,Special,General,218,1
+South Carolina,2018,South Carolina House of Representatives District 56,Tim McGinnis,Republican Party,10984,Special,General,219,1
+South Carolina,2018,South Carolina State Senate District 20,Dick Harpootlian,Democratic Party,21408,Special,General,220,1
+South Carolina,2018,South Carolina State Senate District 20,Benjamin Dunn,Republican Party,19481,Special,General,221,1
+South Carolina,2022,South Carolina State Senate District 31,Mike Reichenbach,Republican Party,7547,Special,General,222,1
+South Carolina,2022,South Carolina State Senate District 31,Suzanne La Rochelle,Democratic Party,811,Special,General,223,1
+Tennessee,2018,Tennessee State Senate District 14,Shane Reeves,Republican Party,13140,Special,General,224,1
+Tennessee,2018,Tennessee State Senate District 14,Gayle Jordan,Democratic Party,5180,Special,General,225,1
+Tennessee,2018,Tennessee State Senate District 2,Art Swann,Republican Party,55595,Special,General,226,1
+Texas,2018,Texas House of Representatives District 13,Jill Wolfskill,Republican Party,5528,Special,General,227,1
+Texas,2022,Texas House of Representatives District 147,Danielle Keys Bess,Democratic Party,2125,Special,General,228,1
+Texas,2022,Texas House of Representatives District 147,Jolanda Jones,Democratic Party,2330,Special,General,229,1
+Texas,2018,Texas House of Representatives District 52,James Talarico,Democratic Party,36798,Special,General,230,1
+Texas,2018,Texas House of Representatives District 52,Cynthia Flores,Republican Party,34340,Special,General,231,1
+Texas,2020,Texas State Senate District 14,Donald Zimmerman,Republican Party,15753,Special,General,232,1
+Texas,2020,Texas State Senate District 14,Pat Dixon,Libertarian Party,1323,Special,General,233,1
+Texas,2020,Texas State Senate District 14,Sarah Eckhardt,Democratic Party,60531,Special,General,234,1
+Texas,2020,Texas State Senate District 14,Waller Thomas Burns II,Republican Party,1464,Special,General,235,1
+Texas,2020,Texas State Senate District 14,Jeff Ridgeway,Independent,1410,Special,General,236,1
+Texas,2020,Texas State Senate District 14,Eddie Rodriguez,Democratic Party,41202,Special,General,237,1
+Texas,2018,Texas State Senate District 19,Roland Gutierrez,Democratic Party,6389,Special,General,238,1
+Texas,2018,Texas State Senate District 19,Tony Valdivia,Libertarian Party,266,Special,General,239,1
+Texas,2018,Texas State Senate District 19,Peter P. Flores,Republican Party,9003,Special,General,240,1
+Texas,2018,Texas State Senate District 19,Charles Urbina Jones,Democratic Party,789,Special,General,241,1
+Texas,2018,Texas State Senate District 19,Tomas Uresti,Democratic Party,799,Special,General,242,1
+Texas,2018,Texas State Senate District 19,Jesse Alaniz,Republican Party,461,Special,General,243,1
+Texas,2018,Texas State Senate District 19,Pete Gallego,Democratic Party,7580,Special,General,244,1
+Texas,2018,Texas State Senate District 19,Carlos Antonio Raymond,Republican Party,920,Special,General,245,1
+Texas,2020,Texas State Senate District 30,Andy Hopper,Republican Party,2456,Special,General,246,1
+Texas,2020,Texas State Senate District 30,Christopher Watts,Republican Party,4321,Special,General,247,1
+Texas,2020,Texas State Senate District 30,Drew Springer,Republican Party,22127,Special,General,248,1
+Texas,2020,Texas State Senate District 30,Jacob Minter,Democratic Party,14825,Special,General,249,1
+Texas,2020,Texas State Senate District 30,Craig Carter,Republican Party,3448,Special,General,250,1
+Texas,2020,Texas State Senate District 30,Shelley Luther,Republican Party,22242,Special,General,251,1
+Texas,2018,Texas State Senate District 6,Ana Hernandez,Democratic Party,3670,Special,General,252,1
+Texas,2018,Texas State Senate District 6,Carol Alvarado,Democratic Party,7602,Special,General,253,1
+Texas,2018,Texas State Senate District 6,Mia Mundy,Democratic Party,319,Special,General,254,1
+Texas,2018,Texas State Senate District 6,Martha Fierro,Republican Party,3493,Special,General,255,1
+Utah,2022,Utah Treasurer,Thomas Horne,United Utah Party,94265,Special,General,256,1
+Utah,2022,Utah Treasurer,Marlo Oaks,Republican Party,726482,Special,General,257,1
+Utah,2022,Utah Treasurer,Joseph Geddes Buchman,Libertarian Party,97171,Special,General,258,1
+Utah,2022,Utah Treasurer,Warren Rogers,Independent American Party of Utah,62295,Special,General,259,1
+Virginia,2018,Virginia House of Delegates District 24,Ronnie Campbell,Republican Party,6620,Special,General,260,1
+Virginia,2018,Virginia House of Delegates District 24,Christian Worth,Democratic Party,4486,Special,General,261,1
+Virginia,2020,Virginia House of Delegates District 29,Richard Traczyk,Independent,NA,Special,General,262,1
+Virginia,2020,Virginia House of Delegates District 29,Bill Wiley,Republican Party,28787,Special,General,263,1
+Virginia,2020,Virginia House of Delegates District 29,Irina Khanin,Democratic Party,16365,Special,General,264,1
+Virginia,2018,Virginia House of Delegates District 8,Joseph McNamara,Republican Party,21801,Special,General,265,1
+Virginia,2018,Virginia House of Delegates District 8,E. Carter Turner III,Democratic Party,13292,Special,General,266,1
+Virginia,2022,Virginia House of Delegates District 89,Jackie Glass,Democratic Party,4436,Special,General,267,1
+Virginia,2022,Virginia House of Delegates District 89,Giovanni Dolmo,Republican Party,1356,Special,General,268,1
+Washington,2022,Washington State Senate District 27,Ashley Ray,Republican Party,17074,Special,General,269,1
+Washington,2022,Washington State Senate District 27,Yasmin Trudeau,Democratic Party,41035,Special,General,270,1
+Washington,2020,Washington State Senate District 38,Bernard Moody,Republican Party,27818,Special,General,271,1
+Washington,2020,Washington State Senate District 38,June Robinson,Democratic Party,39799,Special,General,272,1
+Wisconsin,2018,Wisconsin State Senate District 10,Adam Jarchow,Republican Party,9909,Special,General,273,1
+Wisconsin,2018,Wisconsin State Senate District 10,Patty Schachtner,Democratic Party,12249,Special,General,274,1
+Wisconsin,2018,Wisconsin State Senate District 10,Brian Corriea,Libertarian Party,273,Special,General,275,1

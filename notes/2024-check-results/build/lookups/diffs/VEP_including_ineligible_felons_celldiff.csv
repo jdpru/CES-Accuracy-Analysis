@@ -1,0 +1,115 @@
+kind,sheet,row,column,before,after
+formula,Statewide,2,AG,,numerator_source
+formula,Statewide,3,AE,2270000,2272911
+formula,Statewide,3,AG,,state official total ballots cast
+formula,Statewide,4,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,5,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,6,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,7,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,8,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,9,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,10,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,11,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,12,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,13,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,14,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,15,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,16,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,17,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,18,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,19,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,20,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,21,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,22,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,23,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,24,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,25,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,26,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,27,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,28,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,29,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,30,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,31,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,32,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,33,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,34,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,35,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,36,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,37,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,38,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,39,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,40,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,41,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,42,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,43,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,44,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,45,AE,3080000,3090161
+formula,Statewide,45,AG,,state official total ballots cast
+formula,Statewide,46,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,47,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,48,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,49,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,50,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,51,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,52,AG,,UF Election Lab v0.4 estimate
+formula,Statewide,53,AG,,UF Election Lab v0.4 estimate
+formula,Sources & Notes,23,A,,"2024 numerators (Nov 28, 2026; JD decision D-10, Nov 27, 2026): the state's official total ballots cast where it publishes one, otherwise the UF v0.4 estimate. Alabama 2,272,911 replaces UF's 2,270,000: Alabama Secretary of State, ""General Election - November 5, 2024 Official Total Ballots Cast"", https://sos.alabama.gov/sites/default/files/election-data/2025-01/2024GeneralElectionTotalBallotsCast.pdf. Tennessee 3,090,161 replaces UF's 3,080,000: Tennessee Secretary of State, ""Statistical Analysis of Voter Turnout for the November 5, 2024 Election as Submitted by the Counties"" (Total Votes Cast), https://sos-prod.tnsosgovfiles.com/s3fs-public/document/2024%20November%20Turnout%20Report.pdf. MO, MS, OK, PA and TX keep UF's rounded estimates (no official total-ballots figure). Statewide column AG (numerator_source) gives the 2024 source for each state; for 2006-2022 the source is shown by grey fill (see above). Denominators are unchanged."
+cached_value,Statewide,2,AG,,numerator_source
+cached_value,Statewide,3,K,0.582533888973147,0.583280918114469
+cached_value,Statewide,3,AE,2270000,2272911
+cached_value,Statewide,3,AG,,state official total ballots cast
+cached_value,Statewide,4,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,5,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,6,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,7,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,8,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,9,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,10,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,11,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,12,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,13,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,14,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,15,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,16,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,17,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,18,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,19,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,20,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,21,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,22,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,23,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,24,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,25,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,26,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,27,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,28,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,29,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,30,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,31,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,32,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,33,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,34,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,35,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,36,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,37,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,38,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,39,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,40,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,41,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,42,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,43,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,44,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,45,K,0.568991619381554,0.570868737512897
+cached_value,Statewide,45,AE,3080000,3090161
+cached_value,Statewide,45,AG,,state official total ballots cast
+cached_value,Statewide,46,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,47,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,48,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,49,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,50,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,51,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,52,AG,,UF Election Lab v0.4 estimate
+cached_value,Statewide,53,AG,,UF Election Lab v0.4 estimate
+cached_value,National,11,B,0.644804648687032,0.644858415916643
+cached_value,National,11,D,0.636104551267848,0.636157593037219
+cached_value,Sources & Notes,23,A,,"2024 numerators (Nov 28, 2026; JD decision D-10, Nov 27, 2026): the state's official total ballots cast where it publishes one, otherwise the UF v0.4 estimate. Alabama 2,272,911 replaces UF's 2,270,000: Alabama Secretary of State, ""General Election - November 5, 2024 Official Total Ballots Cast"", https://sos.alabama.gov/sites/default/files/election-data/2025-01/2024GeneralElectionTotalBallotsCast.pdf. Tennessee 3,090,161 replaces UF's 3,080,000: Tennessee Secretary of State, ""Statistical Analysis of Voter Turnout for the November 5, 2024 Election as Submitted by the Counties"" (Total Votes Cast), https://sos-prod.tnsosgovfiles.com/s3fs-public/document/2024%20November%20Turnout%20Report.pdf. MO, MS, OK, PA and TX keep UF's rounded estimates (no official total-ballots figure). Statewide column AG (numerator_source) gives the 2024 source for each state; for 2006-2022 the source is shown by grey fill (see above). Denominators are unchanged."

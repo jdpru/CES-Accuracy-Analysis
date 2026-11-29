@@ -1,0 +1,1 @@
+NY state_senate 10 Michael A. O'Reilly: party-line sum 27280.0 != candidate total 27673.0 (NY/NY_legislature_district_sboe.txt:999)
