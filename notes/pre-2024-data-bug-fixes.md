@@ -328,7 +328,7 @@ Cell-level record of everything below: `notes/benchmark_corrections_log.csv`. Ba
 - JD: run the Klarner verification prompt; then apply its fixes and re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel.
 - Paper (via Sonnet subagent): the cross-nomination 1% rule, the hybrid-label rule (WA), Nebraska's exclusion, the SC 2012 House exclusion, the updated exclusion count, and a sentence on returns corrected from official sources.
 
-## 12. Klarner verification audit applied (Nov 29; uncommitted)
+## 12. Klarner verification audit applied (Nov 29; commit 59c9ab7)
 Decisions (JD, Nov 28): apply the official values; hybrid-label rule covers "Independent"-type Washington labels only, with below-threshold ones counted as the party they name; AR 2006 Mark Martin R. JD added (Nov 28): change our data only where a finding in real data is verified.
 
 Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, part_A/part_B, input_only, supporting_evidence ledgers). Backups: `_backup_2026-11-29/` beside each file. Cell-level record: `notes/benchmark_corrections_log.csv` (WORKTREE entries).
