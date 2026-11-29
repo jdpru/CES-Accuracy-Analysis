@@ -1,0 +1,418 @@
+state,year,office,our_total_votes,our_writein_votes,districts,published_writein_votes_used,current_basis,why,our_writein_pct
+Alaska,2024,State House,292818.0,4067.0,40.0,,,2024: match pre-2024 inclusive convention,1.389
+Alaska,2024,State Senate,151868.0,1302.0,10.0,,,2024: match pre-2024 inclusive convention,0.857
+Arizona,2006,State House,2187838.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2006,State Senate,1405716.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2008,State House,3384787.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2008,State Senate,1997107.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2010,State House,2489779.0,8010.0,31.0,8010.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.322
+Arizona,2010,State Senate,1577214.0,11185.0,31.0,11185.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.709
+Arizona,2012,State House,3182120.0,17851.0,31.0,17851.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.561
+Arizona,2012,State Senate,1972144.0,13784.0,31.0,13784.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.699
+Arizona,2014,State House,2244485.0,8232.0,31.0,8232.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.367
+Arizona,2014,State Senate,1388742.0,7892.0,30.0,7892.0,"R3 official county/district sum, lower bound (published figures only)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.568
+Arizona,2016,State House,3596721.0,16760.0,31.0,16760.0,"R3 official county/district sum, complete",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.466
+Arizona,2016,State Senate,2221502.0,22114.0,31.0,22114.0,"R3 official county/district sum, complete",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.995
+Arizona,2018,State House,3780573.0,11083.0,31.0,11083.0,"R3 official county/district sum, complete",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.293
+Arizona,2018,State Senate,2278377.0,10566.0,31.0,10566.0,"R3 official county/district sum, complete",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.464
+Arizona,2020,State House,5031363.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2020,State Senate,2983901.0,0.0,30.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arizona,2022,State House,3723528.0,28495.0,31.0,32750.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.765
+Arizona,2022,State Senate,2361856.0,18248.0,31.0,34309.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.773
+Arizona,2024,State House,5131773.0,212.0,30.0,,,2024: match pre-2024 inclusive convention,0.004
+Arizona,2024,State Senate,2973093.0,1112.0,30.0,,,2024: match pre-2024 inclusive convention,0.037
+Arkansas,2006,State House,264609.0,51.0,33.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.019
+Arkansas,2006,State Senate,64665.0,0.0,3.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2008,State House,302888.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2008,State Senate,36814.0,0.0,18.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2010,State House,322824.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2010,State Senate,180544.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2012,State House,572680.0,0.0,54.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2012,State Senate,525984.0,0.0,18.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2014,State House,332647.0,0.0,38.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2014,State Senate,100752.0,0.0,4.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2016,State House,360569.0,0.0,34.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2016,State Senate,155933.0,0.0,5.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2018,State House,421207.0,0.0,99.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2018,State Senate,275268.0,0.0,18.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2020,State House,1105810.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2020,State Senate,517226.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2022,State House,824375.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2022,State Senate,827802.0,0.0,35.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Arkansas,2024,State House,1082495.0,0.0,100.0,,,2024: match pre-2024 inclusive convention,0.0
+Arkansas,2024,State Senate,540778.0,0.0,18.0,,,2024: match pre-2024 inclusive convention,0.0
+California,2006,State House,8140076.0,2850.0,81.0,2850.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.035
+California,2006,State Senate,3526492.0,911.0,21.0,911.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.026
+California,2008,State House,11946539.0,44.0,81.0,44.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2008,State Senate,6875941.0,19.0,21.0,19.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2010,State House,9321524.0,797.0,80.0,797.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.009
+California,2010,State Senate,4102486.0,32.0,20.0,32.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+California,2012,State House,11693059.0,0.0,77.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2012,State Senate,6445200.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2014,State House,6920492.0,0.0,80.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2014,State Senate,3131896.0,0.0,20.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2016,State House,12982391.0,0.0,80.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2016,State Senate,7067976.0,0.0,20.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2018,State House,11791973.0,0.0,80.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2018,State Senate,5727107.0,0.0,21.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2020,State House,16075933.0,0.0,80.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2020,State Senate,8961836.0,0.0,21.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2022,State House,10422776.0,0.0,80.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2022,State Senate,5027509.0,0.0,20.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+California,2024,State House,14641733.0,0.0,80.0,,,2024: match pre-2024 inclusive convention,0.0
+California,2024,State Senate,7555515.0,0.0,20.0,,,2024: match pre-2024 inclusive convention,0.0
+Colorado,2006,State House,1444715.0,124.0,66.0,124.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.009
+Colorado,2006,State Senate,774098.0,0.0,18.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2008,State House,2151025.0,619.0,66.0,619.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.029
+Colorado,2008,State Senate,1204934.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2010,State House,1664393.0,0.0,65.0,9764.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2010,State Senate,898750.0,47.0,20.0,47.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.005
+Colorado,2012,State House,2359582.0,0.0,65.0,281.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2012,State Senate,1357239.0,0.0,20.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2014,State House,1819213.0,0.0,65.0,1258.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2014,State Senate,967686.0,0.0,18.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2016,State House,2513181.0,0.0,65.0,10.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2016,State Senate,1305295.0,0.0,18.0,352.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2018,State House,2411949.0,0.0,65.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2018,State Senate,1208390.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2020,State House,3048732.0,0.0,65.0,2390.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2020,State Senate,1592481.0,0.0,18.0,19.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2022,State House,2384804.0,0.0,65.0,20.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2022,State Senate,1197668.0,0.0,17.0,111.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Colorado,2024,State House,2912471.0,917.0,65.0,,,2024: match pre-2024 inclusive convention,0.031
+Colorado,2024,State Senate,1452118.0,1743.0,18.0,,,2024: match pre-2024 inclusive convention,0.12
+Connecticut,2024,State House,1581240.0,12.0,151.0,,,2024: match pre-2024 inclusive convention,0.001
+Connecticut,2024,State Senate,1612551.0,0.0,36.0,,,2024: match pre-2024 inclusive convention,0.0
+Delaware,2006,State House,236507.0,0.0,41.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2006,State Senate,119255.0,0.0,11.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2008,State House,367484.0,0.0,41.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2008,State Senate,170337.0,0.0,10.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2010,State House,290278.0,0.0,41.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2010,State Senate,140544.0,0.0,11.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2012,State House,354917.0,0.0,41.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2012,State Senate,360367.0,0.0,21.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2014,State House,210521.0,0.0,41.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2014,State Senate,104634.0,0.0,10.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2016,State House,380076.0,181.0,42.0,181.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.048
+Delaware,2016,State Senate,204596.0,89.0,12.0,89.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.044
+Delaware,2018,State House,338223.0,54.0,42.0,54.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.016
+Delaware,2018,State Senate,163009.0,0.0,10.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2020,State House,429512.0,0.0,41.0,1882.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2020,State Senate,235805.0,0.0,11.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2022,State House,293310.0,0.0,41.0,290.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2022,State Senate,278459.0,0.0,21.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Delaware,2024,State House,453174.0,0.0,41.0,,,2024: match pre-2024 inclusive convention,0.0
+Delaware,2024,State Senate,185337.0,181.0,10.0,,,2024: match pre-2024 inclusive convention,0.098
+Florida,2006,State House,2505052.0,321.0,67.0,321.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.013
+Florida,2006,State Senate,1282735.0,450.0,12.0,450.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.035
+Florida,2008,State House,4852057.0,2185.0,76.0,2185.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.045
+Florida,2008,State Senate,2863600.0,27.0,15.0,27.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Florida,2010,State House,3604339.0,2449.0,84.0,2449.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.068
+Florida,2010,State Senate,1951136.0,1860.0,16.0,1860.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.095
+Florida,2012,State House,4733689.0,1340.0,75.0,1340.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.028
+Florida,2012,State Senate,5954999.0,830.0,30.0,830.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.014
+Florida,2014,State House,3364415.0,20239.0,74.0,20239.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named 1,447 + county code-900 write-ins; HD88 county generic missing, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.602
+Florida,2014,State Senate,1427554.0,8598.0,11.0,8598.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; county code-900 write-ins; SD32 lacks Indian River and Palm Beach, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.602
+Florida,2016,State House,5599070.0,653.0,78.0,653.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.012
+Florida,2016,State Senate,5272777.0,1730.0,26.0,1730.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.033
+Florida,2018,State House,5934066.0,254.0,121.0,254.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.004
+Florida,2018,State Senate,3816905.0,406.0,24.0,406.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.011
+Florida,2020,State House,8910197.0,603.0,121.0,641.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; county code-900 write-ins, all counties (state certified named 38)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.007
+Florida,2020,State Senate,5437179.0,5685.0,22.0,6288.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; county code-900 write-ins, all counties (state certified named 603)",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.105
+Florida,2022,State House,4761490.0,0.0,120.0,1251.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Florida,2022,State Senate,4745282.0,0.0,40.0,1693.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Florida,2024,State House,9408829.0,459.0,120.0,,,2024: match pre-2024 inclusive convention,0.005
+Florida,2024,State Senate,4886584.0,703.0,20.0,,,2024: match pre-2024 inclusive convention,0.014
+Georgia,2006,State House,1843390.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2006,State Senate,1867508.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2008,State House,3239009.0,851.0,181.0,851.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.026
+Georgia,2008,State Senate,3297604.0,387.0,57.0,387.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.012
+Georgia,2010,State House,2246299.0,1036.0,180.0,1036.0,R1 conflict: SOS named write-ins = Klarner (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.046
+Georgia,2010,State Senate,2266923.0,2647.0,56.0,2647.0,R1 conflict: SOS named write-ins = Klarner (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.117
+Georgia,2012,State House,3222032.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2012,State Senate,3161710.0,0.0,55.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2014,State House,2169031.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2014,State Senate,2204353.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2016,State House,3486621.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2016,State Senate,3507974.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2018,State House,3471249.0,0.0,179.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2018,State Senate,3517877.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2020,State House,4560313.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2020,State Senate,4462603.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2022,State House,3622393.0,0.0,180.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2022,State Senate,3591726.0,0.0,56.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Georgia,2024,State House,4788613.0,0.0,180.0,,,2024: match pre-2024 inclusive convention,0.0
+Georgia,2024,State Senate,4684968.0,0.0,56.0,,,2024: match pre-2024 inclusive convention,0.0
+Hawaii,2024,State House,333801.0,0.0,50.0,,,2024: match pre-2024 inclusive convention,0.0
+Hawaii,2024,State Senate,153533.0,0.0,12.0,,,2024: match pre-2024 inclusive convention,0.0
+Idaho,2024,State House,1638265.0,19.0,70.0,,,2024: match pre-2024 inclusive convention,0.001
+Idaho,2024,State Senate,829648.0,66.0,35.0,,,2024: match pre-2024 inclusive convention,0.008
+Illinois,2006,State House,3171051.0,12.0,118.0,49.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2006,State Senate,2067280.0,12.0,39.0,12.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Illinois,2008,State House,4794197.0,0.0,118.0,36.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2008,State Senate,3268664.0,58.0,40.0,116.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Illinois,2010,State House,3435546.0,949.0,118.0,949.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.028
+Illinois,2010,State Senate,1217274.0,0.0,21.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2012,State House,4467122.0,389.0,118.0,639.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.009
+Illinois,2012,State Senate,4572897.0,115.0,59.0,399.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.003
+Illinois,2014,State House,3178026.0,2309.0,119.0,2309.0,R1/R2 agreed part (statewide filed write-ins or lower of two),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.073
+Illinois,2014,State Senate,1045787.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2016,State House,4834247.0,244.0,119.0,270.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.005
+Illinois,2016,State Senate,3205993.0,112.0,40.0,125.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.003
+Illinois,2018,State House,4197269.0,51.0,119.0,51.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Illinois,2018,State Senate,2808477.0,163.0,40.0,163.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.006
+Illinois,2020,State House,5404290.0,243.0,119.0,262.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.004
+Illinois,2020,State Senate,1901773.0,0.0,22.0,275.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2022,State House,3816459.0,37.0,119.0,37.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Illinois,2022,State Senate,3640908.0,10.0,60.0,549.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Illinois,2024,State House,4979137.0,0.0,118.0,,,2024: match pre-2024 inclusive convention,0.0
+Illinois,2024,State Senate,1614287.0,0.0,20.0,,,2024: match pre-2024 inclusive convention,0.0
+Indiana,2006,State House,1520737.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2006,State Senate,796363.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2008,State House,2458853.0,232.0,101.0,232.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.009
+Indiana,2008,State Senate,1220339.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2010,State House,1648601.0,98.0,101.0,98.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.006
+Indiana,2010,State Senate,846285.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2012,State House,2372926.0,11.0,101.0,11.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2012,State Senate,1157896.0,0.0,25.0,0.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2014,State House,1209007.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2014,State Senate,644462.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2016,State House,2520171.0,1.0,101.0,1.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2016,State Senate,1228030.0,6.0,26.0,6.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2018,State House,2108736.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2018,State Senate,1077170.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2020,State House,2819202.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2020,State Senate,1375128.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2022,State House,1678879.0,0.0,100.0,297.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2022,State Senate,892302.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Indiana,2024,State House,2630926.0,0.0,100.0,,,2024: match pre-2024 inclusive convention,0.0
+Indiana,2024,State Senate,1236339.0,0.0,25.0,,,2024: match pre-2024 inclusive convention,0.0
+Iowa,2024,State House,1481719.0,11061.0,100.0,,,2024: match pre-2024 inclusive convention,0.746
+Iowa,2024,State Senate,782088.0,3654.0,25.0,,,2024: match pre-2024 inclusive convention,0.467
+Kansas,2006,State House,786791.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2008,State House,1122553.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2008,State Senate,1162454.0,0.0,40.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2010,State House,778313.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2010,State Senate,44706.0,0.0,2.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2012,State House,1053389.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2012,State Senate,1079144.0,0.0,40.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2014,State House,801293.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2014,State Senate,39610.0,0.0,2.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2016,State House,1099174.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2016,State Senate,1117889.0,0.0,39.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2018,State House,962600.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2018,State Senate,23407.0,0.0,1.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2020,State House,1279397.0,9782.0,126.0,9782.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county generic write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.765
+Kansas,2020,State Senate,1294751.0,0.0,40.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2022,State House,905207.0,0.0,125.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2022,State Senate,13374.0,0.0,1.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kansas,2024,State House,1197651.0,0.0,125.0,,,2024: match pre-2024 inclusive convention,0.0
+Kansas,2024,State Senate,1251298.0,0.0,40.0,,,2024: match pre-2024 inclusive convention,0.0
+Kentucky,2006,State House,1097452.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2006,State Senate,548488.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2008,State House,1487262.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2008,State Senate,759438.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2010,State House,1207789.0,6.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2010,State Senate,688418.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2012,State House,1548347.0,4.0,101.0,4.0,R1: qualified named count verified,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2012,State Senate,725030.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2014,State House,1257114.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2014,State Senate,634708.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2016,State House,1742181.0,0.0,100.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2016,State Senate,749496.0,0.0,19.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2018,State House,1528378.0,8120.0,101.0,8120.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.531
+Kentucky,2018,State Senate,808730.0,3454.0,20.0,3454.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.427
+Kentucky,2020,State House,1963202.0,5120.0,101.0,8343.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named 3,223 + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.261
+Kentucky,2020,State Senate,906259.0,4394.0,20.0,4662.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named 268 + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.485
+Kentucky,2022,State House,1285868.0,0.0,100.0,2508.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2022,State Senate,663119.0,0.0,19.0,2348.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Kentucky,2024,State House,1810542.0,0.0,100.0,,,2024: match pre-2024 inclusive convention,0.0
+Kentucky,2024,State Senate,816414.0,19402.0,19.0,,,2024: match pre-2024 inclusive convention,2.376
+Maine,2024,State House,768920.0,5.0,151.0,,,2024: match pre-2024 inclusive convention,0.001
+Maine,2024,State Senate,796168.0,0.0,35.0,,,2024: match pre-2024 inclusive convention,0.0
+Massachusetts,2024,State House,2855376.0,34649.0,160.0,,,2024: match pre-2024 inclusive convention,1.213
+Massachusetts,2024,State Senate,2858076.0,32603.0,40.0,,,2024: match pre-2024 inclusive convention,1.141
+Michigan,2006,State House,3625569.0,131.0,111.0,131.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.004
+Michigan,2006,State Senate,3659104.0,25.0,39.0,25.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Michigan,2008,State House,4710458.0,36.0,111.0,36.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Michigan,2010,State House,3093252.0,206.0,111.0,206.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.007
+Michigan,2010,State Senate,3129662.0,0.0,38.0,0.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Michigan,2012,State House,4470382.0,5487.0,111.0,5487.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.123
+Michigan,2014,State House,3019825.0,73.0,111.0,73.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Michigan,2014,State Senate,3037293.0,1.0,39.0,1.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Michigan,2016,State House,4601289.0,37.0,110.0,37.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Michigan,2018,State House,4082747.0,305.0,111.0,305.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.007
+Michigan,2018,State Senate,4124504.0,3.0,39.0,3.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Michigan,2020,State House,5350589.0,0.0,110.0,2910.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Michigan,2022,State House,4356667.0,22.0,111.0,22.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Michigan,2022,State Senate,4331512.0,4.0,39.0,4.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Michigan,2024,State House,5446364.0,187.0,110.0,,,2024: match pre-2024 inclusive convention,0.003
+Minnesota,2024,State House,3093482.0,7814.0,134.0,,,2024: match pre-2024 inclusive convention,0.253
+Missouri,2006,State House,1987117.0,972.0,164.0,2236.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.049
+Missouri,2006,State Senate,1052120.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2008,State House,2657469.0,95.0,164.0,95.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.004
+Missouri,2008,State Senate,1325727.0,1.0,18.0,1.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2010,State House,1815013.0,598.0,163.0,598.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.033
+Missouri,2010,State Senate,939241.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2012,State House,2471340.0,76.0,164.0,76.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.003
+Missouri,2012,State Senate,1193448.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2014,State House,1296113.0,472.0,163.0,472.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.036
+Missouri,2014,State Senate,667467.0,1913.0,18.0,1913.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.287
+Missouri,2016,State House,2536566.0,35.0,164.0,35.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Missouri,2016,State Senate,1361313.0,33.0,19.0,33.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Missouri,2018,State House,2309868.0,6.0,164.0,6.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2018,State Senate,1245087.0,19.0,19.0,19.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Missouri,2020,State House,2766739.0,1537.0,164.0,1575.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.056
+Missouri,2020,State Senate,1370448.0,46.0,18.0,136.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.003
+Missouri,2022,State House,1875259.0,0.0,163.0,10.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2022,State Senate,1009828.0,0.0,17.0,24.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Missouri,2024,State House,2774012.0,45.0,163.0,,,2024: match pre-2024 inclusive convention,0.002
+Missouri,2024,State Senate,1376437.0,0.0,17.0,,,2024: match pre-2024 inclusive convention,0.0
+Montana,2024,State House,571036.0,298.0,100.0,,,2024: match pre-2024 inclusive convention,0.052
+Montana,2024,State Senate,288979.0,0.0,25.0,,,2024: match pre-2024 inclusive convention,0.0
+Nebraska,2024,State Senate,396736.0,373.0,25.0,,,2024: match pre-2024 inclusive convention,0.094
+Nevada,2024,State House,1346042.0,0.0,42.0,,,2024: match pre-2024 inclusive convention,0.0
+Nevada,2024,State Senate,651129.0,0.0,10.0,,,2024: match pre-2024 inclusive convention,0.0
+New Hampshire,2024,State House,2683798.0,2760.0,203.0,,,2024: match pre-2024 inclusive convention,0.103
+New Hampshire,2024,State Senate,785402.0,570.0,24.0,,,2024: match pre-2024 inclusive convention,0.073
+New Mexico,2006,State House,481883.0,0.0,69.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2008,State House,691067.0,0.0,70.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2008,State Senate,669159.0,0.0,42.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2010,State House,516372.0,0.0,70.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2012,State House,668813.0,187.0,70.0,187.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.028
+New Mexico,2012,State Senate,666084.0,0.0,42.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2014,State House,448316.0,832.0,71.0,832.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.186
+New Mexico,2016,State House,675331.0,0.0,70.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2016,State Senate,670940.0,0.0,42.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2018,State House,627997.0,2865.0,71.0,2865.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.456
+New Mexico,2020,State House,848250.0,0.0,70.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2020,State Senate,863423.0,0.0,42.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2022,State House,633671.0,0.0,70.0,322.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+New Mexico,2024,State House,784224.0,0.0,70.0,,,2024: match pre-2024 inclusive convention,0.0
+New Mexico,2024,State Senate,765959.0,0.0,42.0,,,2024: match pre-2024 inclusive convention,0.0
+New York,2024,State House,7260531.0,30082.0,150.0,,,2024: match pre-2024 inclusive convention,0.414
+New York,2024,State Senate,7438221.0,23133.0,63.0,,,2024: match pre-2024 inclusive convention,0.311
+North Carolina,2024,State House,5318751.0,8056.0,120.0,,,2024: match pre-2024 inclusive convention,0.151
+North Carolina,2024,State Senate,5420947.0,193.0,50.0,,,2024: match pre-2024 inclusive convention,0.004
+North Dakota,2024,State House,273167.0,2275.0,24.0,,,2024: match pre-2024 inclusive convention,0.833
+North Dakota,2024,State Senate,166062.0,1865.0,23.0,,,2024: match pre-2024 inclusive convention,1.123
+Ohio,2006,State House,3807727.0,0.0,99.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2006,State Senate,1856203.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2008,State House,4934980.0,254.0,99.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.005
+Ohio,2008,State Senate,2537875.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2010,State House,3655135.0,13.0,99.0,13.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2010,State Senate,1837268.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2012,State House,4994879.0,97.0,100.0,97.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named 8 + Franklin County amended canvass generic write-ins 89 (HD24), lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Ohio,2012,State Senate,2404190.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2014,State House,2896352.0,49.0,99.0,49.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Ohio,2014,State Senate,1383482.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2016,State House,4845958.0,58.0,99.0,58.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Ohio,2016,State Senate,2462331.0,11.0,16.0,11.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2018,State House,4277289.0,214.0,100.0,214.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.005
+Ohio,2018,State Senate,2179184.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2020,State House,5508685.0,31901.0,100.0,31901.0,R2 conflict: verified filed-candidate count used (JD Nov 29),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.579
+Ohio,2020,State Senate,2855733.0,1950.0,17.0,1950.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.068
+Ohio,2022,State House,3859983.0,0.0,99.0,11153.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2022,State Senate,1924280.0,0.0,17.0,6472.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Ohio,2024,State House,5328818.0,239.0,99.0,,,2024: match pre-2024 inclusive convention,0.004
+Ohio,2024,State Senate,2745477.0,0.0,16.0,,,2024: match pre-2024 inclusive convention,0.0
+Oklahoma,2024,State House,488959.0,0.0,101.0,,,2024: match pre-2024 inclusive convention,0.0
+Oklahoma,2024,State Senate,390329.0,0.0,24.0,,,2024: match pre-2024 inclusive convention,0.0
+Oregon,2024,State House,1977353.0,16101.0,60.0,,,2024: match pre-2024 inclusive convention,0.814
+Oregon,2024,State Senate,1024769.0,5339.0,15.0,,,2024: match pre-2024 inclusive convention,0.521
+Pennsylvania,2006,State House,3974485.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2006,State Senate,1932069.0,3603.0,26.0,3603.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.186
+Pennsylvania,2008,State House,5603061.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2008,State Senate,2772927.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2010,State House,3752652.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2010,State Senate,1900520.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2012,State House,5178021.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2012,State Senate,2594836.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2014,State House,3135389.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2014,State Senate,1620096.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2016,State House,5591982.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2016,State Senate,2724101.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2018,State House,4683359.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2018,State Senate,2410166.0,0.0,25.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2020,State House,6485317.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2020,State Senate,3245699.0,0.0,26.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2022,State House,4947042.0,0.0,203.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2022,State Senate,2663641.0,0.0,26.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Pennsylvania,2024,State House,6309792.0,0.0,203.0,,,2024: match pre-2024 inclusive convention,0.0
+Pennsylvania,2024,State Senate,3154582.0,0.0,25.0,,,2024: match pre-2024 inclusive convention,0.0
+Rhode Island,2024,State House,429909.0,10473.0,75.0,,,2024: match pre-2024 inclusive convention,2.436
+Rhode Island,2024,State Senate,433398.0,10831.0,38.0,,,2024: match pre-2024 inclusive convention,2.499
+South Carolina,2024,State House,2175929.0,19885.0,124.0,,,2024: match pre-2024 inclusive convention,0.914
+South Carolina,2024,State Senate,2226534.0,14630.0,46.0,,,2024: match pre-2024 inclusive convention,0.657
+South Dakota,2024,State House,580573.0,0.0,37.0,,,2024: match pre-2024 inclusive convention,0.0
+South Dakota,2024,State Senate,347685.0,0.0,35.0,,,2024: match pre-2024 inclusive convention,0.0
+Tennessee,2006,State House,1551510.0,25.0,100.0,25.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Tennessee,2006,State Senate,813405.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Tennessee,2008,State House,2106832.0,112.0,100.0,112.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.005
+Tennessee,2008,State Senate,1026657.0,22805.0,17.0,22805.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,2.221
+Tennessee,2010,State House,1426117.0,85.0,100.0,85.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.006
+Tennessee,2010,State Senate,753255.0,294.0,18.0,294.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.039
+Tennessee,2012,State House,2067185.0,3688.0,100.0,3688.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + Shelby county write-ins, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.178
+Tennessee,2012,State Senate,1007107.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Tennessee,2014,State House,1221346.0,5.0,100.0,5.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Tennessee,2014,State Senate,625185.0,38.0,18.0,38.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.006
+Tennessee,2016,State House,2217626.0,1235.0,100.0,1235.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.056
+Tennessee,2016,State Senate,992576.0,1.0,17.0,1.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Tennessee,2018,State House,2102878.0,333.0,100.0,333.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.016
+Tennessee,2018,State Senate,1158516.0,129.0,20.0,129.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; regular-race named 19 + Hamilton SD11 110 (SD2 unexpired-term Higdon 402 excluded), lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.011
+Tennessee,2020,State House,2606873.0,2826.0,100.0,3583.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.108
+Tennessee,2020,State Senate,1316563.0,2414.0,17.0,2414.0,"inclusive rule (JD Nov 29): all published write-ins, certified or not; state named + county write-ins in inspected counties, lower bound",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.183
+Tennessee,2022,State House,1528534.0,804.0,100.0,804.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.053
+Tennessee,2022,State Senate,774684.0,6.0,18.0,6.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Tennessee,2024,State House,2779356.0,282.0,99.0,,,2024: match pre-2024 inclusive convention,0.01
+Tennessee,2024,State Senate,1353545.0,11.0,16.0,,,2024: match pre-2024 inclusive convention,0.001
+Texas,2006,State House,3913396.0,2690.0,151.0,2690.0,R2 verified state named write-in total (county completeness not established),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.069
+Texas,2006,State Senate,2157977.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2008,State House,7110093.0,0.0,150.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2008,State Senate,2997879.0,0.0,15.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2010,State House,4319431.0,357.0,148.0,357.0,R3 complete (declared only) = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.008
+Texas,2010,State Senate,2603976.0,885.0,17.0,885.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.034
+Texas,2012,State House,6794429.0,715.0,151.0,715.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.011
+Texas,2012,State Senate,6935725.0,966.0,32.0,966.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.014
+Texas,2014,State House,4066312.0,165.0,151.0,165.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.004
+Texas,2014,State Senate,2329294.0,0.0,15.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2016,State House,7666558.0,1237.0,151.0,1237.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.016
+Texas,2016,State Senate,3525443.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2018,State House,7748770.0,544.0,151.0,544.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.007
+Texas,2018,State Senate,4415998.0,0.0,17.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2020,State House,10385928.0,0.0,150.0,116.0,R2 verified state named write-in total,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2020,State Senate,5051757.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2022,State House,5051372.0,0.0,149.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2022,State Senate,5470619.0,0.0,31.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Texas,2024,State House,10130239.0,0.0,150.0,,,2024: match pre-2024 inclusive convention,0.0
+Texas,2024,State Senate,4880116.0,0.0,15.0,,,2024: match pre-2024 inclusive convention,0.0
+Utah,2006,State House,539391.0,0.0,75.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2006,State Senate,316607.0,0.0,16.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2008,State House,1050957.0,6.0,76.0,6.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Utah,2008,State Senate,451136.0,0.0,15.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2010,State House,613931.0,1.0,76.0,1.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2010,State Senate,324471.0,0.0,15.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2012,State House,968004.0,0.0,75.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2012,State Senate,507956.0,1.0,17.0,1.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2014,State House,542108.0,66.0,76.0,66.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.012
+Utah,2014,State Senate,264584.0,0.0,14.0,,,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2016,State House,1033740.0,8.0,76.0,8.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.001
+Utah,2016,State Senate,539978.0,11.0,16.0,11.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.002
+Utah,2018,State House,1011859.0,325.0,76.0,325.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.032
+Utah,2018,State Senate,535108.0,382.0,16.0,382.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.071
+Utah,2020,State House,1389660.0,0.0,75.0,188.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2020,State Senate,701020.0,0.0,15.0,2656.0,"R1 official, confirmed by R2",state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2022,State House,974636.0,370.0,76.0,5450.0,R2 verifier reading (incl. nonqualified recorded write-in marks),state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.038
+Utah,2022,State Senate,506015.0,0.0,15.0,213.0,R1: official = Klarner,state certifies only declared write-ins (or convention unclear); county lines may hold uncounted write-ins,0.0
+Utah,2024,State House,1353676.0,0.0,75.0,,,2024: match pre-2024 inclusive convention,0.0
+Utah,2024,State Senate,648614.0,0.0,14.0,,,2024: match pre-2024 inclusive convention,0.0
+Vermont,2024,State House,454994.0,5639.0,109.0,,,2024: match pre-2024 inclusive convention,1.239
+Vermont,2024,State Senate,662047.0,2903.0,16.0,,,2024: match pre-2024 inclusive convention,0.438
+Washington,2024,State House,6999959.0,73469.0,98.0,,,2024: match pre-2024 inclusive convention,1.05
+Washington,2024,State Senate,1873556.0,13754.0,25.0,,,2024: match pre-2024 inclusive convention,0.734
+West Virginia,2024,State House,688370.0,115.0,100.0,,,2024: match pre-2024 inclusive convention,0.017
+West Virginia,2024,State Senate,676280.0,20.0,17.0,,,2024: match pre-2024 inclusive convention,0.003
+Wisconsin,2024,State House,3232915.0,11998.0,99.0,,,2024: match pre-2024 inclusive convention,0.371
+Wisconsin,2024,State Senate,1521649.0,10049.0,16.0,,,2024: match pre-2024 inclusive convention,0.66
+Wyoming,2024,State House,236503.0,9929.0,62.0,,,2024: match pre-2024 inclusive convention,4.198
+Wyoming,2024,State Senate,117143.0,4227.0,15.0,,,2024: match pre-2024 inclusive convention,3.608
