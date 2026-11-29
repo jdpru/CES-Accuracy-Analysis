@@ -328,10 +328,10 @@ Cell-level record of everything below: `notes/benchmark_corrections_log.csv`. Ba
 - JD: run the Klarner verification prompt; then apply its fixes and re-run analysisHQ.Rmd → figuresHQ.ipynb → sensitivity analyses, and tell Matthew and Gabriel.
 - Paper (via Sonnet subagent): the cross-nomination 1% rule, the hybrid-label rule (WA), Nebraska's exclusion, the SC 2012 House exclusion, the updated exclusion count, and a sentence on returns corrected from official sources.
 
-## 12. Klarner verification audit applied (Nov 29; commit 59c9ab7, verifier pass uncommitted)
+## 12. Klarner verification audit applied (Nov 29; commits 59c9ab7 and 7912240)
 Decisions (JD, Nov 28): apply the official values; hybrid-label rule covers "Independent"-type Washington labels only, with below-threshold ones counted as the party they name; AR 2006 Mark Martin R. JD added (Nov 28): change our data only where a finding in real data is verified.
 
-Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, part_A/part_B, input_only, supporting_evidence ledgers). Backups: `_backup_2026-11-29/` beside each file. Cell-level record: `notes/benchmark_corrections_log.csv` (WORKTREE entries).
+Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, part_A/part_B, input_only, supporting_evidence ledgers). Backups: `_backup_2026-11-29/` beside each file. Cell-level record: `notes/benchmark_corrections_log.csv`.
 
 ### Verification standard used
 - A change was applied only when a second independent source agrees with the official value. 1,591 of 1,608 inserted rows have exactly the same votes and party in Klarner's SLER. The 4 that Klarner lists under a different name form (Conroy IL HD46, O'Donnell MD 29C ×2, Cobb-Hunter SC HD66) were matched by hand.
@@ -352,7 +352,7 @@ Source: `notes/agent_outputs/klarner_verify_2026-11-28/` (the agent's README, pa
 ### Oregon 2008 Senate: no change (correction to the Nov 28 recommendation)
 - The seven D+R "cross-nominations" were write-in wins in the other party's primary. The official November abstract and ORESTAR print one party for each (`supporting_evidence/or_nominations/findings.md`). Our rule looks at the November returns, so they are not cross-nominees there.
 
-### Independent verifier results (Nov 29; applied, uncommitted)
+### Independent verifier results (Nov 29; commit 7912240)
 Output: `notes/agent_outputs/legislative_returns_verification_2026-11-29/` (README and five CSVs). Backups: `_backup_2026-11-29b/`.
 - Spot check: 72 of 77 applied changes confirmed exactly; the other 5 are conventions or the Stransky district below. Of the 127 removals, 108 confirmed outright; the 19 flags are 16 Oklahoma unopposed winners (our removed counts were the previous election's; correct to remove), one Colorado write-in (Blanchard 14; correct to exclude as a nominee), and Magaña (OR 2006 SD8) and Weidner (SD 2006 SD26), which are in our file under corrected spellings (the verifier did not have the full file).
 - The 10 pending rows are confirmed. Alaska 2022 uses the official raw first-choice count after the recount, the same measure as every other Alaska 2022 row (the RCV Round 1 report differs slightly by definition).
