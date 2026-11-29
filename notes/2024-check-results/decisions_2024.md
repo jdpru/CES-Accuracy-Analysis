@@ -66,6 +66,10 @@ These supersede rounds 1 and 2 where they differ. JD accepted the recommendation
     - Respondents recoded: 2010 1,403; 2012 2,067; 2014 3,872; 2016 3,105; 2018 3,134; 2020 2,499; 2022 2,714; 2024 1,971.
     - CES-weighted national error, 2024: +32.69 → +23.92 (97.2% → 88.4%).
   - **Test:** a full run in a separate worktree at main ddb3adb plus this change. All 176 other national unweighted and CES-weighted rows are identical. The committed input tables were not regenerated (JD will re-run).
+- **Knock-ons of the write-in rows added on main (6074cf0, 43b49cb), JD Nov 29, 2026:**
+  - **Skip reasons:** five "Not excluded" reasons now cite the D–R margin on the returns with write-ins. CT 2008 House 26.06 → 26.01; NY 2014 House 9.10 → 9.08; NY 2014 Senate 5.76 → 5.74; NY 2016 Senate 10.13 → 10.12; NY 2018 Senate 18.07 → 18.03. That is 10 cells, CANDIDATE and PARTY rows. A recheck of every cross-nominee skip row against the rule table found 0 problems. Diff: `round3_official_docs/applied/skip_margin_refresh_2026-11-29.csv`. Backup: `data/misc./_backup_2026-11-29/`.
+  - **`sensitivity_analyses/state_leg_uncontested/run.py`:** drops the chamber-wide "All districts (write-in and scattering votes)" rows before counting districts. They are matched by label, because VT, MA and AK named districts also have no district number (1,415 real contests in 2006–2023).
+  - **Labels:** the 330 chamber-wide write-in rows in the 2006–2023 file now have party_simplified "Write-In", like the 219 named write-ins in that file and the 2024 file's write-in rows. They had "Other". Both labels are counted as Other, so every chamber share is identical, and readxl column types are unchanged. Diff: `round3_official_docs/applied/writein_label_2026-11-29.csv`. Backup: `data/Benchmarks/Election Returns/_backup_2026-11-29/`.
 
 ## JD's answers, round 2 (2026-11-27)
 

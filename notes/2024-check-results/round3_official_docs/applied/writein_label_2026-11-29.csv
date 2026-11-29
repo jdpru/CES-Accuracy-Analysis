@@ -1,0 +1,331 @@
+row,state,election_date,office,party_simplified_before,after
+362,Alabama,2006-11-07,State House,Other,Write-In
+790,Alabama,2014-11-04,State Senate,Other,Write-In
+941,Alabama,2014-11-04,State House,Other,Write-In
+1106,Alabama,2018-11-06,State House,Other,Write-In
+1162,Alabama,2018-11-06,State Senate,Other,Write-In
+1348,Alabama,2022-11-08,State House,Other,Write-In
+1407,Alabama,2022-11-08,State Senate,Other,Write-In
+1494,Alaska,2006-11-07,State House,Other,Write-In
+1520,Alaska,2006-11-07,State Senate,Other,Write-In
+1595,Alaska,2008-11-04,State House,Other,Write-In
+1613,Alaska,2008-11-04,State Senate,Other,Write-In
+1686,Alaska,2010-11-02,State House,Other,Write-In
+1708,Alaska,2010-11-02,State Senate,Other,Write-In
+1778,Alaska,2012-11-06,State House,Other,Write-In
+1814,Alaska,2012-11-06,State Senate,Other,Write-In
+1892,Alaska,2014-11-04,State House,Other,Write-In
+1922,Alaska,2014-11-04,State Senate,Other,Write-In
+1999,Alaska,2016-11-08,State House,Other,Write-In
+2016,Alaska,2016-11-08,State Senate,Other,Write-In
+2103,Alaska,2018-11-06,State House,Other,Write-In
+2121,Alaska,2018-11-06,State Senate,Other,Write-In
+2217,Alaska,2020-11-03,State House,Other,Write-In
+2251,Alaska,2020-11-03,State Senate,Other,Write-In
+2351,Alaska,2022-11-08,State House,Other,Write-In
+2400,Alaska,2022-11-08,State Senate,Other,Write-In
+2941,Arizona,2010-11-02,State House,Other,Write-In
+3001,Arizona,2010-11-02,State Senate,Other,Write-In
+3111,Arizona,2012-11-06,State House,Other,Write-In
+3164,Arizona,2012-11-06,State Senate,Other,Write-In
+3270,Arizona,2014-11-04,State House,Other,Write-In
+3327,Arizona,2014-11-04,State Senate,Other,Write-In
+3419,Arizona,2016-11-08,State House,Other,Write-In
+3468,Arizona,2016-11-08,State Senate,Other,Write-In
+3571,Arizona,2018-11-06,State House,Other,Write-In
+3631,Arizona,2018-11-06,State Senate,Other,Write-In
+3897,Arizona,2022-11-08,State House,Other,Write-In
+3969,Arizona,2022-11-08,State Senate,Other,Write-In
+5540,California,2006-11-07,State House,Other,Write-In
+5594,California,2006-11-07,State Senate,Other,Write-In
+5771,California,2008-11-04,State House,Other,Write-In
+5818,California,2008-11-04,State Senate,Other,Write-In
+6025,California,2010-11-02,State House,Other,Write-In
+6073,California,2010-11-02,State Senate,Other,Write-In
+7537,Colorado,2006-11-07,State House,Other,Write-In
+7703,Colorado,2008-11-04,State House,Other,Write-In
+7929,Colorado,2010-11-02,State Senate,Other,Write-In
+9937,Connecticut,2008-11-04,State House,Other,Write-In
+10034,Connecticut,2008-11-04,State Senate,Other,Write-In
+10410,Connecticut,2010-11-02,State House,Other,Write-In
+10507,Connecticut,2010-11-02,State Senate,Other,Write-In
+10887,Connecticut,2012-11-06,State House,Other,Write-In
+10998,Connecticut,2012-11-06,State Senate,Other,Write-In
+11532,Connecticut,2014-11-04,State Senate,Other,Write-In
+11953,Connecticut,2016-11-08,State House,Other,Write-In
+12071,Connecticut,2016-11-08,State Senate,Other,Write-In
+13864,Delaware,2016-11-08,State House,Other,Write-In
+13883,Delaware,2016-11-08,State Senate,Other,Write-In
+13959,Delaware,2018-11-06,State House,Other,Write-In
+15212,Florida,2014-11-04,State House,Other,Write-In
+15236,Florida,2014-11-04,State Senate,Other,Write-In
+15453,Florida,2016-11-08,State Senate,Other,Write-In
+15676,Florida,2018-11-06,State House,Other,Write-In
+15721,Florida,2018-11-06,State Senate,Other,Write-In
+15976,Florida,2020-11-03,State House,Other,Write-In
+16028,Florida,2020-11-03,State Senate,Other,Write-In
+16868,Georgia,2008-11-04,State House,Other,Write-In
+16943,Georgia,2008-11-04,State Senate,Other,Write-In
+17193,Georgia,2010-11-02,State House,Other,Write-In
+17271,Georgia,2010-11-02,State Senate,Other,Write-In
+20402,Idaho,2006-11-07,State House,Other,Write-In
+20581,Idaho,2008-11-04,State House,Other,Write-In
+20761,Idaho,2010-11-02,State House,Other,Write-In
+20954,Idaho,2012-11-06,State House,Other,Write-In
+21149,Idaho,2014-11-04,State House,Other,Write-In
+21324,Idaho,2016-11-08,State House,Other,Write-In
+21383,Idaho,2016-11-08,State Senate,Other,Write-In
+21502,Idaho,2018-11-06,State House,Other,Write-In
+21564,Idaho,2018-11-06,State Senate,Other,Write-In
+21685,Idaho,2020-11-03,State House,Other,Write-In
+23166,Illinois,2014-11-04,State House,Other,Write-In
+23436,Illinois,2016-11-08,State House,Other,Write-In
+23633,Illinois,2018-11-06,State House,Other,Write-In
+23697,Illinois,2018-11-06,State Senate,Other,Write-In
+24248,Illinois,2022-11-08,State Senate,Other,Write-In
+24664,Indiana,2008-11-04,State House,Other,Write-In
+24916,Indiana,2010-11-02,State House,Other,Write-In
+25153,Indiana,2012-11-06,State House,Other,Write-In
+25592,Indiana,2016-11-08,State House,Other,Write-In
+25639,Indiana,2016-11-08,State Senate,Other,Write-In
+26472,Iowa,2006-11-07,State House,Other,Write-In
+26515,Iowa,2006-11-07,State Senate,Other,Write-In
+26696,Iowa,2008-11-04,State House,Other,Write-In
+26744,Iowa,2008-11-04,State Senate,Other,Write-In
+26930,Iowa,2010-11-02,State House,Other,Write-In
+26975,Iowa,2010-11-02,State Senate,Other,Write-In
+27150,Iowa,2012-11-06,State House,Other,Write-In
+27199,Iowa,2012-11-06,State Senate,Other,Write-In
+27369,Iowa,2014-11-04,State House,Other,Write-In
+27412,Iowa,2014-11-04,State Senate,Other,Write-In
+27599,Iowa,2016-11-08,State House,Other,Write-In
+27651,Iowa,2016-11-08,State Senate,Other,Write-In
+27851,Iowa,2018-11-06,State House,Other,Write-In
+27902,Iowa,2018-11-06,State Senate,Other,Write-In
+28091,Iowa,2020-11-03,State House,Other,Write-In
+28137,Iowa,2020-11-03,State Senate,Other,Write-In
+28321,Iowa,2022-11-08,State House,Other,Write-In
+28387,Iowa,2022-11-08,State Senate,Other,Write-In
+30368,Kansas,2020-11-03,State House,Other,Write-In
+31336,Kentucky,2012-11-06,State House,Other,Write-In
+31937,Kentucky,2018-11-06,State House,Other,Write-In
+31975,Kentucky,2018-11-06,State Senate,Other,Write-In
+32168,Kentucky,2020-11-03,State House,Other,Write-In
+32204,Kentucky,2020-11-03,State Senate,Other,Write-In
+33046,Maine,2006-11-07,State House,Other,Write-In
+33420,Maine,2008-11-04,State House,Other,Write-In
+33497,Maine,2008-11-04,State Senate,Other,Write-In
+33815,Maine,2010-11-02,State House,Other,Write-In
+34194,Maine,2012-11-06,State House,Other,Write-In
+34268,Maine,2012-11-06,State Senate,Other,Write-In
+34572,Maine,2014-11-04,State House,Other,Write-In
+35427,Maine,2018-11-06,State Senate,Other,Write-In
+35814,Maine,2020-11-03,State Senate,Other,Write-In
+36220,Maine,2022-11-08,State Senate,Other,Write-In
+36475,Maryland,2006-11-07,State House,Other,Write-In
+36556,Maryland,2006-11-07,State Senate,Other,Write-In
+36815,Maryland,2010-11-02,State House,Other,Write-In
+36891,Maryland,2010-11-02,State Senate,Other,Write-In
+37132,Maryland,2014-11-04,State House,Other,Write-In
+37211,Maryland,2014-11-04,State Senate,Other,Write-In
+37459,Maryland,2018-11-06,State House,Other,Write-In
+37549,Maryland,2018-11-06,State Senate,Other,Write-In
+37772,Maryland,2022-11-08,State House,Other,Write-In
+37853,Maryland,2022-11-08,State Senate,Other,Write-In
+38080,Massachusetts,2006-11-07,State House,Other,Write-In
+38137,Massachusetts,2006-11-07,State Senate,Other,Write-In
+38344,Massachusetts,2008-11-04,State House,Other,Write-In
+38395,Massachusetts,2008-11-04,State Senate,Other,Write-In
+38672,Massachusetts,2010-11-02,State House,Other,Write-In
+38743,Massachusetts,2010-11-02,State Senate,Other,Write-In
+38972,Massachusetts,2012-11-06,State House,Other,Write-In
+39028,Massachusetts,2012-11-06,State Senate,Other,Write-In
+39278,Massachusetts,2014-11-04,State House,Other,Write-In
+39341,Massachusetts,2014-11-04,State Senate,Other,Write-In
+39552,Massachusetts,2016-11-08,State House,Other,Write-In
+39609,Massachusetts,2016-11-08,State Senate,Other,Write-In
+39838,Massachusetts,2018-11-06,State House,Other,Write-In
+39901,Massachusetts,2018-11-06,State Senate,Other,Write-In
+40121,Massachusetts,2020-11-03,State House,Other,Write-In
+40172,Massachusetts,2020-11-03,State Senate,Other,Write-In
+40402,Massachusetts,2022-11-08,State House,Other,Write-In
+40470,Massachusetts,2022-11-08,State Senate,Other,Write-In
+40816,Michigan,2006-11-07,State Senate,Other,Write-In
+41088,Michigan,2008-11-04,State House,Other,Write-In
+41435,Michigan,2010-11-02,State House,Other,Write-In
+41697,Michigan,2012-11-06,State House,Other,Write-In
+42008,Michigan,2014-11-04,State House,Other,Write-In
+42011,Michigan,2014-11-04,State Senate,Other,Write-In
+42543,Michigan,2018-11-06,State House,Other,Write-In
+42650,Michigan,2018-11-06,State Senate,Other,Write-In
+43166,Michigan,2022-11-08,State House,Other,Write-In
+43259,Michigan,2022-11-08,State Senate,Other,Write-In
+43983,Minnesota,2010-11-02,State House,Other,Write-In
+44126,Minnesota,2010-11-02,State Senate,Other,Write-In
+44404,Minnesota,2012-11-06,State House,Other,Write-In
+44538,Minnesota,2012-11-06,State Senate,Other,Write-In
+44819,Minnesota,2014-11-04,State House,Other,Write-In
+45085,Minnesota,2016-11-08,State House,Other,Write-In
+45223,Minnesota,2016-11-08,State Senate,Other,Write-In
+45503,Minnesota,2018-11-06,State House,Other,Write-In
+45794,Minnesota,2020-11-03,State House,Other,Write-In
+45943,Minnesota,2020-11-03,State Senate,Other,Write-In
+46220,Minnesota,2022-11-08,State House,Other,Write-In
+46361,Minnesota,2022-11-08,State Senate,Other,Write-In
+47989,Missouri,2006-11-07,State House,Other,Write-In
+48305,Missouri,2008-11-04,State House,Other,Write-In
+48338,Missouri,2008-11-04,State Senate,Other,Write-In
+48927,Missouri,2012-11-06,State House,Other,Write-In
+49213,Missouri,2014-11-04,State House,Other,Write-In
+49239,Missouri,2014-11-04,State Senate,Other,Write-In
+49515,Missouri,2016-11-08,State House,Other,Write-In
+49552,Missouri,2016-11-08,State Senate,Other,Write-In
+49863,Missouri,2018-11-06,State House,Other,Write-In
+49903,Missouri,2018-11-06,State Senate,Other,Write-In
+50184,Missouri,2020-11-03,State House,Other,Write-In
+50223,Missouri,2020-11-03,State Senate,Other,Write-In
+50708,Montana,2006-11-07,State House,Other,Write-In
+51186,Montana,2010-11-02,State House,Other,Write-In
+51234,Montana,2010-11-02,State Senate,Other,Write-In
+51427,Montana,2012-11-06,State House,Other,Write-In
+51671,Montana,2014-11-04,State House,Other,Write-In
+51956,Montana,2016-11-08,State Senate,Other,Write-In
+55805,New Hampshire,2008-11-04,State House,Other,Write-In
+56605,New Hampshire,2010-11-02,State House,Other,Write-In
+56654,New Hampshire,2010-11-02,State Senate,Other,Write-In
+58170,New Hampshire,2014-11-04,State House,Other,Write-In
+58932,New Hampshire,2016-11-08,State House,Other,Write-In
+60576,New Hampshire,2020-11-03,State House,Other,Write-In
+60625,New Hampshire,2020-11-03,State Senate,Other,Write-In
+61421,New Hampshire,2022-11-08,State House,Other,Write-In
+61469,New Hampshire,2022-11-08,State Senate,Other,Write-In
+64301,New Mexico,2014-11-04,State House,Other,Write-In
+64576,New Mexico,2018-11-06,State House,Other,Write-In
+67374,New York,2010-11-02,State House,Other,Write-In
+68999,New York,2014-11-04,State House,Other,Write-In
+69006,New York,2014-11-04,State Senate,Other,Write-In
+69977,New York,2016-11-08,State Senate,Other,Write-In
+70647,New York,2018-11-06,State House,Other,Write-In
+70975,New York,2018-11-06,State Senate,Other,Write-In
+71507,New York,2020-11-03,State House,Other,Write-In
+72189,New York,2022-11-08,State House,Other,Write-In
+72842,North Carolina,2008-11-04,State House,Other,Write-In
+72935,North Carolina,2008-11-04,State Senate,Other,Write-In
+73430,North Carolina,2012-11-06,State House,Other,Write-In
+73977,North Carolina,2016-11-08,State House,Other,Write-In
+74346,North Carolina,2018-11-06,State House,Other,Write-In
+74722,North Carolina,2020-11-03,State House,Other,Write-In
+75159,North Carolina,2022-11-08,State Senate,Other,Write-In
+76277,North Dakota,2018-11-06,State House,Other,Write-In
+76328,North Dakota,2018-11-06,State Senate,Other,Write-In
+76420,North Dakota,2020-11-03,State House,Other,Write-In
+76460,North Dakota,2020-11-03,State Senate,Other,Write-In
+76559,North Dakota,2022-11-08,State House,Other,Write-In
+76611,North Dakota,2022-11-08,State Senate,Other,Write-In
+77649,Ohio,2012-11-06,State House,Other,Write-In
+78344,Ohio,2018-11-06,State House,Other,Write-In
+80217,Oregon,2006-11-07,State House,Other,Write-In
+80253,Oregon,2006-11-07,State Senate,Other,Write-In
+80365,Oregon,2008-11-04,State House,Other,Write-In
+80390,Oregon,2008-11-04,State Senate,Other,Write-In
+80553,Oregon,2010-11-02,State Senate,Other,Write-In
+81400,Oregon,2020-11-03,State Senate,Other,Write-In
+81993,Pennsylvania,2006-11-07,State Senate,Other,Write-In
+85933,Rhode Island,2010-11-02,State House,Other,Write-In
+86011,Rhode Island,2010-11-02,State Senate,Other,Write-In
+86139,Rhode Island,2012-11-06,State House,Other,Write-In
+86207,Rhode Island,2012-11-06,State Senate,Other,Write-In
+86326,Rhode Island,2014-11-04,State House,Other,Write-In
+86386,Rhode Island,2014-11-04,State Senate,Other,Write-In
+86514,Rhode Island,2016-11-08,State House,Other,Write-In
+86571,Rhode Island,2016-11-08,State Senate,Other,Write-In
+86703,Rhode Island,2018-11-06,State House,Other,Write-In
+86772,Rhode Island,2018-11-06,State Senate,Other,Write-In
+86891,Rhode Island,2020-11-03,State House,Other,Write-In
+86953,Rhode Island,2020-11-03,State Senate,Other,Write-In
+87107,Rhode Island,2022-11-08,State House,Other,Write-In
+87189,Rhode Island,2022-11-08,State Senate,Other,Write-In
+87363,South Carolina,2006-11-07,State House,Other,Write-In
+87529,South Carolina,2008-11-04,State House,Other,Write-In
+87597,South Carolina,2008-11-04,State Senate,Other,Write-In
+87792,South Carolina,2010-11-02,State House,Other,Write-In
+88042,South Carolina,2012-11-06,State Senate,Other,Write-In
+88215,South Carolina,2014-11-04,State House,Other,Write-In
+88386,South Carolina,2016-11-08,State House,Other,Write-In
+88442,South Carolina,2016-11-08,State Senate,Other,Write-In
+88633,South Carolina,2018-11-06,State House,Other,Write-In
+88841,South Carolina,2020-11-03,State House,Other,Write-In
+88920,South Carolina,2020-11-03,State Senate,Other,Write-In
+89110,South Carolina,2022-11-08,State House,Other,Write-In
+91014,Tennessee,2006-11-07,State House,Other,Write-In
+91189,Tennessee,2008-11-04,State House,Other,Write-In
+91218,Tennessee,2008-11-04,State Senate,Other,Write-In
+91403,Tennessee,2010-11-02,State House,Other,Write-In
+91435,Tennessee,2010-11-02,State Senate,Other,Write-In
+91600,Tennessee,2012-11-06,State House,Other,Write-In
+91779,Tennessee,2014-11-04,State House,Other,Write-In
+91812,Tennessee,2014-11-04,State Senate,Other,Write-In
+91980,Tennessee,2016-11-08,State House,Other,Write-In
+92003,Tennessee,2016-11-08,State Senate,Other,Write-In
+92220,Tennessee,2018-11-06,State House,Other,Write-In
+92256,Tennessee,2018-11-06,State Senate,Other,Write-In
+92416,Tennessee,2020-11-03,State House,Other,Write-In
+92445,Tennessee,2020-11-03,State Senate,Other,Write-In
+92611,Tennessee,2022-11-08,State House,Other,Write-In
+92640,Tennessee,2022-11-08,State Senate,Other,Write-In
+92968,Texas,2006-11-07,State House,Other,Write-In
+93608,Texas,2010-11-04,State House,Other,Write-In
+93641,Texas,2010-11-04,State Senate,Other,Write-In
+93895,Texas,2012-11-06,State House,Other,Write-In
+93955,Texas,2012-11-06,State Senate,Other,Write-In
+94211,Texas,2014-11-04,State House,Other,Write-In
+94487,Texas,2016-11-08,State House,Other,Write-In
+94797,Texas,2018-11-06,State House,Other,Write-In
+95981,Utah,2008-11-04,State House,Other,Write-In
+96181,Utah,2010-11-02,State House,Other,Write-In
+96401,Utah,2012-11-06,State Senate,Other,Write-In
+96556,Utah,2014-11-04,State House,Other,Write-In
+96722,Utah,2016-11-08,State House,Other,Write-In
+96752,Utah,2016-11-08,State Senate,Other,Write-In
+96926,Utah,2018-11-06,State House,Other,Write-In
+96961,Utah,2018-11-06,State Senate,Other,Write-In
+97302,Utah,2022-11-08,State House,Other,Write-In
+104019,Washington,2020-11-03,State House,Other,Write-In
+104249,Washington,2022-11-08,State House,Other,Write-In
+104298,Washington,2022-11-08,State Senate,Other,Write-In
+106503,Wisconsin,2006-11-07,State House,Other,Write-In
+106536,Wisconsin,2006-11-07,State Senate,Other,Write-In
+106715,Wisconsin,2008-11-04,State House,Other,Write-In
+106741,Wisconsin,2008-11-04,State Senate,Other,Write-In
+106943,Wisconsin,2010-11-02,State House,Other,Write-In
+106979,Wisconsin,2010-11-02,State Senate,Other,Write-In
+107167,Wisconsin,2012-11-06,State House,Other,Write-In
+107196,Wisconsin,2012-11-06,State Senate,Other,Write-In
+107362,Wisconsin,2014-11-04,State House,Other,Write-In
+107395,Wisconsin,2014-11-04,State Senate,Other,Write-In
+107561,Wisconsin,2016-11-08,State House,Other,Write-In
+107587,Wisconsin,2016-11-08,State Senate,Other,Write-In
+107773,Wisconsin,2018-11-06,State House,Other,Write-In
+107808,Wisconsin,2018-11-06,State Senate,Other,Write-In
+108019,Wisconsin,2020-11-03,State House,Other,Write-In
+108053,Wisconsin,2020-11-03,State Senate,Other,Write-In
+108263,Wisconsin,2022-11-08,State House,Other,Write-In
+108295,Wisconsin,2022-11-08,State Senate,Other,Write-In
+108504,Wyoming,2008-11-04,State House,Other,Write-In
+108526,Wyoming,2008-11-04,State Senate,Other,Write-In
+108619,Wyoming,2010-11-02,State House,Other,Write-In
+108642,Wyoming,2010-11-02,State Senate,Other,Write-In
+108730,Wyoming,2012-11-06,State House,Other,Write-In
+108751,Wyoming,2012-11-06,State Senate,Other,Write-In
+108840,Wyoming,2014-11-04,State House,Other,Write-In
+108863,Wyoming,2014-11-04,State Senate,Other,Write-In
+108974,Wyoming,2016-11-08,State House,Other,Write-In
+109002,Wyoming,2016-11-08,State Senate,Other,Write-In
+109094,Wyoming,2018-11-06,State House,Other,Write-In
+109120,Wyoming,2018-11-06,State Senate,Other,Write-In
+109207,Wyoming,2020-11-03,State House,Other,Write-In
+109229,Wyoming,2020-11-03,State Senate,Other,Write-In
+109330,Wyoming,2022-11-08,State House,Other,Write-In
+109359,Wyoming,2022-11-08,State Senate,Other,Write-In
+109364,Michigan,2006-11-07,State House,Other,Write-In
+109369,Connecticut,2014-11-04,State House,Other,Write-In

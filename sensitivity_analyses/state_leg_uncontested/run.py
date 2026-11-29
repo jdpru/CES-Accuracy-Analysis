@@ -30,6 +30,10 @@ leg = pd.concat([pd.read_excel(RET / "State_Legislative_and_Constitutional_Offic
                 ignore_index=True)
 leg = leg[leg.office.isin(["State House", "State Senate"])].copy()
 leg = leg[(leg.special_election.fillna(False) != True) & (leg.concurrent_special.fillna(False) != True)]
+# Chamber-wide write-in and scattering rows (one per chamber-year, no district) are not a
+# contest; keep them out of the district counts. Matched by label, because VT, MA and AK
+# districts are named and also have no district number.
+leg = leg[leg.office_district.astype(str) != "All districts (write-in and scattering votes)"]
 leg["Year"] = pd.to_datetime(leg.election_date).dt.year
 leg = leg[leg.Year % 2 == 0]
 leg["State"] = leg.state.str.upper()
