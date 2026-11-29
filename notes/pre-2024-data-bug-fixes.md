@@ -388,3 +388,12 @@ Output: `notes/agent_outputs/legislative_returns_verification_2026-11-29/` (READ
 - Arizona county follow-up (Nov 29): the official county results for the missing portions add Santa Cruz 2010 (Senate 14, House 22) and Navajo 2014 (Senate 145, House 353). The official Graham, Yuma, Cochise and Greenlee county files print no write-in figure, so AZ 2010–2014 stay lower bounds of what is published. File: `notes/verify_writeins_2026-11-29/az_county_followup/`.
 - Per-row basis and source URLs: `notes/verify_writeins_2026-11-29/writein_apply_plan.csv`. Round 1–3 agent outputs are in the same folder.
 - Turnout is not affected: it comes from the VEP file, not from these returns.
+
+### Off-date specials added to the removal list (Nov 29)
+- The independent audit (`notes/agent_outputs/returns_audit_2026-11-29/`) found special elections held on other dates but recorded as the November general. Under the Nov 27 rule (exclude non-November specials), 22 rows were added to `mixed_in_special_election_candidates.xlsx` (101 → 123 rows; every key matches exactly one row):
+  - CA 2020 SD28: May 12, 2020 special general; confirmed on the SOS canvass page (Melendez 105,940, Romero 85,311).
+  - TX 2018 SD19: July 31, 2018 special; confirmed on the SOS page (8 candidates, 26,207).
+  - FL 2018 SD31 (April 10), OK 2018 SD27 (Feb 13), WI 2018 SD10 (Jan 16), PA 2020 SD48 and PA 2022 SD5: each row's own official source URL is the state's special-election page. These pages could not be fetched from here.
+- Still being verified: TX 2018 SD6, MO 2018 SD17 and TN 2018 SD14. The prompt also asks whether a regular November contest existed in each of the removed seats; CA 2020 SD28 and PA 2020 SD48 probably had one, and it is missing from our file.
+- Verification prompt for these and the other audit findings: `notes/agent_outputs/returns_audit_2026-11-29/followup/`.
+- Same-day specials (about 38 used Senate chamber-years): 37 are the only contest in their district, so they stay in under the Nov 27 rule (include November specials in seats with no regular race). Seven share a district with a regular contest and are in the verification prompt.
