@@ -441,3 +441,24 @@ Source: `notes/agent_outputs/contest_verification_2026-11-29/`. Every figure was
     - **A.J. Cooper, 2018 LD15 Position 2:** ours had 5,748; the SoS export prints 13,202. That moves the 2018 House D share up by about 0.1 point.
     - **Recounts:** 2008 LD6 Position 2 and LD44 Position 2, 2010 LD25 Position 2, the 2010 LD41 Senate seat, and 2010 LD42 Position 2 now use the official recount or amended certification, a change of 1–50 votes per candidate. Spokane 2006 LD6 is left as is, because the county's recount labels conflict.
   - Evidence: `notes/verify_writeins_2026-11-29/wa_remaining_years/`.
+
+## 13. Attorney General and Secretary of State, 2006–2022 (Nov 30; commit ac24166)
+Source: `notes/agent_outputs/ag_sos_verification_2026-11-30/` (README, comparison, official results, write-ins, second-read audit). All 357 contests were read from official certified canvasses; every non-match and a 10% sample of matches were re-read by a second worker. Script: `apply_ag_sos.py` there. Backup: `_backup_2026-11-30b/`.
+- **Large errors fixed:**
+  - IL 2014 AG and SoS: our counts were wrong and reversed both winners. Now Madigan 2,142,558 / Schimpf 1,360,763 / Koyl (L) 99,903 and White 2,374,849 / Webster 1,134,452 / Michel (L) 104,498.
+  - UT 2008 AG: Shurtleff (R) was coded Democrat and Hill (D) Libertarian. D share 69.3 → 26.6.
+  - MD 2010 and 2014 AG: our counts were the Election Day column only; now the all-methods totals.
+  - KS 2010 SoS: Langseth 139,896 → 13,896.
+  - OH 2010 AG: Owens is Constitution, not Democrat (D −3.4).
+  - WA 2022 SoS: the 129,933 labeled Brad Klippert (R) is the canvass's undifferentiated WRITE-IN total; recoded as write-ins (R −4.4).
+  - OK 2010 AG: removed Prawdzienski 35,665 (a Lieutenant Governor candidate) and a duplicate 100-vote Pruitt row.
+  - LA 2018 SoS (skipped): added the two missing finalists, Ardoin 298,657 and Collins-Greenup 289,097.
+- **Small corrections** to the final amended or recounted canvass: AR 2018 AG and SoS, AR 2022 AG (signed declarations), ID 2018 SoS Humble (transposed digits), IL 2006 AG and SoS, IN 2018 SoS, IN 2020 AG, NC 2016 AG and SoS, NY 2010 AG (amended return; scattering 1,159), OH 2018 AG and SoS, WV 2012 SoS, WI 2006 SoS. Labels only: IA 2014 Highland, UT 2014 Hansen (Constitution), NY 2014 WEP (Women's Equality).
+- **Write-ins:** 123 contests get a write-in row (209,753 votes): the published write-in total minus write-in rows already in the file. Most of the rest publish no write-in figure.
+- **Effect:** 67 contests move by 0.05 point or more, 15 by 0.5 or more.
+- **Not changed:**
+  - KS 2018 AG and SoS: the archived Nov 30 official PDF equals ours; the PDF now at the same address prints revised totals (up to 792 votes lower), with no stated cause.
+  - ID 2022 SoS Gaylord: two official publications disagree (2,753 vs 2,778); ours is 2,753.
+  - Rows with blank votes for people not on the November ballot (e.g. IL 2022 SoS Jesse White, ID 2022 AG Scanlin): no numeric effect; they bear on the CES-side skip check.
+  - Guam and Northern Mariana Islands AG contests (not in the analysis).
+- **Open, needs a decision:** VT SoS 2012 and 2016. Condos was the Democratic and Republican nominee (2016 ballot: Democratic/Republican; 2012 sample ballot Dem/Prog/WF/Rep) with 87–90% of the vote, so the party comparison is ambiguous. Our rows label him Democrat only and the contests are not skipped.
