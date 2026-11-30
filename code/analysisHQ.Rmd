@@ -166,7 +166,7 @@ special_candidates_to_remove <- read_excel("data/misc./mixed_in_special_election
 State_legislative_0623 <- State_legislative_0623_raw %>%
   anti_join(
     special_candidates_to_remove,
-    by = c("office_district", "candidate", "year")
+    by = c("state", "office_district", "candidate", "year")
   ) %>%
   select(-year)
 

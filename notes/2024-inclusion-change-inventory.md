@@ -162,7 +162,7 @@ A read-only survey of analysisHQ.Rmd and its utilities, CODEBOOK.xlsm, data/misc
 |---|---|
 | `ces_weighting_stage_variables.csv` | 19 rows (from the guide). The pipeline errors if they are missing. |
 | `skip_conditions_final.xlsx` | DC Senate. Legislatures with no 2024 general (verify: AL, LA, MD, MS, NJ, VA; MI and MN senates). NE unicameral. NY state senate fusion. AG/SoS not up or appointed, if the CES asked. Any CES questionnaire errors. Use `ST_REP_*`. |
-| `mixed_in_special_election_candidates.xlsx` | Audit the 2024 Ballotpedia pull for mislabeled specials. The key has no state column, so watch for cross-state collisions. |
+| `mixed_in_special_election_candidates.xlsx` | Audit the 2024 Ballotpedia pull for mislabeled specials. Since Nov 29, 2026 the removal key includes state (state, office_district, candidate, year), so every entry needs its state filled in; an entry with a blank state removes nothing. |
 | `candidate_benchmark_overrides`, `modal_exceptions` | ME and VT Senate. Any other statewide race where Other is the top vote-getter. |
 | `candidate_name_crosswalk` (AHQ:1140–1184) | Repeat the within-contest duplicate-name audit. |
 | `CES_Reported_Errors.xlsx` | Any RMSEs the 2024 guide reports. |
