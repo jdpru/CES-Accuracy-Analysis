@@ -1,0 +1,49 @@
+year,chamber,district,candidate,statewide_votes,county_candidate_sum,difference,counties,missing_county_candidate_lines,statewide_source_url
+2014,State Senator,6,Michael Baumgartner,28309,28309,0,Spokane,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,6,Rich Cowan,20949,20949,0,Spokane,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,7,Brian Dansel,32702,32702,0,Ferry; Okanogan; Pend Oreille; Spokane; Stevens,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,7,Tony Booth,12612,12612,0,Ferry; Okanogan; Pend Oreille; Spokane; Stevens,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,8,Sharon Brown,30552,30552,0,Benton,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,8,Doug McKinley,10649,10649,0,Benton,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,13,Judith (Judy) Warnick,30751,30751,0,Grant; Kittitas; Lincoln; Yakima,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,13,Mohammad Said,4868,4868,0,Grant; Kittitas; Lincoln; Yakima,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,15,Jim Honeyford,16794,16794,0,Yakima,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,15,Gabriel Munoz,6288,6288,0,Yakima,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,21,Marko Liias,20227,20227,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,21,Dan Matthews,16871,16871,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,26,Jan Angel,29077,29077,0,Kitsap; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,26,Judy Arbogast,20414,20414,0,Kitsap; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,28,Steve O'Ban,20945,20945,0,Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,28,Tami Green,17503,17503,0,Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,29,Steve Conway,13071,13071,0,Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,29,Terry Harder,9277,9277,0,Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,30,Mark Miloscia,17266,17266,0,King; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,30,Shari Song,13790,13790,0,King; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,31,Pam Roach,21226,21226,0,King; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,31,Cathy Dahlquist,18324,18324,0,King; Pierce,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,32,Maralyn Chase,29560,29560,0,King; Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,32,Robert Reedy,11863,11863,0,King; Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,33,Karen Keiser,18476,18476,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,33,Martin Metz,10994,10994,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,34,Sharon K. Nelson,34436,34436,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,35,Irene Bowling,20375,20375,0,Kitsap; Mason; Thurston,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,35,Tim Sheldon,24317,24317,0,Kitsap; Mason; Thurston,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,36,Jeanne Kohl-Welles,47025,47025,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,36,Sarina Forbes,8830,8830,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,37,Pramila Jayapal,26091,26091,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,37,Louis Watanabe,10807,10807,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,38,John McCoy,19414,19414,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,38,Craig French,11960,11960,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,42,Doug Ericksen,30209,30209,0,Whatcom,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,42,Seth Fleetwood,21244,21244,0,Whatcom,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,43,Jamie Pedersen,39507,39507,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,44,Steve Hobbs,23560,23560,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,44,Jim Kellett,20077,20077,0,Snohomish,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,45,Andy Hill,25816,25816,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,45,Matt Isenhower,23156,23156,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,46,David Frockt,41318,41318,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,46,Van Sperry,10433,10433,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,47,Joe Fain,21730,21730,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,47,Carol Barber,12428,12428,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,48,Cyrus Habib,24833,24833,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv
+2014,State Senator,48,Michelle Darnell,13446,13446,0,King,,https://results.vote.wa.gov/results/20141104/export/20141104_Legislative.csv

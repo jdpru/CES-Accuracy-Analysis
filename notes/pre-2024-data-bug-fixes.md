@@ -426,6 +426,11 @@ Source: `notes/agent_outputs/contest_verification_2026-11-29/`. Every figure was
   - `state_leg_uncontested/run.py` drops the chamber-wide write-in rows.
   - The 330 chamber-wide write-in rows now have party_simplified "Write-In".
 - **Still open, small:**
-  - **WA 2014 Senate write-ins.** The state export has none (48 candidate rows, the same as ours), so only county files have them; Pierce prints 172 for SD28. Washington is not in the full write-in pass.
   - **KS 2016 SD13 Cherokee County write-ins.** No official copy of the county report was found.
   - The removal-list join has no state key. That is harmless today, because every one of the 131 keys matches exactly one row.
+- **WA 2014 Senate write-ins added (Nov 29).** The chamber's write-in row holds 5,269, a lower bound: Stevens County (LD7) prints no write-in figure.
+  - The figure is summed from the official results of 17 counties, covering 38 county–district pieces, each re-read independently.
+  - The county candidate sums reproduce all 48 statewide candidate totals.
+  - It includes Benton LD8's 109 rejected write-in marks, under the all-published rule, and Pierce LD28's 172 (the unexpired-term contest, kept).
+  - Evidence: `notes/verify_writeins_2026-11-29/wa_2014_senate/`.
+  - WA 2006–2012 and 2018 still have no write-in rows (Part 2 of the WA prompt was not run).
