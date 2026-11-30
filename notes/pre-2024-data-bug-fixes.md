@@ -417,3 +417,15 @@ Source: `notes/agent_outputs/contest_verification_2026-11-29/`. Every figure was
   The full write-in pass covers Utah. WA 2014 Senate has no write-in row (SD28 alone has 172), and Washington is outside that pass.
 - **Checks.** Every corrected contest now equals the official candidate lines. The only exception is Utah's zero-vote registered write-in (Elliott), which was not added. The D+R cross-nominee checks still pass.
 - **Effect on used chamber-years.** 19 change. The largest moves: CO 2010 House D +1.54, SC 2014 House D +1.15, ME 2006 Senate D +0.66, OH 2008 House D −0.66, IL 2012 House D −0.53, IA 2008 House R −0.86. Every other move is ≤0.37.
+
+### Follow-ups (Nov 29, late)
+- **Maine 2012 Senate District 8 resolved (open item from section 10): no D+R cross-nominee.** The SoS final candidate list for SS 8 has only Alfond (Democrat) and Platts (Green Independent). The Republican who filed (Doherty) is not on it. The official return also lists John M. Brown, a declared Republican write-in. No change needed.
+- **Special-election flags.** `special_election` = TRUE and `concurrent_special` = FALSE are now set on the 16 rows of the eight verified unexpired-term contests (S1–S8 of the contest verification). This is the same convention as the 2024 file's kept specials. The analysis does not use the flag, so no share changes.
+- **Done by the other session (commit 4e4b039):**
+  - Five skip reasons now cite the new D–R margins.
+  - `state_leg_uncontested/run.py` drops the chamber-wide write-in rows.
+  - The 330 chamber-wide write-in rows now have party_simplified "Write-In".
+- **Still open, small:**
+  - **WA 2014 Senate write-ins.** The state export has none (48 candidate rows, the same as ours), so only county files have them; Pierce prints 172 for SD28. Washington is not in the full write-in pass.
+  - **KS 2016 SD13 Cherokee County write-ins.** No official copy of the county report was found.
+  - The removal-list join has no state key. That is harmless today, because every one of the 131 keys matches exactly one row.
