@@ -1,4 +1,4 @@
-# Prompt: verify that every skipped race should be skipped
+# Prompt 1 of 2: check the election facts behind every skipped race (web agent)
 
 Attach `skip_rows_to_verify.csv`: 522 skipped contests, one row per state, year and office. Each pairs the party-level and candidate-level skip rows, which agree in every case.
 
@@ -9,6 +9,8 @@ You are checking a research benchmark's exclusion list. The study compares Coope
 - a few federal and governor rows.
 
 Some state-year contests are excluded ("skipped"). We are worried that some are skipped unnecessarily, for example on a factual premise that is wrong: a state that did hold the election, or an office that is in fact elected. Your job is to check the factual premise of each skip against official sources, and to say whether the skip follows our rules.
+
+This prompt covers only what official election records show. A separate check, run in our codebase, covers what the CES itself showed respondents (for example, candidate lists that mixed special-election and regular candidates). Don't try to check the CES side; when a skip turns on it, mark `rule_applies` as `needs_decision` and say so.
 
 **Sources.**
 - Use official sources: state election offices, canvasses, constitutions and statutes, and the state legislature's or SoS's own pages. Archived copies are fine.
@@ -27,7 +29,7 @@ Some state-year contests are excluded ("skipped"). We are worried that some are 
 6. **South Carolina 2012 State House:** 26 petition candidates after the ballot decertifications, 6.2% of the vote.
 7. **The CES listed the wrong candidates.** North Dakota 2022 SoS showed Ohio's candidates. Alaska 2014 Governor showed primary candidates.
 8. **No usable returns.** Arkansas 2008 and 2010 State House and Senate: "the SoS has only bound paper ballots on site". Oklahoma 2014 AG: unopposed, no votes reported.
-9. **Too few CES respondents.** DC 2006 House.
+9. **Too few CES respondents.** DC 2006 House. This one is checked on the CES side only; mark it `needs_decision`.
 
 ## Input columns
 - `state`, `year`, `office`, `category`.
@@ -70,7 +72,7 @@ Some state-year contests are excluded ("skipped"). We are worried that some are 
    - SC 2012: 26 petition candidates and their share;
    - the actual November ballot candidates for ND 2022 SoS and AK 2014 Governor.
 
-   The CES's own candidate lists and respondent counts aren't on the web; don't try to check those.
+   The CES's own candidate lists and respondent counts aren't on the web; don't try to check those. Mark `few_ces_respondents` `needs_decision` without research.
 
 **Second read.** A second worker independently re-checks:
 - every row you mark `premise_wrong` or `partly_wrong`;
