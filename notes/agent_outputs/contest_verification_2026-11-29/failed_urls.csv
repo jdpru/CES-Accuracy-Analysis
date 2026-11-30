@@ -1,0 +1,58 @@
+item,url,problem,resolution,audit_group
+S1,https://results.elections.myflorida.com/,Bulk/command-line visits returned Cloudflare challenge,Browser HTTP fetch of two specific Florida reports succeeded.,A
+S1,https://dos.fl.gov/elections/data-statistics/elections-data/precinct-level-election-results/,Present download catalog ends at 2012,Used 2010 official district detail and Senate summary.,A
+S4,https://www.nvsos.gov/silverstate2012gen/NVSenate/,Legacy site blocked raw requests and dynamic indexed totals default to all zero,"Used the official static ElectionSummary.aspx excerpt for counts, not the zero shell.",A
+S4,https://www.nvsos.gov/SOSelectionPages/results/2012StateWideGeneral/ElectionSummary.aspx,"Direct fetch returned Incapsula, not returns","Original static summary recovered from March 4, 2016 Wayback capture; HTML and extraction archived.",A
+S4,https://www.clarkcountynv.gov/government/departments/elections/reports_data_maps,Old county index now 404,Historical elections catalog and SOS Election Summary located.,A
+S6,https://www.piercecountywa.gov/DocumentCenter/View/32960/summary,County binary download initially returned Cloudflare instead of PDF,Original recovered via Wayback 20260712130324; PDF page 2 visually verified and saved.,A
+S5,https://www.washco.utah.gov/departments/clerk/elections/previous-election-results/,No 2012 county-wide write-in return located in the current index,Archived final county workbook recovered: see notes.md and UT-wash-official.xls.,A
+S5,https://www.ironcountyut.gov/clerk/election-results,No 2012 county-wide write-in return located in the current index,Archived final county HTML recovered: see notes.md and UT-iron-official.html.,A
+O2,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/SpecialElectionJune5_2018StateSenator-District17.pdf,Direct download challenged; PDF successfully obtained using webfetch.,,B
+O2,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2018GeneralElection.pdf,Direct download challenged; PDF successfully obtained using webfetch.,,B
+O3,https://sos-tn-gov-files.tnsosfiles.com/TN%20Senate%2014%20Totals.pdf,Direct download returned an HTML error; authentic PDF obtained via webfetch.,,B
+O3,https://sos-tn-gov-files.tnsosfiles.com/Nov%202018%20General%20Totals.pdf,Direct download returned an HTML error; authentic PDF obtained via webfetch.,,B
+S8,https://www.sos.wv.gov/elections/current/Documents/Write-In%20Candidate%20Listing.pdf,"Old official URL unavailable live; official PDF recovered from October 9, 2016 Wayback snapshot.",,B
+S7/S8,https://candidates.wvsos.gov/write-in,Webfetch certificate error. Historical SOS register used for 2010; archived 2016 SOS list used for 2016.,,B
+S7,https://apps.sos.wv.gov/elections/candidate-search/previous.aspx,Direct GET defaulted to 2011; an initial sessionless form submission failed. Query with 2010 / National/State / Candidates and same-session form retrieved full 504-result official listing.,,B
+S7,https://apps.sos.wv.gov/elections/SampleBallots/Home/GetBallot?County=Greenbrier,"The live physical sample is for November 3, 2026. No accessible 2010 SD10 ballot facsimile was found in the state sample-ballot portal or the official-district county searches; use the 2010 statewide report's party labels, not a presumed ballot abbreviation.",,B
+R5,https://results.elections.myflorida.com/SummaryRpt.asp?DATAMODE=&ElectionDate=11/6/2018&Race=LEG,Direct HTTP client returned a challenge page.,Browser-rendered official results obtained in FL-Nov-full.txt.,C
+R5,https://results.elections.myflorida.com/SummaryRpt.asp?DATAMODE=&ElectionDate=4/10/2018&Race=LEG,Direct HTTP client returned a challenge page.,Browser-rendered official results obtained in FL-April-full.txt.,C
+R6,https://results.okelections.us/OKER/?elecDate=20181106,Legacy linked host returned 403 to direct request.,Current official .gov results rendered and archived.,C
+R6,https://results.okelections.us/OKER/?elecDate=20180213,Legacy link did not render a results table via simple fetch.,Current official .gov results rendered and archived.,C
+R7,https://elections.wi.gov/election-result/2018-special-election-results-state-senate-district-10,Direct HTTP request was challenged.,Web-rendered page and official canvass PDF obtained.,C
+R2,https://www.legis.state.pa.us/WU01/LI/SJ/2020/0/Sj20200129.pdf,Direct HTTP client returned access error.,Official PDF obtained through rendered fetch.,C
+R2,https://www.legis.state.pa.us/WU01/LI/SJ/Index/2020.pdf,Annual journal download not obtained via direct HTTP.,Session journal Jan. 29 obtained; contains the original certified letter and table.,C
+R5,https://files.floridados.gov/media/699606/2018-voterregguide-1-18-2019.pdf,Direct download did not return the file.,Same official Florida DOS file obtained at its state blob storage URL; see notes.,C
+E1;E1b,https://co.elstats2.civera.com/eng/files/serve/98,403 for the downloadable abstract. Recovered identical official publication from Colorado State Publications Library.,,D
+E3,https://www.enr-scvotes.org/SC/53424/148763/en/summary.html,"Preliminary 11/08/2014, explicitly UNOFFICIAL RESULTS. Excluded; official release 149816 dated 12/15 used.",,D
+E3,https://www.enr-scvotes.org/SC/53424/147997/en/summary.html,Earlier unofficial release; not used.,,D
+E3,https://www.enr-scvotes.org/SC/53424/145256/en/summary.html,Earlier unofficial release; not used.,,D
+E3,https://results.enr.clarityelections.com/SC/53424/148763/reports/summary.pdf,Direct download blocked; switched to final SCVotes release and CSV plus rendered summary.,,D
+E4,https://apps.azsos.gov/election/2018/2018_1203_signed_official_statewide_canvass.pdf,Direct request returned challenge/403; recovered official PDF from Wayback.,,D
+E4,https://azmemory.azlibrary.gov/nodes/view/102727,Direct request returned challenge page.,,D
+E4,https://elections.maricopa.gov/asset/jcr:6bbf34a0-7df4-450b-8d97-4ee44ab82c1c/11-06-2018%20Canvass%20COMPLETE%20NOV%202018.pdf,Direct request returned challenge page; signed statewide canvass used instead.,,D
+E6,https://www.ohiosos.gov/elections/election-results-and-data/2008-election-results,Maintenance/redirect to data portal; archived official amended results retrieved instead.,,D
+E6,https://data.ohiosos.gov/portal/past-election-results,Direct download of portal HTML returned maintenance page; used official archived table.,,D
+E7,https://results.elections.ny.gov/search?bq=false,Direct command-line request returned an HTML browser challenge.,The official archive index and document 128 were accessible through web browsing.,E
+E7,https://ny.elstats2.civera.com/eng/files/serve/128,Direct command-line PDF request returned HTTP 403.,Browser download returned HTTP 200 and a valid original PDF; all nine pages verified.,E
+E8,https://www.sos.mn.gov/elections-voting/election-results/2006/2006-general-election-results,Bot challenge,Used archived official state canvass and SOS web table.,F
+E8,https://electionresults.sos.mn.gov/55,Bot challenge,Retrieved archived official Senate results table.,F
+E8,https://sos.mn.gov/elections-voting/election-results/2006/2006-general-election-results/2006-state-canvassing-board-general-election/,Bot challenge,2025-04-18 archived index identified official record 85881.,F
+E8,https://officialdocuments.sos.mn.gov/Files/GetDocument/78135,Live URL returns HTML rather than scan; live record directs readers to request a copy.,Retrieved official scan via archived 2025-03-18 capture.,F
+E10,https://sos.iowa.gov/elections/pdf/2008/OfficialCanvass2008General.pdf,HTTP 403 / challenge,Retrieved May 23 2024 archive capture of exact official PDF.,F
+E10,https://sos.iowa.gov/elections/pdf/2008/officialcanvass2008general.pdf,HTTP 403 / challenge,Used archived official PDF.,F
+E11,https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/2014GeneralElection.pdf,First direct HTTP request returned 403,Browser download succeeded; PDF header and pages verified.,F
+E9,https://labettecounty.com/election-office,No 2016 canvass linked from this page,No district-wide write-in figure entered.,F
+E9,https://web.archive.org/web/20190716105303id_/http://cherokeecountyks.gov/main/elected-offices/county-clerk/voting-elections,Archived county index lists 2016 November official precinct and summary reports; live download was empty and archive availability returned no capture for the report download URL.,No county-hosted write-in figure entered.,F
+E9,"https://cherokeecountyks.gov/main/component/easyfolderlistingpro/?view=download&format=raw&data=eNpNkFtLAzEQhf9KyHtho3Wts49F-qag4NNCSXdnt4O5LLnUFvG_mzQN-pScM_PNHEaCEPDtoQU-WTWi452HdVKk5Yy-H-0QNZrg-62NJlxcVluF7rP_sIHMvHpWOASyxmcqDeLRoytzigW8qaU5og9_Ox6B7_dXL6tNQY3UmGUDPD9tcWnkHUFTIIdqkeH4ryuxEyms7EOidmjQScVqPnbXiJa92BPqAzq2Ya_TRAOljveotXQX9oaLddco98DxXFx_yzjdwuJ5IYe-JhFpuQxBDsd8Hd4dQCT3KREOT4Rft0MCN9akWD-_fUl04A,,",Empty response; no archived capture found for this URL.,Third-party-hosted original scan retained as a discovery lead only.,F
+E9,https://labettecounty.com/election-notices,No 2016 canvass located; archived election office page also did not supply report.,Resolved by archived official county PDF (see notes).,F
+E16,https://sos.iowa.gov/elections/pdf/2016/general/canvsummary.pdf,403 protection challenge at live PDF URL,Read archived official PDF; printed page 111.,G
+E16,https://sos.iowa.gov/elections/pdf/2016/general/canvsummary.pdf?download=1,403 protection challenge,Read archived official PDF.,G
+E16,https://sos.iowa.gov/iowans/election-results-statistics,HTTP client returned a 403 challenge,Official index discoverable through search; canvass itself recovered from Internet Archive.,G
+E13,https://elect.ky.gov/SiteCollectionDocuments/Election%20Results/2010-2019/2010/off2010gen.pdf,Initial direct curl download returned no file,Succeeded using browser download; rendered complete source PDF.,G
+S5,https://www.ironcounty.net/departments/Clerk/elec2012/results.htm,404: https://ironcountyut.gov/departments/Clerk/elec2012/results.htm,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap
+S5,https://www.washco.utah.gov/clerk/2012/11/results.php,500: https://www.washco.utah.gov/clerk/2012/11/results.php,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap
+S5,https://web.archive.org/cdx/search/cdx?url=ironcounty.net/departments/Clerk/elec2012/*&output=json&filter=statuscode:200&collapse=urlkey,failed: The operation was aborted due to timeout,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap
+S5,"https://web.archive.org/cdx/search/cdx?url=*.washco.utah.gov/*&from=2012&to=2014&filter=urlkey:.*(result|elect|sovc|canvass|2012/11).*&filter=statuscode:200&output=json&collapse=urlkey&fl=timestamp,original",0: The operation was aborted due to timeout,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap
+S5,https://www.washco.utah.gov/clerk/pdf/2012election/201211%20Municipal%20General%20Election%20Results.xls,404: https://www.washco.utah.gov/clerk/pdf/2012election/201211%20Municipal%20General%20Election%20Results.xls,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap
+S5,https://web.archive.org/cdx/search/cdx?url=www.washco.utah.gov/clerk/pdf/2012election/*&output=json&filter=statuscode:200&collapse=urlkey,503: https://web.archive.org/cdx/search/cdx?url=www.washco.utah.gov/clerk/pdf/2012election/*&output=json&filter=statuscode:200&collapse=urlkey,Resolved with archived official county results; see S5_writein_gap/README.md.,S5_writein_gap

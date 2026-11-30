@@ -1,0 +1,73 @@
+{
+  "item": "E12",
+  "reader": "parent independent visual reread",
+  "source_url": "https://www.elections.il.gov/Downloads/ElectionOperations/VoteTotals/2012GEOfficialVote.PDF",
+  "election_date": "2012-11-06",
+  "rows": [
+    {
+      "district": "97",
+      "candidate": "Tom Cross",
+      "party_as_printed": "REPUBLICAN",
+      "votes": 37494,
+      "pdf_page": 107,
+      "printed_page": 102,
+      "county_votes": [
+        3667,
+        13772,
+        20055
+      ],
+      "printed_contest_total": null
+    },
+    {
+      "district": "98",
+      "candidate": "Natalie A. Manley",
+      "party_as_printed": "DEMOCRAT",
+      "votes": 25242,
+      "pdf_page": 108,
+      "printed_page": 103,
+      "county_votes": [
+        25242
+      ],
+      "printed_contest_total": 41041
+    },
+    {
+      "district": "98",
+      "candidate": "Robert \"Bob\" Kalnicky",
+      "party_as_printed": "REPUBLICAN",
+      "votes": 15799,
+      "pdf_page": 108,
+      "printed_page": 103,
+      "county_votes": [
+        15799
+      ],
+      "printed_contest_total": 41041
+    },
+    {
+      "district": "104",
+      "candidate": "Michael Langendorf",
+      "party_as_printed": "DEMOCRAT",
+      "votes": 15240,
+      "pdf_page": 111,
+      "printed_page": 106,
+      "county_votes": [
+        6651,
+        8589
+      ],
+      "printed_contest_total": 41719
+    },
+    {
+      "district": "104",
+      "candidate": "Chad D. Hays",
+      "party_as_printed": "REPUBLICAN",
+      "votes": 26479,
+      "pdf_page": 111,
+      "printed_page": 106,
+      "county_votes": [
+        8220,
+        18259
+      ],
+      "printed_contest_total": 41719
+    }
+  ],
+  "notes": "Rendered original PDF pages and read headers, counties, totals. District97 single-column total37494 is candidate total as well as sum of county votes. District98 25242+15799=41041. District104 15240+26479=41719. No write-in line is printed for these three contests. No numeric zero inferred."
+}

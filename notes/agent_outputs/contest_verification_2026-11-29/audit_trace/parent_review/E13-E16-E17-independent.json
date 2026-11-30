@@ -1,0 +1,69 @@
+[
+  {
+    "item": "E13",
+    "source_render": "groupG/E13_KY_pdfpage54.png",
+    "rows": [
+      [
+        "Sannie Overly",
+        "Democratic Party",
+        8022
+      ],
+      [
+        "Stephen West",
+        "Republican Party",
+        4105
+      ]
+    ],
+    "printed_contest_total": null,
+    "note": "Both party headings and candidate totals visually confirmed on original PDF p54. No write-in row or overall contest total printed. County-level detail is not part of this second-read record."
+  },
+  {
+    "item": "E16",
+    "source_render": "groupG/E16_IA_pdfpage110.png",
+    "printed_page": "111 of 289",
+    "rows": [
+      [
+        "Chip Baltimore",
+        "Republican Party",
+        9165
+      ],
+      [
+        "Deb Duncan",
+        "Democratic Party",
+        5983
+      ],
+      [
+        "Write-In",
+        "",
+        18
+      ]
+    ],
+    "printed_contest_total": 16036,
+    "undervotes": 866,
+    "overvotes": 4,
+    "note": "Candidate-plus-write-in sum15166; printed Total16036 includes866 under+4over, difference870 fully explained. Boone6270+4463+15=10748; Greene2895+1520+3=4418."
+  },
+  {
+    "item": "E17",
+    "source_render": "groupG/E17_ME_pdfpage23.png;groupG/E17_ME_pdfpage24.png",
+    "rows": [
+      [
+        "MARTIN, CATHY A.",
+        "Republican",
+        4891
+      ],
+      [
+        "MARTIN, JOHN L.",
+        "Democratic",
+        8449
+      ],
+      [
+        "Other",
+        "",
+        0
+      ]
+    ],
+    "printed_contest_total": null,
+    "note": "Headers repeated on both pages; final Office Totals4891/8449/0, not reversed parties. Input swapped votes. Election November7,2006 printed. Explicit Other0 retained."
+  }
+]
