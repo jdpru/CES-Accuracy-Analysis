@@ -8,6 +8,54 @@
 
 Severity follows the merge rules. A **blocker** means the pipeline stops or a number comes out wrong. A **decision** means no rule settles the question. **Auto-resolved** means a rule settles it and the row or action exists. Verifier values replace phase-1 values wherever the two differ.
 
+## Official-results audit of the 2024 returns (2026-11-29 to 11-30)
+Full record: `notes/agent_outputs/returns_audit_2024_2026-11-29/` (summary.md, findings.csv, applied_cell_diff.csv, share-change reports).
+
+### What was checked
+- **Step 1:** a structural audit of all five 2024 returns files.
+- **Step 2:** a blind proposer read of the certified official results for every 2024 state-legislative, AG, SoS, Governor and US Senate contest, and for a US House sample plus all NY and CT districts.
+  - Independent verifiers then re-read 2,012 contests.
+  - 5,474 of 5,513 legislative and statewide contests matched our file exactly.
+  - The readers agreed on 1,981 of 2,003 contests both read. Every disagreement was two official versions of one result, extra context a reader recorded, or formatting.
+
+### JD's answers (Nov 30, 2026): "Yes, apply them", plus decisions 1–5
+1. **WA HD20-1 Apana**, "(Prefers Culture Republican Party)" in the certified canvass: counted as Republican.
+   - This applies the hybrid-label rule. Apana holds 0.12% of the WA House vote, below 1%.
+   - No source suggests another party. The CES item offers only Democratic, Republican or Other candidate.
+   - JD: "do whichever you think".
+2. **SC SD29:** the recount certified by the State Board on Nov 15 (Chaplin 24,838, Malloy 24,751, write-in 53). The SEC's uncertified Lee County tabulation is not used.
+3. **ME HD98:** keep Lebida 2,942 from the later "FINAL - Corrected" workbook, not the recount release's 2,941.
+4. **Indiana:** the Election Division's certified results table (Dec 31, 2024) for House 63 and AG. Each is 1 vote above the precinct archive. Governor stays on the House Journal return.
+5. **MN Senate 45 special** (held Nov 5; neither candidate was in another 2024 general contest): left out. The skip file already excludes MN Senate 2024 ("only a special election in District 45").
+
+### Applied (Nov 30, 2026)
+- **Files:** `State_Legislative_and_Constitutional_Offices_2024.xlsx`, `Governor_Returns_2024.xlsx`, `US_Senate_Returns_2024.xlsx`, `US_House_Returns_2024.xlsx`. Backups are in `_backup_2026-11-30/`.
+- **Cells:** 178 changed, every one logged in `notes/benchmark_corrections_log.csv`:
+  - 47 vote cells and 1 party cell;
+  - the recomputed contest totals;
+  - source and notes cells citing the official document.
+- **Corrections, state legislature:**
+  - Recounts: SD HD15, VT Bennington 1 and Windsor 3, SC SD29, NM HD57.
+  - NY Nassau amendments: SD5, SD6, SD9, AD14.
+  - Indiana: HD63 and AG.
+  - WA: Apana's party.
+- **Corrections, statewide and federal:**
+  - Governor: NC, from the certified canvass.
+  - US Senate: CT and NY.
+  - US House: NY-3, NY-4, NY-21, NY-23, CT-2 and CT-5. The NY rows were MEDSL's copy of the Dec 9 original certification, not the amended Dec 11 one.
+- **Checks after applying:**
+  - `check_cross_nominee_rule()` passes for all four state offices.
+  - Step 1 hit counts change only as the corrections imply (WA 20-1 now has two R rows; new notes mention recounts).
+- **Share moves of 0.05 points or more:**
+  - WA House 2024: R +0.12, Other −0.12.
+  - NY-21: D −0.15, R +0.15 within the contest.
+  - Every other chamber-year and contest moved less than 0.02.
+- **Not found:**
+  - AZ LD2 recount: behind a Cloudflare check, so it needs a person in a browser.
+  - MN HD14B: no official post-recount district total is published.
+  - US Senate MI, WI and PA: one official read each, matching ours.
+- **Fact for JD:** Maine's SOS labels the CD-2 RCV round-1 summary as the certified result. Ours uses the municipal first-choice returns, under the earlier decision.
+
 ## JD's answers, round 3 (2026-11-28): official documents
 
 These supersede rounds 1 and 2 where they differ. JD accepted the recommendations in `round3_official_docs/REVIEW.md` ("Yes, as recommended"). Every change is applied on the branch with backups in `_backup_2026-11-28/` beside each file. The cell diffs and scripts are in `round3_official_docs/applied/`.

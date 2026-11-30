@@ -9,7 +9,7 @@ File: `data/Benchmarks/Election Returns/Governor_Returns_2024.xlsx`, tracked sin
 | MO | SoS official returns (Board of State Canvassers, Dec 5, 2024) | 2,960,266 | Write-ins = Brown, 24 |
 | MT | SoS state canvass | 602,404 | No governor write-ins reported |
 | NH | SoS figures via NHPR ElectionStats (SoS page links to an Excel file I couldn't open) | 813,497 | Matches Wikipedia, which cites the SoS |
-| NC | NCSBE ENR data feed (`er.ncsbe.gov/enr/20241105/data/results_0.txt`) | 5,591,547 | No write-ins |
+| NC | NCSBE certification of Nov 26, 2024 (corrected Nov 30, 2026; the ENR data feed `er.ncsbe.gov/enr/20241105/data/results_0.txt` was 1–3 votes off) | 5,591,551 | No write-ins. Stein 3,069,499, Robinson 2,241,310 (returns audit, `notes/agent_outputs/returns_audit_2024_2026-11-29/`) |
 | ND | SoS official results | 361,951 | Piepkorn's ballot label is Democratic-NPL; coded DEMOCRAT, as in 2020 |
 | UT | Lt. Gov. statewide canvass | 1,477,457 | Lyman write-in 200,551 is a separate row (INDEPENDENT, writein = TRUE, OTHER). Tautuaa's 525 goes in Write-Ins. Invalid write-ins (4,464) excluded. IAP coded INDEPENDENT AMERICAN, UNA coded INDEPENDENT |
 | VT | SoS canvassing committee report | 362,841 | Charlestin was DEM/PROG fusion; coded DEMOCRAT (same as Zuckerman 2020). Blanks 9,877 and overvotes 167 excluded |
