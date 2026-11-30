@@ -1,0 +1,34 @@
+{
+  "item": "E14",
+  "source_url": "https://www.saltlakecounty.gov/globalassets/1-site-files/clerk/elections/election-results/historical-election-results/2008-11-04-general-sovc.xls",
+  "source_file": "groupG/originals/SL8.xls",
+  "sheet": "STATE REP DIST #34",
+  "header_excel_row": 8,
+  "total_excel_row": 128,
+  "rows": [
+    [
+      "KATHIE A. DAVIES",
+      "DEM",
+      4025
+    ],
+    [
+      "KORY M. HOLDAWAY",
+      "REP",
+      5006
+    ],
+    [
+      "BARBARA BENTON",
+      "CON",
+      414
+    ],
+    [
+      "Write-in",
+      "",
+      6
+    ]
+  ],
+  "printed_contest_total": 9451,
+  "sum": 9451,
+  "difference": 0,
+  "note": "Independently fetched official XLS remote, inspected all sheets, exact header cells and Election Total / Total row. State workbook totals omit 6 write-ins, county complete total used."
+}

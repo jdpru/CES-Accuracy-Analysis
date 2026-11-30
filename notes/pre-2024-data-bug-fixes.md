@@ -394,6 +394,26 @@ Output: `notes/agent_outputs/legislative_returns_verification_2026-11-29/` (READ
   - CA 2020 SD28: May 12, 2020 special general; confirmed on the SOS canvass page (Melendez 105,940, Romero 85,311).
   - TX 2018 SD19: July 31, 2018 special; confirmed on the SOS page (8 candidates, 26,207).
   - FL 2018 SD31 (April 10), OK 2018 SD27 (Feb 13), WI 2018 SD10 (Jan 16), PA 2020 SD48 and PA 2022 SD5: each row's own official source URL is the state's special-election page. These pages could not be fetched from here.
-- Still being verified: TX 2018 SD6, MO 2018 SD17 and TN 2018 SD14. The prompt also asks whether a regular November contest existed in each of the removed seats; CA 2020 SD28 and PA 2020 SD48 probably had one, and it is missing from our file.
+- After verification, TX 2018 SD6 (December 11 special), MO 2018 SD17 (June 5) and TN 2018 SD14 (March 13) were added too (8 more rows; 131 in all). None of the ten seats had a regular November contest that year; the complete official November lists show this, so nothing is missing from our file.
 - Verification prompt for these and the other audit findings: `notes/agent_outputs/returns_audit_2026-11-29/followup/`.
 - Same-day specials (about 38 used Senate chamber-years): 37 are the only contest in their district, so they stay in under the Nov 27 rule (include November specials in seats with no regular race). Seven share a district with a regular contest and are in the verification prompt.
+
+### Contest verification applied (Nov 29)
+Source: `notes/agent_outputs/contest_verification_2026-11-29/`. Every figure was read from official returns, and a second worker re-read each item. The script that applied the fixes is `apply_cv.py` in the same folder. Backup: `_backup_2026-11-29e/`.
+- **Same-day specials (S1–S8).** S1–S6 (FL 2010 SD27, HI 2010 SD22, HI 2020 SD16, NV 2012 SD9, UT 2012 SD28, WA 2014 SD28): each district had one November contest, for an unexpired term, and no regular race. S7–S8 (WV 2010 SD10, WV 2016 SD3): two different seats. All stay in under the Nov 27 rule. Their `special_election` flags are wrong but are not used by the analysis, so they were left alone.
+- **Rows corrected in the returns file:**
+  - CO 2010 House: deleted Brophy's Senate row from HD9; moved McCann to HD8 and Miklosi to HD9; added Angela Williams (D, HD7) 18,938.
+  - ID 2008 House LD33 seat A: the Senate candidates were replaced with Thompson (R) 7,465 and Shively (D) 7,195.
+  - SC 2014 House: Bowers 8,602, Bradley 9,744, Erickson 7,340. The 45,049 belonged to a solicitor race.
+  - Single counts: AZ 2018 LD27 Bolding 28,360; NC 2022 SD14 Baker 18,378; OH 2008 HD77 Zehringer 45,695 and HD78 Adams 44,838 (district totals).
+  - NY 2020 Assembly AD64, 98, 110, 115, 116, 119, 124 and 139: replaced with every official party line. Seven had held only one county; AD124 was missing Reid (D) 21,053.
+  - Added missing contests and candidates: MN 2006 SD34 (Ortman, Helmer, write-in 33); KS 2016 SD13 (Grant, LaTurner); IA 2008 (Lensing, Garvin, Sorenson, Brewer, McClure; Raecker 12,599 → 11,265; Davitt → D); MO 2014 (Basye, Grigsby, Rone; HD163 Jarrett and Flanigan).
+  - Fixed party labels: IL 2012 (Cross, Hays → R; Manley, Langendorf → D); KY 2010 HD72; UT 2008 HD34 (also Benton → Constitution); UT 2010 HD33; IA 2016 HD47.
+  - ME 2006 SS35: the two Martins' votes were swapped.
+  - Removed HI 2020 Tashima, who was not a certified candidate; renamed Chestfun → Chesnut.
+- **Write-in lines.** District write-in lines were not added where the chamber already has a write-in row; the published chamber total includes them. Two of those rows are too low, because the state canvass prints only named write-ins:
+  - UT 2010 House: HD33 alone has 10 write-ins; the row holds 1.
+  - UT 2012 Senate: SD28 has 165; the row holds 1.
+  The full write-in pass covers Utah. WA 2014 Senate has no write-in row (SD28 alone has 172), and Washington is outside that pass.
+- **Checks.** Every corrected contest now equals the official candidate lines. The only exception is Utah's zero-vote registered write-in (Elliott), which was not added. The D+R cross-nominee checks still pass.
+- **Effect on used chamber-years.** 19 change. The largest moves: CO 2010 House D +1.54, SC 2014 House D +1.15, ME 2006 Senate D +0.66, OH 2008 House D −0.66, IL 2012 House D −0.53, IA 2008 House R −0.86. Every other move is ≤0.37.

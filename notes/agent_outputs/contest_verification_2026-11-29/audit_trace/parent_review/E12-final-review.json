@@ -1,0 +1,68 @@
+{
+  "item": "E12",
+  "source_url": "https://www.elections.il.gov/Downloads/ElectionOperations/VoteTotals/2012GEOfficialVote.PDF",
+  "reader": "parent visual reread, resolved after comparison",
+  "rows": [
+    {
+      "district": "97",
+      "candidate": "TOM CROSS",
+      "party_as_printed": "REP",
+      "votes": 37494,
+      "pdf_page": 107,
+      "printed_page": 102,
+      "county_votes": [
+        7971,
+        29523
+      ]
+    },
+    {
+      "district": "98",
+      "candidate": "NATALIE A. MANLEY",
+      "party_as_printed": "DEM",
+      "votes": 25242,
+      "pdf_page": 108,
+      "printed_page": 103,
+      "county_votes": [
+        25242
+      ]
+    },
+    {
+      "district": "98",
+      "candidate": "ROBERT \"BOB\" KALNICKY",
+      "party_as_printed": "REP",
+      "votes": 15799,
+      "pdf_page": 108,
+      "printed_page": 103,
+      "county_votes": [
+        15799
+      ]
+    },
+    {
+      "district": "104",
+      "candidate": "MICHAEL LANGENDORF",
+      "party_as_printed": "DEM",
+      "votes": 15240,
+      "pdf_page": 111,
+      "printed_page": 106,
+      "county_votes": [
+        4482,
+        10758
+      ]
+    },
+    {
+      "district": "104",
+      "candidate": "CHAD D. HAYS",
+      "party_as_printed": "REP",
+      "votes": 26479,
+      "pdf_page": 111,
+      "printed_page": 106,
+      "county_votes": [
+        5597,
+        20882
+      ]
+    }
+  ],
+  "contest_total_if_printed": null,
+  "second_read_agrees": "yes",
+  "resolution": "Initial reviewer notes inaccurately expanded literal DEM/REP, recorded incorrect county breakdowns, and misclassified calculated candidate sums as printed contest totals. Rerendered PDF107/108/111 resolves: primary results.csv is correct on every output field; source prints no contest-total column. Original initial notes retained explicitly superseded, not evidence. Candidate vote totals never disagreed."
+}
