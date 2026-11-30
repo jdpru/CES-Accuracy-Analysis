@@ -57,7 +57,7 @@ What has *not* been done is a complete, contest-by-contest official verification
    - Change data only after verification, and bring anything that needs a judgment call to JD first.
 
 ## Step 1: structural audit (read-only scripts; no web)
-Run the pre-2024 audit scripts on the 2024 files: `notes/agent_outputs/returns_audit_2026-11-29/scripts/` (`load.py`, then the `check*.py` scripts, then `build_findings.py`). Adapt the loaders to the 2024 schema where needed. Cover:
+Run the pre-2024 audit scripts on the 2024 files: `notes/agent_outputs/returns_audit_2026-11-29/scripts/` (`load.py`, then the `check*.py` scripts, then `build_findings.py`). Adapt the loaders to the 2024 schema where needed. The scripts were written in a cloud workspace and hard-code its paths (`/home/claude/audit_dupes/...`, `/mnt/user-data/uploads/...`, and the Klarner and write-in round folders). Point them at the repo and at a scratch output folder before running. The Klarner comparison doesn't apply to 2024, so drop it. Cover:
 - `State_Legislative_and_Constitutional_Offices_2024.xlsx`, the main target;
 - `US_House_Returns_2024.xlsx`, `US_Senate_Returns_2024.xlsx`, `Governor_Returns_2024.xlsx` and `President_Returns_2024.xlsx`.
 
