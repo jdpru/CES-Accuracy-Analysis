@@ -437,7 +437,7 @@ Source: `notes/agent_outputs/contest_verification_2026-11-29/`. Every figure was
   - Totals: House 19,077 / 20,586 / 27,167 / 30,963 / 36,345; Senate 4,155 / 5,563 / 9,945.
   - All are lower bounds. Many smaller eastern counties, and Spokane in most years, print no write-in line; 731 of 1,058 county-contests have a published figure. Each figure was re-read independently.
   - The totals include every published category (unresolved, uncertified and rejected write-ins), same as WA 2014.
-  - The county candidate sums reproduced all 1,015 statewide candidate totals except one contest and five recounts. These six were corrected in the same commit:
+  - The county candidate sums reproduce the SoS statewide candidate totals. Checking our candidate rows against those totals turned up one wrong count and five contests where ours predates a recount. All six were corrected in the same commit:
     - **A.J. Cooper, 2018 LD15 Position 2:** ours had 5,748; the SoS export prints 13,202. That moves the 2018 House D share up by about 0.1 point.
     - **Recounts:** 2008 LD6 Position 2 and LD44 Position 2, 2010 LD25 Position 2, the 2010 LD41 Senate seat, and 2010 LD42 Position 2 now use the official recount or amended certification, a change of 1–50 votes per candidate. Spokane 2006 LD6 is left as is, because the county's recount labels conflict.
   - Evidence: `notes/verify_writeins_2026-11-29/wa_remaining_years/`.
