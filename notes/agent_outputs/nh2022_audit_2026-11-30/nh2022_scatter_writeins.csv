@@ -1,0 +1,230 @@
+office,county,district,line_type,candidate,votes,source_stage,source_url,source_page,note
+State House,Belknap,1,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,
+State House,Belknap,2,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,Named write-in Tofts recorded separately from scatter.
+State House,Belknap,2,named_write_in,Tofts,272,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,Named write-in Tofts recorded separately from scatter.
+State House,Belknap,3,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,No scatter column printed.
+State House,Belknap,4,scatter,Scatter,6,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,
+State House,Belknap,5,scatter,Scatter,17,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,
+State House,Belknap,6,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,1,No scatter column printed. Three successive sets of candidate/recount columns.
+State House,Belknap,7,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,2,
+State House,Belknap,8,scatter,Scatter,13,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-belknap-remediated.pdf,2,Line-wrapped printed surname retained as Condodeme-traky.
+State House,Carroll,1,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,2,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,3,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,4,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,"Scatter total printed as a dash, not a numeric zero."
+State House,Carroll,5,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,6,scatter,Scatter,12,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,7,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Carroll,8,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-carroll-remediated.pdf,1,
+State House,Cheshire,1,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,2,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,3,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,4,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,5,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,6,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,7,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,8,scatter,Scatter,29,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,9,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,10,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,11,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,12,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,13,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,
+State House,Cheshire,14,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,1,Source explicitly marks FL.
+State House,Cheshire,15,scatter,Scatter,16,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,2,
+State House,Cheshire,16,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,2,
+State House,Cheshire,17,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,2,
+State House,Cheshire,18,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-cheshire-remediated.pdf,2,
+State House,Coos,1,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,1,
+State House,Coos,2,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,1,
+State House,Coos,3,scatter,Scatter,23,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,1,
+State House,Coos,4,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,1,
+State House,Coos,5,scatter,Scatter,3,original_only_recount_blank,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,1,Scatter 3 printed only on the original Berlin row; the recount scatter cell is blank.
+State House,Coos,6,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,2,
+State House,Coos,7,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-coos-remediated.pdf,2,
+State House,Grafton,1,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,2,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,3,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,4,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,5,scatter,Scatter,38,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,6,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,Rumney scatter cell blank; district scatter total printed as 5.
+State House,Grafton,7,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,Scatter 4 printed only on the original Campton row; the recount scatter cell is blank.
+State House,Grafton,8,scatter,Scatter,14,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,9,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,1,
+State House,Grafton,10,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,11,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,12,scatter,Scatter,121,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,13,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,14,scatter,Scatter,12,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,15,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,16,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,17,scatter,Scatter,33,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Grafton,18,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-grafton-remediated.pdf,2,
+State House,Hillsborough,1,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,
+State House,Hillsborough,2,scatter,Scatter,34,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,
+State House,Hillsborough,3,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,4,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,5,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,6,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,7,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,8,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,9,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,10,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,11,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,1,Scatter column blank.
+State House,Hillsborough,12,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,Scatter column blank.
+State House,Hillsborough,13,scatter,Scatter,44,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,14,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,Scatter column blank.
+State House,Hillsborough,15,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,16,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,Scatter 4 is printed on the original row only; recount scatter cells are blank. Court ordered recount row supersedes Recount and original rows.
+State House,Hillsborough,17,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,18,scatter,Scatter,6,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,19,scatter,Scatter,10,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,20,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,21,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,
+State House,Hillsborough,22,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,2,Scatter column blank.
+State House,Hillsborough,23,scatter,Scatter,19,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,
+State House,Hillsborough,24,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,
+State House,Hillsborough,25,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,
+State House,Hillsborough,26,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,
+State House,Hillsborough,27,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,Scatter total is blank. Individual municipal scatter: Deering 2.
+State House,Hillsborough,28,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,Scatter column blank.
+State House,Hillsborough,29,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,Scatter 9 is printed on the original row only; recount scatter cells are blank. Both ballot blocks have separate Recount rows.
+State House,Hillsborough,30,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,
+State House,Hillsborough,31,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,3,Scatter column blank.
+State House,Hillsborough,32,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,33,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,34,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,35,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,Scatter 1 is printed on the original row only; recount scatter cells are blank.
+State House,Hillsborough,36,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,37,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,38,scatter,Scatter,53,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,39,scatter,Scatter,10,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,4,
+State House,Hillsborough,40,scatter,Scatter,33,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,5,
+State House,Hillsborough,41,scatter,Scatter,19,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,5,
+State House,Hillsborough,42,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,5,
+State House,Hillsborough,43,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,5,Scatter column blank.
+State House,Hillsborough,44,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,6,"No FL marker printed, although both Goffstown and Weare also appear in other districts."
+State House,Hillsborough,45,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-hillsborough-remediated_0.pdf,6,No scatter column printed.
+State House,Merrimack,1,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,Scatter printed on original row; recount scatter cell blank.
+State House,Merrimack,2,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,3,scatter,Scatter,6,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,4,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,5,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,No scatter column printed.
+State House,Merrimack,6,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,7,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,8,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,9,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,1,
+State House,Merrimack,10,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,11,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,Scatter printed on original row; recount scatter cell blank.
+State House,Merrimack,12,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,Scatter printed on original row; recount scatter cell blank.
+State House,Merrimack,13,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,"Allard w-in, 276, is printed separately from Scatter, 8. Neither is included in ballot-candidate votes."
+State House,Merrimack,13,named_write_in,Allard,276,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,"Allard w-in, 276, is printed separately from Scatter, 8. Neither is included in ballot-candidate votes."
+State House,Merrimack,14,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,15,scatter,Scatter,19,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,16,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,17,scatter,Scatter,18,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,18,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,19,scatter,Scatter,0,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,20,scatter,Scatter,13,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,21,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,22,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,23,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,24,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,2,
+State House,Merrimack,25,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,
+State House,Merrimack,26,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,
+State House,Merrimack,27,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,
+State House,Merrimack,28,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,
+State House,Merrimack,29,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,
+State House,Merrimack,30,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-merrimack-remediated.pdf,3,The PDF visibly prints (21) in the seat-count position. Preserved as printed; not verified as a seat count.
+State House,Rockingham,1,scatter,Scatter,13,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,"Final Recount columns used, including continuation block."
+State House,Rockingham,2,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,3,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,4,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,Scatter field is blank in source.
+State House,Rockingham,5,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,Final Recount row used.
+State House,Rockingham,6,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,BLC decision columns follow Recount and are used as final.
+State House,Rockingham,7,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,8,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,Scatter field is blank in source.
+State House,Rockingham,9,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,10,scatter,Scatter,15,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,11,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,Scatter field is blank in source.
+State House,Rockingham,12,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,
+State House,Rockingham,13,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,1,Scatter field is blank in source.
+State House,Rockingham,14,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,15,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,16,scatter,Scatter,19,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,17,scatter,Scatter,52,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,18,scatter,Scatter,6,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,19,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,20,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,21,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,22,scatter,Scatter,29,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,23,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,24,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,
+State House,Rockingham,25,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,2,Continues on page 3; no scatter reported.
+State House,Rockingham,26,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,Unlabeled cell after Forte contains 7. No Scatter header is printed; value excluded from ballot votes and scatter left unknown.
+State House,Rockingham,27,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,28,scatter,Scatter,12,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,29,scatter,Scatter,21,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,30,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,31,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,32,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,"Printed district scatter total is 3, although municipal scatter entries are 2 and 3 (sum 5). Printed total retained."
+State House,Rockingham,33,scatter,Scatter,8,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,34,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,35,scatter,Scatter,16,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,3,
+State House,Rockingham,36,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,4,
+State House,Rockingham,37,scatter,Scatter,56,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,4,
+State House,Rockingham,38,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,4,
+State House,Rockingham,39,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,4,
+State House,Rockingham,40,scatter,Scatter,14,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-rockingham-remediated.pdf,4,
+State House,Strafford,1,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,2,scatter,Scatter,10,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,3,scatter,Scatter,7,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,4,scatter,Scatter,5,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,5,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,6,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,7,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,8,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,"Final general-election recount tied, 970 to 970. Scatter cell blank."
+State House,Strafford,9,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,Scatter printed on original row; recount scatter cell blank.
+State House,Strafford,10,scatter,Scatter,16,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,1,
+State House,Strafford,11,scatter,Scatter,13,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,12,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,"Scatter column blank throughout, including total."
+State House,Strafford,13,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,14,scatter,Scatter,16,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,15,scatter,Scatter,21,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,16,scatter,Scatter,2,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,Source district heading reads Dover Ward 16 (1); the voting unit below is Dover Ward 3. District 16 used for comparison.
+State House,Strafford,17,scatter,Scatter,24,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,18,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,"No FL marker is printed. Scatter total cell blank; New Durham prints 2, other locality cells blank."
+State House,Strafford,19,scatter,Scatter,13,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,2,
+State House,Strafford,20,scatter,Scatter,3,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,3,
+State House,Strafford,21,scatter,Scatter,9,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-strafford-remediated.pdf,3,
+State House,Sullivan,1,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,
+State House,Sullivan,2,scatter,Scatter,1,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,
+State House,Sullivan,3,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,Scatter total blank; printed locality counts include 2 and 1.
+State House,Sullivan,4,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,Scatter total blank; printed locality counts include 3 and Washington is blank.
+State House,Sullivan,5,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,No scatter column printed.
+State House,Sullivan,6,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,1,Scatter total blank; Claremont Ward 3 prints 1.
+State House,Sullivan,7,scatter,Scatter,4,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,2,
+State House,Sullivan,8,scatter,Scatter,6,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-house-sullivan-remediated.pdf,2,
+State Senate,,1,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,1,"Scatter district total is blank. All locality scatter entries are numeric and sum to 16; this is calculated, not a printed district total."
+State Senate,,2,scatter,Scatter,27,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,2,
+State Senate,,3,scatter,Scatter,28,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,3,
+State Senate,,4,scatter,Scatter,11,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,4,
+State Senate,,5,scatter,Scatter,36,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,5,
+State Senate,,6,scatter,Scatter,20,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,6,
+State Senate,,7,scatter,Scatter,34,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,7,
+State Senate,,8,scatter,Scatter,10,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,8,
+State Senate,,9,scatter,Scatter,14,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,9,
+State Senate,,10,scatter,Scatter,15,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,10,
+State Senate,,11,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,10,"Scatter district total is blank. All locality scatter entries are numeric and sum to 3; this is calculated, not a printed district total."
+State Senate,,12,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,11,"Scatter district total is blank. Scatter is also blank for Nashua Ward 1, Nashua Ward 2, Nashua Ward 5. Available locality entries sum to 3, not a complete total."
+State Senate,,13,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,11,"Scatter district total is blank. Scatter is also blank for Nashua Ward 3, Nashua Ward 4, Nashua Ward 6. Available locality entries sum to 8, not a complete total."
+State Senate,,14,scatter,Scatter,12,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,12,
+State Senate,,15,scatter,Scatter,19,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,12,
+State Senate,,16,scatter,Scatter,24,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,12,
+State Senate,,17,scatter,Scatter,32,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,13,
+State Senate,,18,scatter,Scatter,26,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,13,
+State Senate,,19,scatter,Scatter,110,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,14,
+State Senate,,20,scatter,Scatter,25,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,14,
+State Senate,,21,scatter,Scatter,231,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,14,
+State Senate,,22,scatter,Scatter,20,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,15,
+State Senate,,23,scatter,Scatter,15,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,15,
+State Senate,,24,scatter,Scatter,,as_published,https://www.sos.nh.gov/sites/g/files/ehbemt561/files/inline-documents/sonh/2022-ge-state-senate-district-1-24-remediated.pdf,15,No scatter column or total is printed in the District 24 recount table. Stratham*: correction received from clerk.
