@@ -572,13 +572,24 @@ candidate_level_BP_statewide_offices <- function(df) {
 
 # fix_suffix_position("BIDEN, JOSEPH R. JR.")
 # Should return: "BIDEN JR., JOSEPH R."
+# fix_suffix_position("SANFORD D. BISHOP, JR.")  # FIRST LAST, SUFFIX (2024 House file)
+# Should return: "SANFORD D. BISHOP JR."
 fix_suffix_position <- function(x) {
   suffix_pattern <- "(JR\\.?|II|III|IV|SR\\.?)"
-  
-  # Match: LAST, FIRST... SUFFIX (no comma before suffix)
+
+  # FIRST LAST, SUFFIX: the only comma is before the suffix. Drop it so that
+  # humaniformat::format_reverse() does not read the suffix as a first name
+  # ("JR. SANFORD D. BISHOP").
   x <- str_replace(
     x,
-    paste0("^([^,]+),\\s*(.+?)\\s+", suffix_pattern, "\\s*$"),
+    regex(paste0("^([^,]+\\s[^,]+),\\s*", suffix_pattern, "\\s*$"), ignore_case = TRUE),
+    "\\1 \\2"
+  )
+  # LAST, FIRST... SUFFIX (no comma before suffix); case-insensitive so that
+  # "Pallone, Frank Jr." also becomes "Pallone Jr., Frank", not "Frank Jr. Pallone".
+  x <- str_replace(
+    x,
+    regex(paste0("^([^,]+),\\s*(.+?)\\s+", suffix_pattern, "\\s*$"), ignore_case = TRUE),
     "\\1 \\3, \\2"
   )
   x

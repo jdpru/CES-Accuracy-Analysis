@@ -85,3 +85,24 @@ See the session report of Nov 29 for the fix list and the decisions needed from 
   - 12 `.pyc` files and 11 broken renv symlinks under `notes/2024-check-results/` are untracked, and that folder now has its own `.gitignore`.
   - CLAUDE.md "where things stand", `notes/governor-2024-returns.md`, the inventory CES file name, `data/README.md` and the root README are updated.
 - **Deferred to after JD's re-run:** result-dependent sentences, for example manuscript l.692 (anesrake versus matching for the state legislature by year), whose years may change with the Nov 29 recodes.
+
+## Evidence copy
+The scratch-only source documents and scripts (about 600 MB) are copied to `~/Downloads/ces_2024_evidence_2026-11-29/` (README inside). The two raw collections they came from are `~/Downloads/2024_returns.zip` and `~/Downloads/ces_data_requests.zip`.
+
+## Remaining items done (JD, Nov 29, 2026: "do everything except write-ins")
+- **Evidence:** copied to `~/Downloads/ces_2024_evidence_2026-11-29/` (see above).
+- **renv:**
+  - The four packages with broken cache links (clue, janitor, munsell, snakecase) are reinstalled with `renv::repair()`. clue is now 0.3-68; CRAN no longer serves 0.3-66.
+  - `renv.lock` is re-snapshotted: 45 → 174 packages, at the installed versions that produced the Nov 28–29 results. analysisHQ loads packages from a character vector, so they are snapshotted explicitly. The new `.renvignore` keeps renv's scanner out of `notes/` and `data/`.
+  - Supplement C now cites stringdist 0.9.17, the version installed and used, not 0.9.15.
+- **Candidate names:** `fix_suffix_position()` now handles "FIRST LAST, JR." (the 2024 House file) and lower-case suffixes ("Pallone, Frank Jr."). That fixes 182 names that `format_reverse()` was printing as "Jr. Sanford D. Bishop" or "Frank Jr. Pallone", in all years. The test is a pair of full runs, without and with the fix.
+- **Paper (pre-existing):**
+  - The unsupported "if anything, larger sample sizes yielded larger errors" is removed.
+  - "sections A--G" → "A--H".
+  - Supp A cites the manuscript heading "Conventional Post-Stratification".
+  - The Supp G CPS fragment now has a subject.
+- **Not done, needs JD:** the eight commits on main with Claude attribution lines (e54bc08, c955528, bedb9f4, 89bebcb, 59c9ab7, 8960657, 7912240, 3f4eb19). Removing them means rewriting main's shared history.
+- **Name-fix test result:**
+  - Two full runs at main ae1f96a, without and with the fix. Every numeric column in most_specific, metrics_base and national_errors is identical.
+  - 658 True_Candidate rows now read correctly, and none still has a misplaced "Jr."/"Sr.".
+  - Supplement C counts are updated to 4,733 contests = 3,270 exact + 1,461 string distance + 2 manual.
