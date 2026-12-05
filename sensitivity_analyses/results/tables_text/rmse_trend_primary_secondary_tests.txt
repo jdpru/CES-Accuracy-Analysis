@@ -2,64 +2,78 @@
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.103 & 0.049 & 0.034 & 0.087 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.718 & 0.768 & 6 & 2006--2024
+Matching only & 0.118 & 0.049 & 0.016 & 0.042 & 6 & 2006--2024
+Matching + weighting & 0.000 & 0.027 & 0.999 & 0.999 & 6 & 2006--2024
 
-===== A1_list_mismatch: Drop 4 retained CES/ballot list mismatches
+===== A1_list_mismatch: Drop 43 contests whose CES list did not match the ballot but listed the winner
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.103 & 0.049 & 0.034 & 0.087 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.717 & 0.767 & 6 & 2006--2024
+Matching only & 0.121 & 0.048 & 0.012 & 0.033 & 6 & 2006--2024
+Matching + weighting & 0.003 & 0.026 & 0.901 & 0.924 & 6 & 2006--2024
 
 ===== A1_nominee_bench: Drop 8 contests benchmarked to a nominee
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.103 & 0.049 & 0.034 & 0.087 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.718 & 0.768 & 6 & 2006--2024
+Matching only & 0.118 & 0.049 & 0.016 & 0.042 & 6 & 2006--2024
+Matching + weighting & 0.000 & 0.027 & 0.999 & 0.999 & 6 & 2006--2024
+
+===== A1_nonmajor: Drop 35 contests where the CES did not list a minor-party or independent candidate who finished second
+Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
+Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
+Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
+Matching only & 0.117 & 0.049 & 0.017 & 0.042 & 6 & 2006--2024
+Matching + weighting & -0.001 & 0.027 & 0.980 & 0.984 & 6 & 2006--2024
+
+===== A1_ballot_lists: Drop every contest whose CES list did not match the ballot, including unlisted minor-party runners-up
+Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
+Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
+Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
+Matching only & 0.121 & 0.048 & 0.012 & 0.034 & 6 & 2006--2024
+Matching + weighting & 0.003 & 0.026 & 0.920 & 0.939 & 6 & 2006--2024
 
 ===== A1_fusion: Drop contests with fusion-line aggregation
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.102 & 0.048 & 0.036 & 0.093 & 6 & 2006--2024
-Matching + weighting & -0.012 & 0.032 & 0.696 & 0.749 & 6 & 2006--2024
+Matching only & 0.117 & 0.049 & 0.016 & 0.043 & 6 & 2006--2024
+Matching + weighting & -0.001 & 0.027 & 0.975 & 0.983 & 6 & 2006--2024
 
 ===== A1_special: Drop contests benchmarked to a special election
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.103 & 0.048 & 0.033 & 0.086 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.729 & 0.778 & 6 & 2006--2024
+Matching only & 0.118 & 0.049 & 0.016 & 0.041 & 6 & 2006--2024
+Matching + weighting & 0.000 & 0.027 & 0.986 & 0.990 & 6 & 2006--2024
 
 ===== A1_hand_fixes: Drop contests with hand-corrected CES or returns data
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.101 & 0.048 & 0.037 & 0.092 & 6 & 2006--2024
-Matching + weighting & -0.013 & 0.031 & 0.674 & 0.736 & 6 & 2006--2024
+Matching only & 0.116 & 0.049 & 0.017 & 0.043 & 6 & 2006--2024
+Matching + weighting & -0.001 & 0.027 & 0.957 & 0.971 & 6 & 2006--2024
 
 ===== U_gt90: Drop races with winner > 90%
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.107 & 0.049 & 0.030 & 0.069 & 6 & 2006--2024
-Matching + weighting & -0.007 & 0.031 & 0.813 & 0.837 & 6 & 2006--2024
+Matching only & 0.117 & 0.049 & 0.017 & 0.042 & 6 & 2006--2024
+Matching + weighting & -0.001 & 0.027 & 0.974 & 0.980 & 6 & 2006--2024
 
 ===== A1_all: Drop every Supplement C / hand-fix flag above
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.100 & 0.048 & 0.037 & 0.097 & 6 & 2006--2024
-Matching + weighting & -0.014 & 0.031 & 0.662 & 0.728 & 6 & 2006--2024
+Matching only & 0.119 & 0.048 & 0.013 & 0.037 & 6 & 2006--2024
+Matching + weighting & 0.001 & 0.026 & 0.979 & 0.985 & 6 & 2006--2024
 
 ===== A1_all_plus_gt90: A1_all plus races with winner > 90%
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.104 & 0.049 & 0.033 & 0.081 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.735 & 0.774 & 6 & 2006--2024
+Matching only & 0.118 & 0.048 & 0.013 & 0.039 & 6 & 2006--2024
+Matching + weighting & -0.001 & 0.027 & 0.981 & 0.986 & 6 & 2006--2024
 
 ===== A2_named_only: Keep only items that named candidates (drops all state legislative)
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
@@ -72,13 +86,13 @@ Matching + weighting & 0.024 & 0.031 & 0.433 & 0.324 & 3 & 2006--2024
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.115 & 0.056 & 0.040 & 0.063 & 5 & 2006--2024
-Matching + weighting & -0.007 & 0.036 & 0.844 & 0.855 & 5 & 2006--2024
+Matching only & 0.133 & 0.056 & 0.018 & 0.025 & 5 & 2006--2024
+Matching + weighting & 0.006 & 0.030 & 0.834 & 0.845 & 5 & 2006--2024
 
 ===== A2_generic_AG_SoS: Drop AG/SoS items with generic 'Democratic/Republican candidate' options (2006-2016)
 Estimate & \beta & SE & p-value & Perm. p & N_{\text{vars}} & Years
 Matching only & 0.000 & 0.101 & 0.997 & 0.997 & 3 & 2008--2024
 Matching + weighting & -0.100 & 0.059 & 0.087 & 0.067 & 3 & 2008--2024
-Matching only & 0.103 & 0.049 & 0.034 & 0.087 & 6 & 2006--2024
-Matching + weighting & -0.011 & 0.031 & 0.718 & 0.768 & 6 & 2006--2024
+Matching only & 0.118 & 0.049 & 0.016 & 0.042 & 6 & 2006--2024
+Matching + weighting & 0.000 & 0.027 & 0.999 & 0.999 & 6 & 2006--2024
 

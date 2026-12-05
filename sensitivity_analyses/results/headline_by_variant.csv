@@ -1,23 +1,23 @@
-macro,label,base,A1_list_mismatch,A1_nominee_bench,A1_fusion,A1_special,A1_hand_fixes,U_gt90,A1_all,A1_all_plus_gt90,A2_named_only,A2_named_statewide,A2_generic_AG_SoS
-NObsCandidate,Candidate-choice estimates (N),"6,230","6,225","6,220","5,864","6,221","6,209","5,996","5,822","5,623","4,733","5,521","6,030"
-NeitherMeanBefore,Neither matching nor weighting: matching-only mean RMSE (Table 8),9.5,9.5,9.5,9.5,9.5,9.5,9.3,9.5,9.3,9.5,9.5,9.5
-NeitherMeanAfter,Neither: CES-weighted mean RMSE (Table 8),8.2,8.2,8.2,8.2,8.2,8.2,8.0,8.2,8.0,8.0,7.9,7.9
-NeitherCellsImproved,Neither: cell pairs improved by weights,70,70,70,70,70,70,68,70,68,45,62,63
-NeitherCellsWorse,Neither: cell pairs worsened by weights,36,36,36,36,36,36,37,36,37,34,35,35
-UsedMeanBefore,Used: matching-only mean RMSE (Table 9),10.6,10.6,10.6,10.6,10.6,10.6,10.6,10.6,10.6,10.6,10.6,10.6
-UsedMeanAfter,Used: CES-weighted mean RMSE (Table 9),8.1,8.1,8.1,8.1,8.1,8.1,8.1,8.1,8.1,8.1,8.1,8.1
-TrendSecMatchBeta,"Trend, secondary, matching: beta/yr",0.103,0.103,0.103,0.102,0.103,0.101,0.107,0.100,0.104,-0.014,0.115,0.103
-TrendSecMatchP,"Trend, secondary, matching: p",0.034,0.034,0.034,0.036,0.033,0.037,0.030,0.037,0.033,0.820,0.040,0.034
-TrendSecWtdBeta,"Trend, secondary, weighted: beta/yr",-0.011,-0.011,-0.011,-0.012,-0.011,-0.013,-0.007,-0.014,-0.011,0.024,-0.007,-0.011
-TrendSecWtdP,"Trend, secondary, weighted: p",0.718,0.717,0.718,0.696,0.729,0.674,0.813,0.662,0.735,0.433,0.844,0.718
-TrendPrimMatchP,"Trend, primary, matching: p",0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997
-TrendPrimWtdP,"Trend, primary, weighted: p",0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087
-CesThreeVarReduction,"CES weights: RMSE reduction, 4 unweighted vars (Table 13)",1.3,1.3,1.3,1.4,1.3,1.3,1.3,1.4,1.4,0.5,1.8,1.3
-AnesThreeVarIncrease,"anesrake: RMSE increase, 4 unweighted vars (Table 13)",0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.1,0.1,0.2
-AnesHighestYears,Years anesrake worst of three (Figure 5),seven,seven,seven,six,seven,seven,seven,six,seven,two,five,seven
-ErrMeanMatching,"Mean |error|, matching (Figure 2)",7.62,7.62,7.61,7.66,7.62,7.63,7.59,7.67,7.63,7.62,7.64,7.63
-ErrMeanWeighted,"Mean |error|, weighted (Figure 2)",6.99,6.99,6.99,6.98,6.99,7.00,6.95,7.00,6.96,7.18,7.01,7.00
-ErrMedianWeighted,"Median |error|, weighted (Figure 2)",4.83,4.83,4.83,4.81,4.83,4.84,4.82,4.82,4.80,4.91,4.85,4.85
-ErrBeyondTwentyWeighted,"Share |error| > 20, weighted (Figure 2)",5.46 percent,5.46 percent,5.46 percent,5.52 percent,5.46 percent,5.47 percent,5.31 percent,5.53 percent,5.40 percent,5.92 percent,5.47 percent,5.46 percent
-AnchorRmse,RMSE in smallest-n bin (Figure 4),11.4,11.4,11.4,11.3,11.2,11.4,11.5,11.3,11.4,10.9,10.8,11.4
-GuideGapOverall,Our RMSE minus CES guide RMSE (Table 12),1.4,1.4,1.4,1.4,1.4,1.4,0.7,1.3,0.6,0.7,0.7,0.8
+macro,label,base,A1_list_mismatch,A1_nominee_bench,A1_nonmajor,A1_ballot_lists,A1_fusion,A1_special,A1_hand_fixes,U_gt90,A1_all,A1_all_plus_gt90,A2_named_only,A2_named_statewide,A2_generic_AG_SoS
+NObsCandidate,Candidate-choice estimates (N),"6,227","6,184","6,219","6,192","6,149","5,862","6,218","6,207","5,994","5,753","5,558","4,731","5,521","6,029"
+NeitherMeanBefore,Neither matching nor weighting: matching-only mean RMSE (Table 8),8.8,8.8,8.8,8.8,8.8,8.8,8.8,8.8,8.6,8.8,8.6,8.8,8.9,8.9
+NeitherMeanAfter,Neither: CES-weighted mean RMSE (Table 8),7.2,7.2,7.2,7.2,7.2,7.2,7.2,7.2,7.0,7.2,7.0,7.0,7.0,7.0
+NeitherCellsImproved,Neither: cell pairs improved by weights,71,71,71,71,71,71,71,71,70,71,70,48,63,64
+NeitherCellsWorse,Neither: cell pairs worsened by weights,36,36,36,36,36,35,36,35,37,35,36,32,35,35
+UsedMeanBefore,Used: matching-only mean RMSE (Table 9),9.9,9.9,9.9,9.9,9.9,9.9,9.9,9.9,9.9,10.0,10.0,9.9,9.9,9.9
+UsedMeanAfter,Used: CES-weighted mean RMSE (Table 9),6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9,6.9
+TrendSecMatchBeta,"Trend, secondary, matching: beta/yr",0.118,0.121,0.118,0.117,0.121,0.117,0.118,0.116,0.117,0.119,0.118,-0.014,0.133,0.118
+TrendSecMatchP,"Trend, secondary, matching: p",0.016,0.012,0.016,0.017,0.012,0.016,0.016,0.017,0.017,0.013,0.013,0.820,0.018,0.016
+TrendSecWtdBeta,"Trend, secondary, weighted: beta/yr",0.000,0.003,0.000,-0.001,0.003,-0.001,0.000,-0.001,-0.001,0.001,-0.001,0.024,0.006,0.000
+TrendSecWtdP,"Trend, secondary, weighted: p",0.999,0.901,0.999,0.980,0.920,0.975,0.986,0.957,0.974,0.979,0.981,0.433,0.834,0.999
+TrendPrimMatchP,"Trend, primary, matching: p",0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997,0.997
+TrendPrimWtdP,"Trend, primary, weighted: p",0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087,0.087
+CesThreeVarReduction,"CES weights: RMSE reduction, 4 unweighted vars (Table 13)",1.3,1.3,1.3,1.3,1.3,1.3,1.3,1.3,1.3,1.3,1.3,0.5,1.8,1.3
+AnesThreeVarIncrease,"anesrake: RMSE increase, 4 unweighted vars (Table 13)",0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.1,0.1,0.2
+AnesHighestYears,Years anesrake worst of three (Figure 5),seven,seven,seven,seven,seven,seven,seven,seven,seven,seven,seven,two,five,seven
+ErrMeanMatching,"Mean |error|, matching (Figure 2)",7.36,7.34,7.36,7.36,7.34,7.39,7.36,7.36,7.32,7.38,7.35,7.36,7.38,7.38
+ErrMeanWeighted,"Mean |error|, weighted (Figure 2)",6.59,6.57,6.60,6.58,6.56,6.57,6.60,6.60,6.56,6.55,6.52,6.77,6.62,6.61
+ErrMedianWeighted,"Median |error|, weighted (Figure 2)",4.75,4.73,4.75,4.73,4.73,4.72,4.75,4.75,4.73,4.71,4.69,4.84,4.78,4.77
+ErrBeyondTwentyWeighted,"Share |error| > 20, weighted (Figure 2)",4.26 percent,4.18 percent,4.26 percent,4.24 percent,4.16 percent,4.26 percent,4.26 percent,4.27 percent,4.09 percent,4.19 percent,4.07 percent,4.63 percent,4.28 percent,4.27 percent
+AnchorRmse,RMSE in smallest-n bin (Figure 4),11.4,10.9,11.4,11.3,10.9,11.3,11.2,11.4,11.5,10.9,11.1,10.9,10.8,11.4
+GuideGapOverall,Our RMSE minus CES guide RMSE (Table 12),1.2,1.2,1.2,1.1,1.1,1.1,1.2,1.1,0.5,1.1,0.4,0.6,0.6,0.8
