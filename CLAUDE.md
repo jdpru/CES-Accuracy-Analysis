@@ -37,14 +37,16 @@ These notes are copies of docs in JD's claude.ai Project "CES Accuracy Analysis"
   - For small label fixes in benchmark .xlsx files, editing the sharedStrings XML inside the zip preserves formulas and formatting.
   - New rows in `skip_conditions_final.xlsx` need both CANDIDATE and PARTY rows, the standard reason wording, and the sheet's highlighting.
 
-## Adding 2024: where things stand (Nov 29, 2026)
+## Adding 2024: where things stand (Dec 5, 2026)
 
 - **Done and on main:**
   - The 2024 CES file (`data/CES Data/US_ces_state_other.dta`, Dataverse release 9.0, MD5 65eacac96ec49f73126411187da0aca7) and the CPS 2024 extract (`cps_00394`) are in the main checkout. Both are gitignored.
   - The five `*_2024.xlsx` returns files are tracked in `data/Benchmarks/Election Returns/`. analysisHQ, the utilities, figuresHQ, the sensitivity scripts, the lookups and the paper all include 2024, and analysisHQ runs from one `YEARS` vector.
   - The 2024 work was verified on Nov 29 by eight independent checks and a second refutation round (`notes/2024-check-results/verification_2026-11-29.md`). JD's decisions are in `notes/2024-check-results/decisions_2024.md`.
   - Also in, on Nov 29: the recodes for respondents who chose Hispanic on the race item and for non-registrants on turnout, all years.
+  - Also in, Dec 3: `data/misc./ces_ballot_list_errors.csv`, one row for each of the 49 contests whose CES candidate list did not match the ballot. JD's rule: keep a contest if its winner was listed. Under it, 6 are excluded (analysisHQ adds them to the skip conditions, or drops the House districts) and 43 are kept and flagged for Supplement H. figuresHQ builds Table S.4 from it. Also in: the MN/OK/AR state-legislative returns, the reinstated chamber-years, and the 8 remaining nominee overrides. Decisions and evidence are in `notes/agent_outputs/skip_verification_2026-11-30/DECISIONS.md`, and open items in `TODO.md` there.
 - **Still to do:**
-  - Re-run analysisHQ, then figuresHQ, then the sensitivity analyses. The committed input tables and outputs predate the Nov 29 recodes and write-in additions.
+  - Re-run figuresHQ, then the sensitivity analyses. The input tables were regenerated on Dec 3; figuresHQ and the sensitivity outputs predate them.
+  - Then add the Supplement H sentence on the 43 kept list-error contests and the main-text sentences (`TODO.md` item 7).
   - Then re-check the sentences that interpret results, for example manuscript l.692 on anesrake and the state legislature by year.
 - **R runs from the shell:** set `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8`; otherwise accented candidate names come out garbled.

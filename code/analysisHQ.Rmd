@@ -254,6 +254,20 @@ NC_flag_df <- read.csv("data/misc./NC_responents_incorrect_CD.csv") %>%
 
 # This is a list of all the races that should be skipped because they were asked about in the CES but did not actually occur
 skip_conditions <- read.xlsx("data/misc./skip_conditions_final.xlsx")
+
+# Contests whose CES candidate list did not match the general-election ballot
+# (left out a candidate on the ballot, listed one who was not on it, named the
+# wrong person, or showed the wrong party). One row per contest, with what the
+# CES listed, the returns and the sources. Rule (JD, Dec 3, 2026): keep a
+# contest as long as its winner was listed; read_ballot_mismatch_exclusions()
+# returns only the rows with excluded == TRUE (winner not listed). Statewide
+# contests are added to skip_conditions; US House districts are dropped from
+# the CES side in calculate_party_errors() and calculate_candidate_errors()
+# (config$house_mismatch_districts) and from the House returns below. Kept rows
+# are flagged for the sensitivity analysis in sensitivity_analyses/build_flags.py.
+ballot_mismatch <- read_ballot_mismatch_exclusions("data/misc./ces_ballot_list_errors.csv")
+skip_conditions <- add_ballot_mismatch_skips(skip_conditions, ballot_mismatch)
+house_mismatch_districts <- house_mismatch_keys(ballot_mismatch)
 # Party assignments for D+R cross-nominees in chamber-years kept under the 1% rule
 cross_nominee_party <- read_excel("data/misc./cross_nominee_party.xlsx")
 ```
@@ -1007,10 +1021,19 @@ push_list_all_years_to_env()
 The raw election return files are loaded in the "Election Return Datasets" section. The following code creates a series of "prop" (proportion) tables for each election, then collapses across party to indicate what share of votes each party received in each election. 
 ```{r}
 # US House
-# Exclude FL-23 from 2014 House party accuracy to match the CES-side exclusion
-# for the known Debbie Wasserman Schultz party-label error.
+# Drop the votes of US House districts where the CES candidate list did not
+# match the ballot and whose winner was not listed, to match the CES-side
+# exclusion (ces_ballot_list_errors.csv, excluded == TRUE).
+house_mismatch_returns_keys <- house_mismatch_districts %>%
+  transmute(year = as.numeric(Year), state = State, district = District)
+# Every excluded district must match rows in the returns (catches key typos).
+unmatched <- anti_join(house_mismatch_returns_keys, House_0622, by = c("year", "state", "district"))
+if (nrow(unmatched) > 0) {
+  stop("Excluded House districts not found in the returns: ",
+       paste(unmatched$year, unmatched$state, unmatched$district, collapse = "; "))
+}
 House_0622_party_accuracy <- House_0622 %>%
-  filter(!(year == 2014 & state == "FLORIDA" & as.character(district) == "23"))
+  anti_join(house_mismatch_returns_keys, by = c("year", "state", "district"))
 
 House_0622_clean_fixed <- recalculate_total_votes(House_0622_party_accuracy, "statewide")
 
@@ -1737,6 +1760,7 @@ config <- create_accuracy_config(
 )
 
 config$house_district_party_years <- 2006
+config$house_mismatch_districts <- house_mismatch_districts
 ```
 
 ## Calculate party-level election errors

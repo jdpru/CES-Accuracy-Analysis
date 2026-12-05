@@ -72,6 +72,7 @@ Auxiliary inputs used for recoding, filtering, or special cases.
 | File | Used for |
 |------|----------|
 | `skip_conditions_final.xlsx` | Skip-logic / recoding rules (read in `analysisHQ.Rmd`) |
+| `ces_ballot_list_errors.csv` | One row per contest whose CES candidate list did not match the general-election ballot: whether it is excluded (only when the winner was not listed; JD, Dec 3, 2026), whether the winner was listed, the type, what the CES got wrong, the CES list, the returns, sources and decision. Read in `analysisHQ.Rmd` (excluded statewide rows are added to the skip conditions, excluded US House rows are dropped by district) and in `sensitivity_analyses/build_flags.py` (kept rows are flagged `suppC_list_mismatch`). Built by `notes/agent_outputs/skip_verification_2026-11-30/ces_side/scripts/12_build_exclusion_file.py` |
 | `mixed_in_special_election_candidates.xlsx` | Candidates to drop from benchmarks when they appear in regular-election context |
 | `NC_responents_incorrect_CD.csv` | North Carolina respondents with incorrect CD (exclusion/flagging) |
 | `2008 CCES Election File (House and Senate).csv` | 2008 CES election file used in the pipeline |

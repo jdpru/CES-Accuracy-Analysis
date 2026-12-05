@@ -8,10 +8,15 @@ Flags
 -----
 Analysis 1 (Supplement C cases still in the analysis)
   suppC_list_mismatch   CES candidate list did not match the ballot but the
-                        contest was retained (KS/IA Senate 2014, CT SoS 2022, OR SoS 2024,
-                        HI-2 House 2006)
-  suppC_nominee_bench   one of the 10 contests benchmarked against a
+                        winner was listed, so the contest is kept (JD, Dec 3, 2026):
+                        rows of data/misc./ces_ballot_list_errors.csv with
+                        excluded == FALSE. Rows with excluded == TRUE are
+                        dropped in analysisHQ and never reach here.
+  suppC_nominee_bench   one of the 8 contests benchmarked against a
                         major-party nominee rather than the top vote-getter
+  suppC_nonmajor_not_offered  the CES did not list a minor-party or independent
+                        candidate who finished second (nonmajor_not_offered.csv;
+                        decided Dec 3, 2026: kept in the analysis, flagged here)
   suppC_fusion          a candidate's votes were summed over two or more
                         ballot lines (detail = share of the race's votes on
                         secondary lines, in points)
@@ -62,21 +67,26 @@ ref["Race_Key"] = ms_key(ref)
 in_analysis = set(ref.Race_Key)
 
 # ---------------------------------------------------------------- hand-coded lists
-for y, s, v, d, note in [
-    (2014, "KANSAS", "U.S. Senate", None, "CES listed Barnhart (I), not on ballot"),
-    (2014, "IOWA", "U.S. Senate", None, "CES listed Williams (I), not on ballot"),
-    (2022, "CONNECTICUT", "Secretary of State", None, "CES file named Harris (R), not on ballot"),
-    (2006, "HAWAII", "U.S. House", "District 2", "Hanabusa shown instead of nominee Hirono"),
-    (2024, "OREGON", "Secretary of State", None, "CES listed Keel (no party affiliation), not on ballot"),
-]:
-    add(key(y, s, v, d), "suppC_list_mismatch", note)
+VARIABLE = {"US House": "U.S. House", "US Senate": "U.S. Senate", "Governor": "Governor",
+            "Attorney General": "Attorney General", "Secretary of State": "Secretary of State"}
+for r in pd.read_csv(REPO / "data" / "misc." / "ces_ballot_list_errors.csv", dtype=str,
+                     keep_default_na=False).itertuples():
+    if r.excluded == "FALSE":
+        add(key(r.year, r.state, VARIABLE[r.office], f"District {r.district}" if r.district else None),
+            "suppC_list_mismatch", f"{r.type}: {r.what_the_ces_got_wrong}")
 
 for y, s, v in [(2010, "ALASKA", "U.S. Senate"), (2012, "MAINE", "U.S. Senate"),
                 (2018, "MAINE", "U.S. Senate"), (2012, "VERMONT", "U.S. Senate"),
-                (2018, "VERMONT", "U.S. Senate"), (2016, "LOUISIANA", "U.S. Senate"),
-                (2010, "RHODE ISLAND", "Governor"), (2018, "NORTH DAKOTA", "Secretary of State"),
+                (2018, "VERMONT", "U.S. Senate"),
+                (2010, "RHODE ISLAND", "Governor"),
                 (2024, "MAINE", "U.S. Senate"), (2024, "VERMONT", "U.S. Senate")]:
     add(key(y, s, v, None), "suppC_nominee_bench", "benchmarked to major-party nominee")
+
+# Minor-party or independent candidate who finished second, not listed by the CES
+# (kept in the analysis; JD, Dec 3, 2026).
+for r in pd.read_csv(HERE / "nonmajor_not_offered.csv", keep_default_na=False).itertuples():
+    add(key(r.year, r.state, r.variable, r.district or None), "suppC_nonmajor_not_offered",
+        f"{r.candidate_not_offered} ({r.party}, {r.share_pct}%) not listed")
 
 for y, s, v, d, note in [
     (2022, "ALASKA", "U.S. House", "District 1", "Begich party filled in by hand"),
