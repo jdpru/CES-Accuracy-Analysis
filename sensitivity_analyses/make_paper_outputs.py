@@ -19,7 +19,8 @@ HERE = Path(__file__).resolve().parent
 RES = HERE / "results"
 OUT = HERE.parent / "tables_and_figures" / "output"
 
-COLS = [("base", "Base"), ("A1_all", "Section C"), ("U_gt90", r"Won $>$90\%"),
+COLS = [("base", "Base"), ("A1_list_mismatch", "List errors"), ("A1_nonmajor", "Runner-up unlisted"),
+        ("A1_all", "Section C"), ("U_gt90", r"Won $>$90\%"),
         ("A1_all_plus_gt90", "Both"), ("A2_generic_AG_SoS", "Generic AG/SoS")]
 
 
@@ -88,7 +89,7 @@ mac = {
     # Limitations paragraph
     "SensAGNGtNinety": f"{len(ag_hi)}",
     "SensAGShareSSE": f"{ag_share:.0f}",
-    # Section H ranges across the four exclusion columns (base excluded)
+    # Section H ranges across the exclusion columns (base excluded)
     "SensNeitherMatchMin": f1(min(num(M[v]["NeitherMeanBefore"]) for v in four[1:])),
     "SensNeitherMatchMax": f1(max(num(M[v]["NeitherMeanBefore"]) for v in four[1:])),
     "SensNeitherWtdMin": f1(min(num(M[v]["NeitherMeanAfter"]) for v in four[1:])),
@@ -101,23 +102,36 @@ mac = {
     "SensGuideGapMax": f1(max(num(M[v]["GuideGapOverall"]) for v in four[1:])),
     "SensNamedOnlyTrendBeta": M["A2_named_only"]["TrendSecMatchBeta"],
     "SensNamedOnlyTrendP": M["A2_named_only"]["TrendSecMatchP"],
-    # Section H: secondary-variable trend p-values across the four exclusion sets
+    # Section H: secondary-variable trend p-values across the exclusion sets
     "SensTrendSecMatchPMin": min((M[v]["TrendSecMatchP"] for v in four[1:]), key=num),
     "SensTrendSecMatchPMax": max((M[v]["TrendSecMatchP"] for v in four[1:]), key=num),
     "SensTrendSecMatchPermPMin": min((M[v]["TrendSecMatchPermP"] for v in four[1:]), key=num),
     "SensTrendSecMatchPermPMax": max((M[v]["TrendSecMatchPermP"] for v in four[1:]), key=num),
     "SensTrendSecWtdPMin": min((M[v]["TrendSecWtdP"] for v in four[1:]), key=num),
     "SensTrendSecWtdPMax": max((M[v]["TrendSecWtdP"] for v in four[1:]), key=num),
+    "SensTrendSecWtdBetaMin": min((M[v]["TrendSecWtdBeta"] for v in four[1:]), key=num),
+    "SensTrendSecWtdBetaMax": max((M[v]["TrendSecWtdBeta"] for v in four[1:]), key=num),
+    # Section H and manuscript: the two ballot-list sets on their own (JD's winner-listed rule, Dec 3, 2026)
+    "SensListNeitherMatch": M["A1_list_mismatch"]["NeitherMeanBefore"],
+    "SensListNeitherWtd": M["A1_list_mismatch"]["NeitherMeanAfter"],
+    "SensListUsedMatch": M["A1_list_mismatch"]["UsedMeanBefore"],
+    "SensListUsedWtd": M["A1_list_mismatch"]["UsedMeanAfter"],
+    "SensNonmajorNeitherMatch": M["A1_nonmajor"]["NeitherMeanBefore"],
+    "SensNonmajorNeitherWtd": M["A1_nonmajor"]["NeitherMeanAfter"],
+    "SensNListMismatchEst": f"{removed['A1_list_mismatch']:,}",
+    "SensNNonmajorEst": f"{removed['A1_nonmajor']:,}",
 }
 
-# Checks behind the Section H wording; fail loudly if a rerun changes them.
-for v in four[1:]:
+# Checks behind the Section H and manuscript wording; fail loudly if a rerun changes them.
+# Wording approved by JD on Dec 5, 2026 (replacing Nov 29): in every set, including the base, the
+# matching-only secondary-variable trend is positive and significant by both HC3 and permutation
+# tests; the weighted trend is not significant and within 0.005 points per year of zero.
+for v in four:
     m = M[v]
-    assert num(m["TrendSecMatchBeta"]) > 0 and num(m["TrendSecWtdBeta"]) < 0, f"{v}: trend sign changed"
-    # Section H wording (JD, Nov 29, 2026): matching-only trend significant by HC3 but not by
-    # permutation in every set; weighted trend not significant.
-    assert num(m["TrendSecMatchP"]) < 0.05 and num(m["TrendSecMatchPermP"]) >= 0.05, f"{v}: matching-only trend significance changed"
+    assert num(m["TrendSecMatchBeta"]) > 0, f"{v}: matching-only trend no longer positive"
+    assert num(m["TrendSecMatchP"]) < 0.05 and num(m["TrendSecMatchPermP"]) < 0.05, f"{v}: matching-only trend significance changed"
     assert num(m["TrendSecWtdP"]) >= 0.05, f"{v}: weighted trend now significant"
+    assert abs(num(m["TrendSecWtdBeta"])) <= 0.005, f"{v}: weighted trend no longer near zero"
     assert num(m["CesThreeVarReduction"]) > 0 and num(m["AnesThreeVarIncrease"]) > 0, f"{v}: Table 13 direction changed"
 
 src = {"SensAGShareSSE": "Table 11 data", "SensAGNGtNinety": "Table 11 data"}
@@ -174,7 +188,10 @@ for label, f in rows:
         t.append(label + " & " + " & ".join(f(v) for v, _ in COLS) + r" \\")
 t += [r"\bottomrule", r"\end{tabular}", r"\begin{tablenotes}", r"\footnotesize",
       r"\item \textit{Note:} Each column repeats every computation in the paper after removing a set of "
-      r"candidate-choice contests from all weighting scenarios. Section C: the " + mac["SensNSectionC"] +
+      r"candidate-choice contests from all weighting scenarios. List errors: the " + mac["SensNListMismatch"] +
+      r" retained contests in which the CES candidate list did not match the ballot but listed the winner. "
+      r"Runner-up unlisted: the " + mac["SensNNonmajor"] + r" contests in which the CES did not list a "
+      r"minor-party or independent runner-up. Section C: the " + mac["SensNSectionC"] +
       r" contests affected by a judgment call described in section C. Won $>$90\%: the " + mac["SensNGtNinety"] +
       r" contests in which the winner received more than 90 percent of the vote. Both: the union of the two. "
       r"Generic AG/SoS: the " + mac["SensNGenericAGSoS"] + r" attorney general and secretary of state contests "
