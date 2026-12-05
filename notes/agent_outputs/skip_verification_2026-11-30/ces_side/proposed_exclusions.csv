@@ -1,0 +1,42 @@
+year,state,office,district,type,what_the_ces_got_wrong,error_unweighted,n_respondents
+2006,Arizona,US House,6,Listed a candidate whose party had no one on the ballot,"Listed Glenn Fuller (D); removed from the ballot July 2006, no Democrat on the November ballot",1.5,80
+2006,California,US House,45,Named the wrong person,"Listed Marty Schwimmer (D), who lost the June primary; nominee was David Roth",13.8,47
+2006,Hawaii,US House,2,Named the wrong person,"27 respondents shown Colleen Hanabusa (D), who lost the September primary; nominee was Mazie Hirono",-7.0,37
+2006,Kentucky,US House,6,Listed a candidate whose party had no one on the ballot,"Listed Elaine Carlson (R), who withdrew after the May primary; no Republican on the ballot",-14.0,49
+2006,Maryland,US House,3,Named the wrong person,"Listed Gary Applebaum (R), who lost the September primary; nominee was John White",-9.9,48
+2006,Maryland,US House,4,Left out a candidate on the ballot,"Left out Michael Starkman (R, 18.8%); only Wynn listed",19.3,32
+2006,Maryland,US House,5,Listed a candidate whose party had no one on the ballot,"Listed Ronald Miller (R), who left the race in July; no Republican on the ballot",-8.0,71
+2006,New Mexico,Governor,,Named the wrong person,"Listed J.R. Damron (R), who withdrew in June; replaced by John Dendahl",-0.7,226
+2006,New York,US House,22,Listed a candidate whose party had no one on the ballot,"Listed William Brenner (R), the 2004 nominee; Hinchey was unopposed",-21.4,56
+2006,Ohio,US House,3,Named the wrong person,"Listed Stephanie Studebaker (D), who withdrew in August; replaced by Richard Chema",9.8,60
+2006,Ohio,US House,18,Left out a candidate on the ballot,"Left out Joy Padgett (R, 37.9%), who replaced Bob Ney in September; only Space listed",37.9,32
+2006,Oregon,US House,3,Left out a candidate on the ballot,"Left out Bruce Broussard (R, 23.5%), a write-in primary winner printed in November; only Blumenauer listed",26.5,79
+2006,Pennsylvania,US House,11,Named the wrong person,"Listed Joe Pitts (R), the PA-16 incumbent; nominee was Joseph Leonardi",-0.7,39
+2006,Pennsylvania,US House,15,Left out a candidate on the ballot,"Left out Charles Dertinger (D, 43.5%), a write-in primary winner printed in November; only Dent listed",46.4,30
+2006,South Carolina,US House,2,Named the wrong person,"Listed Ben Frasier (D), an SC-1 candidate; nominee was Michael Ellisor",-1.3,44
+2006,Washington,US House,2,Left out a candidate on the ballot,"Left out Doug Roulstone (R, 35.8%); only Larsen listed",35.8,81
+2006,Washington,US House,4,Left out a candidate on the ballot,"Left out Richard Wright (D, 40.1%); only Hastings listed",40.1,43
+2008,New York,US House,9,Wrong party label,"Showed Alfred Donohue as Republican; he ran only on the Conservative line, and no Republican was on the ballot",-22.5,17
+2010,California,US House,30,Named the wrong person,"Listed David Benning (R), who lost the June primary by 39 votes; nominee was Charles Wilkerson",-1.4,98
+2010,Ohio,US House,11,Left out a candidate on the ballot,"Left out Thomas Pekarek (R, 17.1%); only Fudge listed",0.1,65
+2010,Pennsylvania,US House,9,Left out a candidate on the ballot,"Left out Tom Conners (D, 26.9%), a write-in primary winner; only Shuster listed",9.5,69
+2012,Arizona,US House,7,Listed a candidate whose party had no one on the ballot,"Listed Scott Fistler (R), a primary write-in who did not qualify; no Republican on the ballot",-21.7,70
+2012,Michigan,US House,2,Left out a candidate on the ballot,"Left out Willie German (D, 34.2%), a write-in primary winner printed in November; only Huizenga listed",18.6,79
+2014,Alabama,US House,6,Named the wrong person,"Listed Avery Vise (D), who withdrew after the primary; replaced by Mark Lester",-10.1,53
+2014,California,US House,23,Left out a candidate on the ballot,"Left out Raul Garcia (D, 25.2%), who reached the top two as a write-in; only McCarthy listed",0.6,61
+2014,Louisiana,US House,4,Listed a candidate whose party had no one on the ballot,"Listed Justin Ansley (D), who withdrew before the primary; no Democrat on the ballot",-9.4,50
+2014,Ohio,US House,13,Left out a candidate on the ballot,"Left out Thomas Pekarek (R, 31.5%); only Ryan listed",9.6,105
+2014,Texas,US House,16,Left out a candidate on the ballot,"Left out Corey Roen (R, 29.2%); O'Rourke and a Libertarian listed",7.5,36
+2016,Arizona,US House,8,Listed a candidate whose party had no one on the ballot,"Listed Joe DeVivo (D), a primary write-in who did not qualify; no Democrat on the ballot",-3.6,137
+2016,Indiana,US House,1,Listed a candidate whose party had no one on the ballot,"Listed John Meyer (R), a general-election write-in with 17 votes; no Republican on the ballot",-4.7,121
+2016,Michigan,US House,4,Left out a candidate on the ballot,"Left out Debra Wirth (D, 32.1%), a write-in primary winner printed in November; only Moolenaar and a Libertarian listed",8.7,91
+2016,Pennsylvania,US House,13,Listed a candidate whose party had no one on the ballot,"Listed Armond James (R), who dropped out before the general; Boyle was unopposed",-31.2,128
+2018,California,US House,6,Left out a candidate on the ballot,"Top-two race with two Democrats; left out Jrmar Jefferson (D, 19.6%), only Matsui listed",15.2,91
+2018,California,US House,44,Left out a candidate on the ballot,"Top-two race with two Democrats; left out Aja Brown (D, 31.7%), who had quit but stayed on the ballot",24.3,27
+2018,Washington,US House,9,Left out a candidate on the ballot,"Top-two race with two Democrats; left out Sarah Smith (D, 32.1%), only Adam Smith listed",9.2,70
+2020,Florida,US House,2,Listed a candidate whose party had no one on the ballot,"Listed Kristy Thripp (D), a write-in filer who was withdrawn or disqualified; no Democrat on the ballot",-33.3,113
+2020,Georgia,US House,14,Left out a candidate on the ballot,"Left out Kevin Van Ausdal (D, 25.3%), who quit in September but stayed on the ballot; only Greene listed",7.8,63
+2022,New York,US House,16,Named the wrong person,"Listed John Ciampoli (R), replaced in August by Miriam Flisser",-1.4,70
+2024,California,US House,20,Left out a candidate on the ballot,"Top-two race with two Republicans; left out Mike Boudreaux (R, 34.9%), who quit but stayed on the ballot; only Fong listed",23.4,52
+2012,Maryland,US House,1,Left out a candidate on the ballot,"Left out Wendy Rosen (D, 27.7%), who withdrew Sept 10 after the replacement deadline but stayed on the ballot; listed John LaFerla (D), a party-endorsed write-in (4.4%). Same as GA-14 2020. JD, Dec 2: exclude",0.0,93
+2018,North Dakota,Secretary of State,,Left out a candidate on the ballot,"Left out the winner, Al Jaeger (Independent, 47.3%), who was printed on the ballot; the pipeline scores Boschee (D) by hand override (accuracy_utilities.R candidate_benchmark_overrides). JD, Dec 2: exclude",25.7,103

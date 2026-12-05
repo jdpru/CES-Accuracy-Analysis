@@ -1,0 +1,222 @@
+[
+  {
+    "state": "KANSAS",
+    "year": "2014",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently extracted official2014 results p1: Wilborn20149 and Baumgardner19461; visually read Jan14,2015 SoS testimony p2 confirming two Senate elections for unexpired terms.",
+    "source_url": "https://www.ksrevisor.gov/kanconst/093_002_0002.html | https://www.sos.ks.gov/elections/14elec/2014%20General%20Election%20Official%20Results.pdf | https://kslegislature.gov/li_2016/b2015_16/committees/ctte_h_electns_1/documents/testimony/20150114_04.pdf | https://www.sos.ks.gov/elections/14elec/2014%20General%20Election%20Official%20Results.pdf"
+  },
+  {
+    "state": "LOUISIANA",
+    "year": "2008",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently opened official dated November legislative results and read ArticleIII term provisions; named districts match primary. Four-year terms plus November specials do not make a regular chamber election.",
+    "source_url": "https://senate.la.gov/Documents/Constitution/article3.htm | https://ballotpedia.org/length_of_terms_of_state_senators | https://voterportal.sos.la.gov/static/2008-11-04/resultsRace/Legislative"
+  },
+  {
+    "state": "LOUISIANA",
+    "year": "2008",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently opened official dated November legislative results and read ArticleIII term provisions; named districts match primary. Four-year terms plus November specials do not make a regular chamber election.",
+    "source_url": "https://senate.la.gov/Documents/Constitution/article3.htm | https://ballotpedia.org/length_of_terms_of_state_senators | https://voterportal.sos.la.gov/static/2008-11-04/resultsRace/Legislative"
+  },
+  {
+    "state": "LOUISIANA",
+    "year": "2018",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently opened official dated November legislative results and read ArticleIII term provisions; named districts match primary. Four-year terms plus November specials do not make a regular chamber election.",
+    "source_url": "https://senate.la.gov/Documents/Constitution/article3.htm | https://ballotpedia.org/length_of_terms_of_state_senators | https://voterportal.sos.la.gov/static/2018-11-06/resultsRace/Legislative"
+  },
+  {
+    "state": "LOUISIANA",
+    "year": "2022",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently opened official dated November legislative results and read ArticleIII term provisions; named districts match primary. Four-year terms plus November specials do not make a regular chamber election.",
+    "source_url": "https://senate.la.gov/Documents/Constitution/article3.htm | https://ballotpedia.org/length_of_terms_of_state_senators | https://voterportal.sos.la.gov/static/2022-11-08/resultsRace/Legislative"
+  },
+  {
+    "state": "MICHIGAN",
+    "year": "2016",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently read official Senate Journal Nov29,2016 quoting Wayne County certification: IanConyers elected Nov8,2016 toSD4 partial term endingJan1,2019. Confirms special rather than no election; no regular Senate cycle thatyear.",
+    "source_url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-173 | https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=11-8-2016 | https://www.legislature.mi.gov/documents/2015-2016/journal/Senate/htm/2016-SJ-11-29-071.htm"
+  },
+  {
+    "state": "MINNESOTA",
+    "year": "2008",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "no",
+    "agrees": "yes",
+    "detail": "Independently extracted official House Nov5,2008 release: all134 seats divided87DFL/47R and23 new members; two recounts pending at publication. This independently refutes no regular House election without treating preliminary vote totals as certified.",
+    "source_url": "http://www.sos.mn.gov/media/kira0etz/minnesota-house-2008-map-margin-by-district.pdf | https://www.house.mn.gov/hinfo/leginfo/PR08election_results.pdf | https://www.house.mn.gov/hrd/issinfo/gvst_lgterm.aspx"
+  },
+  {
+    "state": "MISSISSIPPI",
+    "year": "2012",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently rendered official2012 certification PDFs: HD52 runoff cover1030/1571 versus county totals876/1348; Senate19 state cover2432/3971 agrees county. Special election occurrence supported; conflicting HD52 aggregate left explicit.",
+    "source_url": "https://sos.ms.gov/sites/default/files/publications/Mississippi_Constitution.pdf | https://sos.ms.gov/elections/electionresults_aspx/elections_results_2012_Special.aspx | https://sos.ms.gov/elections/electionresults/2012General/certified%20results/State%20House%20of%20Representatives%20-%20District%2052%20(Desoto%20County).pdf | https://sos.ms.gov/elections/electionresults/2012General/certified%20results/State%20House%20of%20Representatives%20-%20District%2052%20(Marshall%20County).pdf | https://sos.ms.gov/elections/electionresults/2012General/certified%20results/State%20House%20of%20Representatives%20-%20District%2052%20(Runoff%20Certification).pdf"
+  },
+  {
+    "state": "MISSISSIPPI",
+    "year": "2012",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently rendered official2012 certification PDFs: HD52 runoff cover1030/1571 versus county totals876/1348; Senate19 state cover2432/3971 agrees county. Special election occurrence supported; conflicting HD52 aggregate left explicit.",
+    "source_url": "https://sos.ms.gov/sites/default/files/publications/Mississippi_Constitution.pdf | https://sos.ms.gov/elections/electionresults_aspx/elections_results_2012_Special.aspx | https://sos.ms.gov/elections/electionresults/2012General/certified%20results/State%20Senate%20-%20District%2019.pdf | https://www.sos.ms.gov/elections/electionresults/2012General/certified%20results/State%20Senate%20-%20District%2019%20(Runoff%20Certification).pdf"
+  },
+  {
+    "state": "MISSISSIPPI",
+    "year": "2016",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently extracted official statewide2016 recap p41: HD89 candidates2207/4901/3226;HD106 candidates2504/1806/2253/1422/1165. The dated Nov8 official results disprove literal no-election explanation; regular four-year cycle exclusion survives.",
+    "source_url": "https://sos.ms.gov/sites/default/files/publications/Mississippi_Constitution.pdf | http://www.sos.ms.gov/elections/electionresults/2016%20GE%20Statewide%20Recap%20Report.pdf | https://sos.ms.gov/Elections/electionResults_aspx/elections_results_2016_Special.aspx"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2008",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://www.nj.gov/state/elections/assets/pdf/election-results/2008/2008-official-gen-elect-tallies-gen-assem-120208.pdf"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2010",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://nj.gov/www.nj.gov/state/elections/assets/pdf/election-results/2010/2010-official-gen-elect-tallies-gen-assembly-112910-rev.pdf | https://nj.gov/www.nj.gov/state/elections/assets/pdf/election-results/2010/2010-official-gen-elect-tallies-special-gen-assembly-112910-rev.pdf"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2010",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://nj.gov/www.nj.gov/state/elections/assets/pdf/election-results/2010/2010-official-gen-elect-tallies-state-senate-112910-rev.pdf"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2012",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://nj.gov/www.nj.gov/state/elections/assets/pdf/election-results/2012/2012-official-general-results-special-general-assembly-020513.pdf"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2016",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://www.nj.gov/state/elections/assets/pdf/election-results/2016/2016-official-general-results-general-assembly-18-29ld.pdf"
+  },
+  {
+    "state": "NEW JERSEY",
+    "year": "2016",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently re-extracted seven original official canvass PDFs, covering2008House20;2010House5/31 andSenate5/14;2012House4/16/26;2016House18/29 andSenate18. Each named November contest and candidate total read independently; off-cycle contests do not constitute regular statewide chamber elections.",
+    "source_url": "https://www.njleg.state.nj.us/our-legislature | https://www.nj.gov/state/elections/assets/pdf/election-results/2016/2016-official-general-results-state-senate-18ld.pdf"
+  },
+  {
+    "state": "OKLAHOMA",
+    "year": "2008",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "no",
+    "agrees": "yes",
+    "detail": "Independently read State Election Board Nov4,2008 summary:11 reported State Senate districts5,7,15,17,21,27,31,33,37,41,43. Regular staggered Senate elections occurred;11 counts vote-reporting contested races, not all scheduled seats.",
+    "source_url": "https://oklahoma.gov/elections/elections-results/election-results/2008-election-results/08gen.html | https://www.kslegresearch.org/KLRD-web/Publications/StateLocalGovt/StaggeredLegislatorTerms_20171108.pdf"
+  },
+  {
+    "state": "VIRGINIA",
+    "year": "2014",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently summed raw official precinct CSVs for2014/2016 and read Code24.2-214/215: regular elections in odd years; SD16 in2014,SD1/5 andHD77/93 in2016 are November off-cycle contests. Candidate totals, including aggregate write-ins, matched primary.",
+    "source_url": "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-214/ | https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-215/ | https://apps.elections.virginia.gov/SBE_CSV/ELECTIONS/ELECTIONRESULTS/2014/2014%20November%20General.csv"
+  },
+  {
+    "state": "VIRGINIA",
+    "year": "2016",
+    "office": "State House",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently summed raw official precinct CSVs for2014/2016 and read Code24.2-214/215: regular elections in odd years; SD16 in2014,SD1/5 andHD77/93 in2016 are November off-cycle contests. Candidate totals, including aggregate write-ins, matched primary.",
+    "source_url": "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-214/ | https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-215/ | https://apps.elections.virginia.gov/SBE_CSV/ELECTIONS/ELECTIONRESULTS/2016/2016%20November%20General.csv"
+  },
+  {
+    "state": "VIRGINIA",
+    "year": "2016",
+    "office": "State Senate",
+    "category": "no_regular_election",
+    "review_premise_status": "partly_wrong",
+    "review_rule_applies": "yes",
+    "agrees": "yes",
+    "detail": "Independently summed raw official precinct CSVs for2014/2016 and read Code24.2-214/215: regular elections in odd years; SD16 in2014,SD1/5 andHD77/93 in2016 are November off-cycle contests. Candidate totals, including aggregate write-ins, matched primary.",
+    "source_url": "https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-214/ | https://law.lis.virginia.gov/vacode/title24.2/chapter2/section24.2-215/ | https://apps.elections.virginia.gov/SBE_CSV/ELECTIONS/ELECTIONRESULTS/2016/2016%20November%20General.csv"
+  }
+]

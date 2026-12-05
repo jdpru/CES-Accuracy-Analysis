@@ -77,6 +77,9 @@ f1 = lambda x: f"{x:.1f}"
 mac = {
     # Counts of contests removed
     "SensNSectionC": f"{removed['A1_all']:,}",
+    "SensNListMismatch": count(nflag('suppC_list_mismatch')),
+    "SensNNonmajor": count(nflag('suppC_nonmajor_not_offered')),
+    "SensNNomineeBench": count(nflag('suppC_nominee_bench')),
     "SensNFusion": count(nflag('suppC_fusion')),
     "SensNSpecial": count(nflag('suppC_special')),
     "SensNHandFix": count(nflag('ces_manual_fix', 'returns_hand_fix')),

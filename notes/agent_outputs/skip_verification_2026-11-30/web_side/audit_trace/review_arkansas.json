@@ -1,0 +1,57 @@
+[
+  {
+    "state": "ARKANSAS",
+    "year": 2008,
+    "office": "State House",
+    "category": "returns_unavailable",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "needs_decision: the paper-only assertion is false, but complete usable district-detail reconstruction has not been established by an index census and spot-checks.",
+    "agrees": "yes",
+    "detail": "Independently opened the archived official statewide index and counted 100 House district links. Independently opened House15 (Eilts711,Hatcher3935,McCrary5736) certified detail. Full district-by-district availability was not tested, as instructed. Unopposed Senate33 appears in index but its exact linked detail returned explicit Wayback not-archived response, persisting on reload and Latest retry; this is a real coverage gap for that tested route, not proof no other copy exists. Current2010 XLSX inventory not independently re-audited in this review; conclusions rely on newly opened archived sources.",
+    "source_url": "https://web.archive.org/web/20131031152954/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:allcontests=1&elecid=181 | https://web.archive.org/web/20140423040432/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:contest_statewide=1&elecid=181&contestid=91"
+  },
+  {
+    "state": "ARKANSAS",
+    "year": 2008,
+    "office": "State Senate",
+    "category": "returns_unavailable",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "needs_decision: the paper-only assertion is false, but complete usable district-detail reconstruction has not been established by an index census and spot-checks.",
+    "agrees": "yes",
+    "detail": "Independently opened the archived official statewide index and counted 18 Senate district links. Independently opened Senate30 (Baker20253,White16561) certified detail. Full district-by-district availability was not tested, as instructed. Unopposed Senate33 appears in index but its exact linked detail returned explicit Wayback not-archived response, persisting on reload and Latest retry; this is a real coverage gap for that tested route, not proof no other copy exists. Current2010 XLSX inventory not independently re-audited in this review; conclusions rely on newly opened archived sources.",
+    "source_url": "https://web.archive.org/web/20131031152954/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:allcontests=1&elecid=181 | https://web.archive.org/web/20170125061600/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:contest_statewide=1&elecid=181&contestid=66"
+  },
+  {
+    "state": "ARKANSAS",
+    "year": 2010,
+    "office": "State House",
+    "category": "returns_unavailable",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "needs_decision: the paper-only assertion is false, but complete usable district-detail reconstruction has not been established by an index census and spot-checks.",
+    "agrees": "yes",
+    "detail": "Independently opened the archived official statewide index and counted 100 House district links. Independently opened House4 (Jean4061,Robertson3671) certified detail. Full district-by-district availability was not tested, as instructed. No claim made that every indexed detail is archived. Current2010 XLSX inventory not independently re-audited in this review; conclusions rely on newly opened archived sources.",
+    "source_url": "https://web.archive.org/web/20161222120713/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:allcontests=1&elecid=231 | https://web.archive.org/web/20150910170308/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:contest_statewide=1&elecid=231&contestid=53"
+  },
+  {
+    "state": "ARKANSAS",
+    "year": 2010,
+    "office": "State Senate",
+    "category": "returns_unavailable",
+    "review_premise_status": "premise_wrong",
+    "review_rule_applies": "needs_decision: the paper-only assertion is false, but complete usable district-detail reconstruction has not been established by an index census and spot-checks.",
+    "agrees": "yes",
+    "detail": "Independently opened the archived official statewide index and counted 17 Senate district links. Independently opened Senate22 (Creekmore14551,Hutchinson21331) certified detail. Full district-by-district availability was not tested, as instructed. No claim made that every indexed detail is archived. Current2010 XLSX inventory not independently re-audited in this review; conclusions rely on newly opened archived sources.",
+    "source_url": "https://web.archive.org/web/20161222120713/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:allcontests=1&elecid=231 | https://web.archive.org/web/20150909211327/http://www.sos.arkansas.gov/electionresults/index.php?ac:show:contest_statewide=1&elecid=231&contestid=145"
+  },
+  {
+    "state": "SOUTH CAROLINA",
+    "year": 2012,
+    "office": "State House",
+    "category": "sc_2012_petition",
+    "review_premise_status": "confirmed",
+    "review_rule_applies": "yes: Rule6 explicitly excludes the26-petition-candidate chamber-year; computed vote share rounds to6.2%.",
+    "agrees": "yes after reconciliation; initial named-only denominator disagreement",
+    "detail": "Independently downloaded official summary ZIP afresh and parsed all299 House rows covering124 districts. PET filter yields26 candidates,99,237 votes; all-candidate/line denominator1,602,767 yields6.191604893%. A case-insensitive generic write-in filter covering Write-In/WRITE-IN/Write-in/Write In removes12,721 votes, giving named-candidate denominator1,590,046 and6.241140193%, not primary1,592,763/6.2305%. Both round6.2%; no status/rule disagreement. Decertification court narrative not independently reviewed in this optional arithmetic check.",
+    "source_url": "https://www.enr-scvotes.org/SC/42513/116143/reports/summary.zip"
+  }
+]
