@@ -13,19 +13,22 @@ Full record: `notes/agent_outputs/returns_audit_2024_2026-11-29/` (summary.md, f
 
 ### What was checked
 - **Step 1:** a structural audit of all five 2024 returns files.
-- **Step 2:** a blind proposer read of the certified official results for every 2024 state-legislative, AG, SoS, Governor and US Senate contest, and for a US House sample plus all NY and CT districts.
-  - Independent verifiers then re-read 2,012 contests.
+- **Step 2:** a blind proposer read of the official results (certified where the state labels them so) for every 2024 state-legislative, AG, SoS, Governor and US Senate contest, and for a US House sample plus all NY and CT districts.
+  - Separate verifier agents then re-read 2,012 contests. "Separate" means a second reading, often of the same official file, not a second source. Verifiers saw why each contest was selected, but not our figures or the proposer's.
   - 5,474 of 5,513 legislative and statewide contests matched our file exactly.
-  - The readers agreed on 1,981 of 2,003 contests both read. Every disagreement was two official versions of one result, extra context a reader recorded, or formatting.
+  - The readers agreed on 1,981 of 2,003 contests both read (98.9%). That rate leaves out lines filtered after the results were seen (June primaries, superseded versions), and it matches names loosely and parties as D/R/Other. Every disagreement was two official versions of one result, extra context a reader recorded, or formatting.
+  - Not every correction had two readings when applied: NY SD9 Lynch and the four Indiana cells rested on one reading each. Second reads (Nov 30–Dec 1) match all five; see "Second reads" below.
+  - Limits are listed in the audit's `summary.md`.
 
 ### JD's answers (Nov 30, 2026): "Yes, apply them", plus decisions 1–5
 1. **WA HD20-1 Apana**, "(Prefers Culture Republican Party)" in the certified canvass: counted as Republican.
-   - This applies the hybrid-label rule. Apana holds 0.12% of the WA House vote, below 1%.
+   - The label names the Republican Party, so it counts as Republican, as "Cut Taxes G.O.P." (WA 2008 House) and "(Prefers GOP Party)" do. Apana holds 0.12% of the WA House vote.
+   - The Nov 28 hybrid-label rule does not apply: it covers "Independent"-type labels only. (Corrected Dec 5, 2026. The Nov 30 wording here, in the returns file's note and in the corrections log said this applied the hybrid-label rule. Had that rule covered every non-standard Republican label, "(Prefers GOP Party)" 1.666% plus Apana 0.119% would put WA House 2024 at 1.785%, above 1%.)
    - No source suggests another party. The CES item offers only Democratic, Republican or Other candidate.
    - JD: "do whichever you think".
 2. **SC SD29:** the recount certified by the State Board on Nov 15 (Chaplin 24,838, Malloy 24,751, write-in 53). The SEC's uncertified Lee County tabulation is not used.
 3. **ME HD98:** keep Lebida 2,942 from the later "FINAL - Corrected" workbook, not the recount release's 2,941.
-4. **Indiana:** the Election Division's certified results table (Dec 31, 2024) for House 63 and AG. Each is 1 vote above the precinct archive. Governor stays on the House Journal return.
+4. **Indiana:** the Election Division's results table (ENRHistorical, updated Dec 31, 2024) for House 63 and AG. Each candidate is 1 vote above the precinct archive. Both sources are flagged certified: the archive's settings carry "Certified":"T" (version 20241213_160047). The ENRHistorical page says certified statewide totals are most accurately represented in the table view (a generic notice that names no contest). The whole difference is in Dubois County, whose clerk's summary report (11/14/2024) matches the table. Governor stays on the House Journal return.
 5. **MN Senate 45 special** (held Nov 5; neither candidate was in another 2024 general contest): left out. The skip file already excludes MN Senate 2024 ("only a special election in District 45").
 
 ### Applied (Nov 30, 2026)
@@ -42,7 +45,7 @@ Full record: `notes/agent_outputs/returns_audit_2024_2026-11-29/` (summary.md, f
 - **Corrections, statewide and federal:**
   - Governor: NC, from the certified canvass.
   - US Senate: CT and NY.
-  - US House: NY-3, NY-4, NY-21, NY-23, CT-2 and CT-5. The NY rows were MEDSL's copy of the Dec 9 original certification, not the amended Dec 11 one.
+  - US House: NY-3, NY-4, NY-21, NY-23, CT-2 and CT-5. The NY rows were MEDSL's copy of the Dec 9, 2024 original certification, not the amended one. The amended workbook's file name says "amended-12.11.2024", but the state's results page (Internet Archive copy of 2025-03-03) lists it as approved 02.25.2025, and its revision history runs to 1/21/2025.
 - **Checks after applying:**
   - `check_cross_nominee_rule()` passes for all four state offices.
   - Step 1 hit counts change only as the corrections imply (WA 20-1 now has two R rows; new notes mention recounts).
@@ -55,6 +58,13 @@ Full record: `notes/agent_outputs/returns_audit_2024_2026-11-29/` (summary.md, f
   - MN HD14B: no official post-recount district total is published.
   - US Senate MI, WI and PA: one official read each, matching ours.
 - **Fact for JD:** Maine's SOS labels the CD-2 RCV round-1 summary as the certified result. Ours uses the municipal first-choice returns, under the earlier decision.
+
+### Second reads (Nov 30–Dec 1, 2026)
+JD asked for second reads of the five corrections that rested on one reading. All five match what was applied.
+- **NY SD9 Lynch 70,422:** a fresh reader found no live official source (elections.ny.gov is behind a Cloudflare check, and Nassau's results page now shows 2026). A second reader, given no figures, transcribed the saved Nassau County BOE report ("Official Results", Run Date 01/07/25, Internet Archive copy of 2025-01-12) as 70,422. That checks the transcription, not the source, because it is the same file the first read used. No state document seen prints 70,422: the state's amended PDF prints 40,422 in the Nassau column and 70,405 in its totals, and its revision history lists "9th SD - James Lynch (DEM) +17" under 1/7/2025 Nassau.
+- **Indiana HD63 (Lindauer 21,652, Kendall 6,710) and AG (Rokita 1,669,587, Wells 1,168,513):** a fresh reader fetched the Election Division table again and matched all four; see decision 4 for the sources.
+- **Indiana federal rows (not changed):** the same table is 1 vote above ours for President (Harris 1,163,604, West 723), US Senate (Banks 1,659,417, McCray 1,097,062) and US House 8 (Messmer 219,942, Hurt 95,312), the same Dubois pattern. For Governor it prints Braun 1,566,082, McCormick 1,183,742 and Stried 52; ours keeps the House Journal's 1,566,080, 1,183,741 and 59. These were left for the federal and governor check.
+- The readers' working files were lost in a scratchpad cleanup on Dec 4. The figures above come from their reports.
 
 ## JD's answers, round 3 (2026-11-28): official documents
 
