@@ -1,0 +1,27 @@
+{
+  "input_rows": 522,
+  "verification_rows": 522,
+  "cross_candidate_rows": 351,
+  "cross_summary_rows": 59,
+  "special_candidate_rows": 157,
+  "mandatory_second_reads": 107,
+  "remaining_population": 415,
+  "required_random_sample": 42,
+  "reviewed_unique_rows": 163,
+  "agreement_counts": {
+    "inconclusive": 2,
+    "yes": 161
+  },
+  "premise_status": {
+    "not_found": 4,
+    "confirmed": 475,
+    "partly_wrong": 36,
+    "premise_wrong": 7
+  },
+  "rule_applies": {
+    "needs_decision": 8,
+    "yes": 512,
+    "no": 2
+  },
+  "input_sha256": "79bfd3c415c68080942e9fa90b541f7de51b28dd03e307bb2990a718048c2bf2"
+}

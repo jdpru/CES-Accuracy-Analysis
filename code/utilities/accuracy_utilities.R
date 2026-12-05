@@ -140,14 +140,13 @@ calculate_party_errors <- function(year_data_list, election_results_df, config) 
       
       office_label <- race_map[[race_col]]
       
-      # Exclude FL-23 from 2014 House party accuracy because CES appears to have
-      # shown Debbie Wasserman Schultz with the wrong party label. That label error
-      # may have affected both candidate-choice and derived party-choice responses.
-      if (
-        year == "2014" && race_col == "HOUSE_PARTY_rc"
-      ) {
-        ces_filtered <- ces_filtered %>%
-          filter(!(POST_STATE_rc == "FLORIDA" & CDID_post_rc == "23"))
+      # Drop respondents in US House districts where the CES candidate list did
+      # not match the ballot and whose winner was not listed (data/misc./ces_ballot_list_errors.csv).
+      # Their votes are dropped from the House returns in analysisHQ.Rmd too.
+      if (race_col == "HOUSE_PARTY_rc") {
+        ces_filtered <- drop_mismatch_districts(
+          ces_filtered, year, config$house_mismatch_districts
+        )
       }
       
       for (state in unique(na.omit(ces_filtered$POST_STATE_rc))) {
@@ -501,14 +500,12 @@ calculate_candidate_errors <- function(year_data_list,
         state_df <- ces_filtered %>% filter(POST_STATE_rc == state)
         districts <- get_districts_for_office(office_label, state_df)
         
-        # Skip FL-23 in 2014 because the benchmark data correctly identifies
-        # Debbie Wasserman Schultz as a Democrat, but the CES candidate label
-        # appears to identify her as a Republican. Respondents may have seen the
-        # incorrect party label, which could have affected candidate-choice responses.
+        # Skip US House districts where the CES candidate list did not match
+        # the ballot and whose winner was not listed (data/misc./ces_ballot_list_errors.csv).
         for (district in districts) {
-          if (
-            current_year == "2014" && state == "FLORIDA" && office_label == "US House" && district == "23"
-          ) {
+          if (office_label == "US House" &&
+              is_mismatch_district(current_year, state, district,
+                                   config$house_mismatch_districts)) {
             next
           }
           
@@ -1338,6 +1335,99 @@ filter_nc_if_needed <- function(ces_df, year, race_col, NC_flag_df) {
   }
 }
 
+# -------------------------------------------------------------------
+# Contests where the CES candidate list did not match the ballot
+# -------------------------------------------------------------------
+#
+# data/misc./ces_ballot_list_errors.csv has one row per contest whose CES
+# candidate list did not match the ballot: the CES left out a candidate who
+# was on the ballot, listed one who was not, named the wrong person, or showed
+# the wrong party label. Rule (JD, Dec 3, 2026): a contest stays in the
+# analysis as long as its winner was listed; only rows with excluded == TRUE
+# (winner not listed, or not properly listed) are dropped. Kept rows are
+# flagged for the sensitivity analysis (sensitivity_analyses/build_flags.py).
+# Statewide exclusions become skip_conditions rows (candidate and party
+# items); US House exclusions are dropped by district.
+
+ballot_mismatch_race_prefix <- c(
+  "Governor"           = "GOV",
+  "US Senate"          = "SENATOR",
+  "Attorney General"   = "AG",
+  "Secretary of State" = "SECSTATE"
+)
+
+#' Read the CES list-error file and return the contests to exclude
+read_ballot_mismatch_exclusions <- function(path) {
+  bm <- read.csv(path, colClasses = "character", encoding = "UTF-8",
+                 check.names = FALSE, na.strings = character(0))
+  needed <- c("year", "state", "office", "district", "excluded", "type", "what_the_ces_got_wrong")
+  missing_cols <- setdiff(needed, names(bm))
+  if (length(missing_cols) > 0) {
+    stop(basename(path), " lacks: ", paste(missing_cols, collapse = ", "))
+  }
+  bad_office <- setdiff(unique(bm$office), c("US House", names(ballot_mismatch_race_prefix)))
+  if (length(bad_office) > 0) stop("Unknown office in exclusions: ", paste(bad_office, collapse = ", "))
+  house <- bm$office == "US House"
+  if (!all(bm$excluded %in% c("TRUE", "FALSE"))) stop(basename(path), ": excluded must be TRUE or FALSE")
+  if (any(house & bm$district == "") || any(!house & bm$district != "")) {
+    stop("Exclusions need a district for US House rows and none for statewide rows")
+  }
+  bm <- bm %>%
+    mutate(year = as.integer(year),
+           district = ifelse(office == "US House", normalize_cd(district), NA_character_))
+  dup <- bm %>% count(year, state, office, district) %>% filter(n > 1)
+  if (nrow(dup) > 0) stop("Duplicate contests in ", basename(path))
+  bm %>% filter(excluded == "TRUE")
+}
+
+#' Add the statewide ballot-mismatch contests to skip_conditions
+add_ballot_mismatch_skips <- function(skip_conditions, ballot_mismatch) {
+  statewide <- ballot_mismatch %>% filter(office != "US House")
+  new_rows <- bind_rows(lapply(c("_CANDIDATE_rc", "_PARTY_rc"), function(suffix) {
+    statewide %>%
+      transmute(
+        State  = state,
+        Year   = year,
+        Race   = paste0(ballot_mismatch_race_prefix[office], suffix),
+        `Skip?` = TRUE,
+        Reason = paste("CES candidate list did not match the ballot:", what_the_ces_got_wrong)
+      )
+  }))
+  # One record per contest: the skip file must not also skip these.
+  clash <- semi_join(skip_conditions %>% filter(`Skip?` == TRUE),
+                     new_rows, by = c("State", "Year", "Race"))
+  if (nrow(clash) > 0) {
+    stop("Contests both skipped in skip_conditions_final.xlsx and listed in ",
+         "ces_ballot_list_errors.csv (excluded = TRUE): ",
+         paste(unique(paste(clash$State, clash$Year, clash$Race)), collapse = "; "))
+  }
+  bind_rows(skip_conditions, new_rows)
+}
+
+#' US House districts to drop, as Year/State/District keys
+house_mismatch_keys <- function(ballot_mismatch) {
+  ballot_mismatch %>%
+    filter(office == "US House") %>%
+    transmute(Year = as.character(year), State = state, District = district)
+}
+
+#' Is this US House district excluded?
+is_mismatch_district <- function(year, state, district, keys) {
+  if (is.null(keys)) return(FALSE)
+  any(keys$Year == as.character(year) & keys$State == state &
+        keys$District == as.character(district))
+}
+
+#' Drop CES respondents in excluded US House districts for one year
+drop_mismatch_districts <- function(ces_df, year, keys) {
+  if (is.null(keys)) return(ces_df)
+  yr <- keys %>% filter(Year == as.character(year))
+  if (nrow(yr) == 0) return(ces_df)
+  ces_df %>%
+    anti_join(yr %>% select(POST_STATE_rc = State, CDID_post_rc = District),
+              by = c("POST_STATE_rc", "CDID_post_rc"))
+}
+
 #' Check if race should be skipped
 #' @keywords internal
 should_skip_race <- function(state, year, race_col, skip_conditions) {
@@ -1451,17 +1541,11 @@ candidate_benchmark_overrides <- tibble::tribble(
   # Republican candidate available/relevant for CES accuracy measurement.
   2010, "ALASKA", "US Senate", "statewide", "JOE MILLER",
   
-  # 2016 Louisiana Senate:
-  # John Kennedy was the top candidate, but Foster Campbell is the
-  # relevant candidate for the CES comparison.
-  2016, "LOUISIANA", "US Senate", "statewide", "FOSTER CAMPBELL",
-  
-  # 2018 North Dakota Secretary of State:
-  # Al Jaeger ran as an independent after dropping out of the Republican
-  # primary process; Joshua Boschee is the Democratic candidate used for
-  # the CES comparison.
-  2018, "NORTH DAKOTA", "Secretary of State", "statewide", "Joshua A. Boschee",
-  
+  # (2016 Louisiana Senate, which scored Foster Campbell here, and 2018
+  # North Dakota Secretary of State, which scored Joshua Boschee, are now
+  # excluded: the CES did not offer the first-place finisher (Kennedy;
+  # Jaeger). See data/misc./ces_ballot_list_errors.csv.)
+
   # Additional cases where the top benchmark candidate is "Other."
   # Because "Other" at the party-aggregation level can combine write-ins,
   # independents, and minor-party candidates, we force the major-party

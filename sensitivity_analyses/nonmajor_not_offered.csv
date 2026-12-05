@@ -1,0 +1,36 @@
+year,state,variable,district,candidate_not_offered,party,share_pct
+2010,TEXAS,U.S. House,District 1,"Parkes, Charles F. III",LIB,10.3
+2010,TEXAS,U.S. House,District 2,"Smith, David W.",LIB,11.4
+2010,TEXAS,U.S. House,District 7,"Townsend, Bob",LIB,18.0
+2010,TEXAS,U.S. House,District 13,"Dyer, Keith",IND,8.6
+2010,TEXAS,U.S. House,District 24,"Sparks, David",LIB,18.4
+2010,TEXAS,U.S. House,District 31,"Oliver, Bill",LIB,17.5
+2010,VIRGINIA,U.S. House,District 6,"Vanke, Jeffrey W.",IND,13.0
+2012,ARKANSAS,U.S. House,District 3,"Kennedy, Rebekah",GRE,16.0
+2012,FLORIDA,U.S. House,District 20,"Terry, Randall",NPA,12.1
+2012,FLORIDA,U.S. House,District 21,"Trout, Michael W.",NPA,13.3
+2012,FLORIDA,U.S. House,District 25,"Blumenthal, Stanley",NPA,15.8
+2012,LOUISIANA,U.S. House,District 5,"Ceasar, Ron",NPA,14.4
+2012,MASSACHUSETTS,U.S. House,District 7,"Romero, Karla",IND,16.3
+2012,MISSISSIPPI,U.S. House,District 3,"Pannell, John",REF,20.0
+2012,TEXAS,U.S. House,District 19,"Peterson, Richard",LIB,15.0
+2014,ARKANSAS,U.S. House,District 3,"Brand, Grant",LIB,20.6
+2014,FLORIDA,U.S. House,District 4,"Moser-Bartlett, Paula",NPA,15.7
+2014,LOUISIANA,U.S. House,District 3,"Richard, Russell",NPA,12.0
+2014,MISSISSIPPI,U.S. House,District 2,"Ray, Troy",IND,24.5
+2016,KANSAS,U.S. House,District 1,"LaPolice, Alan",IND,26.3
+2016,MASSACHUSETTS,U.S. House,District 1,"Mayock, Frederick O.",IND,17.9
+2016,WISCONSIN,U.S. House,District 4,"Raymond, Robert R.",IND,11.7
+2018,IOWA,Attorney General,,Marco Battaglia,Libertarian Party,22.8
+2018,MICHIGAN,U.S. House,District 13,"Johnson, Sam",WC,11.3
+2018,MISSISSIPPI,U.S. House,District 2,"Ray, Troy",IND,21.7
+2018,RHODE ISLAND,Attorney General,,Alan Gordon,Compassion Party,19.1
+2018,TEXAS,U.S. House,District 20,"Blunt, Jeffrey",LIB,19.1
+2018,TEXAS,U.S. House,District 30,"Jones, Shawn",LIB,8.9
+2018,WISCONSIN,U.S. House,District 4,"Raymond, Robert R.",IND,21.6
+2020,MASSACHUSETTS,U.S. House,District 7,"Owens, Roy A. Sr.",IND,12.5
+2020,MASSACHUSETTS,U.S. House,District 8,"Lott, Jonathan D.",HES,18.7
+2022,MONTANA,U.S. House,District 2,"BUCHANAN, GARY",INDEPENDENT,21.9
+2024,MASSACHUSETTS,U.S. House,District 1,NADIA DONYA MILLERON,INDEPENDENT,37.3
+2024,MASSACHUSETTS,U.S. House,District 2,CORNELIUS SHEA,INDEPENDENT,31.1
+2024,NORTH CAROLINA,U.S. House,District 6,KEVIN E. HAYES,CONSTITUTION,30.8

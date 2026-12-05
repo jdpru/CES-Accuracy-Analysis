@@ -22,15 +22,19 @@ NB = REPO / "tables_and_figures" / "figuresHQ.ipynb"
 SCRATCH = Path(os.environ.get("SCRATCH", Path.home() / "ces_sens_scratch"))
 RESULTS = HERE / "results"
 
-A1 = ["suppC_list_mismatch", "suppC_nominee_bench", "suppC_fusion", "suppC_special",
-      "ces_manual_fix", "returns_hand_fix"]
+A1 = ["suppC_list_mismatch", "suppC_nominee_bench", "suppC_nonmajor_not_offered", "suppC_fusion",
+      "suppC_special", "ces_manual_fix", "returns_hand_fix"]
 STATE_LEG = ("State Representative", "State Senator")
 
 # name: (flags to drop, optional extra filter on Race_Key, description)
 VARIANTS = {
     "base":               ([], None, "No exclusions (should reproduce committed numbers)"),
-    "A1_list_mismatch":   (["suppC_list_mismatch"], None, "Drop 4 retained CES/ballot list mismatches"),
+    "A1_list_mismatch":   (["suppC_list_mismatch"], None, "Drop 43 contests whose CES list did not match the ballot but listed the winner"),
     "A1_nominee_bench":   (["suppC_nominee_bench"], None, "Drop 8 contests benchmarked to a nominee"),
+    "A1_nonmajor":        (["suppC_nonmajor_not_offered"], None,
+                           "Drop 35 contests where the CES did not list a minor-party or independent candidate who finished second"),
+    "A1_ballot_lists":    (["suppC_list_mismatch", "suppC_nonmajor_not_offered"], None,
+                           "Drop every contest whose CES list did not match the ballot, including unlisted minor-party runners-up"),
     "A1_fusion":          (["suppC_fusion"], None, "Drop contests with fusion-line aggregation"),
     "A1_special":         (["suppC_special"], None, "Drop contests benchmarked to a special election"),
     "A1_hand_fixes":      (["ces_manual_fix", "returns_hand_fix"], None, "Drop contests with hand-corrected CES or returns data"),

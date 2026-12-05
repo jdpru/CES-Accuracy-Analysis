@@ -1,0 +1,122 @@
+state,year,office,district,problem,ces_variable,candidate_shown,party_shown,n_shown,n_chose,detail
+NEW JERSEY,2018,State House,"5, 15, 22, 32, 34, 36, 38",kept_although_only_specials_in_returns,CC18_413d,(no names),,0,913,7 contests against 40 in the largest year; 592442 votes; New Jersey Assembly elections are in odd years (40 districts in 2007-2023 odd years); same situation as the skipped NJ 2018 Senate and 2020/2022 House
+PENNSYLVANIA,2006,US House,11,wrong_district_candidate,v4015,"Joseph R. ""Joe"" Pitts",Republican,74,11,"matches Pitts, Joseph R., district 16.0"
+ARIZONA,2006,US House,6,not_in_november_returns_major_party,v4015,Glenn Fuller,Democratic,118,13,"possible primary, withdrawn or non-ballot candidate; not determined here"
+CALIFORNIA,2006,US House,45,not_in_november_returns_major_party,v4015,"Martin L. ""Marty"" Schwimmer",Democratic,73,12,"possible primary, withdrawn or non-ballot candidate; not determined here"
+FLORIDA,2006,US House,16,not_in_november_returns_major_party,v4015,Mark Foley,Republican,86,24,"possible primary, withdrawn or non-ballot candidate; not determined here"
+HAWAII,2006,US House,2,not_in_november_returns_major_party,v4015,Colleen Hanabusa,Democratic,27,11,lost the Democratic primary (already in build_flags.py)
+KENTUCKY,2006,US House,6,not_in_november_returns_major_party,v4015,Elaine Carlson,Republican,83,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MARYLAND,2006,US House,3,not_in_november_returns_major_party,v4015,Gary Applebaum,Republican,76,22,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MARYLAND,2006,US House,5,not_in_november_returns_major_party,v4015,Ronald Miller,Republican,108,10,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW MEXICO,2006,Governor,statewide,not_in_november_returns_major_party,v4013,J.R. Damron,Republican,321,72,Republican primary winner who left the ticket; returns show the replacement
+NEW YORK,2006,US House,22,not_in_november_returns_major_party,v4015,William Brenner,Republican,98,12,"possible primary, withdrawn or non-ballot candidate; not determined here"
+OHIO,2006,US House,3,not_in_november_returns_major_party,v4015,Stephanie Studebaker,Democratic,95,19,"possible primary, withdrawn or non-ballot candidate; not determined here"
+SOUTH CAROLINA,2006,US House,2,not_in_november_returns_major_party,v4015,Ben Frasier,Democratic,77,17,"possible primary, withdrawn or non-ballot candidate; not determined here"
+CALIFORNIA,2010,US House,30,not_in_november_returns_major_party,CC412,David Benning,Republican,113,25,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ARIZONA,2012,US House,7,not_in_november_returns_major_party,CC412,Scott Fistler,Republican,83,24,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ALABAMA,2014,US House,6,not_in_november_returns_major_party,CC412,Avery Vise,Democratic,88,16,"possible primary, withdrawn or non-ballot candidate; not determined here"
+LOUISIANA,2014,US House,2,not_in_november_returns_major_party,CC412,Rufus Johnson,Democratic,97,4,"possible primary, withdrawn or non-ballot candidate; not determined here"
+LOUISIANA,2014,US House,4,not_in_november_returns_major_party,CC412,Justin Ansley,Democratic,82,14,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ARIZONA,2016,US House,8,not_in_november_returns_major_party,CC16_412,Joe DeVivo,Democratic,163,45,"possible primary, withdrawn or non-ballot candidate; not determined here"
+LOUISIANA,2016,US House,3,not_in_november_returns_major_party,CC16_412,Dorian Phibian,Democratic,94,6,"possible primary, withdrawn or non-ballot candidate; not determined here"
+PENNSYLVANIA,2016,US House,13,not_in_november_returns_major_party,CC16_412,Armond James,Republican,151,37,"possible primary, withdrawn or non-ballot candidate; not determined here"
+FLORIDA,2018,US House,17,not_in_november_returns_major_party,CC18_412,April Freeman,Democratic,141,48,"possible primary, withdrawn or non-ballot candidate; not determined here"
+FLORIDA,2020,US House,2,not_in_november_returns_major_party,CC20_412,Kristy Thripp,Democratic,141,28,"possible primary, withdrawn or non-ballot candidate; not determined here"
+CONNECTICUT,2022,Secretary of State,statewide,not_in_november_returns_major_party,CC22_414b,Harold Harris,Republican,514,53,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2022,US House,16,not_in_november_returns_major_party,CC22_412,John Ciampoli,Republican,97,22,"possible primary, withdrawn or non-ballot candidate; not determined here"
+DELAWARE,2006,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),v4017,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+INDIANA,2006,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),v4018,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NORTH DAKOTA,2006,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),v4017,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NORTH DAKOTA,2006,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),v4018,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+DISTRICT OF COLUMBIA,2018,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC18_420a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+KANSAS,2018,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC18_420a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer; Kentucky respondents were shown these candidates
+KANSAS,2018,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),CC18_420b,(blank),,0,0,returns hold the contest; no respondent in the state has an answer; Kentucky respondents were shown these candidates
+VERMONT,2020,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC20_414a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+DISTRICT OF COLUMBIA,2022,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NEBRASKA,2022,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NEBRASKA,2022,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414b,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NEVADA,2022,Attorney General,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414a,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+NEVADA,2022,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414b,(blank),,0,0,returns hold the contest; no respondent in the state has an answer
+OHIO,2022,Secretary of State,statewide,contest_not_asked_in_this_state (nothing compared),CC22_414b,(blank),,0,0,returns hold the contest; no respondent in the state has an answer; North Dakota respondents were shown these candidates
+ARKANSAS,2006,State Senate,"11, 19, 35","few_contests_in_returns (contested seats only, staggered chamber)",v4021,(no names),,0,187,3 contests against 35 in the largest year; 64665 votes
+ARKANSAS,2014,State Senate,"14, 19, 20, 35","few_contests_in_returns (contested seats only, staggered chamber)",CC413c,(no names),,0,267,4 contests against 35 in the largest year; 100752 votes
+FLORIDA,2014,State Senate,"6, 10, 12, 14, 20, 22, 24, 32, 34, 36","few_contests_in_returns (contested seats only, staggered chamber)",CC413c,(no names),,0,2214,10 contests against 40 in the largest year; 1419529 votes
+ARKANSAS,2016,State Senate,"22, 26, 27, 32, 34","few_contests_in_returns (contested seats only, staggered chamber)",CC16_413c,(no names),,0,263,5 contests against 35 in the largest year; 155933 votes
+MICHIGAN,2014,US House,6,name_error_same_candidate,CC412,Erwin Haas,Libertarian,106,8,"spelling or name error in CES or returns (Hass, Erwin J.)"
+MICHIGAN,2014,US House,14,name_error_same_candidate,CC412,Christina Conyers,Republican,111,16,returns: Christina L. Barr (R); CES surname differs
+NEW YORK,2014,US House,7,name_error_same_candidate,CC412,Nydia Velazquez,Democratic,69,29,"spelling or name error in CES or returns (Valezquez, Nydia M.)"
+NEW YORK,2014,US House,23,name_error_same_candidate,CC412,Martha Robinson,Democratic,149,51,"spelling or name error in CES or returns (Robertson, Martha)"
+CALIFORNIA,2022,US House,30,name_error_same_candidate,CC22_412,Maebe A. Girl,Democratic,104,19,"spelling or name error in CES or returns (PUDLO, MAEBE A.)"
+MASSACHUSETTS,2010,US House,8,not_in_november_returns_minor_party,CC412,George Burton,Other,75,5,"possible primary, withdrawn or non-ballot candidate; not determined here"
+SOUTH DAKOTA,2010,US Senate,statewide,not_in_november_returns_minor_party,CC410a,Kurt Evans,Independent,133,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ILLINOIS,2012,US House,8,not_in_november_returns_minor_party,CC412,Robert Gregory Canfield,Independent,91,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+TEXAS,2012,US House,3,not_in_november_returns_minor_party,CC412,Ramon Francis Phillips,Independent,97,11,"possible primary, withdrawn or non-ballot candidate; not determined here"
+COLORADO,2014,US House,7,not_in_november_returns_minor_party,CC412,Douglas Campbell,Constitution,163,5,"possible primary, withdrawn or non-ballot candidate; not determined here"
+HAWAII,2014,US House,1,not_in_november_returns_minor_party,CC412,Robert Meyer,Independent,78,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ILLINOIS,2014,US House,13,not_in_november_returns_minor_party,CC412,Josh Dill,Independent,104,7,"possible primary, withdrawn or non-ballot candidate; not determined here"
+INDIANA,2014,US House,1,not_in_november_returns_minor_party,CC412,Josh Dill,Independent,126,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+IOWA,2014,US Senate,statewide,not_in_november_returns_minor_party,CC410b,Jay Williams,Independent,499,8,"possible primary, withdrawn or non-ballot candidate; not determined here"
+KANSAS,2014,US Senate,statewide,not_in_november_returns_minor_party,CC410b,Scott Barnhart,Independent,425,9,"possible primary, withdrawn or non-ballot candidate; not determined here"
+KENTUCKY,2014,US House,3,not_in_november_returns_minor_party,CC412,Mark Gatton,Independent,108,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MAINE,2014,US Senate,statewide,not_in_november_returns_minor_party,CC410b,Erick Bennett,Independent,294,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MASSACHUSETTS,2014,US House,7,not_in_november_returns_minor_party,CC412,Jason Lowenthal,Green,121,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MICHIGAN,2014,US House,4,not_in_november_returns_minor_party,CC412,Pat Timmons,Green,127,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MICHIGAN,2014,US House,8,not_in_november_returns_minor_party,CC412,Preston Brooks,Independent,111,4,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2014,US House,1,not_in_november_returns_minor_party,CC412,Jason Strom,Green,103,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2014,US House,13,not_in_november_returns_minor_party,CC412,Kenneth Schaeffer,Working Families,108,5,"possible primary, withdrawn or non-ballot candidate; not determined here"
+OHIO,2014,US House,9,not_in_november_returns_minor_party,CC412,Noel Nazario,Independent,162,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+SOUTH CAROLINA,2014,US House,1,not_in_november_returns_minor_party,CC412,Dimitri Cherny,Independent,119,9,"possible primary, withdrawn or non-ballot candidate; not determined here"
+TEXAS,2014,US House,8,not_in_november_returns_minor_party,CC412,Ted DeMatteo,Independent,107,5,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ILLINOIS,2016,US House,16,not_in_november_returns_minor_party,CC16_412,Joseph Schreiner,Libertarian,115,10,"possible primary, withdrawn or non-ballot candidate; not determined here"
+LOUISIANA,2016,US House,2,not_in_november_returns_minor_party,CC16_412,Samuel Davenport,Libertarian,86,4,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ALABAMA,2018,Governor,statewide,not_in_november_returns_minor_party,CC18_411,"Chad ""Chig"" Martin",Independent,788,6,"possible primary, withdrawn or non-ballot candidate; not determined here"
+GEORGIA,2018,US House,12,not_in_november_returns_minor_party,CC18_412,Mary West,Independent,115,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MAINE,2018,US House,2,not_in_november_returns_minor_party,CC18_412,Henry John Bear,Green Independent,163,5,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MASSACHUSETTS,2018,US House,2,not_in_november_returns_minor_party,CC18_412,Paul Grady,Independent,111,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MONTANA,2018,US House,1,not_in_november_returns_minor_party,CC18_412,Doug Campbell,Green,233,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2018,US House,3,not_in_november_returns_minor_party,CC18_412,Constantinos Michailidis,Independent,65,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2018,US House,3,not_in_november_returns_minor_party,CC18_412,Joshua Sauberman,Independent,65,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2018,US House,24,not_in_november_returns_minor_party,CC18_412,William Bass,Independent,148,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+TEXAS,2018,US House,23,not_in_november_returns_minor_party,CC18_412,Robert Hildt,Green,68,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ALABAMA,2020,US House,6,not_in_november_returns_minor_party,CC20_412,Kaynen Pellegrino,Independent,113,17,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW YORK,2020,US House,16,not_in_november_returns_minor_party,CC20_412,Kenneth Schaeffer,Working Families,90,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+ARKANSAS,2022,US House,1,not_in_november_returns_minor_party,CC22_412,Roger Daugherty,Independent,116,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEVADA,2022,US House,3,not_in_november_returns_minor_party,CC22_412,Robert Morris,Independent,134,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+NEW JERSEY,2022,US House,7,not_in_november_returns_minor_party,CC22_412,Veronica Fernandez,Independent,126,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+COLORADO,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Dom Waters,Unity,95,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+COLORADO,2024,US House,3,not_in_november_returns_minor_party,CC24_412,Gary Swing,Unity,105,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+COLORADO,2024,US House,8,not_in_november_returns_minor_party,CC24_412,Dan Ward,Unity,107,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+GEORGIA,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Joyce Marie Griggs,Independent,94,4,"possible primary, withdrawn or non-ballot candidate; not determined here"
+GEORGIA,2024,US House,4,not_in_november_returns_minor_party,CC24_412,Ansel Postell,Independent,129,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+HAWAII,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Calvin Griffin,Independent,85,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+IOWA,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Nicholas Gluba,Libertarian,131,2,"possible primary, withdrawn or non-ballot candidate; not determined here"
+IOWA,2024,US House,3,not_in_november_returns_minor_party,CC24_412,Marco Battaglia,Libertarian,144,0,"possible primary, withdrawn or non-ballot candidate; not determined here"
+IOWA,2024,US House,4,not_in_november_returns_minor_party,CC24_412,Charles Aldrich,Libertarian,128,3,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MAINE,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Elias Bassile,Independent,118,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+MISSOURI,2024,US House,4,not_in_november_returns_minor_party,CC24_412,Alexander Heidenreich,Independent,142,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+OREGON,2024,Secretary of State,statewide,not_in_november_returns_minor_party,CC24_414b,Liam Keel,No party affiliation,879,17,"possible primary, withdrawn or non-ballot candidate; not determined here"
+OREGON,2024,US House,5,not_in_november_returns_minor_party,CC24_412,Andrew Aasen,Independent,127,4,"possible primary, withdrawn or non-ballot candidate; not determined here"
+PENNSYLVANIA,2024,US House,1,not_in_november_returns_minor_party,CC24_412,Bradley Cooper,Libertarian,141,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+VIRGINIA,2024,US House,3,not_in_november_returns_minor_party,CC24_412,Rhonda Taylor-Young,Independent,110,1,"possible primary, withdrawn or non-ballot candidate; not determined here"
+TEXAS,2006,US House,15,special_only_contest,v4015,Paul B. Haring,Republican,53,11,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,15,special_only_contest,v4015,Ruben Hinojosa,Democratic,53,15,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,21,special_only_contest,v4015,John K. Courage,Democratic,165,59,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,21,special_only_contest,v4015,Lamar S. Smith,Republican,165,48,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,23,special_only_contest,v4015,Henry Bonilla,Republican,96,39,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,23,special_only_contest,v4015,Rick BolaÃ±os,Democratic,96,18,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,25,special_only_contest,v4015,Grant Rostig,Republican,63,7,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,25,special_only_contest,v4015,Lloyd Doggett,Democratic,63,33,the only November contest in our returns for this seat is a special; not a mixed list
+TEXAS,2006,US House,28,special_only_contest,v4015,Henry Cuellar,Democratic,70,20,the only November contest in our returns for this seat is a special; not a mixed list
+DELAWARE,2010,US Senate,statewide,special_only_contest,CC410a,Christine O'Donnell,Republican,173,60,the only November contest in our returns for this seat is a special; not a mixed list
+DELAWARE,2010,US Senate,statewide,special_only_contest,CC410a,Christopher A. Coons,Democratic,173,80,the only November contest in our returns for this seat is a special; not a mixed list
+WEST VIRGINIA,2010,US Senate,statewide,special_only_contest,CC410a,"Joe Manchin, III",Democratic,267,106,the only November contest in our returns for this seat is a special; not a mixed list
+WEST VIRGINIA,2010,US Senate,statewide,special_only_contest,CC410a,John R. Raese,Republican,267,109,the only November contest in our returns for this seat is a special; not a mixed list
+HAWAII,2014,US Senate,statewide,special_only_contest,CC410b,Brian Schatz,Democratic,144,53,the only November contest in our returns for this seat is a special; not a mixed list
+HAWAII,2014,US Senate,statewide,special_only_contest,CC410b,Cam Cavasso,Republican,144,36,the only November contest in our returns for this seat is a special; not a mixed list
+OREGON,2016,Governor,statewide,special_only_contest,CC16_411,Bud Pierce,Republican,883,306,the only November contest in our returns for this seat is a special; not a mixed list
+OREGON,2016,Governor,statewide,special_only_contest,CC16_411,Cliff Thomason,Independent Party of Oregon,883,34,the only November contest in our returns for this seat is a special; not a mixed list
+OREGON,2016,Governor,statewide,special_only_contest,CC16_411,Kate Brown,Democratic,883,429,the only November contest in our returns for this seat is a special; not a mixed list
+WASHINGTON,2010,State House,statewide,"threshold_inverse: hybrid labels below the rule, correctly kept",CC413d,(no names),,0,956,0.596% vs D-R margin 5.329: Independent Dem. x1 27396
+WASHINGTON,2012,State House,statewide,"threshold_inverse: hybrid labels below the rule, correctly kept",CC413d,(no names),,0,1045,0.595% vs D-R margin 8.378: Independent Dem. x1 32462
+WASHINGTON,2020,State House,statewide,"threshold_inverse: hybrid labels below the rule, correctly kept",CC20_415d,(no names),,0,1001,0.350% vs D-R margin 13.476: Ind Republican x1 26406
+SOUTH CAROLINA,2012,State Senate,statewide,threshold_inverse: petition candidates,CC413c,(no names),,0,491,"10 petition-labelled rows hold 3.848%; 7 of them have no D or R line and hold 3.529% (D-R margin 22.403); the House is skipped for the same reason at 6.241%, the Senate is kept"
