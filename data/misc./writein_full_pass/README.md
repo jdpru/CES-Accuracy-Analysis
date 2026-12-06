@@ -35,7 +35,7 @@ Of the 306 chamber-years compared, 192 were raised, by 770,553 votes in all. In 
 | 2022 | 18 | 72,700 |
 | 2024 | 31 | 216,519 |
 
-The cell-level changes are also in `data/corrections_log/benchmark_corrections_log.csv`.
+The changes were committed in f434b88, and the cell-level changes are also in `data/corrections_log/benchmark_corrections_log.csv` (commit 8d2ed44).
 
 ## Files
 

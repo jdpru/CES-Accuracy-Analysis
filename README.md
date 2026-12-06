@@ -31,7 +31,7 @@
         <li><a href="#get-an-ipums-api-key">Get an IPUMS API Key</a></li>
         <li><a href="#open-the-ces-accuracy-analysisrproj-file">Open the CES Accuracy Analysis.Rproj file</a></li>
         <li><a href="#install-necessary-packages">Install Necessary Packages</a></li>
-        <li><a href="#adjust-root-directory-in-setup-chunk">Adjust Root Directory in Setup Chunk</a></li>
+        <li><a href="#project-root">Project Root</a></li>
         <li><a href="#run">Run</a></li>
       </ul>
     </li>
@@ -54,7 +54,7 @@ After cloning the repo (instructions below), you will see a top-level directory 
 
 The pipeline has three stages, and the paper is built from their output:
 
-1. **`code/analysisHQ.Rmd`** (R Markdown) does the recoding and analysis. It can be run straight through, and it writes four summary tables to `tables_and_figures/input_tables/`: `metrics_base.xlsx`, `most_specific.xlsx`, `national_errors.xlsx`, and `vars_used_by_anesrake.xlsx`.
+1. **`code/analysisHQ.Rmd`** (R Markdown) does the recoding and analysis. It can be run straight through, and it writes five summary tables to `tables_and_figures/input_tables/`: `metrics_base.xlsx`, `most_specific.xlsx`, `national_errors.xlsx`, `national_sample_size.xlsx`, and `vars_used_by_anesrake.xlsx`.
 2. **`tables_and_figures/figuresHQ.ipynb`** (Python, Jupyter) reads `input_tables/` and builds every table, figure, and in-text number the paper uses. Its cells follow the paper's order, and its headings use the paper's table and figure numbers. Output goes to `tables_and_figures/output/`:
    - `output/main/`: tables and figures loaded by `manuscript.tex`.
    - `output/supplementary/`: tables and figures loaded by `supplementary_material.tex`.
@@ -93,23 +93,19 @@ Every hand correction to the election-return and skip files is listed cell by ce
 Opening the project uses [renv](https://rstudio.github.io/renv/) to restore the package environment. See the renv docs if you run into environment issues.
 
 ### Install necessary packages
-7. If you don't already have any of the required packages, uncomment the following lines in the top of analysisHQ, which will install any missing packages. 
-```sh
-# This downloads any necessary packages
-# if (any(pckgs %notin% rownames(installed.packages())==TRUE)){
-# install.packages(pckgs, repos = c(CRAN = "http://cloud.r-project.org"))}
+7. The first chunk of analysisHQ.Rmd installs any required package that is missing, from CRAN:
+```r
+if (any(pckgs %notin% rownames(installed.packages())==TRUE)){
+install.packages(pckgs, repos = c(CRAN = "http://cloud.r-project.org"))}
 ```
 
-### Adjust Root Directory in Setup Chunk
-8. If you are not running from the opened .Rproj (e.g. running from a different working directory), set the root at the top of **analysisHQ.Rmd**:
-```r
-knitr::opts_knit$set(root.dir = '/path/to/your/CES Accuracy Analysis')
-```
+### Project Root
+8. The setup chunk of **analysisHQ.Rmd** finds the project root with the [here](https://here.r-lib.org/) package, from the `.here` file at the top of the repo, so the paths resolve from any working directory and nothing needs to be set.
 
 ### Run
 Once the environment is set up, run the pipeline in this order:
 
-9. **`analysisHQ.Rmd`** (in `code/`) can be run from top to bottom. It writes four tables to `tables_and_figures/input_tables/`.
+9. **`analysisHQ.Rmd`** (in `code/`) can be run from top to bottom. It writes five tables to `tables_and_figures/input_tables/`.
 
 10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It reads from `input_tables/` and writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
 

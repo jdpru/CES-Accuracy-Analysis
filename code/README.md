@@ -10,7 +10,7 @@ R code for the CES Accuracy Analysis: loading data, recoding CES and CPS, comput
 
 **Run order:** Open the project via the root **CES Accuracy Analysis.Rproj**, then run **analysisHQ.Rmd** from top to bottom. See the [main README](../README.md#getting-started) for data setup (CES data, IPUMS API key, etc.).
 
-At the top of **analysisHQ.Rmd**, the setup chunk sets the knitr root directory. If you are not running from the opened .Rproj, set `knitr::opts_knit$set(root.dir = '/path/to/your/CES Accuracy Analysis')` to your project root so paths resolve correctly.
+At the top of **analysisHQ.Rmd**, the setup chunk sets the knitr root directory to the project root, which the [here](https://here.r-lib.org/) package finds from the `.here` file at the top of the repo, so paths resolve from any working directory.
 
 ---
 
@@ -42,6 +42,7 @@ Helper scripts are sourced at the start of **analysisHQ.Rmd**. Paths are relativ
 - `metrics_base.xlsx`
 - `most_specific.xlsx`
 - `national_errors.xlsx`
+- `national_sample_size.xlsx`
 - `vars_used_by_anesrake.xlsx`
 
 Those files are the inputs for **figuresHQ.ipynb** in `../tables_and_figures/`, which builds every table, figure, and in-text number the paper uses and writes them to `../tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). See the [main README](../README.md#overview) for what each part is and how the paper is built.

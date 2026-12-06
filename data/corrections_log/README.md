@@ -17,6 +17,8 @@ How rows are matched between versions: exact row first, then progressively loose
 
 Large entries that are reformatting, not data changes: 9f8cd5b US Senate (source URLs and party_detailed spellings), d302a76 special-election list (rebuild of the list).
 
+The largest data entry is f434b88 (Dec 6, 2026; 279 rows): the state legislative write-in import and special-election fixes. Its arithmetic and sources are in `data/misc./writein_full_pass/`.
+
 `corrections_log_diff.py` (in this folder) produces the per-commit diffs that make up the log. It finds the repository from its own location, so it can be run from any folder:
 
 ```sh
