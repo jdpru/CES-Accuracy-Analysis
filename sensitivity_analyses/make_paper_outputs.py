@@ -22,6 +22,10 @@ OUT = HERE.parent / "tables_and_figures" / "output"
 COLS = [("base", "Base"), ("A1_list_mismatch", "List errors"), ("A1_nonmajor", "Runner-up unlisted"),
         ("A1_all", "Section C"), ("U_gt90", r"Won $>$90\%"),
         ("A1_all_plus_gt90", "Both"), ("A2_generic_AG_SoS", "Generic AG/SoS")]
+# Table H1 column heads, set on two lines so the table fits the text width.
+HEADS = {"List errors": r"\shortstack{List\\errors}", "Runner-up unlisted": r"\shortstack{Runner-up\\unlisted}",
+         "Section C": r"\shortstack{Section\\C}", r"Won $>$90\%": r"\shortstack{Won\\$>$90\%}",
+         "Generic AG/SoS": r"\shortstack{Generic\\AG/SoS}"}
 
 
 def macros(v):
@@ -147,8 +151,8 @@ def cell(v, key):
 def pair(v, a, b):
     return f"{M[v][a]} / {M[v][b]}"
 
-def trend(v, b, p):
-    return f"{M[v][b]} ({M[v][p]})"
+def trend(v, b, p):  # beta, with its p-value on the row below
+    return (M[v][b], f"({M[v][p]})")
 
 def neg(x):  # Table 13 reports reductions as positive numbers; show as signed change
     return "$-$" + x
@@ -174,18 +178,24 @@ rows = [
     ("Difference from CES guides (table~\\ref{tab:ces_comparison})", lambda v: M[v]["GuideGapOverall"]),
 ]
 
-t = [r"\begin{table}[!htbp]", r"\centering", r"\footnotesize", r"\makebox[\textwidth][c]{%",
+t = [r"\begin{table}[!htbp]", r"\centering", r"\footnotesize", r"\setlength{\tabcolsep}{3.5pt}",
+     r"\makebox[\textwidth][c]{%",
      r"\begin{threeparttable}",
      r"\caption{Main results after excluding contested benchmark comparisons.}",
      r"\label{tab:sensitivity_exclusions}",
      r"\begin{tabular}{l" + "c" * len(COLS) + "}", r"\toprule",
-     "& " + " & ".join(h for _, h in COLS) + r" \\", r"\midrule"]
+     "& " + " & ".join(HEADS.get(h, h) for _, h in COLS) + r" \\", r"\midrule"]
 for label, f in rows:
     if label is None:
         t.append(r"\addlinespace[0.3em]")
         t.append(rf"\multicolumn{{{len(COLS) + 1}}}{{l}}{{{f}}} \\")
     else:
-        t.append(label + " & " + " & ".join(f(v) for v, _ in COLS) + r" \\")
+        cells = [f(v) for v, _ in COLS]
+        if isinstance(cells[0], tuple):  # trend rows: beta, then (p) on its own row
+            t.append(label + " & " + " & ".join(c[0] for c in cells) + r" \\")
+            t.append(" & " + " & ".join(c[1] for c in cells) + r" \\")
+        else:
+            t.append(label + " & " + " & ".join(cells) + r" \\")
 t += [r"\bottomrule", r"\end{tabular}", r"\begin{tablenotes}", r"\footnotesize",
       r"\item \textit{Note:} Each column repeats every computation in the paper after removing a set of "
       r"candidate-choice contests from all weighting scenarios. List errors: the " + mac["SensNListMismatch"] +
