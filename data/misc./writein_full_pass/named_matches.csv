@@ -1,0 +1,367 @@
+state,year,office,dk,agent_component,agent_votes,repo_row,repo_candidate,repo_party,repo_wi_label,repo_votes,repo_district
+Arizona,2024,State House,12,"JOHNSTON, MARC",89,118120,Marc Johnston,Libertarian,True,89.0,12
+Arizona,2024,State House,12,"WIRTZ, BENJAMIN",35,118121,Benjamin Wirtz,Independent/Nonpartisan,True,35.0,12
+Arizona,2024,State House,5,"GONZALES SR., ARTHUR",88,118092,Arthur Gonzales Sr.,Republican,True,88.0,5
+Arkansas,2006,State House,97,Sid Sargent,51,4065,Sid Sargent,Write-In,True,51.0,97
+Arkansas,2008,State House,14,"Harvey W. Edwards, Jr.",54,4079,"Harvey W. Edwards, Jr",Independent/Nonpartisan,False,54.0,14
+Colorado,2008,State House,4,"Malachi ""Tiny"" Martinez",3,7643,"Malachi ""Tiny""Martinez (WriteIn)",Libertarian,True,3.0,4
+Colorado,2010,State House,40,Ira Denison,17,7825,Ira Denison,Republican,False,17.0,40
+Colorado,2010,State House,40,Pk Kaiser,265,7826,Pk Kaiser,Independent Not Affiliated,False,265.0,40
+Colorado,2010,State House,44,Margie Brown,127,7834,Margie Brown,Democrat,False,127.0,44
+Colorado,2010,State House,60,Curtis Imrie,57,7868,Curtis Imrie,Independent Not Affiliated,False,57.0,60
+Colorado,2012,State House,60,Curtis Imrie,281,8081,Curtis Imrie,Independent Not Affiliated,False,281.0,60
+Colorado,2014,State House,2,Lance Wright,22,8203,Lance Wright,Democrat,False,22.0,2
+Colorado,2014,State House,60,Curtis Imrie,1236,8298,Curtis Imrie,Independent Not Affiliated,False,1236.0,60
+Colorado,2016,State House,32,Steve Zorn,10,8414,Steve Zorn,Democrat,False,10.0,32
+Colorado,2016,State Senate,21,Kara Leach Palfy,352,8505,Kara Leach Palfy,Republican,False,352.0,21
+Colorado,2020,State House,51,Vern Richardson,2390,8865,Vern Richardson,Democrat,False,2390.0,51
+Colorado,2020,State Senate,17,Andrew J. O'Connor,19,8915,Andrew O'Connor,Independent/Nonpartisan,False,19.0,17
+Colorado,2022,State House,6,Jordan Friedman,20,9097,Jordan Friedman,Independent/Nonpartisan,False,20.0,6
+Colorado,2022,State Senate,27,Matt Snider,21,9141,Matthew Snider,Colorado Center,False,21.0,27
+Colorado,2022,State Senate,3,Alex Mugatu,90,9144,Alex Mugatu,Republican,False,90.0,3
+Colorado,2024,State House,3,Marla Fernandez,14,118227,Marla Fernandez,Republican,True,14.0,3
+Colorado,2024,State House,37,Kevin Biehl,861,118301,Kevin Biehl,Independent/Nonpartisan,True,861.0,37
+Colorado,2024,State House,7,Ben Pope,9,118237,Ben Pope,Democrat,True,9.0,7
+Colorado,2024,State House,8,Sharron Pettiford,33,118241,Sharron Pettiford,Democrat,True,33.0,8
+Colorado,2024,State Senate,16,Bennett Rutledge,12,118199,Bennett Rutledge,Libertarian,True,12.0,16
+Colorado,2024,State Senate,23,Joseph Bobko,1731,118210,Joseph Bobko,Democrat,True,1731.0,23
+Connecticut,2024,State House,5,Tracy L. Funnye,12,110479,Tracy L. Funnye,Write-In,True,12.0,5
+Connecticut,2024,State House,80,Ashley Kathleen Frazer,0,110563,Ashley Kathleen Frazer,Write-In,True,0.0,80
+Connecticut,2024,State House,89,Stuart R. Korchin,0,110587,Stuart R. Korchin,Write-In,True,0.0,89
+Connecticut,2024,State Senate,13,Gwen Samuel,0,110623,Gwen Samuel,Write-In,True,0.0,13
+Connecticut,2024,State Senate,22,Louis Anthony Bevilacqua,0,110652,Louis Anthony Bevilacqua,Write-In,True,0.0,22
+Delaware,2020,State House,17,TIMOTHY WAYNE COLLINS,334,13991,Timothy Collins,Independent/Nonpartisan,False,334.0,17
+Delaware,2020,State House,20,LISA TRUITT,1541,13995,Lisa Truitt,Independent/Nonpartisan,False,1541.0,20
+Delaware,2020,State House,27,ELIAS J. WEIR,7,14008,Elias Weir,Independent/Nonpartisan,False,7.0,27
+Delaware,2022,State House,22,WILLIAM JASON BLEVINS,290,14093,William Jason Blevins,Independent/Nonpartisan,False,290.0,22
+Delaware,2024,State Senate,16,WILL MCVAY,181,110787,Will McVay,Write-In,True,181.0,16
+Florida,2006,State House,102,Manuel Riera,9,14212,Manuel Riera,Write-In,True,9.0,102
+Florida,2006,State House,104,Jie Wells,0,14213,Jie Wells,Write-In,True,0.0,104
+Florida,2006,State House,109,Sarah Ruth Robinett,3,14220,Sarah Ruth Robinett,Write-In,True,3.0,109
+Florida,2006,State House,110,Alex Dueso,3,14223,Alex Dueso,Write-In,True,3.0,110
+Florida,2006,State House,111,Brenda Hernandez,10,14225,Brenda Hernandez,Write-In,True,10.0,111
+Florida,2006,State House,112,Christina Sanchez,26,14227,Christina Sanchez,Write-In,True,26.0,112
+Florida,2006,State House,113,Nicole Abrante,2,14230,Nicole Abrante,Write-In,True,2.0,113
+Florida,2006,State House,119,Roy J. Bustillo,1,14232,Roy J. Bustillo,Write-In,True,1.0,119
+Florida,2006,State House,120,Bob,1,14233,Bob,Write-In,True,1.0,120
+Florida,2006,State House,15,Cheryl R. Waters,24,14239,Cheryl R. Waters,Write-In,True,24.0,15
+Florida,2006,State House,32,Edward Brown,36,14257,Edward Brown,Write-In,True,36.0,32
+Florida,2006,State House,35,David Odom,41,14261,David Odom,Write-In,True,41.0,35
+Florida,2006,State House,39,Earl Olden,20,14265,Earl Olden,Write-In,True,20.0,39
+Florida,2006,State House,5,Toreatha J. Hayes-Mitchell,119,14284,Toreatha J. Hayes-Mitchell,Write-In,True,119.0,5
+Florida,2006,State House,6,George Mac Brogdon,1,14304,George Mac Brogdon,Write-In,True,1.0,6
+Florida,2006,State House,71,Robert Peter Rice,12,14320,Robert Peter Rice,Write-In,True,12.0,71
+Florida,2006,State House,86,Kathleen Faherty-Ruby,8,14337,Kathleen Faherty-Ruby,Write-In,True,8.0,86
+Florida,2006,State House,93,Henry Bonner,1,14343,Henry Bonner,Write-In,True,1.0,93
+Florida,2006,State House,99,Andrew J. Housman,4,14348,Andrew J. Housman,Write-In,True,4.0,99
+Florida,2006,State Senate,10,Victoria Brake,10,14353,Victoria Brake,Write-In,True,10.0,10
+Florida,2006,State Senate,18,Eric T. Suntich,24,14361,Eric T. Suntich,Write-In,True,24.0,18
+Florida,2006,State Senate,30,George Harageones,2,14366,George Harageones,Write-In,True,2.0,30
+Florida,2006,State Senate,32,Kenneth S. Lunkins,40,14370,Kenneth S. Lunkins,Write-In,True,40.0,32
+Florida,2006,State Senate,36,Angie Rodriguez,30,14372,Angie Rodriguez,Write-In,True,30.0,36
+Florida,2006,State Senate,38,Alejandro Rizo,0,14373,Alejandro Rizo,Write-In,True,0.0,38
+Florida,2006,State Senate,8,Joseph Ellyson,72,14377,Joseph Ellyson,Write-In,True,72.0,8
+Florida,2006,State Senate,8,Marsha L. Morrison,272,14378,Marsha L. Morrison,Write-In,True,272.0,8
+Florida,2008,State House,1,Samma O. Brannon,108,14380,Samma O. Brannon,Write-In,True,108.0,1
+Florida,2008,State House,102,Alfred Leon,4,14385,Alfred Leon,Write-In,True,4.0,102
+Florida,2008,State House,106,Luis A. Macagno,6,14387,Luis A. Macagno,Write-In,True,6.0,106
+Florida,2008,State House,112,Maria Gonzalez,23,14398,Maria Gonzalez,Write-In,True,23.0,112
+Florida,2008,State House,117,Maria Mena,21,14402,Maria Mena,Write-In,True,21.0,117
+Florida,2008,State House,12,Damon C. Fernandez,22,14405,Damon C. Fernandez,Write-In,True,22.0,12
+Florida,2008,State House,12,Robert Scott Ziefel,28,14407,Robert Scott Ziefel,Write-In,True,28.0,12
+Florida,2008,State House,17,"John P. Rosso, III",16,14410,"John P. Rosso, III",Write-In,True,16.0,17
+Florida,2008,State House,31,Carol Drake Wheatley,323,14441,Carol Drake Wheatley,Write-In,True,323.0,31
+Florida,2008,State House,42,Betty O. Cunningham,157,14457,Betty O. Cunningham,Write-In,True,157.0,42
+Florida,2008,State House,42,Jeremy K. Grondahl,23,14459,Jeremy K. Grondahl,Write-In,True,23.0,42
+Florida,2008,State House,47,Ian Grossman,117,14466,Ian Grossman,Write-In,True,117.0,47
+Florida,2008,State House,55,Calvester Benjamin-Anderson,526,14480,Calvester Benjamin-Anderson,Write-In,True,526.0,55
+Florida,2008,State House,64,Alton C. Smith,454,14488,Alton C. Smith,Write-In,True,454.0,64
+Florida,2008,State House,64,Gordon Wayne Watts,57,14489,Gordon Wayne Watts,Write-In,True,57.0,64
+Florida,2008,State House,75,Thomas Bosway,186,14506,Thomas Bosway,Write-In,True,186.0,75
+Florida,2008,State House,79,Dion E. Atchison,4,14510,Dion E. Atchison,Write-In,True,4.0,79
+Florida,2008,State House,93,Tchaka S. Lawrence,54,14538,Tchaka S. Lawrence,Write-In,True,54.0,93
+Florida,2008,State House,95,Jessica Finkelstein,21,14540,Jessica Finkelstein,Write-In,True,21.0,95
+Florida,2008,State House,99,Andrew J. Housman,35,14543,Andrew J. Housman,Write-In,True,35.0,99
+Florida,2008,State Senate,29,Michael Nellons,17,14564,Michael Nellons,Write-In,True,17.0,29
+Florida,2008,State Senate,31,Ellyn I Drotzer,10,14568,Ellyn I Drotzer,Write-In,True,10.0,31
+Florida,2010,State House,102,Cali Vallejo,1,14596,Cali Vallejo,Write-In,True,1.0,102
+Florida,2010,State House,116,Alex Diaz,462,14617,Alex Diaz,Write-In,True,462.0,116
+Florida,2010,State House,116,Mauricio Montiel,1,14619,Mauricio Montiel,Write-In,True,1.0,116
+Florida,2010,State House,17,"John P. Rosso, III",138,14635,"John P. Rosso, III",Write-In,True,138.0,17
+Florida,2010,State House,2,Jeremy R. Bagnell,99,14640,Jeremy R. Bagnell,Write-In,True,99.0,2
+Florida,2010,State House,28,Richard Paul Dembinsky,114,14654,Richard Paul Dembinsky,Write-In,True,114.0,28
+Florida,2010,State House,36,Larry Lamar Limbaugh,11,14671,Larry Lamar Limbaugh,Write-In,True,11.0,36
+Florida,2010,State House,55,Joseph L. Graser,42,14704,Joseph L. Graser,Write-In,True,42.0,55
+Florida,2010,State House,56,Lewis Laricchia,5,14706,Lewis Laricchia,Write-In,True,5.0,56
+Florida,2010,State House,66,Lyda Frankenburger,37,14723,Lyda Frankenburger,Write-In,True,37.0,66
+Florida,2010,State House,79,Danny Davis,1,14742,Danny Davis,Write-In,True,1.0,79
+Florida,2010,State House,80,Derek Muller,218,14747,Derek Muller,Write-In,True,218.0,80
+Florida,2010,State House,88,Maria Y. Carter,1276,14758,Maria Y. Carter,Write-In,True,1276.0,88
+Florida,2010,State House,92,Arthur Williams,27,14768,Arthur Williams,Write-In,True,27.0,92
+Florida,2010,State House,94,Evon Manning,17,14770,Evon Manning,Write-In,True,17.0,94
+Florida,2010,State Senate,10,Victoria Brake,661,14779,Victoria Brake,Write-In,True,661.0,10
+Florida,2010,State Senate,12,Derek Crabb,364,14780,Derek Crabb,Write-In,True,364.0,12
+Florida,2010,State Senate,12,Kimberly Renspie,348,14782,Kimberly Renspie,Write-In,True,348.0,12
+Florida,2010,State Senate,2,Margaret M. Smith,310,14789,Margaret M. Smith,Write-In,True,310.0,2
+Florida,2010,State Senate,36,Alberto E. Fortes,6,14803,Alberto E. Fortes,Write-In,True,6.0,36
+Florida,2010,State Senate,36,Luisa Artiles,31,14804,Luisa Artiles,Write-In,True,31.0,36
+Florida,2010,State Senate,40,Alexis Dominguez,20,14808,Alexis Dominguez,Write-In,True,20.0,40
+Florida,2010,State Senate,6,Harrison Arencibian,10,14812,Harrison Arencibian,Write-In,True,10.0,6
+Florida,2010,State Senate,8,Rebecca Ann Holcomb,110,14816,Rebecca Ann Holcomb,Write-In,True,110.0,8
+Florida,2012,State House,102,Alejandro Manuel Walters,1,14817,Alejandro Walters,Write-In,True,1.0,102
+Florida,2012,State House,103,Josue Vazquez,12,14819,Josue Vazquez,Write-In,True,12.0,103
+Florida,2012,State House,105,Raul Rene Robayna,41,14824,Raul Robayna,Write-In,True,41.0,105
+Florida,2012,State House,107,Janice Denise Rhymes,0,14828,Janice Rhymes,Write-In,True,0.0,107
+Florida,2012,State House,107,Vickie Renee Williams,0,14829,Vickie Williams,Write-In,True,0.0,107
+Florida,2012,State House,11,Daniel F. (Walshie) Walsh,8,14830,Daniel Walsh,Write-In,True,8.0,11
+Florida,2012,State House,110,Angel E. Morera,14,14833,Angel Morera,Write-In,True,14.0,110
+Florida,2012,State House,111,Grettel Limia,3,14836,Grettel Limia,Write-In,True,3.0,111
+Florida,2012,State House,111,Lizette B. Rodriguez,4,14837,Lizette Rodriguez,Write-In,True,4.0,111
+Florida,2012,State House,116,Javier Daire,3,14844,Javier Daire,Write-In,True,3.0,116
+Florida,2012,State House,116,Maria Elisa Mena,8,14846,Maria Mena,Write-In,True,8.0,116
+Florida,2012,State House,117,Xzavia S. Vaz,0,14848,Xzavia Vaz,Write-In,True,0.0,117
+Florida,2012,State House,118,Ramon Julio Garganta,26,14850,Ramon Garganta,Write-In,True,26.0,118
+Florida,2012,State House,119,Beatrice Oria,17,14851,Beatrice Oria,Write-In,True,17.0,119
+Florida,2012,State House,20,Robert W Brinkman,504,14862,Robert Brinkman,Write-In,True,504.0,20
+Florida,2012,State House,3,"Margaret ""Peggi"" Smith",100,14877,Margaret Smith,Write-In,True,100.0,3
+Florida,2012,State House,36,Joseph Antimo Verola,52,14884,Joseph Verola,Write-In,True,52.0,36
+Florida,2012,State House,45,Heinie Heinzelman,7,14896,Heinie Heinzelman,Write-In,True,7.0,45
+Florida,2012,State House,5,Eddy G. Holman,2,14903,Eddy Holman,Write-In,True,2.0,5
+Florida,2012,State House,82,Beverly Joy Hires,212,14949,Beverly Hires,Write-In,True,212.0,82
+Florida,2012,State House,83,Dana Kaye Conaway,326,14951,Dana Conaway,Write-In,True,326.0,83
+Florida,2012,State Senate,10,James Patrick Adamczyk,4,14978,James Adamczyk,Write-In,True,5.0,10
+Florida,2012,State Senate,2,Joshua W. Hartigan,234,14993,Joshua Hartigan,Write-In,True,234.0,2
+Florida,2012,State Senate,22,Raymond Alan Baker,481,14999,Raymond Baker,Write-In,True,481.0,22
+Florida,2012,State Senate,27,Travis Genard Harris,105,15008,Travis Harris,Write-In,True,105.0,27
+Florida,2012,State Senate,33,Rita Gambardella,2,15021,Rita Gambardella,Write-In,True,2.0,33
+Florida,2012,State Senate,4,Kyle Alexander Bedran,0,15029,Kyle Bedran,Write-In,True,0.0,4
+Florida,2012,State Senate,4,Patrick Dewayne Mency,0,15031,Patrick Mency,Write-In,True,0.0,4
+Florida,2014,State House,10,Barbara Ann Prince,180,15055,Barbara Prince,Write-In,True,299.0,10
+Florida,2014,State House,10,Wendy Martin,223,15057,Wendy Martin,Write-In,True,344.0,10
+Florida,2014,State House,15,Kerry Keith Kelley,41,15091,Kerry Kelley,Write-In,True,41.0,15
+Florida,2014,State House,16,Brunell William Martineau,33,15092,Brunell Martineau,Write-In,True,33.0,16
+Florida,2014,State House,3,John Daniel Melvin,43,15113,John Melvin,Write-In,True,43.0,3
+Florida,2014,State House,46,James W. Anderson,30,15138,James Anderson,Write-In,True,30.0,46
+Florida,2014,State House,6,Jerry Wyche,29,15157,Jerry Wyche,Write-In,True,29.0,6
+Florida,2014,State House,61,Nicole Santiago,44,15159,Nicole Santiago,Write-In,True,44.0,61
+Florida,2014,State House,70,Justin M. Bauford,2,15175,Justin Bauford,Write-In,True,5.0,70
+Florida,2014,State House,77,Jeremy A Wood,115,15187,Jeremy Wood,Write-In,True,115.0,77
+Florida,2014,State House,78,Bates Mcleod Haney,62,15188,Bates Haney,Write-In,True,62.0,78
+Florida,2014,State House,8,James W. Sinclair,189,15191,James Sinclair,Write-In,True,189.0,8
+Florida,2014,State House,88,Courtney Antron Grace,20,15199,Courtney Grace,Write-In,True,20.0,88
+Florida,2014,State House,95,Doletta McDonald,16,15206,Doletta McDonald,Write-In,True,16.0,95
+Florida,2014,State House,96,Ronald Bray,59,15209,Ronald Bray,Write-In,True,59.0,96
+Florida,2014,State Senate,32,Matthew Joshua Loew,41,15226,Matthew Loew,Write-In,True,41.0,32
+Florida,2014,State Senate,36,William Burton Moreland,47,15230,William Moreland,Write-In,True,47.0,36
+Florida,2016,State House,106,Connor Maguire,14,15246,Connor Maguire,Write-In,True,14.0,106
+Florida,2016,State House,11,Walter Eugene Haynes,46,15248,Walter Haynes,Write-In,True,46.0,11
+Florida,2016,State House,12,Jerry B. Steckloff,59,15268,Jerry Steckloff,Write-In,True,59.0,12
+Florida,2016,State House,15,Timothy S. Glidden,105,15276,Timothy Glidden,Write-In,True,105.0,15
+Florida,2016,State House,16,George Doran,69,15277,George Doran,Write-In,True,69.0,16
+Florida,2016,State House,19,Charles F.N. Lowe,0,15282,Charles Lowe,Write-In,True,0.0,19
+Florida,2016,State House,19,Thomas Sterling Mayerlen,0,15284,Thomas Mayerlen,Write-In,True,0.0,19
+Florida,2016,State House,21,Ryan Thomas Dyson,3,15289,Ryan Dyson,Write-In,True,3.0,21
+Florida,2016,State House,4,Christopher Eugene Schwantz,70,15312,Christopher Schwantz,Write-In,True,70.0,4
+Florida,2016,State House,43,Gilbert A Soule,30,15320,Gilbert Soule,Write-In,True,30.0,43
+Florida,2016,State House,46,Treminasha Holmes,12,15323,Treminasha Holmes,Write-In,True,12.0,46
+Florida,2016,State House,54,James Christian Bailey,43,15339,James Bailey,Write-In,True,43.0,54
+Florida,2016,State House,6,Jerry Wyche,127,15347,Jerry Wyche,Write-In,True,127.0,6
+Florida,2016,State House,8,Frantz Millien,51,15375,Frantz Millien,Write-In,True,51.0,8
+Florida,2016,State House,80,Anthony Joseph Cetrangelo,7,15377,Anthony Cetrangelo,Write-In,True,7.0,80
+Florida,2016,State House,91,Kelley Howell,17,15392,Kelley Howell,Write-In,True,17.0,91
+Florida,2016,State Senate,11,Joseph Harris,141,15396,Joseph Harris,Write-In,True,141.0,11
+Florida,2016,State Senate,11,Miranda Sherelle Ratcliffe,36,15397,Miranda Ratcliffe,Write-In,True,36.0,11
+Florida,2016,State Senate,12,Elizabeth Kathryn McNutt,392,15400,Elizabeth McNutt,Write-In,True,392.0,12
+Florida,2016,State Senate,16,Katherine Perkins,452,15408,Katherine Perkins,Write-In,True,452.0,16
+Florida,2016,State Senate,17,Ronald Julian Thomas,7,15411,Ronald Thomas,Write-In,True,7.0,17
+Florida,2016,State Senate,28,Raymond Mazzie,47,15427,Raymond Mazzie,Write-In,True,47.0,28
+Florida,2016,State Senate,34,Valerie E. Saffran,4,15434,Valerie Saffran,Write-In,True,4.0,34
+Florida,2020,State House,116,Manuel Rodriguez,11,15769,Manuel Rodriguez,No Party Affiliation,False,11.0,116
+Florida,2020,State House,4,Lance Lawrence,11,15843,Lance Lawrence,No Party Affiliation,False,11.0,4
+Florida,2020,State House,53,Thomas Patrick Unger,13,15874,Thomas Unger,No Party Affiliation,False,13.0,53
+Florida,2020,State House,55,Jacob Hensley,3,15877,Jacob Hensley,Democrat,False,3.0,55
+Florida,2020,State Senate,35,Darien Hill,590,16009,Darien Hill,No Party Affiliation,False,590.0,35
+Florida,2020,State Senate,7,Richard Dembinsky,13,16021,Richard Dembinsky,No Party Affiliation,False,13.0,7
+Florida,2022,State House,15,Jerry B. Steckloff,733,16078,Jerry Steckloff,No Party Affiliation,False,733.0,15
+Florida,2022,State House,16,Harley Wayne Moore,61,16079,Harley Moore,No Party Affiliation,False,61.0,16
+Florida,2022,State House,16,Richard E. Hartley,129,16081,Richard Hartley,No Party Affiliation,False,129.0,16
+Florida,2022,State House,3,Sandra Maddox,203,16106,Sandra Maddox,No Party Affiliation,False,203.0,3
+Florida,2022,State House,30,Vic Baker,125,16108,Vic Baker,No Party Affiliation,False,125.0,30
+Florida,2022,State Senate,33,Robert Valenta,1693,16287,Robert Valenta,No Party Affiliation,False,1693.0,33
+Florida,2022,State Senate,5,Patrick Lee Cooper,0,16301,Patrick Cooper,No Party Affiliation,False,0.0,5
+Florida,2024,State House,13,Terrance Jordan,149,110844,Terrance Jordan,Write-In,True,149.0,13
+Florida,2024,State House,14,Briana Hughes,183,110845,Briana Hughes,Write-In,True,183.0,14
+Florida,2024,State House,55,CJ Hacker,60,110937,CJ Hacker,Write-In,True,60.0,55
+Florida,2024,State House,80,Patrick Post,67,110999,Patrick Post,Write-In,True,67.0,80
+Florida,2024,State Senate,5,Vernon Lee Parker,703,111067,Vernon Lee Parker,Write-In,True,703.0,5
+Georgia,2022,State House,106,Bradley C. Smith,1,18898,Bradley Smith,Independent/Nonpartisan,False,1.0,106
+Georgia,2022,State House,145,Jimmy Cooper,19,18963,James Cooper III,Green,False,19.0,145
+Georgia,2022,State House,152,Mary Egler,42,18976,Mary Egler,Independent/Nonpartisan,False,42.0,152
+Idaho,2024,State House,14,Pro-Life,9,118893,Pro-Life,Write-In,True,5.0,14
+Idaho,2024,State House,6,Ryan Wayne Augusta,1,118847,Ryan Wayne Augusta,Write-In,True,3.0,6
+Idaho,2024,State House,9,Gregory Diacogiannis,57,118868,Gregory Diacogiannis,Write-In,True,11.0,9
+Idaho,2024,State Senate,28,Mike Saville,24,118967,Mike Saville,Write-In,True,66.0,28
+Illinois,2006,State House,100,CHRIS McCLURE,9,21931,CHRIS McCLURE,Republican,False,9.0,100
+Illinois,2006,State House,4,KATHY CUMMINGS,28,22078,KATHY CUMMINGS,Green,False,28.0,4
+Illinois,2006,State House,60,PHIL COLLINS,4,22109,PHIL COLLINS,Write-In,True,4.0,60
+Illinois,2006,State House,63,RAYMOND W. FINNEY,6,22114,RAYMOND W. FINNEY,Write-In,True,6.0,63
+Illinois,2006,State House,81,ALAKA WAIKAR,2,22145,ALAKA WAIKAR,Write-In,True,2.0,81
+Illinois,2006,State Senate,57,KARRON A. WATER,12,22101,KARRON A. WATER,Write-In,True,12.0,57
+Illinois,2008,State House,32,MILTON PATTERSON,36,22301,MILTON PATTERSON,Independent/Nonpartisan,False,36.0,32
+Illinois,2008,State Senate,18,BOB SHELSTROM,58,22261,BOB SHELSTROM,Republican,False,58.0,18
+Illinois,2008,State Senate,23,KEVIN ALLEN,58,22278,KEVIN ALLEN,Write-In,True,58.0,23
+Illinois,2010,State House,18,STEVE FUNK,114,22510,STEVE FUNK,Write-In,True,114.0,18
+Illinois,2010,State House,30,KEITH PRICE,151,22537,KEITH PRICE,Write-In,True,151.0,30
+Illinois,2010,State House,36,TIMOTHY HAYNES,8,22551,TIMOTHY HAYNES,Write-In,True,8.0,36
+Illinois,2010,State House,60,VALERIE DeVOST,643,22617,VALERIE DeVOST,Write-In,True,643.0,60
+Illinois,2010,State House,64,DAVID PHOENIX,14,22624,DAVID PHOENIX,Write-In,True,14.0,64
+Illinois,2010,State House,69,KEVIN J. HENDRICKSON,12,22638,KEVIN J. HENDRICKSON,Write-In,True,12.0,69
+Illinois,2010,State House,81,TIM PETTY,7,22664,TIM PETTY,Write-In,True,7.0,81
+Illinois,2016,State House,52,CHRIS BAUMAN,0,23338,CHRIS BAUMAN,Independent/Nonpartisan,False,11.0,52
+Illinois,2016,State House,70,BRIAN SOLAR,0,23381,BRIAN SOLAR,Independent/Nonpartisan,False,8.0,70
+Illinois,2016,State House,94,ROGER DAVIS,0,23423,ROGER DAVIS,Independent/Nonpartisan,False,1.0,94
+Illinois,2020,State House,75,JOHN BURCHARDT,0,23851,John Burchardt,Independent/Nonpartisan,False,1.0,75
+Illinois,2020,State Senate,37,MARCUS THRONEBURG,70,23919,Marcus Throneburg,Independent/Nonpartisan,False,273.0,37
+Illinois,2024,State House,29,Marketa Franklin,0,119076,Marketa Franklin,Write-In,True,17.0,29
+Indiana,2022,State House,81,Abby Norden,38,26217,Abby Norden,Independent/Nonpartisan,False,38.0,81
+Indiana,2022,State House,90,Noah Leininger,259,26235,Noah Leininger,Party For Socialism And Liberation,False,259.0,90
+Kansas,2008,State House,118,Virginia Beamer,2716,28840,Virginia Beamer,Independent/Nonpartisan,False,2716.0,118
+Kentucky,2020,State House,55,Dylan Franz,46,32083,Dylan Franz,Independent/Nonpartisan,False,46.0,55
+Kentucky,2020,State House,61,Debby Lucas Angel,279,32095,Debby Lucas Angel,Independent/Nonpartisan,False,279.0,61
+Kentucky,2020,State House,67,Mark Schroer,174,32109,Mark Schroer,Independent/Nonpartisan,False,174.0,67
+Kentucky,2020,State House,73,Jada Brady,2589,32123,Jada Brady,Independent/Nonpartisan,False,2589.0,73
+Kentucky,2020,State House,89,Philip Eric Robinson,1,32150,Philip Eric Robinson,Independent/Nonpartisan,False,1.0,89
+Kentucky,2020,State House,89,Stacy C. Abner,101,32152,Stacy Abner,Independent/Nonpartisan,False,134.0,89
+Kentucky,2020,State Senate,13,Matt E. Miniard,55,32176,Matt Miniard,Independent/Nonpartisan,False,55.0,13
+Kentucky,2020,State Senate,27,Gene Barry Detherage Jr.,47,32188,Gene Barry Detherage Jr.,Independent/Nonpartisan,False,47.0,27
+Kentucky,2020,State Senate,27,Yvonne Baldwin,166,32190,Yvonne Baldwin,Independent/Nonpartisan,False,166.0,27
+Kentucky,2022,State House,10,John B. Whipple,135,32220,John Whipple,Independent/Nonpartisan,False,135.0,10
+Kentucky,2022,State House,100,Deborah J. Criss,5,32222,Deborah Criss,Independent/Nonpartisan,False,5.0,100
+Kentucky,2022,State House,2,Kimberly M. Holloway,2300,32237,Kimberly Holloway,Republican,False,2300.0,2
+Kentucky,2022,State House,29,Ann Sermersheim,66,32252,Ann Sermersheim,Independent/Nonpartisan,False,66.0,29
+Kentucky,2022,State House,31,Chris Adelmann,2,32257,Chris Adelmann,Independent/Nonpartisan,False,2.0,31
+Kentucky,2022,State Senate,28,Joshua D. Buckman,551,32392,Joshua Buckman,Independent/Nonpartisan,False,551.0,28
+Kentucky,2022,State Senate,6,Brian Joseph Easley,1797,32403,Brian Easley,Democrat,False,1797.0,6
+Kentucky,2024,State Senate,29,Andrew Thomas SAYLOR,106,119526,Andrew Thomas SAYLOR,Write-In,True,106.0,29
+Kentucky,2024,State Senate,29,Craig E. BLACKBURN,722,119523,Craig E. BLACKBURN,Write-In,True,722.0,29
+Kentucky,2024,State Senate,29,James Richard Tanner HESTERBERG,1908,119519,James Richard Tanner HESTERBERG,Write-In,True,1908.0,29
+Kentucky,2024,State Senate,29,James Tyler WARD II,2006,119518,James Tyler WARD II,Write-In,True,2006.0,29
+Kentucky,2024,State Senate,29,John CLEM,443,119524,John CLEM,Write-In,True,443.0,29
+Kentucky,2024,State Senate,29,Justin Wade NOBLE,1844,119520,Justin Wade NOBLE,Write-In,True,1844.0,29
+Kentucky,2024,State Senate,29,Leonard HENDRICKSON,1266,119521,Leonard HENDRICKSON,Write-In,True,1266.0,29
+Kentucky,2024,State Senate,29,Paul WILLIAMS,152,119525,Paul WILLIAMS,Write-In,True,152.0,29
+Kentucky,2024,State Senate,29,Scott MADON,6825,119516,Scott MADON,Write-In,True,6825.0,29
+Kentucky,2024,State Senate,29,Valerie Ison HORN,1238,119522,Valerie Ison HORN,Write-In,True,1238.0,29
+Kentucky,2024,State Senate,29,Willie CRASE,2892,119517,Willie CRASE,Write-In,True,2892.0,29
+Massachusetts,2024,State House,X:25th middlesex,Evan Mackay,350,112141,Evan Mackay,Democrat,False,350.0,X:25.0
+Massachusetts,2024,State House,X:2nd plymouth,Sarah G. Hewins,2097,112177,Sarah G. Hewins,Democrat,False,2097.0,X:2.0
+Michigan,2016,State House,106,"Caplis, John",3,109387,"Caplis, John",Write-In,True,3.0,106
+Michigan,2016,State House,2,"Simpson, DaNetta L.",3,109382,"Simpson, DaNetta L.",Write-In,True,3.0,2
+Michigan,2016,State House,8,"Wilkins, DeShawn",2,109383,"Wilkins, DeShawn",Write-In,True,2.0,8
+Michigan,2016,State House,84,"Stadler, Chuck",26,109385,"Stadler, Chuck",Write-In,True,26.0,84
+Michigan,2020,State House,109,"LaFaive, Deborah Sue",0,42679,Deborah LaFaive,Independent/Nonpartisan,False,0.0,109
+Michigan,2020,State House,18,"Timmon, Christine",7,42702,Christine Timmon,Republican,False,7.0,18
+Michigan,2020,State House,59,"Coleman, Jack Daniel",901,42806,Jack Coleman,Republican,False,901.0,59
+Michigan,2020,State House,60,"Moore, Stephanie L.",1980,42811,Stephanie Moore,Democrat,False,1980.0,60
+Michigan,2020,State House,63,"Hawkins, Ronald Lee",6,42820,Ron Hawkins,Democrat,False,6.0,63
+Michigan,2020,State House,73,"Heeren, Ronald Lee",1,42848,Ron Heeren,Independent/Nonpartisan,False,1.0,73
+Michigan,2020,State House,82,"Hausauer, Kurt Allan",15,42873,Kurt Hausauer,Democrat,False,15.0,82
+Michigan,2024,State House,70,"CLACK, MICHAEL CHRISTOPHER-FLOYD",187,112611,Michael Christopher-Floyd Clack,Write-In,True,187.0,70
+Missouri,2006,State House,45,"Cole, Tom",1264,47902,"Cole, Tom",Wi,False,1264.0,45
+Missouri,2010,State House,72,"Miller, Marva",598,109390,"Miller, Marva",Write-In,True,598.0,72
+Missouri,2020,State House,123,Nickalina (Nicki) Ray,23,49984,Nickalina Ray,Independent/Nonpartisan,False,23.0,123
+Missouri,2020,State House,29,Richard McKie,15,50076,Richard McKie,Independent/Nonpartisan,False,15.0,29
+Missouri,2020,State Senate,19,James Coyne,72,50212,James Coyne,Independent/Nonpartisan,False,72.0,19
+Missouri,2020,State Senate,7,Jorge Fuller,9,50230,Jorge Fuller,Independent/Nonpartisan,False,9.0,7
+Missouri,2020,State Senate,7,Tiffany Poke,9,50232,Tiffany Poke,Independent/Nonpartisan,False,9.0,7
+Missouri,2022,State House,158,Jeremy Gundel,10,50341,Jeremy Gundel,Independent/Nonpartisan,False,10.0,158
+Missouri,2022,State Senate,14,John Winkler,24,50493,John Winkler,Independent/Nonpartisan,False,24.0,14
+Missouri,2024,State House,64,Arnie C. AC (Arn) Dienoff,45,119821,Arnie C. AC (Arn) Dienoff,Write-In,True,45.0,64
+Montana,2024,State House,22,James G Whitaker,34,120039,James G Whitaker,Write-In,True,34.0,22
+Montana,2024,State House,33,Kathy Hoiland,263,120058,Kathy Hoiland,Write-In,True,263.0,33
+Montana,2024,State House,41,rae peppers,1,120073,rae peppers,Write-In,True,1.0,41
+New Hampshire,2024,State House,X:merrimack 14,WRITE-IN   Kathy DesRoches,114,113703,Kathy DesRoches,Write-In,True,114.0,X:14.0
+New Mexico,2012,State House,49,DELL WASHINGTON (Write-In),187,64163,DELL WASHINGTON (Write-In),Democrat,True,187.0,49
+New Mexico,2020,State House,12,ART DE LA CRUZ (write in),1482,64601,Art De La Cruz,Democrat,False,1482.0,12
+New Mexico,2020,State House,27,JASON MORRIS BARKER (write in),21,64635,Jason Barker,Independent/Nonpartisan,False,21.0,27
+New Mexico,2022,State House,34,MARK W VIETH (write in),162,64867,Mark Vieth,Republican,False,162.0,34
+New Mexico,2022,State House,8,PAUL MATTHEW KINZELMAN (write in),160,64928,Paul Matthew Kinzelman,Democrat,False,160.0,8
+North Carolina,2024,State House,18,Wallace West (Write-In),5967,115071,Wallace West,Write-In,True,5967.0,18
+North Carolina,2024,State House,84,Lisa Mozer (Write-In),788,115213,Lisa Mozer,Write-In,True,788.0,84
+North Carolina,2024,State Senate,31,Teresa Hopper Prizer (Write-In),7,115301,Teresa Hopper Prizer,Write-In,True,7.0,31
+Ohio,2008,State House,35,Jonathan Morris (WI),8,77041,Jonathan Morris,Write-In,True,8.0,35
+Ohio,2008,State House,35,Marcia Garrison (WI),246,77042,Marcia Garrison,Write-In,True,246.0,35
+Ohio,2008,State House,76,Patrick Matheny (WI),712,77120,Patrick Matheny (WI),Independent Not Affiliated,False,712.0,76
+Ohio,2008,State House,96,Dallas Charton (WI),68,77156,Dallas Charton (WI),Independent Not Affiliated,False,68.0,96
+Ohio,2012,State House,15,John Butchko (WI)*,3,77493,John Butchko,Write-In,True,3.0,15
+Ohio,2014,State House,69,Gregg E. Depew (WI),49,77843,Gregg E. Depew,Write-In,True,49.0,69
+Ohio,2016,State House,17,Keith Hatton (WI)*,9,77961,Keith Hatton,Write-In,True,9.0,17
+Ohio,2016,State House,17,M. Deborah Tunstall (WI)*,7,77962,M. Deborah Tunstall,Write-In,True,7.0,17
+Ohio,2016,State House,2,Timothy Peter Grady (WI)*,20,77937,Timothy Peter Grady,Write-In,True,20.0,2
+Ohio,2016,State House,68,Douglas P. Crowl (WI)*,20,78063,Douglas P. Crowl,Write-In,True,20.0,68
+Ohio,2016,State Senate,22,Ashley Kemp (WI)*,11,78132,Ashley Kemp,Write-In,True,11.0,22
+Ohio,2020,State House,29,Harrison T. Stanley (WI)*,792,78440,Harrison Stanley,Independent/Nonpartisan,False,792.0,29
+Ohio,2020,State House,48,Jean Mastin (WI)*,1361,78479,Jean Mastin,Independent/Nonpartisan,False,1361.0,48
+Ohio,2020,State House,51,Johnny H. Hamilton (WI)*,2514,78487,Johnny Hamilton,Independent/Nonpartisan,False,2514.0,51
+Ohio,2020,State House,55,Dale Stein (WI)*,56,78495,Dale Stein,Independent/Nonpartisan,False,56.0,55
+Ohio,2020,State House,65,Write-In: Jim Lewis,507,78521,Jim Lewis,Independent/Nonpartisan,False,506.0,65
+Ohio,2020,State House,66,Alicia Gee (WI)*,2096,78523,Alicia Gee,Independent/Nonpartisan,False,2096.0,66
+Ohio,2020,State House,72,Jay A. Conrad (WI)*,4046,78536,Jay Conrad,Republican,False,4046.0,72
+Ohio,2020,State House,72,Kaitlyn Clark (WI)*,742,78537,Kaitlyn Clark,Independent/Nonpartisan,False,742.0,72
+Ohio,2020,State House,72,Marci McCaulay (WI)*,5822,78539,Marci McCaulay,Democrat,False,5822.0,72
+Ohio,2020,State House,72,Robert Leist (WI)*,2312,78540,Robert Leist,Libertarian,False,2312.0,72
+Ohio,2020,State House,74,Michael Johnson (WI)*,154,78544,Michael Johnson,Democrat,False,154.0,74
+Ohio,2020,State House,74,Ted McClenen (WI)*,1965,78545,Ted McClenen,Democrat,False,1965.0,74
+Ohio,2020,State House,81,Janet Breneman (WI)*,1249,78560,Janet Breneman,Independent/Nonpartisan,False,1249.0,81
+Ohio,2020,State House,82,Elecia Wobler (WI)*,1462,78562,Elecia Wobler,Independent/Nonpartisan,False,1462.0,82
+Ohio,2020,State House,83,Mary E. Harshfield (WI)*,1903,78564,Mary Harshfield,Democrat,False,1903.0,83
+Ohio,2020,State House,85,Ted Greek (WI)*,3933,78568,Ted Greek,Democrat,False,3933.0,85
+Ohio,2020,State House,93,Tad Saunders (WI)*,838,78585,William Saunders,Independent/Nonpartisan,False,838.0,93
+Ohio,2020,State House,99,Kyle Bruckman (WI)*,150,78596,Kyle Bruckman,Independent/Nonpartisan,False,150.0,99
+Ohio,2020,State Senate,26,Robert Taylor (WI)*,824,78620,Robert Taylor,Independent/Nonpartisan,False,824.0,26
+Ohio,2020,State Senate,4,Kent Keller (WI)*,1126,78629,Kent Keller,Independent/Nonpartisan,False,1126.0,4
+Ohio,2022,State House,12,Matthew Briner (WI)*,85,78650,Matthew Briner,Independent/Nonpartisan,False,114.0,12
+Ohio,2022,State House,12,Write-In: Matthew Briner,29,78650,Matthew Briner,Independent/Nonpartisan,False,114.0,12
+Ohio,2022,State House,15,Nicholas  E.  Phillips (WI)*,4346,78655,Nicholas Phillips,Independent/Nonpartisan,False,4346.0,15
+Ohio,2022,State House,36,John Biller (WI)*,53,78701,John Biller,Independent/Nonpartisan,False,53.0,36
+Ohio,2022,State House,37,Megan Overman (WI)*,4237,78702,Meg Overman,Independent/Nonpartisan,False,4237.0,37
+Ohio,2022,State House,59,Cecil B. Monroe (WI)*,5,78747,Cecil Monroe,Independent/Nonpartisan,False,5.0,59
+Ohio,2022,State House,68,Daniel Crawford (WI)*,595,78769,Daniel Crawford,Independent/Nonpartisan,False,595.0,68
+Ohio,2022,State House,79,John P. Williams (WI)*,33,78789,John Williams,Independent/Nonpartisan,False,33.0,79
+Ohio,2022,State House,80,Melissa Van Dyke (WI)*,606,78795,Melissa VanDyke,Independent/Nonpartisan,False,606.0,80
+Ohio,2022,State House,98,Annie Homstad (WI)*,1164,78825,Annie Homstad,Independent/Nonpartisan,False,1164.0,98
+Ohio,2022,State Senate,29,Lynn C. Gorman (WI)*,2730,78852,Lynn Gorman,Independent/Nonpartisan,False,2730.0,29
+Ohio,2022,State Senate,5,Nancy Kiehl (WI)*,3742,78858,Nancy Kiehl,Independent/Nonpartisan,False,3742.0,5
+Ohio,2024,State House,2,Write-In: Tyler Rice,150,115529,Tyler Rice,Write-In,True,150.0,2
+Ohio,2024,State House,28,Regina Collins (W),5,115548,Regina Collins,Write-In,True,5.0,28
+Ohio,2024,State House,54,Write-In: Andrew N. Leonard,5,115599,Andrew N. Leonard,Write-In,True,8.0,54
+Ohio,2024,State House,7,Write-In: Susan Miller,50,115633,Susan Miller,Write-In,True,50.0,7
+Ohio,2024,State House,94,Andrea M Neutzling (WI),6,115685,Andrea Neutzling,Write-In,True,10.0,94
+Ohio,2024,State House,94,Andrea Neutzling (WI),3,115685,Andrea Neutzling,Write-In,True,10.0,94
+Ohio,2024,State House,94,Write-In: Andrea Neutzling,1,115685,Andrea Neutzling,Write-In,True,10.0,94
+Tennessee,2020,State House,89,Kari Keeling,757,92411,Kari Keeling,Democrat,False,757.0,89
+Tennessee,2024,State House,10,Nathan Dressel,212,116690,Nathan Dressel,Write-In,True,212.0,10
+Tennessee,2024,State House,85,Daisy Shotwell,19,116837,Daisy Shotwell,Write-In,True,19.0,85
+Tennessee,2024,State House,90,Zachary Houk,51,116848,Zachary Houk,Write-In,True,51.0,90
+Tennessee,2024,State House,97,Christopher Yard,0,116858,Christopher Yard,Write-In,True,0.0,97
+Tennessee,2024,State Senate,26,James Gray,11,116885,James Gray,Write-In,True,11.0,26
+Texas,2020,State House,132,Titus Benton,116,94978,Titus Benton,Independent/Nonpartisan,False,116.0,132
+Texas,2024,State House,10,Jennifer Brummell,888,121125,JENNIFER BRUMMELL,Write-In,True,888.0,10
+Texas,2024,State House,10,Jeremy Schroppel,40,121126,JEREMY SCHROPPEL,Write-In,True,40.0,10
+Texas,2024,State House,126,Sarah Smith,616,121321,SARAH SMITH,Write-In,True,616.0,126
+Texas,2024,State House,5,Nancy A. Nichols,835,121116,NANCY A. NICHOLS,Write-In,True,910.0,5
+Texas,2024,State House,87,Jeffrey McGunegle,55,121259,JEFFREY MCGUNEGLE,Write-In,True,55.0,87
+Utah,2020,State House,40,David A Else (Write-in),7,97056,David Else,Independent/Nonpartisan,False,7.0,40
+Utah,2020,State House,59,Will Christensen (Write-in),11,97104,Will Christensen,Independent/Nonpartisan,False,11.0,59
+Utah,2020,State House,62,Narris Cox (Write-in),160,97112,Narris Cox,Independent/Nonpartisan,False,160.0,62
+Utah,2020,State House,70,L.S. Brown (Write-in),10,97131,L. S. Brown,Independent/Nonpartisan,False,10.0,70
+Utah,2020,State Senate,23,Marci Green Campbell (Write-in),2656,97155,Marci Green Campbell,Independent/Nonpartisan,False,2656.0,23
+Utah,2022,State House,1,Ben C. Ferry,40,97173,Ben Ferry,Independent/Nonpartisan,False,40.0,1
+Utah,2022,State House,1,Karson Riser,17,97176,Karson Riser,Independent/Nonpartisan,False,17.0,1
+Utah,2022,State House,1,Thomas Peterson,128,97177,Thomas Peterson,Independent/Nonpartisan,False,128.0,1
+Utah,2022,State House,16,Steve Handy,4630,97188,Stephen Handy,Independent/Nonpartisan,False,4630.0,16
+Utah,2022,State House,5,Cary J. Youmans,265,97262,Cary Youmans,Independent/Nonpartisan,False,265.0,5
+Utah,2022,State Senate,9,Vance Hansen,213,97343,Vance Hansen,Independent/Nonpartisan,False,213.0,9
+West Virginia,2024,State House,28,Brooke Smith,115,117710,Brooke Smith,Write-In,True,115.0,28
+West Virginia,2024,State Senate,10,Lee Forbes,20,117839,Lee Forbes,Write-In,True,20.0,10
+Wisconsin,2024,State House,1,Milt Swagel,5,121569,Milt Swagel,Write-In,True,5.0,1

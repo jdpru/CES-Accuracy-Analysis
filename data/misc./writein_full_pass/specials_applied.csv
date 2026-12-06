@@ -1,0 +1,21 @@
+proposal_id,file,action,state,office_district,candidate,old,new
+P1,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Tennessee,Tennessee Senate District 30,Write-in and scattering votes,,41.0
+P2,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Tennessee,Tennessee State Senate District 2,J. Nathan Higdon,,402.0
+P2,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,total_votes changed,Tennessee,Tennessee State Senate District 2,Art Swann,55595.0,55997.0
+P2,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,notes changed,Tennessee,All districts (State Senate 2018),,,
+S1,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Minnesota,Minnesota State Senate District 13,Write-in and scattering votes,,20.0
+S2,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Virginia,Virginia House of Delegates District 8,Write-in and scattering votes,,50.0
+S3,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Virginia,Virginia House of Delegates District 29,Write-in and scattering votes,,64.0
+S4,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row added,Washington,Washington State Senate District 38,Write-in and scattering votes,,83.0
+P3,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,votes changed,Connecticut,Connecticut House of Representatives District 71,William Pizzuto,1430.0,5346.0
+P3,State_Legislative_and_Constitutional_Offices_2006_2023.xlsx,row deleted,Connecticut,Connecticut House of Representatives District 71,John M. Egan,512.0,
+P4,mixed_in_special_election_candidates.xlsx,row deleted,Montana,Montana State Senate District 39,Terry Vermeire,4491.0,
+X2,mixed_in_special_election_candidates.xlsx,row added,Minnesota,Minnesota State Senate District 54,Denny McNamara,,6813.0
+X2,mixed_in_special_election_candidates.xlsx,row added,Minnesota,Minnesota State Senate District 54,Emily Mellingen,,313.0
+X2,mixed_in_special_election_candidates.xlsx,row added,Minnesota,Minnesota State Senate District 54,Karla Bigham,,7343.0
+X3,mixed_in_special_election_candidates.xlsx,row added,South Carolina,South Carolina State Senate District 31,Mike Reichenbach,,7547.0
+X3,mixed_in_special_election_candidates.xlsx,row added,South Carolina,South Carolina State Senate District 31,Suzanne La Rochelle,,811.0
+X4,mixed_in_special_election_candidates.xlsx,row added,Virginia,Virginia House of Delegates District 24,Christian Worth,,4486.0
+X4,mixed_in_special_election_candidates.xlsx,row added,Virginia,Virginia House of Delegates District 24,Ronnie Campbell,,6620.0
+X5,mixed_in_special_election_candidates.xlsx,row added,Virginia,Virginia House of Delegates District 89,Giovanni Dolmo,,1356.0
+X5,mixed_in_special_election_candidates.xlsx,row added,Virginia,Virginia House of Delegates District 89,Jackie Glass,,4436.0

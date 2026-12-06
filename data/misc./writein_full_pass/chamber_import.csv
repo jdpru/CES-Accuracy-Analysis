@@ -1,0 +1,307 @@
+state,year,office,agent_status,method,repo_total_votes,repo_writeins,netting_adj,agent_writeins,new_writeins,added,has_chamber_row,added_pct_of_total
+Alaska,2024,State House,complete,chamber max (chamber-wide repo row or unmappable districts),292818.0,4067.0,0.0,4067,4067.0,0.0,False,0.0
+Alaska,2024,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),151868.0,1302.0,0.0,1302,1302.0,0.0,False,0.0
+Arizona,2006,State House,lower_bound,district max,2187838.0,0.0,0.0,4686,4686.0,4686.0,False,0.21418404836189883
+Arizona,2006,State Senate,lower_bound,district max,1405716.0,0.0,0.0,4115,4115.0,4115.0,False,0.29273338284546807
+Arizona,2008,State House,lower_bound,district max,3384787.0,0.0,0.0,4555,4555.0,4555.0,False,0.13457272200584558
+Arizona,2008,State Senate,lower_bound,district max,1997107.0,0.0,0.0,8026,8026.0,8026.0,False,0.4018813213313057
+Arizona,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2489801.0,8032.0,0.0,5349,8032.0,0.0,True,0.0
+Arizona,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1577228.0,11199.0,0.0,7347,11199.0,0.0,True,0.0
+Arizona,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3182120.0,17851.0,0.0,13010,17851.0,0.0,True,0.0
+Arizona,2012,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1972144.0,13784.0,0.0,11649,13784.0,0.0,True,0.0
+Arizona,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2244838.0,8585.0,0.0,6593,8585.0,0.0,True,0.0
+Arizona,2014,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1388887.0,8037.0,0.0,5449,8037.0,0.0,True,0.0
+Arizona,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3596721.0,16760.0,0.0,13428,16760.0,0.0,True,0.0
+Arizona,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2221502.0,22114.0,0.0,17932,22114.0,0.0,True,0.0
+Arizona,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3779573.0,11083.0,0.0,7512,11083.0,0.0,True,0.0
+Arizona,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2278377.0,10566.0,0.0,7065,10566.0,0.0,True,0.0
+Arizona,2020,State House,lower_bound,district max,5031363.0,0.0,7787.0,21974,21974.0,14187.0,False,0.28197130678108495
+Arizona,2020,State Senate,lower_bound,district max,2983901.0,0.0,4696.0,24672,24672.0,19976.0,False,0.6694592079294855
+Arizona,2022,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3723528.0,28495.0,3063.0,18536,31558.0,0.0,True,0.0
+Arizona,2022,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2361856.0,18248.0,12829.0,22043,31077.0,0.0,True,0.0
+Arizona,2024,State House,lower_bound,district max,5131773.0,212.0,0.0,16258,16258.0,16046.0,False,0.31267945795731805
+Arizona,2024,State Senate,lower_bound,district max,2973093.0,1112.0,0.0,26241,26241.0,25129.0,False,0.8452140582215222
+Arkansas,2006,State House,lower_bound,district max,264609.0,51.0,0.0,51,51.0,0.0,False,0.0
+Arkansas,2008,State House,lower_bound,district max,302888.0,54.0,509.0,918,918.0,355.0,False,0.11720503948654289
+California,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),8140076.0,2850.0,0.0,5103,5103.0,2253.0,True,0.02767787426063344
+California,2006,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3526492.0,911.0,0.0,1613,1613.0,702.0,True,0.019906467957392218
+California,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),11946539.0,44.0,0.0,4153,4153.0,4109.0,True,0.034394898807093836
+California,2008,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),6875941.0,19.0,0.0,2833,2833.0,2814.0,True,0.04092530753245265
+California,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),9321524.0,797.0,0.0,3695,3695.0,2898.0,True,0.03108933689383839
+California,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4102486.0,32.0,0.0,1058,1058.0,1026.0,True,0.02500922611314213
+Colorado,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1444715.0,124.0,0.0,124,124.0,0.0,True,0.0
+Colorado,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2151025.0,619.0,0.0,619,619.0,0.0,True,0.0
+Colorado,2010,State House,lower_bound,district max,1648699.0,466.0,0.0,9764,9764.0,9298.0,False,0.5639598252925488
+Colorado,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),898750.0,47.0,0.0,122,122.0,75.0,True,0.008344923504867872
+Colorado,2012,State House,lower_bound,district max,2359582.0,281.0,0.0,281,281.0,0.0,False,0.0
+Colorado,2014,State House,lower_bound,district max,1819213.0,1258.0,0.0,1258,1258.0,0.0,False,0.0
+Colorado,2016,State House,lower_bound,district max,2513181.0,10.0,0.0,10,10.0,0.0,False,0.0
+Colorado,2016,State Senate,lower_bound,district max,1305295.0,352.0,0.0,352,352.0,0.0,False,0.0
+Colorado,2020,State House,lower_bound,district max,3048732.0,2390.0,0.0,2390,2390.0,0.0,False,0.0
+Colorado,2020,State Senate,lower_bound,district max,1592481.0,19.0,0.0,19,19.0,0.0,False,0.0
+Colorado,2022,State House,lower_bound,district max,2384804.0,20.0,0.0,20,20.0,0.0,False,0.0
+Colorado,2022,State Senate,lower_bound,district max,1197668.0,111.0,0.0,118,118.0,7.0,False,0.0005844691517181723
+Colorado,2024,State House,lower_bound,district max,2912471.0,917.0,0.0,917,917.0,0.0,False,0.0
+Colorado,2024,State Senate,lower_bound,district max,1452118.0,1743.0,0.0,1743,1743.0,0.0,False,0.0
+Connecticut,2024,State House,lower_bound,district max,1581240.0,12.0,0.0,12,12.0,0.0,False,0.0
+Connecticut,2024,State Senate,lower_bound,district max,1612551.0,0.0,0.0,0,0.0,0.0,False,0.0
+Delaware,2016,State House,complete,chamber max (chamber-wide repo row or unmappable districts),380076.0,181.0,0.0,181,181.0,0.0,True,0.0
+Delaware,2016,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),204596.0,89.0,0.0,89,89.0,0.0,True,0.0
+Delaware,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),338223.0,54.0,0.0,54,54.0,0.0,True,0.0
+Delaware,2020,State House,lower_bound,district max,429512.0,1882.0,0.0,1882,1882.0,0.0,False,0.0
+Delaware,2022,State House,lower_bound,district max,290085.0,290.0,0.0,290,290.0,0.0,False,0.0
+Delaware,2024,State Senate,lower_bound,district max,185337.0,181.0,0.0,181,181.0,0.0,False,0.0
+Florida,2006,State House,lower_bound,district max,2505052.0,321.0,0.0,3586,3586.0,3265.0,False,0.13033661576685834
+Florida,2006,State Senate,lower_bound,district max,1282735.0,450.0,0.0,2848,2848.0,2398.0,False,0.1869443026034216
+Florida,2008,State House,lower_bound,district max,4852057.0,2185.0,0.0,6188,6188.0,4003.0,False,0.08250109180498086
+Florida,2008,State Senate,lower_bound,district max,2863600.0,27.0,0.0,27,27.0,0.0,False,0.0
+Florida,2010,State House,lower_bound,district max,3604339.0,2449.0,0.0,4623,4623.0,2174.0,False,0.06031619112408683
+Florida,2010,State Senate,lower_bound,district max,1803765.0,1860.0,0.0,9262,9262.0,7402.0,False,0.4103638777778702
+Florida,2012,State House,lower_bound,district max,4733689.0,1340.0,0.0,24277,24277.0,22937.0,False,0.48454809768871593
+Florida,2012,State Senate,lower_bound,district max,5954999.0,830.0,0.0,19059,19059.0,18229.0,False,0.30611256189967456
+Florida,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3364415.0,20239.0,0.0,20239,20239.0,0.0,True,0.0
+Florida,2014,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1427554.0,8598.0,0.0,8604,8604.0,6.0,True,0.00042029933718794527
+Florida,2016,State House,lower_bound,district max,5599070.0,653.0,0.0,22881,22881.0,22228.0,False,0.3969945008724663
+Florida,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),5272777.0,1730.0,0.0,33653,33653.0,31923.0,True,0.605430497060657
+Florida,2018,State House,complete,chamber max (chamber-wide repo row or unmappable districts),5904602.0,254.0,0.0,3742,3742.0,3488.0,True,0.059072567465173774
+Florida,2018,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),3786329.0,406.0,0.0,18646,18646.0,18240.0,True,0.4817330982067327
+Florida,2020,State House,complete,chamber max (chamber-wide repo row or unmappable districts),8910197.0,641.0,0.0,641,641.0,0.0,True,0.0
+Florida,2020,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),5178887.0,6288.0,0.0,6288,6288.0,0.0,True,0.0
+Florida,2022,State House,complete,district max,4758611.0,1251.0,0.0,14710,14710.0,13459.0,False,0.2828346338879139
+Florida,2022,State Senate,complete,district max,4707246.0,1693.0,0.0,7691,7691.0,5998.0,False,0.12742057670238607
+Florida,2024,State House,complete,district max,9408829.0,459.0,0.0,6575,6575.0,6116.0,False,0.06500277558450684
+Florida,2024,State Senate,complete,district max,4886584.0,703.0,0.0,10568,10568.0,9865.0,False,0.2018792678075318
+Georgia,2006,State House,lower_bound,district max,1843390.0,0.0,0.0,1332,1332.0,1332.0,False,0.0722581765117528
+Georgia,2006,State Senate,lower_bound,district max,1867508.0,0.0,0.0,1088,1088.0,1088.0,False,0.058259455916654705
+Georgia,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3239009.0,851.0,0.0,2536,2536.0,1685.0,True,0.05202208453264563
+Georgia,2008,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3297604.0,387.0,0.0,1779,1779.0,1392.0,True,0.04221246699118512
+Georgia,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2246299.0,1036.0,0.0,2385,2385.0,1349.0,True,0.06005433826930431
+Georgia,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2266923.0,2647.0,0.0,3604,3604.0,957.0,True,0.0422158141233734
+Georgia,2012,State House,lower_bound,district max,3222032.0,0.0,0.0,2447,2447.0,2447.0,False,0.07594586273506905
+Georgia,2012,State Senate,lower_bound,district max,3161710.0,0.0,0.0,2476,2476.0,2476.0,False,0.07831205265505059
+Georgia,2014,State House,lower_bound,district max,2169031.0,0.0,0.0,3365,3365.0,3365.0,False,0.15513840051156483
+Georgia,2014,State Senate,lower_bound,district max,2204353.0,0.0,0.0,2774,2774.0,2774.0,False,0.125841913704384
+Georgia,2016,State House,lower_bound,district max,3486621.0,0.0,0.0,4757,4757.0,4757.0,False,0.13643582138695315
+Georgia,2016,State Senate,lower_bound,district max,3507974.0,0.0,0.0,4123,4123.0,4123.0,False,0.11753222800397038
+Georgia,2018,State House,lower_bound,district max,3471057.0,0.0,0.0,3450,3450.0,3450.0,False,0.09939335481958378
+Georgia,2018,State Senate,lower_bound,district max,3517582.0,0.0,0.0,2886,2886.0,2886.0,False,0.08204499568169271
+Georgia,2020,State House,lower_bound,district max,4558282.0,0.0,0.0,6349,6349.0,6349.0,False,0.1392849323495124
+Georgia,2020,State Senate,lower_bound,district max,4433616.0,0.0,0.0,10199,10199.0,10199.0,False,0.23003796449669975
+Georgia,2022,State House,lower_bound,district max,3619140.0,62.0,0.0,1872,1872.0,1810.0,False,0.050011881275662175
+Georgia,2022,State Senate,lower_bound,district max,3591726.0,0.0,0.0,3365,3365.0,3365.0,False,0.09368754743541127
+Georgia,2024,State House,lower_bound,district max,4788613.0,0.0,0.0,16457,16457.0,16457.0,False,0.34366945084098466
+Georgia,2024,State Senate,lower_bound,district max,4684968.0,0.0,0.0,23829,23829.0,23829.0,False,0.508626739819781
+Idaho,2024,State House,lower_bound,district max,1638265.0,19.0,0.0,256,256.0,237.0,False,0.014466524036099165
+Idaho,2024,State Senate,lower_bound,district max,829648.0,66.0,0.0,116,116.0,50.0,False,0.0060266522669855166
+Illinois,2006,State House,lower_bound,district max,3171051.0,49.0,0.0,2026,2026.0,1977.0,False,0.06234526029382687
+Illinois,2006,State Senate,lower_bound,district max,2067280.0,12.0,0.0,334,334.0,322.0,False,0.015576022599744593
+Illinois,2008,State House,lower_bound,district max,4794197.0,36.0,0.0,36,36.0,0.0,False,0.0
+Illinois,2008,State Senate,lower_bound,district max,3268664.0,116.0,0.0,116,116.0,0.0,False,0.0
+Illinois,2010,State House,lower_bound,district max,3435546.0,949.0,0.0,1075,1075.0,126.0,False,0.0036675393081623707
+Illinois,2012,State House,lower_bound,district max,4467122.0,389.0,192.0,4471,4801.0,4220.0,False,0.09446798184602972
+Illinois,2012,State Senate,lower_bound,district max,4572897.0,115.0,284.0,8951,8951.0,8552.0,False,0.18701492729882174
+Illinois,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3178026.0,2309.0,0.0,5295,5295.0,2986.0,True,0.09395769575201714
+Illinois,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4834247.0,264.0,0.0,1725,1725.0,1461.0,True,0.030221873230722385
+Illinois,2016,State Senate,lower_bound,district max,3205993.0,112.0,0.0,2890,2890.0,2778.0,False,0.08665022038413683
+Illinois,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4197269.0,51.0,0.0,1235,1235.0,1184.0,True,0.028208818638976917
+Illinois,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2808477.0,163.0,0.0,1143,1143.0,980.0,True,0.034894357333173816
+Illinois,2020,State House,lower_bound,district max,5404047.0,1.0,0.0,2924,2924.0,2923.0,False,0.054089092859481054
+Illinois,2020,State Senate,lower_bound,district max,1736935.0,273.0,0.0,1016,1016.0,743.0,False,0.042776499984167514
+Illinois,2022,State House,lower_bound,district max,3816422.0,0.0,0.0,775,775.0,775.0,False,0.020306978630769867
+Illinois,2022,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3640908.0,10.0,0.0,7832,7832.0,7822.0,True,0.21483651880245258
+Illinois,2024,State House,lower_bound,district max,4979137.0,227.0,0.0,7702,7702.0,7475.0,False,0.15012641748961716
+Illinois,2024,State Senate,lower_bound,district max,1614287.0,0.0,0.0,0,0.0,0.0,False,0.0
+Indiana,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2458853.0,232.0,0.0,232,232.0,0.0,True,0.0
+Indiana,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1648601.0,98.0,0.0,123,123.0,25.0,True,0.0015164372701460208
+Indiana,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2372926.0,11.0,0.0,11,11.0,0.0,True,0.0
+Indiana,2012,State Senate,lower_bound,district max,1157896.0,0.0,0.0,0,0.0,0.0,False,0.0
+Indiana,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2520171.0,1.0,0.0,1,1.0,0.0,True,0.0
+Indiana,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1228030.0,6.0,0.0,6,6.0,0.0,True,0.0
+Indiana,2018,State Senate,lower_bound,district max,1077170.0,0.0,0.0,15,15.0,15.0,False,0.0013925378538206597
+Indiana,2020,State House,lower_bound,district max,2819202.0,0.0,0.0,0,0.0,0.0,False,0.0
+Indiana,2020,State Senate,lower_bound,district max,1375128.0,0.0,0.0,0,0.0,0.0,False,0.0
+Indiana,2022,State House,lower_bound,district max,1678879.0,297.0,0.0,297,297.0,0.0,False,0.0
+Indiana,2024,State House,lower_bound,district max,2630928.0,0.0,0.0,55,55.0,55.0,False,0.002090517110312407
+Indiana,2024,State Senate,lower_bound,district max,1236339.0,0.0,0.0,103,103.0,103.0,False,0.008331048361331318
+Iowa,2024,State House,complete,district max,1481719.0,11061.0,0.0,11061,11061.0,0.0,False,0.0
+Iowa,2024,State Senate,complete,district max,782088.0,3654.0,0.0,3654,3654.0,0.0,False,0.0
+Kansas,2006,State House,lower_bound,district max,786791.0,0.0,0.0,248,248.0,248.0,False,0.03152044189625962
+Kansas,2008,State House,lower_bound,district max,1122553.0,2716.0,0.0,3243,3243.0,527.0,False,0.04694655842530375
+Kansas,2008,State Senate,lower_bound,district max,1162454.0,0.0,0.0,231,231.0,231.0,False,0.019871754065107092
+Kansas,2010,State House,lower_bound,district max,778313.0,0.0,0.0,654,654.0,654.0,False,0.0840278910926581
+Kansas,2012,State House,lower_bound,district max,1053389.0,0.0,0.0,535,535.0,535.0,False,0.05078845516708452
+Kansas,2012,State Senate,lower_bound,district max,1079144.0,0.0,0.0,936,936.0,936.0,False,0.08673541251213925
+Kansas,2014,State House,lower_bound,district max,801293.0,0.0,0.0,597,597.0,597.0,False,0.07450458196939197
+Kansas,2016,State House,lower_bound,district max,1099174.0,0.0,0.0,953,953.0,953.0,False,0.08670146855729848
+Kansas,2016,State Senate,lower_bound,district max,1145917.0,0.0,0.0,664,664.0,664.0,False,0.0579448598807767
+Kansas,2018,State House,lower_bound,district max,962600.0,0.0,0.0,3969,3969.0,3969.0,False,0.4123207978391855
+Kansas,2020,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1279397.0,9782.0,0.0,7561,9782.0,0.0,True,0.0
+Kansas,2020,State Senate,lower_bound,district max,1294751.0,0.0,0.0,1690,1690.0,1690.0,False,0.1305270279768079
+Kansas,2022,State House,lower_bound,district max,905207.0,0.0,0.0,3609,3609.0,3609.0,False,0.3986933375459978
+Kansas,2024,State House,lower_bound,district max,1197651.0,0.0,0.0,6928,6928.0,6928.0,False,0.578465679901741
+Kansas,2024,State Senate,lower_bound,district max,1251298.0,0.0,0.0,3074,3074.0,3074.0,False,0.24566490156621365
+Kentucky,2010,State House,lower_bound,district max,1207789.0,6.0,0.0,1396,1396.0,1390.0,False,0.1150863271647614
+Kentucky,2010,State Senate,lower_bound,district max,688418.0,0.0,0.0,82,82.0,82.0,False,0.011911367802701266
+Kentucky,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1548347.0,4.0,0.0,2693,2693.0,2689.0,True,0.1736690806389007
+Kentucky,2012,State Senate,lower_bound,district max,725030.0,0.0,0.0,1658,1658.0,1658.0,False,0.22868019254375682
+Kentucky,2014,State House,lower_bound,district max,1257114.0,0.0,0.0,1316,1316.0,1316.0,False,0.10468422116053118
+Kentucky,2014,State Senate,lower_bound,district max,634708.0,0.0,0.0,1360,1360.0,1360.0,False,0.21427175961229417
+Kentucky,2016,State House,lower_bound,district max,1742181.0,0.0,0.0,3321,3321.0,3321.0,False,0.19062313272845932
+Kentucky,2016,State Senate,lower_bound,district max,749496.0,0.0,0.0,1790,1790.0,1790.0,False,0.23882715851719022
+Kentucky,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1526817.0,8120.0,0.0,8180,8180.0,60.0,True,0.003929744036122207
+Kentucky,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),808730.0,3454.0,0.0,3505,3505.0,51.0,True,0.006306183769614086
+Kentucky,2020,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1961553.0,8343.0,0.0,3917,8343.0,0.0,True,0.0
+Kentucky,2020,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),906259.0,4662.0,0.0,304,4662.0,0.0,True,0.0
+Kentucky,2022,State House,lower_bound,district max,1285749.0,2508.0,0.0,5950,5950.0,3442.0,False,0.26770388310626725
+Kentucky,2022,State Senate,lower_bound,district max,663119.0,2348.0,0.0,5044,5044.0,2696.0,False,0.4065635278132583
+Kentucky,2024,State House,lower_bound,district max,1810542.0,0.0,0.0,5000,5000.0,5000.0,False,0.27616039837794426
+Kentucky,2024,State Senate,lower_bound,district max,816414.0,19402.0,0.0,23434,23434.0,4032.0,False,0.4938670821421485
+Maine,2024,State House,lower_bound,district max,768920.0,5.0,0.0,42,42.0,37.0,False,0.004811944025386256
+Maine,2024,State Senate,lower_bound,district max,796168.0,0.0,0.0,23,23.0,23.0,False,0.002888837531777213
+Massachusetts,2024,State House,complete,chamber max (chamber-wide repo row or unmappable districts),2855376.0,37096.0,0.0,37096,37096.0,0.0,False,0.0
+Massachusetts,2024,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),2858076.0,32603.0,0.0,32603,32603.0,0.0,False,0.0
+Michigan,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3603737.0,131.0,0.0,385,385.0,254.0,True,0.007048239091809419
+Michigan,2006,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3659104.0,25.0,0.0,97,97.0,72.0,True,0.001967694823650817
+Michigan,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4710458.0,36.0,0.0,647,647.0,611.0,True,0.012971137838401276
+Michigan,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3093252.0,206.0,0.0,359,359.0,153.0,True,0.004946250741937611
+Michigan,2010,State Senate,lower_bound,district max,3129662.0,0.0,0.0,25,25.0,25.0,False,0.0007988083058170499
+Michigan,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4470382.0,5487.0,0.0,5847,5847.0,360.0,True,0.008053003076694565
+Michigan,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3019825.0,73.0,0.0,243,243.0,170.0,True,0.005629465283584313
+Michigan,2014,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3037293.0,1.0,0.0,163,163.0,162.0,True,0.005333696814894052
+Michigan,2016,State House,lower_bound,district max,4564809.0,37.0,0.0,327,327.0,290.0,False,0.00635294926907128
+Michigan,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4082747.0,305.0,0.0,603,603.0,298.0,True,0.007299007261532492
+Michigan,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4124504.0,3.0,0.0,234,234.0,231.0,True,0.005600673438551642
+Michigan,2020,State House,lower_bound,district max,5349675.0,2910.0,0.0,3255,3255.0,345.0,False,0.006448989891909321
+Michigan,2022,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4309712.0,22.0,0.0,230,230.0,208.0,True,0.004826308579320381
+Michigan,2022,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4331512.0,4.0,0.0,235,235.0,231.0,True,0.005333010736204817
+Michigan,2024,State House,lower_bound,district max,5446364.0,187.0,0.0,13994,13994.0,13807.0,False,0.25350857930171394
+Minnesota,2024,State House,complete,district max,3093482.0,7814.0,0.0,7814,7814.0,0.0,False,0.0
+Missouri,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1987117.0,2236.0,0.0,1578,2236.0,0.0,True,0.0
+Missouri,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2657469.0,95.0,0.0,95,95.0,0.0,True,0.0
+Missouri,2008,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1325727.0,1.0,0.0,1,1.0,0.0,True,0.0
+Missouri,2010,State House,lower_bound,district max,1815013.0,598.0,0.0,598,598.0,0.0,False,0.0
+Missouri,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2471340.0,76.0,0.0,76,76.0,0.0,True,0.0
+Missouri,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1315135.0,472.0,0.0,15,472.0,0.0,True,0.0
+Missouri,2014,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),667467.0,1913.0,0.0,1869,1913.0,0.0,True,0.0
+Missouri,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2536566.0,35.0,0.0,808,808.0,773.0,True,0.030474271120877597
+Missouri,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1361313.0,33.0,0.0,125,125.0,92.0,True,0.006758181255890453
+Missouri,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2304403.0,6.0,0.0,303,303.0,297.0,True,0.012888370653917739
+Missouri,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1220489.0,19.0,0.0,19,19.0,0.0,True,0.0
+Missouri,2020,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2766739.0,1575.0,0.0,1135,1575.0,0.0,True,0.0
+Missouri,2020,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1370448.0,136.0,0.0,277,277.0,141.0,True,0.010288606353542782
+Missouri,2022,State House,lower_bound,district max,1875259.0,10.0,0.0,417,417.0,407.0,False,0.021703668666568192
+Missouri,2022,State Senate,lower_bound,district max,1009828.0,24.0,0.0,24,24.0,0.0,False,0.0
+Missouri,2024,State House,lower_bound,district max,2774012.0,45.0,0.0,5282,5282.0,5237.0,False,0.18878793602911595
+Missouri,2024,State Senate,lower_bound,district max,1376437.0,0.0,0.0,1646,1646.0,1646.0,False,0.11958411463801104
+Montana,2024,State House,lower_bound,district max,571036.0,298.0,0.0,544,544.0,246.0,False,0.04307959568223369
+Montana,2024,State Senate,lower_bound,district max,288979.0,0.0,0.0,190,190.0,190.0,False,0.06574872222549043
+Nebraska,2024,State Senate,lower_bound,district max,396736.0,373.0,0.0,2901,2901.0,2528.0,False,0.6371995483142442
+New Hampshire,2024,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2683798.0,2760.0,0.0,2760,2760.0,0.0,False,0.0
+New Hampshire,2024,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),785402.0,570.0,0.0,570,570.0,0.0,False,0.0
+New Mexico,2006,State House,lower_bound,district max,481883.0,0.0,0.0,567,567.0,567.0,False,0.11766341622344013
+New Mexico,2012,State House,lower_bound,district max,668813.0,187.0,0.0,187,187.0,0.0,False,0.0
+New Mexico,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),448316.0,832.0,0.0,832,832.0,0.0,True,0.0
+New Mexico,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),627997.0,2865.0,0.0,2865,2865.0,0.0,True,0.0
+New Mexico,2020,State House,lower_bound,district max,848250.0,1503.0,0.0,1503,1503.0,0.0,False,0.0
+New Mexico,2022,State House,lower_bound,district max,633671.0,322.0,0.0,322,322.0,0.0,False,0.0
+New York,2024,State House,complete,district max,7260532.0,30082.0,0.0,30082,30082.0,0.0,False,0.0
+New York,2024,State Senate,complete,district max,7438253.0,23133.0,0.0,23133,23133.0,0.0,False,0.0
+North Carolina,2024,State House,complete,district max,5318751.0,8056.0,0.0,8056,8056.0,0.0,False,0.0
+North Carolina,2024,State Senate,complete,district max,5420947.0,193.0,0.0,193,193.0,0.0,False,0.0
+North Dakota,2024,State House,complete,district max,273167.0,2275.0,0.0,2275,2275.0,0.0,False,0.0
+North Dakota,2024,State Senate,complete,district max,166062.0,1865.0,0.0,1865,1865.0,0.0,False,0.0
+Ohio,2008,State House,lower_bound,district max,4999923.0,1034.0,0.0,1034,1034.0,0.0,False,0.0
+Ohio,2010,State House,lower_bound,district max,3655135.0,13.0,0.0,13,13.0,0.0,False,0.0
+Ohio,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4994879.0,97.0,0.0,92,97.0,0.0,True,0.0
+Ohio,2014,State House,lower_bound,district max,2896352.0,49.0,0.0,49,49.0,0.0,False,0.0
+Ohio,2016,State House,lower_bound,district max,4845958.0,58.0,0.0,113,113.0,55.0,False,0.001134966501979588
+Ohio,2016,State Senate,lower_bound,district max,2462331.0,11.0,0.0,11,11.0,0.0,False,0.0
+Ohio,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4277289.0,214.0,0.0,214,214.0,0.0,True,0.0
+Ohio,2020,State House,lower_bound,district max,5476784.0,31901.0,0.0,32748,32748.0,847.0,False,0.01546528035431012
+Ohio,2020,State Senate,lower_bound,district max,2853783.0,1950.0,0.0,1950,1950.0,0.0,False,0.0
+Ohio,2022,State House,lower_bound,district max,3859983.0,11153.0,0.0,11292,11292.0,139.0,False,0.00360105212898606
+Ohio,2022,State Senate,lower_bound,district max,1924280.0,6472.0,0.0,6472,6472.0,0.0,False,0.0
+Ohio,2024,State House,lower_bound,district max,5328818.0,239.0,0.0,948,948.0,709.0,False,0.013305014357780656
+Oregon,2024,State House,complete,district max,1977353.0,16101.0,0.0,16101,16101.0,0.0,False,0.0
+Oregon,2024,State Senate,complete,district max,1024769.0,5339.0,0.0,5339,5339.0,0.0,False,0.0
+Pennsylvania,2006,State House,lower_bound,district max,3974485.0,0.0,0.0,7764,7764.0,7764.0,False,0.19534606370385094
+Pennsylvania,2006,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1932069.0,3603.0,0.0,3668,3668.0,65.0,True,0.0033642690814872553
+Pennsylvania,2008,State House,lower_bound,district max,5603061.0,0.0,0.0,16555,16555.0,16555.0,False,0.2954634975417901
+Pennsylvania,2008,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2772927.0,0.0,0.0,3909,3909.0,3909.0,False,0.14097017339439516
+Pennsylvania,2010,State House,lower_bound,district max,3752652.0,0.0,0.0,11298,11298.0,11298.0,False,0.30106708535723536
+Pennsylvania,2010,State Senate,lower_bound,district max,1900520.0,0.0,0.0,4221,4221.0,4221.0,False,0.22209711026455917
+Pennsylvania,2012,State House,lower_bound,district max,5178021.0,0.0,0.0,13672,13672.0,13672.0,False,0.2640390991075548
+Pennsylvania,2012,State Senate,lower_bound,district max,2594836.0,0.0,0.0,4846,4846.0,4846.0,False,0.18675554061990815
+Pennsylvania,2014,State House,lower_bound,district max,3135389.0,0.0,0.0,5162,5162.0,5162.0,False,0.16463666868768118
+Pennsylvania,2014,State Senate,lower_bound,district max,1620096.0,0.0,0.0,3205,3205.0,3205.0,False,0.19782778304495535
+Pennsylvania,2016,State House,lower_bound,district max,5591982.0,0.0,0.0,7199,7199.0,7199.0,False,0.12873789650968118
+Pennsylvania,2016,State Senate,lower_bound,district max,2724101.0,0.0,0.0,3778,3778.0,3778.0,False,0.1386879561367218
+Pennsylvania,2018,State House,lower_bound,district max,4683197.0,0.0,0.0,12193,12193.0,12193.0,False,0.26035633350465504
+Pennsylvania,2018,State Senate,lower_bound,district max,2410166.0,0.0,0.0,2588,2588.0,2588.0,False,0.10737849592102784
+Pennsylvania,2020,State House,lower_bound,district max,6482110.0,0.0,0.0,12392,12392.0,12392.0,False,0.19117231888999106
+Pennsylvania,2020,State Senate,lower_bound,district max,3217515.0,0.0,0.0,3477,3477.0,3477.0,False,0.10806476426683326
+Pennsylvania,2022,State House,lower_bound,district max,4937358.0,0.0,0.0,14497,14497.0,14497.0,False,0.29361857090371
+Pennsylvania,2022,State Senate,lower_bound,district max,2633056.0,0.0,0.0,7448,7448.0,7448.0,False,0.28286523340179626
+Pennsylvania,2024,State House,lower_bound,district max,6309792.0,0.0,0.0,39969,39969.0,39969.0,False,0.6334440184399105
+Pennsylvania,2024,State Senate,lower_bound,district max,3154582.0,0.0,0.0,17195,17195.0,17195.0,False,0.5450801405701294
+Rhode Island,2024,State House,complete,district max,429909.0,10473.0,0.0,10473,10473.0,0.0,False,0.0
+Rhode Island,2024,State Senate,complete,district max,433398.0,10831.0,0.0,10831,10831.0,0.0,False,0.0
+South Carolina,2024,State House,complete,district max,2175929.0,19885.0,0.0,19885,19885.0,0.0,False,0.0
+South Carolina,2024,State Senate,complete,district max,2226447.0,14632.0,0.0,14632,14632.0,0.0,False,0.0
+Tennessee,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1551510.0,25.0,0.0,2007,2007.0,1982.0,True,0.12774651790836025
+Tennessee,2006,State Senate,lower_bound,district max,813405.0,0.0,0.0,111,111.0,111.0,False,0.013646338539841776
+Tennessee,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2106832.0,112.0,0.0,2928,2928.0,2816.0,True,0.13366039627269757
+Tennessee,2008,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1026657.0,22805.0,0.0,22904,22904.0,99.0,True,0.009642947936847458
+Tennessee,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1426117.0,85.0,0.0,3391,3391.0,3306.0,True,0.2318182869988928
+Tennessee,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),753255.0,294.0,0.0,2942,2942.0,2648.0,True,0.351540978818594
+Tennessee,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2067185.0,3688.0,0.0,3924,3924.0,236.0,True,0.01141649150898444
+Tennessee,2012,State Senate,lower_bound,district max,1007107.0,0.0,0.0,375,375.0,375.0,False,0.03723536823793301
+Tennessee,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1221346.0,5.0,0.0,1336,1336.0,1331.0,True,0.10897812741025066
+Tennessee,2014,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),625185.0,38.0,0.0,182,182.0,144.0,True,0.02303318217807529
+Tennessee,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2217626.0,1235.0,0.0,7392,7392.0,6157.0,True,0.2776392412426622
+Tennessee,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),992576.0,1.0,0.0,816,816.0,815.0,True,0.08210958153330325
+Tennessee,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2102878.0,333.0,0.0,2709,2709.0,2376.0,True,0.112988009765664
+Tennessee,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1084601.0,129.0,0.0,1847,1847.0,1718.0,True,0.15839926387676206
+Tennessee,2020,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2606873.0,3583.0,0.0,17427,17427.0,13844.0,True,0.53105770783617
+Tennessee,2020,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1316563.0,2414.0,0.0,2329,2414.0,0.0,True,0.0
+Tennessee,2022,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1528534.0,804.0,0.0,5478,5478.0,4674.0,True,0.3057831883360135
+Tennessee,2022,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),774684.0,6.0,0.0,2119,2119.0,2113.0,True,0.27275637550278564
+Tennessee,2024,State House,lower_bound,district max,2779356.0,282.0,0.0,5389,5389.0,5107.0,False,0.183747601962469
+Tennessee,2024,State Senate,lower_bound,district max,1353545.0,11.0,0.0,1789,1789.0,1778.0,False,0.13135876531626212
+Texas,2006,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),3913396.0,2690.0,0.0,2690,2690.0,0.0,True,0.0
+Texas,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4319431.0,357.0,0.0,357,357.0,0.0,True,0.0
+Texas,2010,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),2603976.0,885.0,0.0,885,885.0,0.0,True,0.0
+Texas,2012,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),6794429.0,715.0,0.0,715,715.0,0.0,True,0.0
+Texas,2012,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),6935725.0,966.0,0.0,966,966.0,0.0,True,0.0
+Texas,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),4066312.0,165.0,0.0,165,165.0,0.0,True,0.0
+Texas,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),7666558.0,1237.0,0.0,1237,1237.0,0.0,True,0.0
+Texas,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),7672104.0,544.0,0.0,544,544.0,0.0,True,0.0
+Texas,2020,State House,lower_bound,district max,10385928.0,116.0,0.0,116,116.0,0.0,False,0.0
+Texas,2024,State House,lower_bound,district max,10130239.0,2509.0,0.0,3995,3995.0,1486.0,False,0.014668953022727301
+Utah,2006,State House,lower_bound,district max,539391.0,0.0,0.0,697,697.0,697.0,False,0.12921980529893898
+Utah,2006,State Senate,lower_bound,district max,316607.0,0.0,0.0,267,267.0,267.0,False,0.08433167933747517
+Utah,2008,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1050957.0,6.0,0.0,424,424.0,418.0,True,0.039773273311848156
+Utah,2008,State Senate,lower_bound,district max,451136.0,0.0,0.0,194,194.0,194.0,False,0.04300255355369556
+Utah,2010,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),613931.0,1.0,0.0,559,559.0,558.0,True,0.09088969281564215
+Utah,2010,State Senate,lower_bound,district max,324471.0,0.0,0.0,220,220.0,220.0,False,0.06780266957601758
+Utah,2012,State House,lower_bound,district max,968004.0,0.0,0.0,1148,1148.0,1148.0,False,0.11859455126218486
+Utah,2012,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),473989.0,1.0,0.0,1582,1582.0,1581.0,True,0.3335520444567279
+Utah,2014,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),542108.0,66.0,0.0,261,261.0,195.0,True,0.03597069218679673
+Utah,2016,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1033740.0,8.0,0.0,69,69.0,61.0,True,0.005900903515390717
+Utah,2016,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),539978.0,11.0,0.0,168,168.0,157.0,True,0.02907525862164755
+Utah,2018,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),1011859.0,325.0,0.0,353,353.0,28.0,True,0.0027671839653548567
+Utah,2018,State Senate,lower_bound,chamber max (chamber-wide repo row or unmappable districts),535108.0,382.0,0.0,727,727.0,345.0,True,0.06447296620495302
+Utah,2020,State House,lower_bound,district max,1389660.0,188.0,0.0,264,264.0,76.0,False,0.005468963631391851
+Utah,2020,State Senate,lower_bound,district max,701020.0,2656.0,0.0,3010,3010.0,354.0,False,0.05049784599583464
+Utah,2022,State House,lower_bound,chamber max (chamber-wide repo row or unmappable districts),974636.0,5450.0,0.0,5383,5450.0,0.0,True,0.0
+Utah,2022,State Senate,lower_bound,district max,506015.0,213.0,0.0,213,213.0,0.0,False,0.0
+Vermont,2024,State House,complete,chamber max (chamber-wide repo row or unmappable districts),454996.0,5639.0,0.0,5639,5639.0,0.0,False,0.0
+Vermont,2024,State Senate,complete,chamber max (chamber-wide repo row or unmappable districts),662047.0,2903.0,0.0,2903,2903.0,0.0,False,0.0
+Washington,2024,State House,complete,district max,6999959.0,73469.0,0.0,73469,73469.0,0.0,False,0.0
+Washington,2024,State Senate,complete,district max,1873556.0,13754.0,0.0,13754,13754.0,0.0,False,0.0
+West Virginia,2024,State House,lower_bound,district max,688370.0,115.0,0.0,1250,1250.0,1135.0,False,0.16488225808794688
+West Virginia,2024,State Senate,lower_bound,district max,676280.0,20.0,0.0,1050,1050.0,1030.0,False,0.15230377949961554
+Wisconsin,2024,State House,complete,district max,3232915.0,11998.0,0.0,11998,11998.0,0.0,False,0.0
+Wisconsin,2024,State Senate,complete,district max,1521649.0,10049.0,0.0,10049,10049.0,0.0,False,0.0
+Wyoming,2024,State House,complete,district max,236503.0,9929.0,0.0,9929,9929.0,0.0,False,0.0
+Wyoming,2024,State Senate,complete,district max,117143.0,4227.0,0.0,4227,4227.0,0.0,False,0.0

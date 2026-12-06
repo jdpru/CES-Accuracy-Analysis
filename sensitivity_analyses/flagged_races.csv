@@ -589,8 +589,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2008|WISCONSIN|State Representative|statewide,returns_hand_fix,"total was was actually 25617, so this was likely human error in input.",True,54.97250538350278,53.98411643356003,-0.9883889499427534,491.0,Party
 2010|WISCONSIN|State Representative|statewide,returns_hand_fix,Originally incorrect entered as 97580,True,55.00921527788184,54.46868083711139,-0.5405344407704571,719.0,Party
 2012|WISCONSIN|State Representative|statewide,returns_hand_fix,"Was originally incorrect entered by BP as 115,481",True,52.35104507513261,50.5776671358735,-1.773377939259113,744.0,Party
-2024|PENNSYLVANIA|State Representative|statewide,returns_hand_fix,"D+R cross-nominee: one combined 'Democratic / Republican' line, no separate line counts. Coded Democrat (own party: won ",True,52.65200501062476,47.19770558634916,-5.454299424275599,2270.0,Party
-2024|WEST VIRGINIA|State Representative|statewide,returns_hand_fix,"Party blank in the official summary; 'No Affiliation' per WV SoS candidate filing; coded Other (D-07, party_source manua",True,77.46415445182096,76.39149392325658,-1.072660528564384,280.0,Party
+2024|PENNSYLVANIA|State Representative|statewide,returns_hand_fix,"D+R cross-nominee: one combined 'Democratic / Republican' line, no separate line counts. Coded Democrat (own party: won ",True,52.32058340463524,47.19770558634916,-5.122877818286076,2270.0,Party
+2024|WEST VIRGINIA|State Representative|statewide,returns_hand_fix,"Party blank in the official summary; 'No Affiliation' per WV SoS candidate filing; coded Other (D-07, party_source manua",True,77.33664005337162,76.39149392325658,-0.9451461301150377,280.0,Party
 2006|ALABAMA|Attorney General|statewide,party_label_item,,True,53.04582258410392,52.64676704328425,-0.3990555408196705,293.0,Party
 2006|ALABAMA|Governor|statewide,party_label_item,,True,57.44773076796964,58.42482376910949,0.9770930011398504,317.0,Party
 2006|ALABAMA|Secretary of State|statewide,party_label_item,,True,57.57937641595302,56.76645809517274,-0.8129183207802759,281.0,Party
@@ -613,8 +613,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|ARIZONA|Attorney General|statewide,party_label_item,,True,60.16145093032033,55.094740551279,-5.066710379041339,317.0,Party
 2006|ARIZONA|Governor|statewide,party_label_item,,True,62.58488763696944,57.2521539115576,-5.332733725411842,755.0,Party
 2006|ARIZONA|Secretary of State|statewide,party_label_item,,True,57.20147683876675,51.13762398877966,-6.063852849987095,307.0,Party
-2006|ARIZONA|State Representative|statewide,party_label_item,,True,58.32707906161242,45.25843359370928,-13.06864546790315,326.0,Party
-2006|ARIZONA|State Senator|statewide,party_label_item,,True,52.19176561979803,48.14677267493287,-4.044992944865156,327.0,Party
+2006|ARIZONA|State Representative|statewide,party_label_item,,True,58.20241876485731,45.25843359370928,-12.94398517114804,326.0,Party
+2006|ARIZONA|State Senator|statewide,party_label_item,,True,52.03942883934316,48.14677267493287,-3.892656164410291,327.0,Party
 2006|ARIZONA|U.S. House|District 4,party_label_item,,True,72.51897612411862,59.36951216089285,-13.14946396322577,45.0,Party
 2006|ARIZONA|U.S. House|District 5,party_label_item,,True,50.41235582396911,68.59877624649128,18.18642042252216,110.0,Party
 2006|ARIZONA|U.S. House|District 7,party_label_item,,True,61.09408857631629,60.58574011800179,-0.5083484583144893,66.0,Party
@@ -636,8 +636,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|CALIFORNIA|Attorney General|statewide,party_label_item,,True,56.28614123369573,54.12854761720168,-2.157593616494058,1547.0,Party
 2006|CALIFORNIA|Governor|statewide,party_label_item,,True,55.88114453783527,56.06142569494092,0.1802811571056551,2680.0,Party
 2006|CALIFORNIA|Secretary of State|statewide,party_label_item,,True,48.08917649396171,52.42769552276988,4.338519028808169,1511.0,Party
-2006|CALIFORNIA|State Representative|statewide,party_label_item,,True,54.27572175001806,53.82058852812224,-0.4551332218958204,1504.0,Party
-2006|CALIFORNIA|State Senator|statewide,party_label_item,,True,54.36816530421733,54.33075777893666,-0.03740752528067492,1491.0,Party
+2006|CALIFORNIA|State Representative|statewide,party_label_item,,True,54.26070354071912,53.82058852812224,-0.4401150125968867,1504.0,Party
+2006|CALIFORNIA|State Senator|statewide,party_label_item,,True,54.35734467681675,54.33075777893666,-0.02658689788009871,1491.0,Party
 2006|CALIFORNIA|U.S. House|District 1,party_label_item,,True,66.22929317018583,81.35004911833778,15.12075594815194,65.0,Party
 2006|CALIFORNIA|U.S. House|District 10,party_label_item,,True,66.43330727289342,68.84549964308867,2.412192370195254,56.0,Party
 2006|CALIFORNIA|U.S. House|District 11,party_label_item,,True,53.26571772097894,64.28637843492156,11.02066071394261,56.0,Party
@@ -725,8 +725,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|DELAWARE|U.S. Senate|statewide,party_label_item,,True,67.12619884375775,62.17908198676828,-4.947116856989464,67.0,Party
 2006|FLORIDA|Attorney General|statewide,party_label_item,,True,52.69103288938557,47.37209597539034,-5.318936913995231,1210.0,Party
 2006|FLORIDA|Governor|statewide,party_label_item,,True,52.17859013888228,51.26354947842561,-0.9150406604566674,1584.0,Party
-2006|FLORIDA|State Representative|statewide,party_label_item,,True,54.40501833894067,48.19063095292262,-6.214387386018045,1181.0,Party
-2006|FLORIDA|State Senator|statewide,party_label_item,,True,52.21218724054462,45.18416666307537,-7.02802057746924,1183.0,Party
+2006|FLORIDA|State Representative|statewide,party_label_item,,True,54.33420098017913,48.19063095292262,-6.143570027256512,1181.0,Party
+2006|FLORIDA|State Senator|statewide,party_label_item,,True,52.11476166280066,45.18416666307537,-6.930594999725281,1183.0,Party
 2006|FLORIDA|U.S. House|District 11,party_label_item,,True,69.65028368895685,68.615295906618,-1.034987782338848,45.0,Party
 2006|FLORIDA|U.S. House|District 16,party_label_item,,True,49.54892138955312,61.06996623919623,11.52104484964311,55.0,Party
 2006|FLORIDA|U.S. House|District 17,party_label_item,,True,99.97463776106565,91.27680964608054,-8.697828114985118,19.0,Party
@@ -752,8 +752,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|GEORGIA|Attorney General|statewide,party_label_item,,True,57.1631525799386,53.87354789391453,-3.289604686024072,640.0,Party
 2006|GEORGIA|Governor|statewide,party_label_item,,True,57.94413308843693,57.70757264565034,-0.2365604427865931,720.0,Party
 2006|GEORGIA|Secretary of State|statewide,party_label_item,,True,54.09863238368864,50.44906988959049,-3.649562494098146,647.0,Party
-2006|GEORGIA|State Representative|statewide,party_label_item,,True,59.4688590043344,48.70269823052453,-10.76616077380988,622.0,Party
-2006|GEORGIA|State Senator|statewide,party_label_item,,True,60.35112031648593,48.24345930894506,-12.10766100754088,604.0,Party
+2006|GEORGIA|State Representative|statewide,party_label_item,,True,59.42591891894822,48.70269823052453,-10.72322068842369,622.0,Party
+2006|GEORGIA|State Senator|statewide,party_label_item,,True,60.31598055438415,48.24345930894506,-12.0725212454391,604.0,Party
 2006|GEORGIA|U.S. House|District 12,party_label_item,,True,50.30328985242703,40.22330190536118,-10.07998794706585,34.0,Party
 2006|GEORGIA|U.S. House|District 13,party_label_item,,True,69.23831734872874,63.57030928978082,-5.668008058947926,54.0,Party
 2006|GEORGIA|U.S. House|District 2,party_label_item,,True,67.87313689915716,76.27614273125438,8.403005832097222,23.0,Party
@@ -784,8 +784,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|ILLINOIS|Attorney General|statewide,party_label_item,,True,72.44968981082887,65.68210479596868,-6.767585014860177,1012.0,Party
 2006|ILLINOIS|Governor|statewide,party_label_item,,True,49.79175679739816,53.73551708396894,3.943760286570785,1066.0,Party
 2006|ILLINOIS|Secretary of State|statewide,party_label_item,,True,62.81641665598245,61.53269086141053,-1.283725794571922,1035.0,Party
-2006|ILLINOIS|State Representative|statewide,party_label_item,,True,53.65631142482413,57.5634259573943,3.907114532570166,983.0,Party
-2006|ILLINOIS|State Senator|statewide,party_label_item,,True,54.51322510738748,58.43584634327306,3.922621235885571,896.0,Party
+2006|ILLINOIS|State Representative|statewide,party_label_item,,True,53.62288010064834,57.5634259573943,3.940545856745958,983.0,Party
+2006|ILLINOIS|State Senator|statewide,party_label_item,,True,54.50473543747781,58.43584634327306,3.931110905795243,896.0,Party
 2006|ILLINOIS|U.S. House|District 1,party_label_item,,True,84.0598072546108,82.12363816633666,-1.936169088274153,43.0,Party
 2006|ILLINOIS|U.S. House|District 12,party_label_item,,True,99.99556425805879,100.0,0.004435741941211102,46.0,Party
 2006|ILLINOIS|U.S. House|District 12,uncontested_gt90,100.0,True,99.99556425805879,100.0,0.004435741941211102,46.0,Party
@@ -831,7 +831,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|KANSAS|Attorney General|statewide,party_label_item,,True,58.50742501467382,53.89494638042105,-4.612478634252771,278.0,Party
 2006|KANSAS|Governor|statewide,party_label_item,,True,57.90196539955278,57.08916387576705,-0.8128015237857333,329.0,Party
 2006|KANSAS|Secretary of State|statewide,party_label_item,,True,63.69153536758702,56.58198622068217,-7.109549146904848,252.0,Party
-2006|KANSAS|State Representative|statewide,party_label_item,,True,55.35370892651289,49.64828850011919,-5.705420426393698,266.0,Party
+2006|KANSAS|State Representative|statewide,party_label_item,,True,55.33626669072308,49.64828850011919,-5.687978190603888,266.0,Party
 2006|KANSAS|U.S. House|District 2,party_label_item,,True,50.60205176403827,53.47591989784646,2.873868133808188,96.0,Party
 2006|KANSAS|U.S. House|District 3,party_label_item,,True,64.60671786648662,58.33406846206103,-6.272649404425589,88.0,Party
 2006|KANSAS|U.S. House|District 1,party_label_item,,True,78.60847234900541,68.14118194238249,-10.46729040662292,72.0,Party
@@ -896,8 +896,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|MICHIGAN|Attorney General|statewide,party_label_item,,True,53.83150675466039,40.53419500247348,-13.2973117521869,881.0,Party
 2006|MICHIGAN|Governor|statewide,party_label_item,,True,56.36329150154581,62.87683011088118,6.513538609335368,1155.0,Party
 2006|MICHIGAN|Secretary of State|statewide,party_label_item,,True,56.15030992151879,43.87893960565384,-12.27137031586495,888.0,Party
-2006|MICHIGAN|State Representative|statewide,party_label_item,,True,54.60549778531315,59.23891451623044,4.633416730917295,890.0,Party
-2006|MICHIGAN|State Senator|statewide,party_label_item,,True,53.786828688116,61.58526014017271,7.79843145205672,895.0,Party
+2006|MICHIGAN|State Representative|statewide,party_label_item,,True,54.60167250304275,59.23891451623044,4.637242013187692,890.0,Party
+2006|MICHIGAN|State Senator|statewide,party_label_item,,True,53.78577034829699,61.58526014017271,7.799489791875724,895.0,Party
 2006|MICHIGAN|U.S. House|District 1,party_label_item,,True,69.4225686442732,78.68006025711234,9.257491612839154,84.0,Party
 2006|MICHIGAN|U.S. House|District 12,party_label_item,,True,70.17220914978239,73.45675641310223,3.284547263319837,81.0,Party
 2006|MICHIGAN|U.S. House|District 13,party_label_item,,True,99.98812567782589,100.0,0.01187432217411022,46.0,Party
@@ -989,7 +989,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|NEW MEXICO|Attorney General|statewide,party_label_item,,True,56.81462887362319,57.60335318524582,0.788724311622635,176.0,Party
 2006|NEW MEXICO|Governor|statewide,party_label_item,,True,68.81735429296994,68.99792690153127,0.1805726085613357,226.0,Party
 2006|NEW MEXICO|Secretary of State|statewide,party_label_item,,True,54.23222723271232,57.5155509361553,3.283323703442986,177.0,Party
-2006|NEW MEXICO|State Representative|statewide,party_label_item,,True,59.50905095220209,61.10227851362081,1.59322756141872,173.0,Party
+2006|NEW MEXICO|State Representative|statewide,party_label_item,,True,59.43911286143641,61.10227851362081,1.663165652184395,173.0,Party
 2006|NEW MEXICO|U.S. House|District 3,party_label_item,,True,74.64232170181197,80.86062988514328,6.218308183331322,60.0,Party
 2006|NEW MEXICO|U.S. House|District 1,party_label_item,,True,50.20392115995851,42.85177723574537,-7.352143924213145,123.0,Party
 2006|NEW MEXICO|U.S. House|District 2,party_label_item,,True,59.41978777730731,45.9994631952889,-13.42032458201841,48.0,Party
@@ -1098,7 +1098,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|OREGON|U.S. House|District 5,party_label_item,,True,53.98774583630259,67.39147050329674,13.40372466699415,123.0,Party
 2006|OREGON|U.S. House|District 2,party_label_item,,True,66.80762110857172,71.0506649070703,4.243043798498569,102.0,Party
 2006|PENNSYLVANIA|Governor|statewide,party_label_item,,True,60.31422260860819,54.60597607219511,-5.708246536413086,1140.0,Party
-2006|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,55.68626172253682,51.66004762540957,-4.026214097127257,866.0,Party
+2006|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,55.68438834987636,51.66004762540957,-4.024340724466791,866.0,Party
 2006|PENNSYLVANIA|U.S. House|District 1,party_label_item,,True,99.99130428481365,100.0,0.008695715186346487,22.0,Party
 2006|PENNSYLVANIA|U.S. House|District 1,uncontested_gt90,100.0,True,99.99130428481365,100.0,0.008695715186346487,22.0,Party
 2006|PENNSYLVANIA|U.S. House|District 10,party_label_item,,True,52.89590869132884,45.9870248706515,-6.908883820677348,76.0,Party
@@ -1147,8 +1147,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,54.77948048626119,53.51059120508448,-1.268889281176711,69.0,Party
 2006|SOUTH DAKOTA|U.S. House|District 1,party_label_item,,True,69.09300220049046,63.58079435323928,-5.512207847251183,97.0,Party
 2006|TENNESSEE|Governor|statewide,party_label_item,,True,68.59815160328372,63.9581399440196,-4.64001165926412,470.0,Party
-2006|TENNESSEE|State Representative|statewide,party_label_item,,True,49.91505049919111,45.81628017383213,-4.098770325358981,357.0,Party
-2006|TENNESSEE|State Senator|statewide,party_label_item,,True,52.98565905053449,51.39940452282413,-1.586254527710351,338.0,Party
+2006|TENNESSEE|State Representative|statewide,party_label_item,,True,49.85136711357381,45.81628017383213,-4.035086939741678,357.0,Party
+2006|TENNESSEE|State Senator|statewide,party_label_item,,True,52.97842943470074,51.39940452282413,-1.579024911876603,338.0,Party
 2006|TENNESSEE|U.S. House|District 4,party_label_item,,True,66.44601456088978,74.00583830396302,7.559823743073235,46.0,Party
 2006|TENNESSEE|U.S. House|District 5,party_label_item,,True,69.00057257693301,63.61963065052788,-5.380941926405125,53.0,Party
 2006|TENNESSEE|U.S. House|District 6,party_label_item,,True,67.09065391412828,73.58309194420585,6.492438030077563,66.0,Party
@@ -1198,8 +1198,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|TEXAS|U.S. House|District 7,party_label_item,,True,59.19361087105523,44.944804597473,-14.24880627358222,75.0,Party
 2006|TEXAS|U.S. House|District 8,party_label_item,,True,67.27769359090271,64.85494932942056,-2.422744261482157,50.0,Party
 2006|TEXAS|U.S. Senate|statewide,party_label_item,,True,61.69170106680406,53.91765303697348,-7.774048029830583,2007.0,Party
-2006|UTAH|State Representative|statewide,party_label_item,,True,63.03979858766646,51.37899310075073,-11.66080548691574,210.0,Party
-2006|UTAH|State Senator|statewide,party_label_item,,True,52.92839387631986,52.17899039408568,-0.7494034822341789,202.0,Party
+2006|UTAH|State Representative|statewide,party_label_item,,True,62.95844380915702,51.37899310075073,-11.5794507084063,210.0,Party
+2006|UTAH|State Senator|statewide,party_label_item,,True,52.88379608298567,52.17899039408568,-0.7048056888999898,202.0,Party
 2006|UTAH|U.S. House|District 2,party_label_item,,True,58.99928260811804,73.08402388428536,14.08474127616732,78.0,Party
 2006|UTAH|U.S. House|District 1,party_label_item,,True,63.06016562636575,52.99892573612699,-10.06123989023876,70.0,Party
 2006|UTAH|U.S. House|District 3,party_label_item,,True,57.71230607383403,51.24840711070414,-6.463898963129888,74.0,Party
@@ -1263,12 +1263,12 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2006|WYOMING|U.S. Senate|statewide,party_label_item,,True,69.98902327893298,83.89430903031217,13.90528575137919,69.0,Party
 2008|ALASKA|State Representative|statewide,party_label_item,,True,53.03534260405358,48.5972104428128,-4.438132161240777,46.0,Party
 2008|ALASKA|State Senator|statewide,party_label_item,,True,51.53963926957691,56.48114936881334,4.941510099236435,38.0,Party
-2008|ARIZONA|State Representative|statewide,party_label_item,,True,54.46765187883314,52.99239804832742,-1.475253830505729,564.0,Party
-2008|ARIZONA|State Senator|statewide,party_label_item,,True,53.20115547138936,51.66915447784955,-1.532000993539817,530.0,Party
-2008|ARKANSAS|State Representative|statewide,party_label_item,,True,50.26148279231928,59.78375115688686,9.522268364567577,204.0,Party
+2008|ARIZONA|State Representative|statewide,party_label_item,,True,54.39445178444665,52.99239804832742,-1.402053736119235,564.0,Party
+2008|ARIZONA|State Senator|statewide,party_label_item,,True,52.98820576989157,51.66915447784955,-1.319051292042028,530.0,Party
+2008|ARKANSAS|State Representative|statewide,party_label_item,,True,50.20264276504322,59.78375115688686,9.58110839184364,204.0,Party
 2008|ARKANSAS|State Senator|statewide,party_label_item,,True,55.01439669690878,32.73873297132253,-22.27566372558626,196.0,Party
-2008|CALIFORNIA|State Representative|statewide,party_label_item,,True,57.80085763751326,57.67299284119908,-0.127864796314181,1885.0,Party
-2008|CALIFORNIA|State Senator|statewide,party_label_item,,True,55.06452135060496,57.36575652962777,2.301235179022809,1767.0,Party
+2008|CALIFORNIA|State Representative|statewide,party_label_item,,True,57.78098392656197,57.67299284119908,-0.1079910853628907,1885.0,Party
+2008|CALIFORNIA|State Senator|statewide,party_label_item,,True,55.04199524477903,57.36575652962777,2.323761284848735,1767.0,Party
 2008|COLORADO|State Representative|statewide,party_label_item,,True,51.98637858695273,52.26384536868077,0.2774667817280418,348.0,Party
 2008|COLORADO|State Senator|statewide,party_label_item,,True,56.38590993365612,51.74606835311193,-4.639841580544191,335.0,Party
 2008|CONNECTICUT|State Representative|statewide,party_label_item,,True,62.33467211411951,61.66266716613731,-0.6720049479822077,307.0,Party
@@ -1277,10 +1277,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2008|DELAWARE|State Representative|statewide,party_label_item,,True,56.90098072297025,67.76021968729846,10.85923896432821,80.0,Party
 2008|DELAWARE|State Senator|statewide,party_label_item,,True,65.11151423354879,70.6069970589645,5.49548282541571,75.0,Party
 2008|DISTRICT OF COLUMBIA|President|nationwide,uncontested_gt90,92.5,True,92.45710975614342,93.80016910172017,1.343059345576748,41.0,Candidate
-2008|FLORIDA|State Representative|statewide,party_label_item,,True,54.95576412230936,46.82984846800209,-8.12591565430727,1396.0,Party
+2008|FLORIDA|State Representative|statewide,party_label_item,,True,54.91046239132136,46.82984846800209,-8.08061392331927,1396.0,Party
 2008|FLORIDA|State Senator|statewide,party_label_item,,True,49.42111328397821,47.77999974849958,-1.641113535478628,1282.0,Party
-2008|GEORGIA|State Representative|statewide,party_label_item,,True,59.36822034146864,49.97678758470962,-9.391432756759016,529.0,Party
-2008|GEORGIA|State Senator|statewide,party_label_item,,True,56.98382825833544,51.17765906835304,-5.806169189982402,516.0,Party
+2008|GEORGIA|State Representative|statewide,party_label_item,,True,59.33735181414846,49.97678758470962,-9.360564229438834,529.0,Party
+2008|GEORGIA|State Senator|statewide,party_label_item,,True,56.95978412826205,51.17765906835304,-5.782125059909005,516.0,Party
 2008|HAWAII|State Representative|statewide,party_label_item,,True,63.33509697900401,72.70190206600307,9.366805086999053,45.0,Party
 2008|HAWAII|State Senator|statewide,party_label_item,,True,68.25016063396873,71.20648891194861,2.956328277979881,41.0,Party
 2008|IDAHO|State Representative|statewide,party_label_item,,True,64.99466253131502,64.10913645877933,-0.8855260725356806,116.0,Party
@@ -1292,15 +1292,15 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2008|INDIANA|State Senator|statewide,party_label_item,,True,56.67539921284168,49.14102513839916,-7.534374074442518,489.0,Party
 2008|IOWA|State Representative|statewide,party_label_item,,True,52.593646136518,52.63806982452505,0.04442368800704477,308.0,Party
 2008|IOWA|State Senator|statewide,party_label_item,,True,53.24498619935986,43.63439593562026,-9.610590263739594,297.0,Party
-2008|KANSAS|State Representative|statewide,party_label_item,,True,56.94448279947584,56.15853140841606,-0.7859513910597804,267.0,Party
-2008|KANSAS|State Senator|statewide,party_label_item,,True,59.90404781608562,58.86606029219465,-1.037987523890971,264.0,Party
+2008|KANSAS|State Representative|statewide,party_label_item,,True,56.91776186914556,56.15853140841606,-0.7592304607295097,267.0,Party
+2008|KANSAS|State Senator|statewide,party_label_item,,True,59.89214619608922,58.86606029219465,-1.026085903894569,264.0,Party
 2008|KENTUCKY|State Representative|statewide,party_label_item,,True,60.31230543105385,54.22423840613784,-6.088067024916011,262.0,Party
 2008|KENTUCKY|State Senator|statewide,party_label_item,,True,51.93564188254999,52.36140707983824,0.4257651972882526,249.0,Party
 2008|MAINE|State Representative|statewide,party_label_item,,True,56.49820786478254,52.29899654845018,-4.199211316332352,171.0,Party
 2008|MAINE|State Senator|statewide,party_label_item,,True,54.3402972861617,53.07825638167147,-1.262040904490236,169.0,Party
 2008|MASSACHUSETTS|State Representative|statewide,party_label_item,,True,79.80820436503497,72.761993503723,-7.046210861311963,359.0,Party
 2008|MASSACHUSETTS|State Senator|statewide,party_label_item,,True,79.64222535567121,73.38080436614716,-6.261420989524058,345.0,Party
-2008|MICHIGAN|State Representative|statewide,party_label_item,,True,56.95123489053506,55.83188920097809,-1.119345689556972,696.0,Party
+2008|MICHIGAN|State Representative|statewide,party_label_item,,True,56.94384862543937,55.83188920097809,-1.111959424461273,696.0,Party
 2008|MINNESOTA|State Representative|statewide,party_label_item,,True,54.8652112713251,55.09293908879037,0.227727817465273,412.0,Party
 2008|MISSOURI|Governor|statewide,party_label_item,,True,58.39960552898798,61.91934143070286,3.519735901714882,637.0,Party
 2008|MISSOURI|State Representative|statewide,party_label_item,,True,52.08572517685061,51.99082417707022,-0.09490099978038957,610.0,Party
@@ -1338,13 +1338,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2008|SOUTH CAROLINA|State Senator|statewide,party_label_item,,True,57.92669217971485,48.76033214269381,-9.166360037021043,260.0,Party
 2008|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,55.51010527258286,44.37962660181377,-11.1304786707691,86.0,Party
 2008|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,51.25077416812116,39.97372964199556,-11.2770445261256,83.0,Party
-2008|TENNESSEE|State Representative|statewide,party_label_item,,True,54.21519133941387,49.1192843768408,-5.095906962573071,392.0,Party
-2008|TENNESSEE|State Senator|statewide,party_label_item,,True,49.21858030481456,52.07470137085528,2.856121066040723,374.0,Party
+2008|TENNESSEE|State Representative|statewide,party_label_item,,True,54.14282382653409,49.1192843768408,-5.023539449693293,392.0,Party
+2008|TENNESSEE|State Senator|statewide,party_label_item,,True,49.21383464036246,52.07470137085528,2.860866730492817,374.0,Party
 2008|TEXAS|State Representative|statewide,party_label_item,,True,53.84776261013745,50.52425399055876,-3.323508619578686,1393.0,Party
 2008|TEXAS|State Senator|statewide,party_label_item,,True,53.66827680503449,50.95660310192993,-2.711673703104567,1323.0,Party
 2008|UTAH|Governor|statewide,party_label_item,,True,77.63401285000397,73.43618065680647,-4.197832193197493,233.0,Party
-2008|UTAH|State Representative|statewide,party_label_item,,True,63.97559557622243,59.57234463036,-4.403250945862435,229.0,Party
-2008|UTAH|State Senator|statewide,party_label_item,,True,63.32813164987942,52.81054830219433,-10.51758334768509,224.0,Party
+2008|UTAH|State Representative|statewide,party_label_item,,True,63.95016050410177,59.57234463036,-4.377815873741775,229.0,Party
+2008|UTAH|State Senator|statewide,party_label_item,,True,63.30091064188066,52.81054830219433,-10.49036233968633,224.0,Party
 2008|VERMONT|Governor|statewide,party_label_item,,True,53.43153078333359,56.90587257644891,3.474341793115321,96.0,Party
 2008|WASHINGTON|Governor|statewide,party_label_item,,True,53.24047525327504,58.17357626505166,4.933101011776619,685.0,Party
 2008|WASHINGTON|State Representative|statewide,party_label_item,,True,58.10402479729554,60.00419568511661,1.900170887821073,641.0,Party
@@ -1374,14 +1374,14 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|ARKANSAS|State Senator|statewide,party_label_item,,True,59.34500594694769,52.92913280265775,-6.415873144289941,280.0,Party
 2010|CALIFORNIA|Attorney General|statewide,party_label_item,,True,46.05218094724356,51.42458672043237,5.37240577318881,3833.0,Party
 2010|CALIFORNIA|Secretary of State|statewide,party_label_item,,True,53.18412047869706,54.62404704482194,1.439926566124883,3779.0,Party
-2010|CALIFORNIA|State Representative|statewide,party_label_item,,True,54.01270221478806,52.58983190343683,-1.422870311351221,3725.0,Party
-2010|CALIFORNIA|State Senator|statewide,party_label_item,,True,55.56348028975601,53.18920783047427,-2.374272459281745,3662.0,Party
+2010|CALIFORNIA|State Representative|statewide,party_label_item,,True,53.99591524278932,52.58983190343683,-1.406083339352482,3725.0,Party
+2010|CALIFORNIA|State Senator|statewide,party_label_item,,True,55.54958776774627,53.18920783047427,-2.360379937271995,3662.0,Party
 2010|CALIFORNIA|U.S. House|District 22,uncontested_gt90,98.8,True,98.7629722821539,94.66778573432094,-4.095186547832952,95.0,Candidate
 2010|CALIFORNIA|U.S. House|District 21,uncontested_gt90,100.0,True,100.0,66.17650127867044,-33.82349872132956,49.0,Candidate
 2010|COLORADO|Attorney General|statewide,party_label_item,,True,56.32627575637169,54.14644070429237,-2.179835052079326,717.0,Party
 2010|COLORADO|Secretary of State|statewide,party_label_item,,True,49.52209400637363,51.84496430683705,2.32287030046342,716.0,Party
-2010|COLORADO|State Representative|statewide,party_label_item,,True,55.94932731808535,51.32244103071277,-4.626886287372578,722.0,Party
-2010|COLORADO|State Senator|statewide,party_label_item,,True,54.80411682892908,52.62081899089404,-2.183297838035037,698.0,Party
+2010|COLORADO|State Representative|statewide,party_label_item,,True,55.63556508244587,51.32244103071277,-4.313124051733097,722.0,Party
+2010|COLORADO|State Senator|statewide,party_label_item,,True,54.79954384891386,52.62081899089404,-2.17872485801982,698.0,Party
 2010|CONNECTICUT|Attorney General|statewide,party_label_item,,True,53.70559287852357,49.40357857251696,-4.302014306006613,523.0,Party
 2010|CONNECTICUT|Secretary of State|statewide,party_label_item,,True,52.86929188574406,49.29692616829607,-3.572365717447995,508.0,Party
 2010|CONNECTICUT|State Representative|statewide,party_label_item,,True,52.03077694607998,49.91907024139707,-2.111706704682908,505.0,Party
@@ -1390,12 +1390,12 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|DELAWARE|State Representative|statewide,party_label_item,,True,51.85408470500692,54.33287649585699,2.478791790850066,140.0,Party
 2010|DELAWARE|State Senator|statewide,party_label_item,,True,60.08509790528234,58.31614092011578,-1.768956985166559,133.0,Party
 2010|FLORIDA|Attorney General|statewide,party_label_item,,True,54.77205573896073,54.6801838786829,-0.09187186027783678,2853.0,Party
-2010|FLORIDA|State Representative|statewide,party_label_item,,True,57.82327910887406,54.74461145914798,-3.078667649726075,2743.0,Party
-2010|FLORIDA|State Senator|statewide,party_label_item,,True,62.54740827907435,53.72807262852595,-8.8193356505484,2706.0,Party
+2010|FLORIDA|State Representative|statewide,party_label_item,,True,57.78842333300892,54.74461145914798,-3.043811873860935,2743.0,Party
+2010|FLORIDA|State Senator|statewide,party_label_item,,True,62.3110197504465,53.72807262852595,-8.582947121920558,2706.0,Party
 2010|GEORGIA|Attorney General|statewide,party_label_item,,True,52.94816598359853,55.88804502000499,2.939879036406468,1132.0,Party
 2010|GEORGIA|Secretary of State|statewide,party_label_item,,True,56.4177376149851,56.75406207674006,0.3363244617549666,1124.0,Party
-2010|GEORGIA|State Representative|statewide,party_label_item,,True,58.46345477605608,57.6496657959992,-0.8137889800568732,1109.0,Party
-2010|GEORGIA|State Senator|statewide,party_label_item,,True,62.52104725215634,58.77318517434009,-3.747862077816244,1114.0,Party
+2010|GEORGIA|State Representative|statewide,party_label_item,,True,58.42836600748872,57.6496657959992,-0.7787002114895136,1109.0,Party
+2010|GEORGIA|State Senator|statewide,party_label_item,,True,62.49466462070303,58.77318517434009,-3.721479446362941,1114.0,Party
 2010|GEORGIA|U.S. House|District 6,uncontested_gt90,99.9,True,99.90518841281369,92.4214441540125,-7.483744258801181,111.0,Candidate
 2010|GEORGIA|U.S. House|District 9,uncontested_gt90,100.0,True,100.0,90.83435079586245,-9.165649204137551,64.0,Candidate
 2010|GEORGIA|U.S. House|District 11,uncontested_gt90,100.0,True,100.0,96.98910774498302,-3.010892255016984,83.0,Candidate
@@ -1408,10 +1408,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|IDAHO|State Senator|statewide,party_label_item,,True,77.73687020677605,68.65918595456279,-9.077684252213258,170.0,Party
 2010|ILLINOIS|Attorney General|statewide,party_label_item,,True,64.72135560206722,56.31542643150299,-8.40592917056423,1628.0,Party
 2010|ILLINOIS|Secretary of State|statewide,party_label_item,,True,69.86958435745993,62.37998285103872,-7.489601506421206,1644.0,Party
-2010|ILLINOIS|State Representative|statewide,party_label_item,,True,50.62487884021928,49.55366452546058,-1.071214314758701,1591.0,Party
+2010|ILLINOIS|State Representative|statewide,party_label_item,,True,50.62302222098035,49.55366452546058,-1.069357695519774,1591.0,Party
 2010|ILLINOIS|State Senator|statewide,party_label_item,,True,54.45092887878982,47.97021788957132,-6.480710989218497,1544.0,Party
 2010|INDIANA|Secretary of State|statewide,party_label_item,,True,57.13227905627425,53.98445077988476,-3.147828276389486,700.0,Party
-2010|INDIANA|State Representative|statewide,party_label_item,,True,60.60811560832487,57.70783870880854,-2.90027689951633,726.0,Party
+2010|INDIANA|State Representative|statewide,party_label_item,,True,60.60719653820819,57.70783870880854,-2.89935782939964,726.0,Party
 2010|INDIANA|State Senator|statewide,party_label_item,,True,62.00866138475809,57.71582640124251,-4.292834983515581,702.0,Party
 2010|IOWA|Attorney General|statewide,party_label_item,,True,55.52354076663137,43.47023709886049,-12.05330366777089,400.0,Party
 2010|IOWA|Secretary of State|statewide,party_label_item,,True,49.77945553055177,56.46887709321309,6.689421562661312,402.0,Party
@@ -1419,9 +1419,9 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|IOWA|State Senator|statewide,party_label_item,,True,49.75876806267473,37.16821891650128,-12.59054914617345,384.0,Party
 2010|KANSAS|Attorney General|statewide,party_label_item,,True,54.92929230002493,63.98950672702831,9.060214427003388,380.0,Party
 2010|KANSAS|Secretary of State|statewide,party_label_item,,True,59.02740523656651,64.65171025466053,5.624305018094022,377.0,Party
-2010|KANSAS|State Representative|statewide,party_label_item,,True,67.58591980347238,69.14981587779864,1.563896074326265,375.0,Party
-2010|KENTUCKY|State Representative|statewide,party_label_item,,True,51.0405377098152,45.85544823869935,-5.18508947111585,415.0,Party
-2010|KENTUCKY|State Senator|statewide,party_label_item,,True,57.88024136498464,49.46633906248558,-8.41390230249906,371.0,Party
+2010|KANSAS|State Representative|statewide,party_label_item,,True,67.52917646062029,69.14981587779864,1.62063941717836,375.0,Party
+2010|KENTUCKY|State Representative|statewide,party_label_item,,True,50.98186455437946,45.85544823869935,-5.12641631568011,415.0,Party
+2010|KENTUCKY|State Senator|statewide,party_label_item,,True,57.87334785766159,49.46633906248558,-8.407008795176003,371.0,Party
 2010|MAINE|State Representative|statewide,party_label_item,,True,50.20353585210447,44.23985497362496,-5.963680878479504,236.0,Party
 2010|MAINE|State Senator|statewide,party_label_item,,True,53.17210289813994,50.85825900966152,-2.313843888478417,222.0,Party
 2010|MARYLAND|Attorney General|statewide,party_label_item,,True,98.1794115614966,64.04541912752345,-34.13399243397313,582.0,Party
@@ -1435,8 +1435,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|MASSACHUSETTS|U.S. House|District 8,uncontested_gt90,98.0,True,98.04881592328927,85.99858946983451,-12.05022645345475,55.0,Candidate
 2010|MICHIGAN|Attorney General|statewide,party_label_item,,True,52.58626297101227,52.78189205738063,0.1956290863683541,1218.0,Party
 2010|MICHIGAN|Secretary of State|statewide,party_label_item,,True,50.68214019200516,53.02396542309465,2.341825231089489,1218.0,Party
-2010|MICHIGAN|State Representative|statewide,party_label_item,,True,53.20032121534229,51.65634451685339,-1.543976698488903,1220.0,Party
-2010|MICHIGAN|State Senator|statewide,party_label_item,,True,53.96272824349722,51.46120679593352,-2.501521447563704,1209.0,Party
+2010|MICHIGAN|State Representative|statewide,party_label_item,,True,53.19768992420973,51.65634451685339,-1.541345407356343,1220.0,Party
+2010|MICHIGAN|State Senator|statewide,party_label_item,,True,53.96229718818527,51.46120679593352,-2.501090392251748,1209.0,Party
 2010|MINNESOTA|Attorney General|statewide,party_label_item,,True,52.90162201617539,47.94899652609035,-4.952625490085049,649.0,Party
 2010|MINNESOTA|Secretary of State|statewide,party_label_item,,True,49.10087379904833,47.78834461036357,-1.312529188684758,647.0,Party
 2010|MINNESOTA|State Representative|statewide,party_label_item,,True,50.29897306685391,51.51149714412776,1.212524077273847,648.0,Party
@@ -1490,13 +1490,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2010|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,59.23414304278055,55.88767758849909,-3.346465454281455,102.0,Party
 2010|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,64.59468234784805,72.48629152661096,7.891609178762915,99.0,Party
 2010|SOUTH DAKOTA|U.S. Senate|statewide,uncontested_gt90,100.0,True,100.0,97.80947784687434,-2.190522153125656,81.0,Candidate
-2010|TENNESSEE|State Representative|statewide,party_label_item,,True,63.84041421566393,60.74658467926849,-3.093829536395443,527.0,Party
-2010|TENNESSEE|State Senator|statewide,party_label_item,,True,63.68533896223722,61.19167892215784,-2.493660040079382,444.0,Party
+2010|TENNESSEE|State Representative|statewide,party_label_item,,True,63.69276274412823,60.74658467926849,-2.946178064859739,527.0,Party
+2010|TENNESSEE|State Senator|statewide,party_label_item,,True,63.4622431714122,61.19167892215784,-2.270564249254359,444.0,Party
 2010|TEXAS|Attorney General|statewide,party_label_item,,True,64.058502460134,60.81935497163907,-3.23914748849492,2397.0,Party
 2010|TEXAS|State Representative|statewide,party_label_item,,True,64.73040083288748,59.58066415888551,-5.14973667400197,2364.0,Party
 2010|TEXAS|State Senator|statewide,party_label_item,,True,70.64784775282106,61.51385482652526,-9.133992926295809,2303.0,Party
-2010|UTAH|State Representative|statewide,party_label_item,,True,67.6462012832061,66.83790600626129,-0.8082952769448037,243.0,Party
-2010|UTAH|State Senator|statewide,party_label_item,,True,61.20855176579725,71.30958642479185,10.1010346589946,223.0,Party
+2010|UTAH|State Representative|statewide,party_label_item,,True,67.58477369000909,66.83790600626129,-0.7468676837477983,243.0,Party
+2010|UTAH|State Senator|statewide,party_label_item,,True,61.16707885343295,71.30958642479185,10.14250757135889,223.0,Party
 2010|VERMONT|Attorney General|statewide,party_label_item,,True,61.92541985426868,56.47821522655065,-5.447204627718039,71.0,Party
 2010|VERMONT|Secretary of State|statewide,party_label_item,,True,53.47130146545709,69.02633275177473,15.55503128631764,71.0,Party
 2010|WASHINGTON|State Representative|statewide,party_label_item,,True,51.32686575508023,48.01746840594191,-3.309397349138321,956.0,Party
@@ -1526,10 +1526,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2012|DELAWARE|State Representative|statewide,party_label_item,,True,62.21792700828644,62.59443888715395,0.3765118788675026,160.0,Party
 2012|DELAWARE|State Senator|statewide,party_label_item,,True,62.5032258780632,64.86701477295827,2.363788894895069,163.0,Party
 2012|DISTRICT OF COLUMBIA|President|nationwide,uncontested_gt90,90.9,True,90.91311392818724,95.62813059250018,4.715016664312941,69.0,Candidate
-2012|FLORIDA|State Representative|statewide,party_label_item,,True,54.08395017078647,47.42984680576522,-6.654103365021246,2288.0,Party
-2012|FLORIDA|State Senator|statewide,party_label_item,,True,52.13183075261642,46.72060223722389,-5.411228515392519,2278.0,Party
-2012|GEORGIA|State Representative|statewide,party_label_item,,True,62.73553459431812,51.8555915811132,-10.87994301320492,959.0,Party
-2012|GEORGIA|State Senator|statewide,party_label_item,,True,61.96241907069275,50.3463366924246,-11.61608237826816,930.0,Party
+2012|FLORIDA|State Representative|statewide,party_label_item,,True,53.82315111593806,47.42984680576522,-6.393304310172843,2288.0,Party
+2012|FLORIDA|State Senator|statewide,party_label_item,,True,51.97273567993721,46.72060223722389,-5.252133442713314,2278.0,Party
+2012|GEORGIA|State Representative|statewide,party_label_item,,True,62.68792570830822,51.8555915811132,-10.83233412719502,959.0,Party
+2012|GEORGIA|State Senator|statewide,party_label_item,,True,61.91393299888186,50.3463366924246,-11.56759630645726,930.0,Party
 2012|GEORGIA|U.S. House|District 10,uncontested_gt90,99.8,True,99.81037140722385,80.64427038562052,-19.16610102160334,63.0,Candidate
 2012|GEORGIA|U.S. House|District 8,uncontested_gt90,100.0,True,100.0,94.78540758310682,-5.214592416893183,54.0,Candidate
 2012|GEORGIA|U.S. House|District 3,uncontested_gt90,100.0,True,99.9548357958578,89.07623466749251,-10.87860112836529,74.0,Candidate
@@ -1537,25 +1537,25 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2012|HAWAII|State Senator|statewide,party_label_item,,True,69.19438733668116,71.80353687667846,2.609149539997302,117.0,Party
 2012|IDAHO|State Representative|statewide,party_label_item,,True,66.10414136101012,69.37159083028197,3.267449469271855,280.0,Party
 2012|IDAHO|State Senator|statewide,party_label_item,,True,66.16170864202418,69.01384154795991,2.852132905935734,267.0,Party
-2012|ILLINOIS|State Representative|statewide,party_label_item,,True,51.90476105197037,54.19274125916881,2.287980207198437,1184.0,Party
-2012|ILLINOIS|State Senator|statewide,party_label_item,,True,54.15162423295342,56.80576265619693,2.654138423243502,1158.0,Party
+2012|ILLINOIS|State Representative|statewide,party_label_item,,True,51.85577394885026,54.19274125916881,2.33696731031855,1184.0,Party
+2012|ILLINOIS|State Senator|statewide,party_label_item,,True,54.05054165177873,56.80576265619693,2.755221004418196,1158.0,Party
 2012|INDIANA|Attorney General|statewide,party_label_item,,True,58.02107761060795,54.33816643405712,-3.682911176550829,647.0,Party
 2012|INDIANA|State Representative|statewide,party_label_item,,True,56.56463791959799,52.92042235297544,-3.644215566622555,675.0,Party
 2012|INDIANA|State Senator|statewide,party_label_item,,True,57.05443321334559,53.48741504219985,-3.567018171145742,664.0,Party
 2012|IOWA|State Representative|statewide,party_label_item,,True,50.41576669650202,46.70322344507109,-3.712543251430928,430.0,Party
 2012|IOWA|State Senator|statewide,party_label_item,,True,53.87931786374182,45.48477666635279,-8.394541197389033,399.0,Party
-2012|KANSAS|State Representative|statewide,party_label_item,,True,64.63139448010185,63.06286494057718,-1.568529539524666,454.0,Party
-2012|KANSAS|State Senator|statewide,party_label_item,,True,63.77119272312128,63.81506303406248,0.04387031094119642,433.0,Party
+2012|KANSAS|State Representative|statewide,party_label_item,,True,64.59858585628565,63.06286494057718,-1.535720915708472,454.0,Party
+2012|KANSAS|State Senator|statewide,party_label_item,,True,63.71592844974446,63.81506303406248,0.09913458431801692,433.0,Party
 2012|KANSAS|U.S. House|District 1,uncontested_gt90,100.0,True,100.0,92.58756303933706,-7.412436960662944,87.0,Candidate
-2012|KENTUCKY|State Representative|statewide,party_label_item,,True,51.21358455178328,56.20491513447702,4.991330582693731,491.0,Party
-2012|KENTUCKY|State Senator|statewide,party_label_item,,True,51.03388825289989,45.10602477369244,-5.927863479207446,435.0,Party
+2012|KENTUCKY|State Representative|statewide,party_label_item,,True,51.12479658757114,56.20491513447702,5.080118546905876,491.0,Party
+2012|KENTUCKY|State Senator|statewide,party_label_item,,True,50.91745012990444,45.10602477369244,-5.811425356212002,435.0,Party
 2012|MAINE|State Representative|statewide,party_label_item,,True,50.31140710201997,59.81701291909191,9.505605817071938,286.0,Party
 2012|MAINE|State Senator|statewide,party_label_item,,True,48.94729266732845,52.0972301460656,3.149937478737141,289.0,Party
 2012|MASSACHUSETTS|State Representative|statewide,party_label_item,,True,71.69699571075829,67.19554094395616,-4.501454766802137,671.0,Party
 2012|MASSACHUSETTS|State Senator|statewide,party_label_item,,True,77.5226929478486,62.23545043507593,-15.28724251277268,685.0,Party
 2012|MASSACHUSETTS|U.S. House|District 2,uncontested_gt90,98.5,True,98.45140220631515,94.04325185759446,-4.408150348720696,62.0,Candidate
 2012|MASSACHUSETTS|U.S. House|District 1,uncontested_gt90,98.4,True,98.4229689666445,92.51311340595275,-5.909855560691753,71.0,Candidate
-2012|MICHIGAN|State Representative|statewide,party_label_item,,True,53.41279559554418,54.72448912608985,1.311693530545666,1160.0,Party
+2012|MICHIGAN|State Representative|statewide,party_label_item,,True,53.40849460783021,54.72448912608985,1.315994518259644,1160.0,Party
 2012|MINNESOTA|State Representative|statewide,party_label_item,,True,53.79296600526513,57.01305463811322,3.220088632848084,722.0,Party
 2012|MINNESOTA|State Senator|statewide,party_label_item,,True,55.83388302350244,58.58284039246432,2.74895736896188,721.0,Party
 2012|MISSOURI|Attorney General|statewide,party_label_item,,True,55.88842696427072,52.20723654075739,-3.681190423513325,839.0,Party
@@ -1599,16 +1599,16 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2012|SOUTH CAROLINA|U.S. House|District 2,uncontested_gt90,96.3,True,96.26837098341825,89.82454324604714,-6.443827737371109,82.0,Candidate
 2012|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,62.46274488771749,62.27181148642158,-0.1909334012959119,122.0,Party
 2012|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,63.25976949569969,54.98026811451794,-8.279501381181753,107.0,Party
-2012|TENNESSEE|State Representative|statewide,party_label_item,,True,63.93607732254249,52.98519057765335,-10.95088674488914,624.0,Party
-2012|TENNESSEE|State Senator|statewide,party_label_item,,True,69.94222063792625,58.71452561373003,-11.22769502419623,584.0,Party
+2012|TENNESSEE|State Representative|statewide,party_label_item,,True,63.9287788989277,52.98519057765335,-10.94358832127434,624.0,Party
+2012|TENNESSEE|State Senator|statewide,party_label_item,,True,69.91618708820604,58.71452561373003,-11.20166147447601,584.0,Party
 2012|TEXAS|State Representative|statewide,party_label_item,,True,62.3744394120536,54.53496657317602,-7.839472838877581,2172.0,Party
 2012|TEXAS|State Senator|statewide,party_label_item,,True,61.64713854715982,54.24863865692806,-7.398499890231758,2176.0,Party
 2012|TEXAS|U.S. House|District 29,uncontested_gt90,90.0,True,90.00324230475573,92.77928190612379,2.776039601368055,28.0,Candidate
 2012|TEXAS|U.S. House|District 3,uncontested_gt90,100.0,True,100.0,86.5569433976084,-13.44305660239159,65.0,Candidate
 2012|TEXAS|U.S. House|District 13,uncontested_gt90,91.0,True,90.98154931488264,87.64269263212037,-3.33885668276227,41.0,Candidate
 2012|UTAH|Attorney General|statewide,party_label_item,,True,64.70151303115946,62.37280087375502,-2.328712157404444,378.0,Party
-2012|UTAH|State Representative|statewide,party_label_item,,True,68.18907773108376,66.65572352228598,-1.533354208797777,379.0,Party
-2012|UTAH|State Senator|statewide,party_label_item,,True,80.09256707273859,67.2936394212474,-12.79892765149118,368.0,Party
+2012|UTAH|State Representative|statewide,party_label_item,,True,68.10830499240573,66.65572352228598,-1.452581470119751,379.0,Party
+2012|UTAH|State Senator|statewide,party_label_item,,True,79.8440545043834,67.2936394212474,-12.55041508313598,368.0,Party
 2012|VERMONT|Attorney General|statewide,party_label_item,,True,57.94685300885548,57.22004803363584,-0.7268049752196415,126.0,Party
 2012|WASHINGTON|Attorney General|statewide,party_label_item,,True,53.47694869820161,57.45070924304727,3.973760544845661,1047.0,Party
 2012|WASHINGTON|Secretary of State|statewide,party_label_item,,True,50.37613379240469,43.15873165034002,-7.21740214206466,1037.0,Party
@@ -1657,12 +1657,12 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|DISTRICT OF COLUMBIA|Attorney General|statewide,uncontested_gt90,99.3,True,99.31366376381555,79.92162500153167,-19.39203876228388,63.0,Party
 2014|FLORIDA|Attorney General|statewide,party_label_item,,True,55.09308482220325,52.66428880470703,-2.428796017496215,2452.0,Party
 2014|FLORIDA|State Representative|statewide,party_label_item,,True,57.78118930036871,51.96727200992781,-5.813917290440895,2315.0,Party
-2014|FLORIDA|State Senator|statewide,party_label_item,,True,54.04040757827725,51.26090481618792,-2.779502762089325,2214.0,Party
+2014|FLORIDA|State Senator|statewide,party_label_item,,True,54.04018044775702,51.26090481618792,-2.779275631569089,2214.0,Party
 2014|FLORIDA|U.S. House|District 21,uncontested_gt90,99.6,True,99.62655062674547,70.95562828230044,-28.67092234444503,90.0,Candidate
 2014|GEORGIA|Attorney General|statewide,party_label_item,,True,56.92717257170927,52.93132749819006,-3.995845073519211,934.0,Party
 2014|GEORGIA|Secretary of State|statewide,party_label_item,,True,57.46646595362105,53.53148357108458,-3.934982382536467,929.0,Party
-2014|GEORGIA|State Representative|statewide,party_label_item,,True,63.80881601046735,51.60642384087519,-12.20239216959216,922.0,Party
-2014|GEORGIA|State Senator|statewide,party_label_item,,True,62.2070512299981,53.70979982175851,-8.497251408239592,936.0,Party
+2014|GEORGIA|State Representative|statewide,party_label_item,,True,63.70997737060831,51.60642384087519,-12.10355352973311,922.0,Party
+2014|GEORGIA|State Senator|statewide,party_label_item,,True,62.12886707470844,53.70979982175851,-8.41906725294993,936.0,Party
 2014|GEORGIA|U.S. House|District 13,uncontested_gt90,100.0,True,100.0,95.28197347982778,-4.718026520172216,57.0,Candidate
 2014|GEORGIA|U.S. House|District 4,uncontested_gt90,99.9,True,99.93243243243242,92.58628915262767,-7.34614327980475,107.0,Candidate
 2014|GEORGIA|U.S. House|District 5,uncontested_gt90,100.0,True,100.0,93.78193478763072,-6.218065212369282,70.0,Candidate
@@ -1678,7 +1678,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|IDAHO|State Senator|statewide,party_label_item,,True,71.86190285833528,62.69092136245873,-9.170981495876552,188.0,Party
 2014|ILLINOIS|Attorney General|statewide,party_label_item,,True,59.462248253231,57.60216045007469,-1.860087803156307,1389.0,Party
 2014|ILLINOIS|Secretary of State|statewide,party_label_item,,True,65.70142599142147,60.63120286646113,-5.070223124960349,1404.0,Party
-2014|ILLINOIS|State Representative|statewide,party_label_item,,True,50.44395483233932,50.69607096989596,0.252116137556635,1362.0,Party
+2014|ILLINOIS|State Representative|statewide,party_label_item,,True,50.39660334509898,50.69607096989596,0.2994676247969785,1362.0,Party
 2014|ILLINOIS|State Senator|statewide,party_label_item,,True,54.44837237410677,45.91945639642447,-8.5289159776823,1340.0,Party
 2014|INDIANA|Secretary of State|statewide,party_label_item,,True,57.09556964632826,55.96749109477484,-1.128078551553413,640.0,Party
 2014|INDIANA|State Representative|statewide,party_label_item,,True,62.9073280799863,54.82215694008769,-8.085171139898616,642.0,Party
@@ -1689,9 +1689,9 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|IOWA|State Senator|statewide,party_label_item,,True,50.12587536924114,55.70056494191983,5.574689572678682,361.0,Party
 2014|KANSAS|Attorney General|statewide,party_label_item,,True,66.76739124523716,62.09542001086801,-4.671971234369154,298.0,Party
 2014|KANSAS|Secretary of State|statewide,party_label_item,,True,59.2037393353792,58.17093577679589,-1.032803558583306,301.0,Party
-2014|KANSAS|State Representative|statewide,party_label_item,,True,66.7305217941502,60.29882254840552,-6.431699245744671,297.0,Party
-2014|KENTUCKY|State Representative|statewide,party_label_item,,True,50.5277962062311,55.02354288283058,4.495746676599477,428.0,Party
-2014|KENTUCKY|State Senator|statewide,party_label_item,,True,70.05678201629726,58.76004431332193,-11.29673770297534,417.0,Party
+2014|KANSAS|State Representative|statewide,party_label_item,,True,66.68084151192807,60.29882254840552,-6.38201896352254,297.0,Party
+2014|KENTUCKY|State Representative|statewide,party_label_item,,True,50.47495689072893,55.02354288283058,4.54858599210165,428.0,Party
+2014|KENTUCKY|State Senator|statewide,party_label_item,,True,69.9069910764258,58.76004431332193,-11.14694676310387,417.0,Party
 2014|MAINE|State Representative|statewide,party_label_item,,True,48.28783098766755,44.62701251578057,-3.660818471886973,217.0,Party
 2014|MAINE|State Senator|statewide,party_label_item,,True,49.72135162270705,52.3790756655745,2.65772404286746,217.0,Party
 2014|MARYLAND|Attorney General|statewide,party_label_item,,True,55.79582046767692,59.6796901524668,3.883869684789887,556.0,Party
@@ -1709,8 +1709,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|MASSACHUSETTS|U.S. House|District 5,uncontested_gt90,98.3,True,98.2942891072007,99.51190379781556,1.217614690614866,56.0,Candidate
 2014|MICHIGAN|Attorney General|statewide,party_label_item,,True,52.10872738664563,46.93540918424679,-5.173318202398836,1131.0,Party
 2014|MICHIGAN|Secretary of State|statewide,party_label_item,,True,53.52667087553699,45.95577145734033,-7.570899418196664,1146.0,Party
-2014|MICHIGAN|State Representative|statewide,party_label_item,,True,51.03004313163842,49.90295024979125,-1.12709288184718,1147.0,Party
-2014|MICHIGAN|State Senator|statewide,party_label_item,,True,50.39724517851916,45.72705271821489,-4.670192460304273,1147.0,Party
+2014|MICHIGAN|State Representative|statewide,party_label_item,,True,51.02717057478572,49.90295024979125,-1.124220324994474,1147.0,Party
+2014|MICHIGAN|State Senator|statewide,party_label_item,,True,50.39455728562234,45.72705271821489,-4.66750456740746,1147.0,Party
 2014|MINNESOTA|Attorney General|statewide,party_label_item,,True,52.60365581810076,47.97477385073214,-4.628881967368614,696.0,Party
 2014|MINNESOTA|Secretary of State|statewide,party_label_item,,True,47.03871843039031,47.66706645734911,0.6283480269587916,695.0,Party
 2014|MINNESOTA|State Representative|statewide,party_label_item,,True,50.03060807520872,49.63430373845547,-0.3963043367532448,701.0,Party
@@ -1766,8 +1766,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|SOUTH DAKOTA|Secretary of State|statewide,party_label_item,,True,60.23164379638875,68.31934972520337,8.087705928814625,80.0,Party
 2014|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,66.8440925893608,67.5122235779534,0.6681309885926079,81.0,Party
 2014|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,66.17178097354851,70.02118213819925,3.849401164650734,79.0,Party
-2014|TENNESSEE|State Representative|statewide,party_label_item,,True,71.66355807445228,58.64020167498795,-13.02335639946434,541.0,Party
-2014|TENNESSEE|State Senator|statewide,party_label_item,,True,71.1979480063365,60.76554870457649,-10.43239930176001,519.0,Party
+2014|TENNESSEE|State Representative|statewide,party_label_item,,True,71.58554548748361,58.64020167498795,-12.94534381249567,541.0,Party
+2014|TENNESSEE|State Senator|statewide,party_label_item,,True,71.17773525318077,60.76554870457649,-10.41218654860429,519.0,Party
 2014|TEXAS|Attorney General|statewide,party_label_item,,True,58.81587587637804,57.75639374808387,-1.059482128294176,2089.0,Party
 2014|TEXAS|State Representative|statewide,party_label_item,,True,63.69813728016936,57.82068419611025,-5.877453084059104,2057.0,Party
 2014|TEXAS|State Senator|statewide,party_label_item,,True,63.09332355640807,58.05541003655922,-5.037913519848858,2045.0,Party
@@ -1775,7 +1775,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2014|TEXAS|U.S. House|District 11,uncontested_gt90,90.3,True,90.26962383126767,83.09266819297267,-7.176955638294999,48.0,Candidate
 2014|TEXAS|U.S. House|District 4,uncontested_gt90,100.0,True,100.0,99.30092799512948,-0.6990720048705157,47.0,Candidate
 2014|UTAH|Attorney General|statewide,party_label_item,,True,63.05854580630275,55.86067098685251,-7.197874819450234,269.0,Party
-2014|UTAH|State Representative|statewide,party_label_item,,True,66.55666398577405,56.89519704372861,-9.661466942045449,272.0,Party
+2014|UTAH|State Representative|statewide,party_label_item,,True,66.53273170165018,56.89519704372861,-9.637534657921575,272.0,Party
 2014|UTAH|State Senator|statewide,party_label_item,,True,58.24766425785383,61.04884474645112,2.801180488597277,250.0,Party
 2014|VERMONT|Attorney General|statewide,party_label_item,,True,58.64033605330501,52.7864001788336,-5.853935874471405,79.0,Party
 2014|VERMONT|Secretary of State|statewide,party_label_item,,True,74.74916486830047,49.11332645616473,-25.63583841213574,74.0,Party
@@ -1810,10 +1810,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|DELAWARE|State Representative|statewide,party_label_item,,True,59.4836295898715,51.03931774395324,-8.444311845918262,164.0,Party
 2016|DELAWARE|State Senator|statewide,party_label_item,,True,52.28010322782459,49.54877052822452,-2.731332699600075,154.0,Party
 2016|DISTRICT OF COLUMBIA|President|nationwide,uncontested_gt90,90.9,True,90.86382152999987,89.34979047953723,-1.514031050462634,132.0,Candidate
-2016|FLORIDA|State Representative|statewide,party_label_item,,True,57.08021153512994,50.85295949377203,-6.227252041357911,3012.0,Party
-2016|FLORIDA|State Senator|statewide,party_label_item,,True,56.91526495431155,50.30440991088776,-6.610855043423792,2997.0,Party
-2016|GEORGIA|State Representative|statewide,party_label_item,,True,64.21873785536197,52.54265751343452,-11.67608034192744,1087.0,Party
-2016|GEORGIA|State Senator|statewide,party_label_item,,True,64.07057178873048,51.78317004387564,-12.28740174485484,1096.0,Party
+2016|FLORIDA|State Representative|statewide,party_label_item,,True,56.85450228754996,50.85295949377203,-6.001542793777926,3012.0,Party
+2016|FLORIDA|State Senator|statewide,party_label_item,,True,56.57275623503686,50.30440991088776,-6.268346324149099,2997.0,Party
+2016|GEORGIA|State Representative|statewide,party_label_item,,True,64.13123987147769,52.54265751343452,-11.58858235804317,1087.0,Party
+2016|GEORGIA|State Senator|statewide,party_label_item,,True,63.99535662027558,51.78317004387564,-12.21218657639994,1096.0,Party
 2016|GEORGIA|U.S. House|District 13,uncontested_gt90,100.0,True,100.0,92.18579192686357,-7.814208073136427,69.0,Candidate
 2016|GEORGIA|U.S. House|District 14,uncontested_gt90,99.9,True,99.90320484160164,96.52988369891983,-3.373321142681803,60.0,Candidate
 2016|GEORGIA|U.S. House|District 9,uncontested_gt90,100.0,True,100.0,95.664644443093,-4.335355556907004,77.0,Candidate
@@ -1823,8 +1823,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|HAWAII|State Senator|statewide,party_label_item,,True,72.87295076561902,72.42196166196673,-0.4509891036522995,116.0,Party
 2016|IDAHO|State Representative|statewide,party_label_item,,True,69.84866040194692,69.34086900132567,-0.5077914006212492,212.0,Party
 2016|IDAHO|State Senator|statewide,party_label_item,,True,71.06415617978243,66.67051359941853,-4.39364258036391,210.0,Party
-2016|ILLINOIS|State Representative|statewide,party_label_item,,True,53.47416050524518,55.54256521855646,2.068404713311278,1616.0,Party
-2016|ILLINOIS|State Senator|statewide,party_label_item,,True,59.45137746713732,54.97664828819746,-4.474729178939862,1580.0,Party
+2016|ILLINOIS|State Representative|statewide,party_label_item,,True,53.45800449489506,55.54256521855646,2.084560723661399,1616.0,Party
+2016|ILLINOIS|State Senator|statewide,party_label_item,,True,59.39990731653957,54.97664828819746,-4.423259028342108,1580.0,Party
 2016|ILLINOIS|U.S. House|District 3,uncontested_gt90,100.0,True,99.95962929936871,98.52172457786624,-1.437904721502477,62.0,Candidate
 2016|ILLINOIS|U.S. House|District 4,uncontested_gt90,100.0,True,100.0,97.62443582324465,-2.375564176755347,57.0,Candidate
 2016|ILLINOIS|U.S. House|District 16,uncontested_gt90,99.9,True,99.94958688181394,79.49724335218666,-20.45234352962729,73.0,Candidate
@@ -1834,10 +1834,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|INDIANA|State Senator|statewide,party_label_item,,True,57.39949349771586,59.52664771706048,2.127154219344629,878.0,Party
 2016|IOWA|State Representative|statewide,party_label_item,,True,52.52601218701971,45.90212134116692,-6.623890845852793,483.0,Party
 2016|IOWA|State Senator|statewide,party_label_item,,True,58.70869249890659,53.28832288997533,-5.420369608931253,470.0,Party
-2016|KANSAS|State Representative|statewide,party_label_item,,True,61.37636079456028,57.54446739637417,-3.831893398186115,337.0,Party
-2016|KANSAS|State Senator|statewide,party_label_item,,True,57.71831642256813,57.30932331806101,-0.408993104507116,339.0,Party
-2016|KENTUCKY|State Representative|statewide,party_label_item,,True,60.01110102796437,65.43439491687498,5.423293888910607,527.0,Party
-2016|KENTUCKY|State Senator|statewide,party_label_item,,True,56.114642373008,65.74321360591141,9.628571232903415,498.0,Party
+2016|KANSAS|State Representative|statewide,party_label_item,,True,61.32319268593535,57.54446739637417,-3.77872528956118,337.0,Party
+2016|KANSAS|State Senator|statewide,party_label_item,,True,57.68489099330968,57.30932331806101,-0.375567675248667,339.0,Party
+2016|KENTUCKY|State Representative|statewide,party_label_item,,True,59.89692363572199,65.43439491687498,5.537471281152994,527.0,Party
+2016|KENTUCKY|State Senator|statewide,party_label_item,,True,55.98094467353312,65.74321360591141,9.762268932378293,498.0,Party
 2016|KENTUCKY|U.S. House|District 5,uncontested_gt90,100.0,True,100.0,97.46683287050156,-2.533167129498437,71.0,Candidate
 2016|KENTUCKY|U.S. House|District 2,uncontested_gt90,100.0,True,100.0,76.65316406607674,-23.34683593392326,73.0,Candidate
 2016|MAINE|State Representative|statewide,party_label_item,,True,51.11260938924025,49.80228863182193,-1.310320757418321,231.0,Party
@@ -1848,13 +1848,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|MASSACHUSETTS|U.S. House|District 2,uncontested_gt90,98.2,True,98.24400611958875,95.50586841305214,-2.738137706536605,99.0,Candidate
 2016|MASSACHUSETTS|U.S. House|District 5,uncontested_gt90,98.6,True,98.55041458625912,85.81523723461643,-12.73517735164269,93.0,Candidate
 2016|MASSACHUSETTS|U.S. House|District 6,uncontested_gt90,98.4,True,98.36589132476796,83.35345792014147,-15.01243340462649,90.0,Candidate
-2016|MICHIGAN|State Representative|statewide,party_label_item,,True,49.19562757305616,47.09472611397666,-2.100901459079507,1404.0,Party
+2016|MICHIGAN|State Representative|statewide,party_label_item,,True,49.19252717382447,47.09472611397666,-2.097801059847809,1404.0,Party
 2016|MINNESOTA|State Representative|statewide,party_label_item,,True,50.33547109529004,48.59774066197505,-1.737730433314993,756.0,Party
 2016|MINNESOTA|State Senator|statewide,party_label_item,,True,50.11955956007201,52.71981941574634,2.600259855674325,719.0,Party
 2016|MISSOURI|Attorney General|statewide,party_label_item,,True,58.5031235875074,56.18277693679187,-2.320346650715532,901.0,Party
 2016|MISSOURI|Secretary of State|statewide,party_label_item,,True,57.61794019211701,57.31195367417948,-0.3059865179375287,898.0,Party
-2016|MISSOURI|State Representative|statewide,party_label_item,,True,63.59566437459148,57.69504014336834,-5.900624231223139,899.0,Party
-2016|MISSOURI|State Senator|statewide,party_label_item,,True,51.92553071923945,56.76821534283913,4.842684623599691,898.0,Party
+2016|MISSOURI|State Representative|statewide,party_label_item,,True,63.57628996361937,57.69504014336834,-5.881249820251034,899.0,Party
+2016|MISSOURI|State Senator|statewide,party_label_item,,True,51.92202173489887,56.76821534283913,4.846193607940263,898.0,Party
 2016|MONTANA|Attorney General|statewide,party_label_item,,True,67.67167748548,67.80407216125117,0.1323946757711636,149.0,Party
 2016|MONTANA|Secretary of State|statewide,party_label_item,,True,55.49226932468836,61.97110854410022,6.478839219411858,147.0,Party
 2016|MONTANA|State Representative|statewide,party_label_item,,True,55.18404862121028,57.75862412285163,2.574575501641352,150.0,Party
@@ -1880,7 +1880,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|NORTH CAROLINA|State Senator|statewide,party_label_item,,True,54.86442559283079,48.70128107667575,-6.16314451615504,1326.0,Party
 2016|NORTH DAKOTA|State Representative|statewide,party_label_item,,True,64.13786776381254,76.02127856044389,11.88341079663136,80.0,Party
 2016|NORTH DAKOTA|State Senator|statewide,party_label_item,,True,66.76972070085004,75.207242128619,8.437521427768957,82.0,Party
-2016|OHIO|State Representative|statewide,party_label_item,,True,58.53587670384267,53.13650867273493,-5.399368031107743,1649.0,Party
+2016|OHIO|State Representative|statewide,party_label_item,,True,58.53521234879064,53.13650867273493,-5.398703676055716,1649.0,Party
 2016|OHIO|State Senator|statewide,party_label_item,,True,66.62378047468029,52.94797070570007,-13.67580976898022,1606.0,Party
 2016|OKLAHOMA|State Representative|statewide,party_label_item,,True,60.09034331606594,65.37636064265956,5.286017326593628,365.0,Party
 2016|OKLAHOMA|State Senator|statewide,party_label_item,,True,63.33343264017161,66.03901118180082,2.705578541629206,347.0,Party
@@ -1897,14 +1897,14 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2016|SOUTH CAROLINA|State Senator|statewide,party_label_item,,True,68.53182432652288,57.62334427333563,-10.90848005318725,472.0,Party
 2016|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,66.33344850365114,66.97687538637105,0.6434268827199108,107.0,Party
 2016|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,64.03496220722262,70.38880061179094,6.353838404568323,105.0,Party
-2016|TENNESSEE|State Representative|statewide,party_label_item,,True,65.79400674414893,58.46694095153826,-7.327065792610665,623.0,Party
-2016|TENNESSEE|State Senator|statewide,party_label_item,,True,80.83632890579663,60.71353841878961,-20.12279048700702,544.0,Party
+2016|TENNESSEE|State Representative|statewide,party_label_item,,True,65.61184252240439,58.46694095153826,-7.144901570866125,623.0,Party
+2016|TENNESSEE|State Senator|statewide,party_label_item,,True,80.77000898941101,60.71353841878961,-20.0564705706214,544.0,Party
 2016|TEXAS|State Representative|statewide,party_label_item,,True,61.45497105741585,53.13768445951226,-8.317286597903594,2546.0,Party
 2016|TEXAS|State Senator|statewide,party_label_item,,True,56.31181669934814,52.03677953809587,-4.275037161252271,2443.0,Party
 2016|TEXAS|U.S. House|District 8,uncontested_gt90,100.0,True,100.0,90.70302245709009,-9.296977542909914,57.0,Candidate
 2016|UTAH|Attorney General|statewide,party_label_item,,True,65.41125828597731,63.17487663985673,-2.236381646120589,338.0,Party
-2016|UTAH|State Representative|statewide,party_label_item,,True,69.88739915259156,64.6488440476809,-5.238555104910658,347.0,Party
-2016|UTAH|State Senator|statewide,party_label_item,,True,74.82212238276375,67.65492811039357,-7.167194272370181,331.0,Party
+2016|UTAH|State Representative|statewide,party_label_item,,True,69.88327540793634,64.6488440476809,-5.234431360255442,347.0,Party
+2016|UTAH|State Senator|statewide,party_label_item,,True,74.80037398057893,67.65492811039357,-7.145445870185362,331.0,Party
 2016|VERMONT|Attorney General|statewide,party_label_item,,True,66.56283902055921,64.075265279842,-2.487573740717208,87.0,Party
 2016|WASHINGTON|Attorney General|statewide,party_label_item,,True,67.14312416922799,54.1105285275435,-13.03259564168449,964.0,Party
 2016|WASHINGTON|Secretary of State|statewide,party_label_item,,True,54.74075217388664,49.30530262250676,-5.435449551379884,965.0,Party
@@ -1934,26 +1934,26 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2018|CONNECTICUT|State Senator|statewide,party_label_item,,True,54.66731452874619,56.01614739506674,1.348832866320548,416.0,Party
 2018|DELAWARE|State Representative|statewide,party_label_item,,True,59.04861585403714,57.32560126605792,-1.723014587979221,156.0,Party
 2018|DELAWARE|State Senator|statewide,party_label_item,,True,57.90845904213878,60.0513501976174,2.142891155478621,150.0,Party
-2018|FLORIDA|State Representative|statewide,party_label_item,,True,56.18822403271211,50.37312663041919,-5.815097402292924,3035.0,Party
-2018|FLORIDA|State Senator|statewide,party_label_item,,True,53.99435706722792,50.35228416518971,-3.642072902038207,3036.0,Party
+2018|FLORIDA|State Representative|statewide,party_label_item,,True,56.15505180185136,50.37312663041919,-5.781925171432178,3035.0,Party
+2018|FLORIDA|State Senator|statewide,party_label_item,,True,53.73549540039883,50.35228416518971,-3.383211235209127,3036.0,Party
 2018|FLORIDA|U.S. House|District 20,uncontested_gt90,99.9,True,99.9186486806295,92.64257307884805,-7.276075601781457,73.0,Candidate
-2018|GEORGIA|State Representative|statewide,party_label_item,,True,54.28349347187327,53.38192372482571,-0.9015697470475592,1230.0,Party
-2018|GEORGIA|State Senator|statewide,party_label_item,,True,54.41550474160943,53.71094189013014,-0.7045628514792956,1217.0,Party
+2018|GEORGIA|State Representative|statewide,party_label_item,,True,54.22959286022449,53.38192372482571,-0.8476691353987764,1230.0,Party
+2018|GEORGIA|State Senator|statewide,party_label_item,,True,54.37089614221745,53.71094189013014,-0.6599542520873136,1217.0,Party
 2018|GEORGIA|U.S. House|District 5,uncontested_gt90,100.0,True,100.0,96.74034431339264,-3.25965568660736,92.0,Candidate
 2018|GEORGIA|U.S. House|District 8,uncontested_gt90,99.7,True,99.71617786187322,91.0378430402759,-8.678334821597318,58.0,Candidate
 2018|HAWAII|State Representative|statewide,party_label_item,,True,60.28673583847448,73.78751702697483,13.50078118850034,131.0,Party
 2018|HAWAII|State Senator|statewide,party_label_item,,True,69.20916775401373,70.58716173316687,1.377993979153136,131.0,Party
 2018|IDAHO|State Representative|statewide,party_label_item,,True,69.12841398962023,62.91516710059499,-6.213246889025248,230.0,Party
 2018|IDAHO|State Senator|statewide,party_label_item,,True,68.08839866687826,62.30398327096536,-5.784415395912912,231.0,Party
-2018|ILLINOIS|State Representative|statewide,party_label_item,,True,59.64287730903119,56.65717546432924,-2.985701844701938,1616.0,Party
-2018|ILLINOIS|State Senator|statewide,party_label_item,,True,57.4467941165265,57.29873447073406,-0.1480596457924421,1572.0,Party
+2018|ILLINOIS|State Representative|statewide,party_label_item,,True,59.6260575026087,56.65717546432924,-2.968882038279452,1616.0,Party
+2018|ILLINOIS|State Senator|statewide,party_label_item,,True,57.42675541928565,57.29873447073406,-0.1280209485515882,1572.0,Party
 2018|INDIANA|State Representative|statewide,party_label_item,,True,54.69812247716167,55.71688194065663,1.018759463494956,932.0,Party
-2018|INDIANA|State Senator|statewide,party_label_item,,True,65.30742594019515,55.92810397625827,-9.37932196393687,919.0,Party
+2018|INDIANA|State Senator|statewide,party_label_item,,True,65.30651652223156,55.92810397625827,-9.37841254597329,919.0,Party
 2018|IOWA|State Representative|statewide,party_label_item,,True,52.46318115763121,50.60788811876511,-1.855293038866102,414.0,Party
 2018|IOWA|State Senator|statewide,party_label_item,,True,53.67416115679409,50.03527202644435,-3.638889130349732,388.0,Party
-2018|KANSAS|State Representative|statewide,party_label_item,,True,59.07729067109911,54.26626075848818,-4.81102991261092,320.0,Party
-2018|KENTUCKY|State Representative|statewide,party_label_item,,True,53.36507256599842,56.89710229274193,3.532029726743513,554.0,Party
-2018|KENTUCKY|State Senator|statewide,party_label_item,,True,57.93404473680957,57.03079877616517,-0.9032459606443943,512.0,Party
+2018|KANSAS|State Representative|statewide,party_label_item,,True,58.83470295447092,54.26626075848818,-4.568442195982736,320.0,Party
+2018|KENTUCKY|State Representative|statewide,party_label_item,,True,53.36297553764972,56.89710229274193,3.534126755092204,554.0,Party
+2018|KENTUCKY|State Senator|statewide,party_label_item,,True,57.9303915398606,57.03079877616517,-0.8995927636954337,512.0,Party
 2018|MAINE|State Representative|statewide,party_label_item,,True,52.68281105473888,51.99998439550377,-0.6828266592351029,220.0,Party
 2018|MAINE|State Senator|statewide,party_label_item,,True,55.85543043368622,46.84158075031717,-9.013849683369045,218.0,Party
 2018|MARYLAND|State Representative|statewide,party_label_item,,True,66.11415000017061,64.63350265399973,-1.480647346170882,730.0,Party
@@ -1964,10 +1964,10 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2018|MASSACHUSETTS|U.S. House|District 4,uncontested_gt90,97.7,True,97.71847212926666,89.9432694756685,-7.775202653598157,73.0,Candidate
 2018|MASSACHUSETTS|U.S. House|District 8,uncontested_gt90,98.4,True,98.42465259184146,98.96076187350076,0.536109281659293,73.0,Candidate
 2018|MASSACHUSETTS|U.S. House|District 7,uncontested_gt90,98.3,True,98.25235582616114,94.48227748058284,-3.770078345578298,95.0,Candidate
-2018|MICHIGAN|State Representative|statewide,party_label_item,,True,52.12865259591153,51.63401979941834,-0.4946327964931885,1338.0,Party
-2018|MICHIGAN|State Senator|statewide,party_label_item,,True,50.46403155385472,51.01956307946666,0.555531525611952,1335.0,Party
+2018|MICHIGAN|State Representative|statewide,party_label_item,,True,52.12484799947098,51.63401979941834,-0.4908282000526398,1338.0,Party
+2018|MICHIGAN|State Senator|statewide,party_label_item,,True,50.46120538652787,51.01956307946666,0.5583576929388046,1335.0,Party
 2018|MINNESOTA|State Representative|statewide,party_label_item,,True,54.39880716686856,52.9697396375158,-1.429067529352768,733.0,Party
-2018|MISSOURI|State Representative|statewide,party_label_item,,True,55.32812620014816,57.23056764258921,1.902441442441061,1094.0,Party
+2018|MISSOURI|State Representative|statewide,party_label_item,,True,55.32099622510523,57.23056764258921,1.909571417483991,1094.0,Party
 2018|MISSOURI|State Senator|statewide,party_label_item,,True,58.4560778507631,56.30290531874298,-2.15317253202012,1071.0,Party
 2018|MONTANA|State Representative|statewide,party_label_item,,True,52.55956241622346,60.14011442428266,7.580552008059205,199.0,Party
 2018|MONTANA|State Senator|statewide,party_label_item,,True,54.74849394384486,60.96281426894893,6.214320325104072,187.0,Party
@@ -1995,7 +1995,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2018|OHIO|State Senator|statewide,party_label_item,,True,52.46583124692545,49.66458632647026,-2.801244920455198,1738.0,Party
 2018|OKLAHOMA|State Representative|statewide,party_label_item,,True,58.91261470440705,59.50869297847896,0.5960782740719095,392.0,Party
 2018|OKLAHOMA|State Senator|statewide,party_label_item,,True,58.68288717565108,60.97681906856778,2.293931892916701,374.0,Party
-2018|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,53.83421722819092,52.80359483832352,-1.030622389867397,2014.0,Party
+2018|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,53.77647286047397,52.80359483832352,-0.9728780221504474,2014.0,Party
 2018|PENNSYLVANIA|U.S. House|District 3,uncontested_gt90,93.4,True,93.35077378479436,95.1200398047395,1.76926601994515,103.0,Candidate
 2018|PENNSYLVANIA|U.S. House|District 18,uncontested_gt90,96.1,True,96.0767710979396,94.76089705731646,-1.315874040623143,124.0,Candidate
 2018|RHODE ISLAND|State Representative|statewide,party_label_item,,True,70.32222752324728,68.44878402919979,-1.873443494047489,109.0,Party
@@ -2003,13 +2003,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2018|SOUTH CAROLINA|State Representative|statewide,party_label_item,,True,58.47638409474213,52.024091093328,-6.452293001414122,561.0,Party
 2018|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,60.87096692397694,61.85913061897206,0.9881636949951145,117.0,Party
 2018|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,61.15208601768338,63.9021207991965,2.750034781513111,113.0,Party
-2018|TENNESSEE|State Representative|statewide,party_label_item,,True,59.68986313043363,61.12867766229284,1.438814531859212,816.0,Party
-2018|TENNESSEE|State Senator|statewide,party_label_item,,True,58.87391290620209,61.22542868088261,2.351515774680524,796.0,Party
+2018|TENNESSEE|State Representative|statewide,party_label_item,,True,59.62249685786133,61.12867766229284,1.506180804431512,816.0,Party
+2018|TENNESSEE|State Senator|statewide,party_label_item,,True,58.76465006180427,61.22542868088261,2.460778619078341,796.0,Party
 2018|TEXAS|State Representative|statewide,party_label_item,,True,52.42660632329456,47.64899656526661,-4.777609758027945,2816.0,Party
 2018|TEXAS|State Senator|statewide,party_label_item,,True,52.13798318378808,47.31326675563336,-4.824716428154718,2807.0,Party
 2018|TEXAS|U.S. House|District 30,uncontested_gt90,91.1,True,91.05222356884711,100.0,8.947776431152889,36.0,Candidate
-2018|UTAH|State Representative|statewide,party_label_item,,True,61.56905260515546,58.48924283882222,-3.079809766333241,422.0,Party
-2018|UTAH|State Senator|statewide,party_label_item,,True,57.25087272102081,60.14853628495352,2.897663563932706,415.0,Party
+2018|UTAH|State Representative|statewide,party_label_item,,True,61.56734892334816,58.48924283882222,-3.078106084525944,422.0,Party
+2018|UTAH|State Senator|statewide,party_label_item,,True,57.21398516769912,60.14853628495352,2.934551117254391,415.0,Party
 2018|VIRGINIA|U.S. House|District 3,uncontested_gt90,91.2,True,91.19480972671172,87.32652725925306,-3.86828246745867,100.0,Candidate
 2018|WASHINGTON|State Representative|statewide,party_label_item,,True,58.89817399282949,56.06311173924116,-2.835062253588339,998.0,Party
 2018|WEST VIRGINIA|State Representative|statewide,party_label_item,,True,49.74599348328718,64.31532904428049,14.56933556099331,275.0,Party
@@ -2024,8 +2024,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2020|ALABAMA|U.S. House|District 6,uncontested_gt90,97.1,True,97.12996127697416,87.56705639508584,-9.562904881888315,77.0,Candidate
 2020|ALASKA|State Representative|statewide,party_label_item,,True,50.73767409170217,55.68853230370127,4.950858211999098,75.0,Party
 2020|ALASKA|State Senator|statewide,party_label_item,,True,58.02114361187711,55.38394637391646,-2.637197237960653,67.0,Party
-2020|ARIZONA|State Representative|statewide,party_label_item,,True,55.91429201192599,46.06302523458379,-9.851266777342198,1109.0,Party
-2020|ARIZONA|State Senator|statewide,party_label_item,,True,53.40535761742765,46.85488418849816,-6.550473428929493,1110.0,Party
+2020|ARIZONA|State Representative|statewide,party_label_item,,True,55.75707306438347,46.06302523458379,-9.694047829799674,1109.0,Party
+2020|ARIZONA|State Senator|statewide,party_label_item,,True,53.05020811438018,46.85488418849816,-6.195323925882024,1110.0,Party
 2020|ARKANSAS|State Representative|statewide,party_label_item,,True,70.24830056802932,65.64874729365091,-4.59955327437841,296.0,Party
 2020|ARKANSAS|State Senator|statewide,party_label_item,,True,71.96853986458531,64.270896283696,-7.697643580889302,292.0,Party
 2020|ARKANSAS|U.S. House|District 1,uncontested_gt90,100.0,True,100.0,98.13447366701217,-1.865526332987827,44.0,Candidate
@@ -2042,20 +2042,20 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2020|FLORIDA|State Representative|statewide,party_label_item,,True,56.96366758220947,50.35921668601377,-6.604450896195702,3318.0,Party
 2020|FLORIDA|State Senator|statewide,party_label_item,,True,48.97900179486458,50.34032867001935,1.361326875154772,3233.0,Party
 2020|FLORIDA|U.S. House|District 2,uncontested_gt90,97.9,True,97.8647367459511,66.03500172283773,-31.82973502311337,113.0,Candidate
-2020|GEORGIA|State Representative|statewide,party_label_item,,True,51.65156521689531,47.36730845371085,-4.284256763184463,1336.0,Party
-2020|GEORGIA|State Senator|statewide,party_label_item,,True,54.56676897593297,48.04413814242664,-6.522630833506327,1329.0,Party
+2020|GEORGIA|State Representative|statewide,party_label_item,,True,51.57972243539511,47.36730845371085,-4.212413981684255,1336.0,Party
+2020|GEORGIA|State Senator|statewide,party_label_item,,True,54.44153278208026,48.04413814242664,-6.397394639653619,1329.0,Party
 2020|HAWAII|State Representative|statewide,party_label_item,,True,65.80982642953687,67.43426075179393,1.624434322257062,139.0,Party
 2020|HAWAII|State Senator|statewide,party_label_item,,True,62.28400818989067,67.42526442719614,5.14125623730547,131.0,Party
 2020|IDAHO|State Representative|statewide,party_label_item,,True,72.10783591412591,70.4973767894536,-1.610459124672314,225.0,Party
 2020|IDAHO|State Senator|statewide,party_label_item,,True,74.02819772988937,69.50426750709389,-4.52393022279548,225.0,Party
-2020|ILLINOIS|State Representative|statewide,party_label_item,,True,58.43663091753272,59.17717243647075,0.7405415189380204,1609.0,Party
-2020|ILLINOIS|State Senator|statewide,party_label_item,,True,66.3511365446875,59.74889467046513,-6.602241874222381,1568.0,Party
+2020|ILLINOIS|State Representative|statewide,party_label_item,,True,58.40504016112536,59.17717243647075,0.772132275345383,1609.0,Party
+2020|ILLINOIS|State Senator|statewide,party_label_item,,True,66.32522407170295,59.74889467046513,-6.576329401237824,1568.0,Party
 2020|INDIANA|State Representative|statewide,party_label_item,,True,59.69206889041651,57.94341018122039,-1.748658709196116,1034.0,Party
 2020|INDIANA|State Senator|statewide,party_label_item,,True,56.59778580612132,58.62868747654997,2.030901670428642,1007.0,Party
 2020|IOWA|State Representative|statewide,party_label_item,,True,51.25853783174434,54.51699914779896,3.258461316054617,478.0,Party
 2020|IOWA|State Senator|statewide,party_label_item,,True,57.6192402810536,53.5085721093908,-4.11066817166279,466.0,Party
 2020|KANSAS|State Representative|statewide,party_label_item,,True,61.46559668343758,57.28683034239332,-4.178766341044271,327.0,Party
-2020|KANSAS|State Senator|statewide,party_label_item,,True,63.11398871288765,58.41576469931812,-4.698224013569529,326.0,Party
+2020|KANSAS|State Senator|statewide,party_label_item,,True,63.03171528823911,58.41576469931812,-4.615950588920992,326.0,Party
 2020|KENTUCKY|State Representative|statewide,party_label_item,,True,62.47325460999524,61.67999630877596,-0.7932583012192795,658.0,Party
 2020|KENTUCKY|State Senator|statewide,party_label_item,,True,58.72548576069313,63.39198869490507,4.666502934211936,635.0,Party
 2020|MAINE|State Representative|statewide,party_label_item,,True,51.64013342031608,54.69674447765119,3.056611057335112,273.0,Party
@@ -2064,12 +2064,12 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2020|MASSACHUSETTS|State Senator|statewide,party_label_item,,True,84.43797817514451,73.78189254555318,-10.65608562959133,827.0,Party
 2020|MASSACHUSETTS|U.S. House|District 1,uncontested_gt90,96.5,True,96.51073135855775,89.01799919832202,-7.492732160235732,100.0,Candidate
 2020|MASSACHUSETTS|U.S. House|District 3,uncontested_gt90,97.7,True,97.73692763142205,96.65700366290815,-1.079923968513896,83.0,Candidate
-2020|MICHIGAN|State Representative|statewide,party_label_item,,True,49.89611518456729,50.18096413363825,0.2848489490709649,1474.0,Party
+2020|MICHIGAN|State Representative|statewide,party_label_item,,True,49.8928975966445,50.18096413363825,0.288066536993753,1474.0,Party
 2020|MINNESOTA|State Representative|statewide,party_label_item,,True,51.05553085676134,51.91110447439624,0.8555736176349082,801.0,Party
 2020|MINNESOTA|State Senator|statewide,party_label_item,,True,49.8205450506104,51.43626582173704,1.615720771126639,801.0,Party
 2020|MISSISSIPPI|U.S. House|District 4,uncontested_gt90,100.0,True,100.0,92.84511205921223,-7.154887940787773,75.0,Candidate
 2020|MISSOURI|State Representative|statewide,party_label_item,,True,62.616134011918,56.19997002406771,-6.416163987850288,1004.0,Party
-2020|MISSOURI|State Senator|statewide,party_label_item,,True,53.36838756377477,58.0859153644658,4.717527800691035,974.0,Party
+2020|MISSOURI|State Senator|statewide,party_label_item,,True,53.36289726533629,58.0859153644658,4.723018099129517,974.0,Party
 2020|MONTANA|State Representative|statewide,party_label_item,,True,62.24032023054299,60.45347609426889,-1.786844136274102,178.0,Party
 2020|MONTANA|State Senator|statewide,party_label_item,,True,65.02878829887979,62.7719274032289,-2.256860895650892,174.0,Party
 2020|NEVADA|State Representative|statewide,party_label_item,,True,51.8110525768828,44.11200792610971,-7.69904465077309,492.0,Party
@@ -2086,13 +2086,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2020|NORTH CAROLINA|U.S. House|District 12,uncontested_gt90,100.0,True,100.0,98.13443538886156,-1.865564611138439,70.0,Candidate
 2020|NORTH DAKOTA|State Representative|statewide,party_label_item,,True,70.18310794048824,62.15288603392205,-8.030221906566194,96.0,Party
 2020|NORTH DAKOTA|State Senator|statewide,party_label_item,,True,73.12121593216075,66.35690570237001,-6.764310229790738,94.0,Party
-2020|OHIO|State Representative|statewide,party_label_item,,True,57.40867268090179,53.9868841556937,-3.42178852520808,1867.0,Party
+2020|OHIO|State Representative|statewide,party_label_item,,True,57.39979564158302,53.9868841556937,-3.412911485889314,1867.0,Party
 2020|OHIO|State Senator|statewide,party_label_item,,True,61.47744940662972,54.77867483405555,-6.698774572574173,1813.0,Party
 2020|OKLAHOMA|State Representative|statewide,party_label_item,,True,57.81661148912187,65.84436151615326,8.027750027031388,332.0,Party
 2020|OKLAHOMA|State Senator|statewide,party_label_item,,True,66.18582019325667,63.82586008722523,-2.359960106031445,328.0,Party
 2020|OREGON|State Senator|statewide,party_label_item,,True,54.01469454280063,55.81793630491948,1.803241762118857,682.0,Party
-2020|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,52.36601970654618,48.03505977245832,-4.330959934087858,2331.0,Party
-2020|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,50.86512417191528,48.10194174496672,-2.763182426948557,2254.0,Party
+2020|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,52.26610138852833,48.03505977245832,-4.231041616070014,2331.0,Party
+2020|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,50.81021623152122,48.10194174496672,-2.708274486554502,2254.0,Party
 2020|PENNSYLVANIA|U.S. House|District 3,uncontested_gt90,90.9,True,90.90444748309382,91.6287417483536,0.7242942652597861,121.0,Candidate
 2020|RHODE ISLAND|State Representative|statewide,party_label_item,,True,70.44934916912067,62.00055074670495,-8.448798422415715,135.0,Party
 2020|RHODE ISLAND|State Senator|statewide,party_label_item,,True,69.89526570567024,65.19938608791394,-4.695879617756304,138.0,Party
@@ -2100,13 +2100,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2020|SOUTH CAROLINA|State Senator|statewide,party_label_item,,True,59.69698107059352,53.85068468663513,-5.846296383958394,709.0,Party
 2020|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,71.74911413651623,62.76979368690827,-8.979320449607952,118.0,Party
 2020|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,72.8324957673806,60.55145313789154,-12.28104262948907,118.0,Party
-2020|TENNESSEE|State Representative|statewide,party_label_item,,True,66.7540382673034,61.47722973464141,-5.276808532661981,915.0,Party
+2020|TENNESSEE|State Representative|statewide,party_label_item,,True,66.40140846951425,61.47722973464141,-4.924178734872841,915.0,Party
 2020|TENNESSEE|State Senator|statewide,party_label_item,,True,71.3772907183325,61.83705976062972,-9.54023095770279,898.0,Party
 2020|TENNESSEE|U.S. House|District 5,uncontested_gt90,100.0,True,99.99444816769706,90.77253694293908,-9.221911224757974,95.0,Candidate
 2020|TEXAS|State Representative|statewide,party_label_item,,True,54.94131097384846,51.43692644357262,-3.504384530275839,2918.0,Party
 2020|TEXAS|State Senator|statewide,party_label_item,,True,53.38111076997567,51.6207557500694,-1.760355019906268,2886.0,Party
-2020|UTAH|State Representative|statewide,party_label_item,,True,66.07515507390296,59.54218171170703,-6.532973362195937,353.0,Party
-2020|UTAH|State Senator|statewide,party_label_item,,True,77.90419674189039,63.83100993068633,-14.07318681120405,326.0,Party
+2020|UTAH|State Representative|statewide,party_label_item,,True,66.07154164531968,59.54218171170703,-6.529359933612655,353.0,Party
+2020|UTAH|State Senator|statewide,party_label_item,,True,77.8648766563916,63.83100993068633,-14.03386672570527,326.0,Party
 2020|VIRGINIA|U.S. House|District 9,uncontested_gt90,94.0,True,93.97699067320256,85.66900314963132,-8.307987523571242,94.0,Candidate
 2020|WASHINGTON|State Representative|statewide,party_label_item,,True,55.25092779177607,58.52070637676483,3.269778584988758,1001.0,Party
 2020|WEST VIRGINIA|State Representative|statewide,party_label_item,,True,58.83612704168307,68.7499381290767,9.91381108739362,322.0,Party
@@ -2120,7 +2120,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2022|ALASKA|State Representative|statewide,party_label_item,,True,56.13284181531788,39.93266295342085,-16.20017886189703,93.0,Party
 2022|ALASKA|State Senator|statewide,party_label_item,,True,64.75888922528341,49.1455621891455,-15.61332703613791,92.0,Party
 2022|ARIZONA|State Representative|statewide,party_label_item,,True,57.69654478226026,52.87777641265351,-4.818768369606752,1176.0,Party
-2022|ARIZONA|State Senator|statewide,party_label_item,,True,53.42103836982442,52.4599788393821,-0.9610595304423208,1175.0,Party
+2022|ARIZONA|State Senator|statewide,party_label_item,,True,53.4217395446318,52.4599788393821,-0.9617607052497035,1175.0,Party
 2022|ARIZONA|U.S. House|District 9,uncontested_gt90,97.8,True,97.7741714633466,87.83556222805012,-9.938609235296482,107.0,Candidate
 2022|ARIZONA|U.S. House|District 8,uncontested_gt90,96.5,True,96.50339743934191,93.17289156364379,-3.330505875698123,99.0,Candidate
 2022|ARKANSAS|State Representative|statewide,party_label_item,,True,71.57119029567855,58.39847199092964,-13.17271830474891,304.0,Party
@@ -2129,30 +2129,30 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2022|CALIFORNIA|State Senator|statewide,party_label_item,,True,63.68684770131689,60.90183891412521,-2.78500878719169,3184.0,Party
 2022|CALIFORNIA|U.S. House|District 12,uncontested_gt90,90.5,True,90.47418624905717,81.96506282071107,-8.5091234283461,78.0,Candidate
 2022|COLORADO|State Representative|statewide,party_label_item,,True,53.31779886313508,52.04690704027648,-1.2708918228586,762.0,Party
-2022|COLORADO|State Senator|statewide,party_label_item,,True,50.2797937324868,43.64854085237974,-6.631252880107058,754.0,Party
-2022|CONNECTICUT|State Representative|statewide,party_label_item,,True,52.58871979911762,60.8199917196525,8.231271920534876,403.0,Party
+2022|COLORADO|State Senator|statewide,party_label_item,,True,50.27949986432046,43.64854085237974,-6.630959011940712,754.0,Party
+2022|CONNECTICUT|State Representative|statewide,party_label_item,,True,52.39392285529338,60.8199917196525,8.426068864359115,403.0,Party
 2022|CONNECTICUT|State Senator|statewide,party_label_item,,True,54.42925057378189,64.88055330191484,10.45130272813295,405.0,Party
 2022|DELAWARE|State Representative|statewide,party_label_item,,True,50.26388817070858,47.65730086937537,-2.606587301333213,127.0,Party
 2022|DELAWARE|State Senator|statewide,party_label_item,,True,51.84533450166811,51.51675518422191,-0.3285793174461982,124.0,Party
-2022|FLORIDA|State Representative|statewide,party_label_item,,True,58.21908956205918,57.66250658482542,-0.5565829772337549,2883.0,Party
-2022|FLORIDA|State Senator|statewide,party_label_item,,True,60.06601312104785,56.88915564808747,-3.17685747296037,2894.0,Party
+2022|FLORIDA|State Representative|statewide,party_label_item,,True,58.05489022583491,57.66250658482542,-0.3923836410094861,2883.0,Party
+2022|FLORIDA|State Senator|statewide,party_label_item,,True,59.98957405981952,56.88915564808747,-3.100418411732042,2894.0,Party
 2022|FLORIDA|U.S. House|District 5,uncontested_gt90,100.0,True,100.0,94.41929195254345,-5.580708047456554,85.0,Candidate
-2022|GEORGIA|State Representative|statewide,party_label_item,,True,55.24892654055936,48.17115540665839,-7.077771133900979,1252.0,Party
-2022|GEORGIA|State Senator|statewide,party_label_item,,True,55.27456715796249,47.58871448611187,-7.685852671850629,1250.0,Party
+2022|GEORGIA|State Representative|statewide,party_label_item,,True,55.22130932490092,48.17115540665839,-7.050153918242541,1252.0,Party
+2022|GEORGIA|State Senator|statewide,party_label_item,,True,55.22283024268371,47.58871448611187,-7.634115756571841,1250.0,Party
 2022|HAWAII|State Representative|statewide,party_label_item,,True,65.13407087942996,65.69605532936322,0.5619844499332616,145.0,Party
 2022|HAWAII|State Senator|statewide,party_label_item,,True,67.98482651551767,65.93386262699981,-2.050963888517854,146.0,Party
 2022|IDAHO|State Representative|statewide,party_label_item,,True,76.25967797642183,63.90112142464622,-12.3585565517756,196.0,Party
 2022|IDAHO|State Senator|statewide,party_label_item,,True,75.59516510301606,63.40496011636855,-12.19020498664751,197.0,Party
-2022|ILLINOIS|State Representative|statewide,party_label_item,,True,50.92303733706598,41.82170717310148,-9.1013301639645,1466.0,Party
-2022|ILLINOIS|State Senator|statewide,party_label_item,,True,52.47100448569423,58.89767289147812,6.426668405783886,1460.0,Party
+2022|ILLINOIS|State Representative|statewide,party_label_item,,True,50.91269850625996,41.82170717310148,-9.090991333158478,1466.0,Party
+2022|ILLINOIS|State Senator|statewide,party_label_item,,True,52.35851926560748,58.89767289147812,6.539153625870631,1460.0,Party
 2022|ILLINOIS|U.S. House|District 7,uncontested_gt90,99.9,True,99.94277061748119,98.74284393897078,-1.199926678510408,87.0,Candidate
 2022|INDIANA|State Representative|statewide,party_label_item,,True,66.03620630194314,60.61180812980371,-5.424398172139433,772.0,Party
 2022|INDIANA|State Senator|statewide,party_label_item,,True,70.77771875441275,60.9917817889194,-9.785936965493347,763.0,Party
 2022|IOWA|State Representative|statewide,party_label_item,,True,56.58830119027176,49.21658198586194,-7.371719204409827,405.0,Party
 2022|IOWA|State Senator|statewide,party_label_item,,True,54.04714321195142,49.06990834487578,-4.977234867075642,400.0,Party
-2022|KANSAS|State Representative|statewide,party_label_item,,True,62.57264912887328,58.76606515573302,-3.806583973140254,297.0,Party
-2022|KENTUCKY|State Representative|statewide,party_label_item,,True,70.59978269475613,62.44109510446796,-8.15868759028817,554.0,Party
-2022|KENTUCKY|State Senator|statewide,party_label_item,,True,75.48192707492923,62.05794556978324,-13.423981505146,548.0,Party
+2022|KANSAS|State Representative|statewide,party_label_item,,True,62.3241668280488,58.76606515573302,-3.558101672315772,297.0,Party
+2022|KENTUCKY|State Representative|statewide,party_label_item,,True,70.41128894011825,62.44109510446796,-7.970193835650297,554.0,Party
+2022|KENTUCKY|State Senator|statewide,party_label_item,,True,75.17628770754638,62.05794556978324,-13.11834213776315,548.0,Party
 2022|LOUISIANA|U.S. House|District 4,uncontested_gt90,100.0,True,100.0,97.92458380518777,-2.075416194812234,48.0,Candidate
 2022|MAINE|State Representative|statewide,party_label_item,,True,50.3367243259318,57.54521607950429,7.208491753572488,245.0,Party
 2022|MAINE|State Senator|statewide,party_label_item,,True,52.68429072961103,54.05675306395498,1.372462334343949,246.0,Party
@@ -2162,14 +2162,14 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2022|MASSACHUSETTS|State Representative|statewide,party_label_item,,True,71.32360317457314,64.25737824817743,-7.066224926395703,719.0,Party
 2022|MASSACHUSETTS|State Senator|statewide,party_label_item,,True,69.24322224140909,67.35875074886198,-1.884471492547102,714.0,Party
 2022|MASSACHUSETTS|U.S. House|District 4,uncontested_gt90,96.9,True,96.92863898904834,95.31866690151199,-1.609972087536349,57.0,Candidate
-2022|MICHIGAN|State Representative|statewide,party_label_item,,True,50.56463169696722,49.56453253372018,-1.000099163247048,1435.0,Party
-2022|MICHIGAN|State Senator|statewide,party_label_item,,True,50.41488976597548,49.40221932484049,-1.012670441134983,1424.0,Party
+2022|MICHIGAN|State Representative|statewide,party_label_item,,True,50.56219140958533,49.56453253372018,-0.9976588758651594,1435.0,Party
+2022|MICHIGAN|State Senator|statewide,party_label_item,,True,50.41220127786897,49.40221932484049,-1.009981953028477,1424.0,Party
 2022|MINNESOTA|State Representative|statewide,party_label_item,,True,50.91424041089494,46.56178666715014,-4.3524537437448,745.0,Party
 2022|MINNESOTA|State Senator|statewide,party_label_item,,True,50.62381268958173,48.67306691993831,-1.950745769643419,734.0,Party
-2022|MISSOURI|State Representative|statewide,party_label_item,,True,65.5060980909837,56.57709036160968,-8.929007729374018,842.0,Party
+2022|MISSOURI|State Representative|statewide,party_label_item,,True,65.4918839494878,56.57709036160968,-8.914793587878123,842.0,Party
 2022|MISSOURI|State Senator|statewide,party_label_item,,True,67.53694688600434,55.99038090608541,-11.54656597991893,834.0,Party
 2022|MONTANA|State Representative|statewide,party_label_item,,True,63.82415082073785,61.69234265554541,-2.131808165192439,164.0,Party
-2022|MONTANA|State Senator|statewide,party_label_item,,True,62.83515457835463,60.85641397562065,-1.978740602733975,157.0,Party
+2022|MONTANA|State Senator|statewide,party_label_item,,True,63.55574743658931,60.85641397562065,-2.699333460968667,157.0,Party
 2022|NEVADA|State Representative|statewide,party_label_item,,True,55.89940276787495,44.15572738657686,-11.74367538129809,488.0,Party
 2022|NEVADA|State Senator|statewide,party_label_item,,True,59.98800098815392,46.71214645475288,-13.27585453340105,485.0,Party
 2022|NEW HAMPSHIRE|State Representative|statewide,party_label_item,,True,50.84262999888811,62.96674755128559,12.12411755239747,211.0,Party
@@ -2181,12 +2181,12 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2022|NORTH CAROLINA|State Senator|statewide,party_label_item,,True,58.85862052867352,53.41191907891455,-5.446701449758972,1286.0,Party
 2022|NORTH DAKOTA|State Representative|statewide,party_label_item,,True,77.17695473251028,81.44962376888273,4.272669036372445,84.0,Party
 2022|NORTH DAKOTA|State Senator|statewide,party_label_item,,True,78.20275277924827,82.44473496044498,4.241982181196702,86.0,Party
-2022|OHIO|State Representative|statewide,party_label_item,,True,58.81613986382842,51.75387563420792,-7.062264229620507,1632.0,Party
+2022|OHIO|State Representative|statewide,party_label_item,,True,58.81402194023919,51.75387563420792,-7.060146306031278,1632.0,Party
 2022|OHIO|State Senator|statewide,party_label_item,,True,57.42989585715177,49.51043189056914,-7.919463966582635,1612.0,Party
 2022|OKLAHOMA|State Representative|statewide,party_label_item,,True,55.96307300026181,59.73716243495674,3.774089434694938,349.0,Party
 2022|OKLAHOMA|State Senator|statewide,party_label_item,,True,60.83820179916748,58.60875271519095,-2.229449083976531,345.0,Party
-2022|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,53.45763868044408,48.61453952686178,-4.843099153582292,2157.0,Party
-2022|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,51.78860609117315,48.14363257047661,-3.644973520696537,2109.0,Party
+2022|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,53.30113664475233,48.61453952686178,-4.68659711789054,2157.0,Party
+2022|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,51.64252733569046,48.14363257047661,-3.498894765213845,2109.0,Party
 2022|PENNSYLVANIA|U.S. House|District 3,uncontested_gt90,95.1,True,95.14274347850797,91.50785349247055,-3.634889986037422,105.0,Candidate
 2022|PENNSYLVANIA|U.S. House|District 13,uncontested_gt90,100.0,True,100.0,96.00500517116619,-3.994994828833811,114.0,Candidate
 2022|PENNSYLVANIA|U.S. House|District 14,uncontested_gt90,100.0,True,100.0,95.28116346145245,-4.718836538547549,104.0,Candidate
@@ -2199,8 +2199,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2022|SOUTH DAKOTA|Attorney General|statewide,uncontested_gt90,100.0,True,100.0,81.32642768121185,-18.67357231878815,125.0,Candidate
 2022|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,75.6492044820368,72.6264399757509,-3.022764506285891,123.0,Party
 2022|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,81.64323355593011,64.3500778519054,-17.29315570402471,117.0,Party
-2022|TENNESSEE|State Representative|statewide,party_label_item,,True,70.48348286658982,62.63527128628783,-7.848211580301989,743.0,Party
-2022|TENNESSEE|State Senator|statewide,party_label_item,,True,70.62828198336354,59.03582093982288,-11.59246104354066,725.0,Party
+2022|TENNESSEE|State Representative|statewide,party_label_item,,True,70.26861326056216,62.63527128628783,-7.633341974274332,743.0,Party
+2022|TENNESSEE|State Senator|statewide,party_label_item,,True,70.43616285850743,59.03582093982288,-11.40034191868455,725.0,Party
 2022|TEXAS|State Representative|statewide,party_label_item,,True,51.75470490202236,53.92761658435241,2.172911682330048,2793.0,Party
 2022|TEXAS|State Senator|statewide,party_label_item,,True,54.02790799359268,53.06800370864795,-0.9599042849447348,2766.0,Party
 2022|TEXAS|U.S. House|District 25,uncontested_gt90,100.0,True,100.0,91.18721456952669,-8.812785430473312,49.0,Candidate
@@ -2224,8 +2224,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|ALABAMA|U.S. House|District 5,uncontested_gt90,95.4,True,95.39346823672878,93.11904085361974,-2.274427383109042,69.0,Candidate
 2024|ALASKA|State Representative|statewide,party_label_item,,True,55.73769372101442,45.68374275281803,-10.05395096819638,84.0,Party
 2024|ALASKA|State Senator|statewide,party_label_item,,True,53.58995970184633,37.71384117279288,-15.87611852905346,57.0,Party
-2024|ARIZONA|State Representative|statewide,party_label_item,,True,54.6031751599301,56.49927873587001,1.8961035759399,1092.0,Party
-2024|ARIZONA|State Senator|statewide,party_label_item,,True,53.39927139850654,56.18809090994431,2.788819511437768,1091.0,Party
+2024|ARIZONA|State Representative|statewide,party_label_item,,True,54.43297443053068,56.49927873587001,2.066304305339328,1092.0,Party
+2024|ARIZONA|State Senator|statewide,party_label_item,,True,52.9517160503792,56.18809090994431,3.236374859565117,1091.0,Party
 2024|ARKANSAS|State Representative|statewide,party_label_item,,True,70.93390731596912,64.7544010297526,-6.179506286216519,307.0,Party
 2024|ARKANSAS|State Senator|statewide,party_label_item,,True,79.67890705613024,65.53729302836905,-14.1416140277612,307.0,Party
 2024|CALIFORNIA|State Representative|statewide,party_label_item,,True,58.75725230066686,58.96404450984964,0.2067922091827712,3249.0,Party
@@ -2237,31 +2237,31 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|DELAWARE|State Representative|statewide,party_label_item,,True,54.37492000865009,59.79218820428537,5.417268195635272,148.0,Party
 2024|DELAWARE|State Senator|statewide,party_label_item,,True,62.23150261415692,65.3886230849802,3.157120470823271,141.0,Party
 2024|DISTRICT OF COLUMBIA|President|nationwide,uncontested_gt90,90.3,True,90.27707452994915,82.41183746092521,-7.865237069023934,112.0,Candidate
-2024|FLORIDA|State Representative|statewide,party_label_item,,True,59.03928108375654,53.50428610351427,-5.53499498024228,3048.0,Party
-2024|FLORIDA|State Senator|statewide,party_label_item,,True,58.88974793025148,53.30420283659002,-5.585545093661459,3012.0,Party
+2024|FLORIDA|State Representative|statewide,party_label_item,,True,59.00092884238835,53.50428610351427,-5.496642738874091,3048.0,Party
+2024|FLORIDA|State Senator|statewide,party_label_item,,True,58.77110126134266,53.30420283659002,-5.466898424752642,3012.0,Party
 2024|FLORIDA|U.S. House|District 20,uncontested_gt90,100.0,True,100.0,97.40041720908268,-2.599582790917324,75.0,Candidate
-2024|GEORGIA|State Representative|statewide,party_label_item,,True,54.99947479572895,52.95249157167285,-2.046983224056098,1309.0,Party
-2024|GEORGIA|State Senator|statewide,party_label_item,,True,55.66806432829424,52.53970422695744,-3.128360101336802,1280.0,Party
+2024|GEORGIA|State Representative|statewide,party_label_item,,True,54.81110576953093,52.95249157167285,-1.858614197858077,1309.0,Party
+2024|GEORGIA|State Senator|statewide,party_label_item,,True,55.38635451899923,52.53970422695744,-2.846650292041786,1280.0,Party
 2024|HAWAII|State Representative|statewide,party_label_item,,True,63.14660531274622,73.38384804706102,10.23724273431481,125.0,Party
 2024|HAWAII|State Senator|statewide,party_label_item,,True,64.28650518129653,64.79869786209346,0.5121926807969301,125.0,Party
-2024|IDAHO|State Representative|statewide,party_label_item,,True,71.45016221429378,69.12919462247805,-2.320967591815726,231.0,Party
-2024|IDAHO|State Senator|statewide,party_label_item,,True,70.10563516093572,71.06281206711311,0.9571769061773927,227.0,Party
-2024|ILLINOIS|State Representative|statewide,party_label_item,,True,54.86774113666686,55.65126290390828,0.783521767241413,1561.0,Party
+2024|IDAHO|State Representative|statewide,party_label_item,,True,71.43982735449819,69.12919462247805,-2.310632732020146,231.0,Party
+2024|IDAHO|State Senator|statewide,party_label_item,,True,70.1014103926971,71.06281206711311,0.961401674416007,227.0,Party
+2024|ILLINOIS|State Representative|statewide,party_label_item,,True,54.78549363776448,55.65126290390828,0.8657692661437899,1561.0,Party
 2024|ILLINOIS|State Senator|statewide,party_label_item,,True,58.03157913744224,56.8126936539356,-1.218885483506649,1517.0,Party
 2024|ILLINOIS|U.S. House|District 15,uncontested_gt90,99.5,True,99.54582669855657,88.5007647893168,-11.04506190923976,78.0,Candidate
 2024|ILLINOIS|U.S. House|District 16,uncontested_gt90,99.9,True,99.9411779832084,89.52418953000664,-10.41698845320177,81.0,Candidate
-2024|INDIANA|State Representative|statewide,party_label_item,,True,63.66643252875031,61.79171790700028,-1.87471462175004,908.0,Party
-2024|INDIANA|State Senator|statewide,party_label_item,,True,63.38188797732661,61.90622618838347,-1.475661788943139,900.0,Party
+2024|INDIANA|State Representative|statewide,party_label_item,,True,63.66510159890809,61.79171790700028,-1.873383691907815,908.0,Party
+2024|INDIANA|State Senator|statewide,party_label_item,,True,63.3766080414609,61.90622618838347,-1.470381853077429,900.0,Party
 2024|IOWA|State Representative|statewide,party_label_item,,True,54.56446195263744,57.26947249971164,2.705010547074194,469.0,Party
 2024|IOWA|State Senator|statewide,party_label_item,,True,59.56324607972504,59.61423960848263,0.05099352875759244,457.0,Party
-2024|KANSAS|State Representative|statewide,party_label_item,,True,61.12682242155686,60.34939696628591,-0.7774254552709525,341.0,Party
-2024|KANSAS|State Senator|statewide,party_label_item,,True,60.44539350338608,61.12085114815953,0.6754576447734473,332.0,Party
-2024|KENTUCKY|State Representative|statewide,party_label_item,,True,71.34664647381834,65.79224651874979,-5.554399955068545,545.0,Party
-2024|KENTUCKY|State Senator|statewide,party_label_item,,True,65.68456689865681,64.70183001636151,-0.9827368822952987,528.0,Party
+2024|KANSAS|State Representative|statewide,party_label_item,,True,60.77525840978466,60.34939696628591,-0.425861443498754,341.0,Party
+2024|KANSAS|State Senator|statewide,party_label_item,,True,60.2972642884248,61.12085114815953,0.8235868597347262,332.0,Party
+2024|KENTUCKY|State Representative|statewide,party_label_item,,True,71.15015791427574,65.79224651874979,-5.357911395525939,545.0,Party
+2024|KENTUCKY|State Senator|statewide,party_label_item,,True,65.36176664887147,64.70183001636151,-0.6599366325099609,528.0,Party
 2024|KENTUCKY|U.S. House|District 5,uncontested_gt90,100.0,True,100.0,75.83450188734656,-24.16549811265344,77.0,Candidate
 2024|KENTUCKY|U.S. House|District 4,uncontested_gt90,99.6,True,99.59537344776884,93.34419285845638,-6.251180589312455,71.0,Candidate
-2024|MAINE|State Representative|statewide,party_label_item,,True,49.03357956614472,48.07263957601727,-0.9609399901274573,234.0,Party
-2024|MAINE|State Senator|statewide,party_label_item,,True,52.4453381698335,49.29694060976749,-3.148397560066007,233.0,Party
+2024|MAINE|State Representative|statewide,party_label_item,,True,49.03122021127319,48.07263957601727,-0.9585806352559234,234.0,Party
+2024|MAINE|State Senator|statewide,party_label_item,,True,52.44382315298716,49.29694060976749,-3.146882543219665,233.0,Party
 2024|MASSACHUSETTS|State Representative|statewide,party_label_item,,True,73.02572410778826,66.48804826685203,-6.53767584093623,769.0,Party
 2024|MASSACHUSETTS|State Senator|statewide,party_label_item,,True,76.79585847262285,62.99504965913611,-13.80080881348673,776.0,Party
 2024|MASSACHUSETTS|U.S. House|District 7,uncontested_gt90,97.1,True,97.11005393282873,90.06818793518596,-7.041865997642773,90.0,Candidate
@@ -2269,13 +2269,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|MASSACHUSETTS|U.S. House|District 6,uncontested_gt90,97.8,True,97.81013895613883,97.1949586964668,-0.6151802596720302,75.0,Candidate
 2024|MASSACHUSETTS|U.S. House|District 4,uncontested_gt90,97.2,True,97.18599378621211,92.69983829240687,-4.486155493805242,69.0,Candidate
 2024|MASSACHUSETTS|U.S. House|District 5,uncontested_gt90,98.2,True,98.21816437699134,98.40729136176037,0.1891269847690324,56.0,Candidate
-2024|MICHIGAN|State Representative|statewide,party_label_item,,True,50.99681181793946,52.31318937743799,1.316377559498527,1462.0,Party
+2024|MICHIGAN|State Representative|statewide,party_label_item,,True,50.86785743523418,52.31318937743799,1.445331942203809,1462.0,Party
 2024|MINNESOTA|State Representative|statewide,party_label_item,,True,49.95057349614447,52.86722027485725,2.916646778712778,800.0,Party
 2024|MISSISSIPPI|U.S. House|District 3,uncontested_gt90,100.0,True,100.0,85.0671407865747,-14.9328592134253,52.0,Candidate
-2024|MISSOURI|State Representative|statewide,party_label_item,,True,61.86371940712585,62.48443634770739,0.6207169405815449,962.0,Party
-2024|MISSOURI|State Senator|statewide,party_label_item,,True,56.3858716381498,61.52733339906471,5.141461760914911,954.0,Party
-2024|MONTANA|State Representative|statewide,party_label_item,,True,62.22760036144831,62.11378308110558,-0.1138172803427318,181.0,Party
-2024|MONTANA|State Senator|statewide,party_label_item,,True,63.53679679146236,60.81210582206508,-2.724690969397281,179.0,Party
+2024|MISSOURI|State Representative|statewide,party_label_item,,True,61.74714824040595,62.48443634770739,0.7372881073014481,962.0,Party
+2024|MISSOURI|State Senator|statewide,party_label_item,,True,56.31852363028932,61.52733339906471,5.20880976877539,954.0,Party
+2024|MONTANA|State Representative|statewide,party_label_item,,True,62.20080450635588,62.11378308110558,-0.08702142525029988,181.0,Party
+2024|MONTANA|State Senator|statewide,party_label_item,,True,63.49504960766888,60.81210582206508,-2.682943785603797,179.0,Party
 2024|NEVADA|State Representative|statewide,party_label_item,,True,53.09789739101751,44.20024127862606,-8.897656112391456,497.0,Party
 2024|NEVADA|State Senator|statewide,party_label_item,,True,50.1511989175724,48.55264583572674,-1.598553081845666,488.0,Party
 2024|NEW HAMPSHIRE|State Representative|statewide,party_label_item,,True,51.16800891870401,40.53773694230888,-10.63027197639513,236.0,Party
@@ -2286,13 +2286,13 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|NORTH CAROLINA|State Senator|statewide,party_label_item,,True,50.16505418702673,42.50416159648003,-7.660892590546709,1322.0,Party
 2024|NORTH DAKOTA|State Representative|statewide,party_label_item,,True,77.11199881639295,65.09062174426705,-12.0213770721259,77.0,Party
 2024|NORTH DAKOTA|State Senator|statewide,party_label_item,,True,75.32511191918286,62.5292239915197,-12.79588792766316,75.0,Party
-2024|OHIO|State Representative|statewide,party_label_item,,True,56.48847455476993,56.44580124750335,-0.04267330726657192,1788.0,Party
+2024|OHIO|State Representative|statewide,party_label_item,,True,56.48095975496512,56.44580124750335,-0.0351585074617633,1788.0,Party
 2024|OHIO|State Senator|statewide,party_label_item,,True,62.01289453835178,53.17032188365006,-8.84257265470172,1779.0,Party
 2024|OKLAHOMA|State Representative|statewide,party_label_item,,True,61.34972461903759,66.17444980144091,4.824725182403322,418.0,Party
 2024|OKLAHOMA|State Senator|statewide,party_label_item,,True,63.16962657941689,67.79759646088172,4.627969881464833,402.0,Party
 2024|OKLAHOMA|U.S. House|District 3,uncontested_gt90,100.0,True,100.0,94.74208715227388,-5.257912847726118,49.0,Candidate
-2024|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,52.65200501062476,47.19770558634916,-5.454299424275599,2270.0,Party
-2024|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,54.41944447790548,46.05771864927814,-8.361725828627332,2223.0,Party
+2024|PENNSYLVANIA|State Representative|statewide,party_label_item,,True,52.32058340463524,47.19770558634916,-5.122877818286076,2270.0,Party
+2024|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,54.12442299695092,46.05771864927814,-8.06670434767277,2223.0,Party
 2024|PENNSYLVANIA|U.S. House|District 3,uncontested_gt90,100.0,True,100.0,94.38203001279184,-5.617969987208156,116.0,Candidate
 2024|RHODE ISLAND|State Representative|statewide,party_label_item,,True,72.73283415792645,64.060570970735,-8.672263187191442,152.0,Party
 2024|RHODE ISLAND|State Senator|statewide,party_label_item,,True,72.81897932154739,65.44521046570516,-7.373768855842233,154.0,Party
@@ -2300,9 +2300,9 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|SOUTH CAROLINA|State Senator|statewide,party_label_item,,True,64.53587262575753,57.7279992345258,-6.807873391231734,624.0,Party
 2024|SOUTH DAKOTA|State Representative|statewide,party_label_item,,True,78.0253301479745,68.21356467809244,-9.811765469882062,119.0,Party
 2024|SOUTH DAKOTA|State Senator|statewide,party_label_item,,True,78.51043329450509,67.31186197246392,-11.19857132204117,112.0,Party
-2024|TENNESSEE|State Representative|statewide,party_label_item,,True,66.70023559414483,70.70267519817477,4.00243960402994,947.0,Party
-2024|TENNESSEE|State Senator|statewide,party_label_item,,True,71.6508871149463,70.17245576145596,-1.478431353490339,915.0,Party
-2024|TEXAS|State Representative|statewide,party_label_item,,True,56.34480094694706,58.57983345922002,2.235032512272961,2910.0,Party
+2024|TENNESSEE|State Representative|statewide,party_label_item,,True,66.57790029890862,70.70267519817477,4.124774899266148,947.0,Party
+2024|TENNESSEE|State Senator|statewide,party_label_item,,True,71.55689086660523,70.17245576145596,-1.384435105149262,915.0,Party
+2024|TEXAS|State Representative|statewide,party_label_item,,True,56.33653696680476,58.57983345922002,2.243296492415259,2910.0,Party
 2024|TEXAS|State Senator|statewide,party_label_item,,True,54.87894140221257,39.76071619043546,-15.1182252117771,2887.0,Party
 2024|TEXAS|U.S. House|District 20,uncontested_gt90,100.0,True,100.0,71.22717860508874,-28.77282139491126,50.0,Candidate
 2024|TEXAS|U.S. House|District 9,uncontested_gt90,100.0,True,100.0,95.96218382087979,-4.037816179120213,64.0,Candidate
@@ -2314,8 +2314,8 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2024|UTAH|State Senator|statewide,party_label_item,,True,68.65123693740375,64.02092418910172,-4.630312748302046,342.0,Party
 2024|WASHINGTON|State Representative|statewide,party_label_item,,True,54.08327391631865,58.39513503346259,4.311861117143945,1062.0,Party
 2024|WASHINGTON|State Senator|statewide,party_label_item,,True,52.36133854552519,57.9638216365421,5.602483091016907,1046.0,Party
-2024|WEST VIRGINIA|State Representative|statewide,party_label_item,,True,77.46415445182096,76.39149392325658,-1.072660528564384,280.0,Party
-2024|WEST VIRGINIA|State Senator|statewide,party_label_item,,True,79.04388714733543,76.51607047425576,-2.527816673079664,283.0,Party
+2024|WEST VIRGINIA|State Representative|statewide,party_label_item,,True,77.33664005337162,76.39149392325658,-0.9451461301150377,280.0,Party
+2024|WEST VIRGINIA|State Senator|statewide,party_label_item,,True,78.92368339460512,76.51607047425576,-2.407612920349367,283.0,Party
 2024|WISCONSIN|State Representative|statewide,party_label_item,,True,50.44416571422386,50.66496629871536,0.2208005844915095,980.0,Party
 2024|WISCONSIN|State Senator|statewide,party_label_item,,True,56.60122669551257,49.43891510663603,-7.16231158887653,961.0,Party
 2024|WYOMING|State Representative|statewide,party_label_item,,True,83.38668008439639,77.90714734159164,-5.479532742804761,63.0,Party

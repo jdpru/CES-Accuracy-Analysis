@@ -1,0 +1,3893 @@
+state,year,office,district,repo_writeins,agent_writeins,added
+Arizona,2006,State House,4,0.0,89.0,89.0
+Arizona,2006,State House,6,0.0,793.0,793.0
+Arizona,2006,State House,7,0.0,33.0,33.0
+Arizona,2006,State House,8,0.0,86.0,86.0
+Arizona,2006,State House,9,0.0,159.0,159.0
+Arizona,2006,State House,10,0.0,76.0,76.0
+Arizona,2006,State House,11,0.0,189.0,189.0
+Arizona,2006,State House,12,0.0,1213.0,1213.0
+Arizona,2006,State House,13,0.0,368.0,368.0
+Arizona,2006,State House,14,0.0,70.0,70.0
+Arizona,2006,State House,15,0.0,44.0,44.0
+Arizona,2006,State House,16,0.0,111.0,111.0
+Arizona,2006,State House,17,0.0,72.0,72.0
+Arizona,2006,State House,18,0.0,139.0,139.0
+Arizona,2006,State House,19,0.0,195.0,195.0
+Arizona,2006,State House,20,0.0,348.0,348.0
+Arizona,2006,State House,21,0.0,275.0,275.0
+Arizona,2006,State House,22,0.0,411.0,411.0
+Arizona,2006,State House,23,0.0,9.0,9.0
+Arizona,2006,State House,25,0.0,6.0,6.0
+Arizona,2006,State Senate,4,0.0,108.0,108.0
+Arizona,2006,State Senate,6,0.0,66.0,66.0
+Arizona,2006,State Senate,7,0.0,64.0,64.0
+Arizona,2006,State Senate,8,0.0,137.0,137.0
+Arizona,2006,State Senate,9,0.0,66.0,66.0
+Arizona,2006,State Senate,10,0.0,78.0,78.0
+Arizona,2006,State Senate,11,0.0,71.0,71.0
+Arizona,2006,State Senate,12,0.0,1218.0,1218.0
+Arizona,2006,State Senate,13,0.0,344.0,344.0
+Arizona,2006,State Senate,14,0.0,279.0,279.0
+Arizona,2006,State Senate,15,0.0,65.0,65.0
+Arizona,2006,State Senate,16,0.0,49.0,49.0
+Arizona,2006,State Senate,17,0.0,64.0,64.0
+Arizona,2006,State Senate,18,0.0,127.0,127.0
+Arizona,2006,State Senate,19,0.0,64.0,64.0
+Arizona,2006,State Senate,20,0.0,67.0,67.0
+Arizona,2006,State Senate,21,0.0,1166.0,1166.0
+Arizona,2006,State Senate,22,0.0,73.0,73.0
+Arizona,2006,State Senate,23,0.0,5.0,5.0
+Arizona,2006,State Senate,25,0.0,4.0,4.0
+Arizona,2008,State House,4,0.0,150.0,150.0
+Arizona,2008,State House,6,0.0,140.0,140.0
+Arizona,2008,State House,7,0.0,125.0,125.0
+Arizona,2008,State House,8,0.0,247.0,247.0
+Arizona,2008,State House,9,0.0,127.0,127.0
+Arizona,2008,State House,10,0.0,77.0,77.0
+Arizona,2008,State House,11,0.0,311.0,311.0
+Arizona,2008,State House,12,0.0,152.0,152.0
+Arizona,2008,State House,13,0.0,201.0,201.0
+Arizona,2008,State House,14,0.0,367.0,367.0
+Arizona,2008,State House,15,0.0,216.0,216.0
+Arizona,2008,State House,16,0.0,452.0,452.0
+Arizona,2008,State House,17,0.0,103.0,103.0
+Arizona,2008,State House,18,0.0,106.0,106.0
+Arizona,2008,State House,19,0.0,319.0,319.0
+Arizona,2008,State House,20,0.0,629.0,629.0
+Arizona,2008,State House,21,0.0,417.0,417.0
+Arizona,2008,State House,22,0.0,397.0,397.0
+Arizona,2008,State House,23,0.0,16.0,16.0
+Arizona,2008,State House,25,0.0,3.0,3.0
+Arizona,2008,State Senate,4,0.0,219.0,219.0
+Arizona,2008,State Senate,6,0.0,122.0,122.0
+Arizona,2008,State Senate,7,0.0,52.0,52.0
+Arizona,2008,State Senate,8,0.0,1081.0,1081.0
+Arizona,2008,State Senate,9,0.0,102.0,102.0
+Arizona,2008,State Senate,10,0.0,113.0,113.0
+Arizona,2008,State Senate,11,0.0,113.0,113.0
+Arizona,2008,State Senate,12,0.0,160.0,160.0
+Arizona,2008,State Senate,13,0.0,589.0,589.0
+Arizona,2008,State Senate,14,0.0,134.0,134.0
+Arizona,2008,State Senate,15,0.0,710.0,710.0
+Arizona,2008,State Senate,16,0.0,100.0,100.0
+Arizona,2008,State Senate,17,0.0,103.0,103.0
+Arizona,2008,State Senate,18,0.0,90.0,90.0
+Arizona,2008,State Senate,19,0.0,1042.0,1042.0
+Arizona,2008,State Senate,20,0.0,119.0,119.0
+Arizona,2008,State Senate,21,0.0,1494.0,1494.0
+Arizona,2008,State Senate,22,0.0,1669.0,1669.0
+Arizona,2008,State Senate,23,0.0,12.0,12.0
+Arizona,2008,State Senate,25,0.0,2.0,2.0
+Arizona,2020,State House,1,0.0,108.0,108.0
+Arizona,2020,State House,2,0.0,460.0,460.0
+Arizona,2020,State House,4,0.0,307.0,307.0
+Arizona,2020,State House,9,0.0,795.0,795.0
+Arizona,2020,State House,10,0.0,211.0,211.0
+Arizona,2020,State House,11,42.0,365.0,323.0
+Arizona,2020,State House,12,7577.0,10276.0,2699.0
+Arizona,2020,State House,13,0.0,432.0,432.0
+Arizona,2020,State House,14,16.0,35.0,19.0
+Arizona,2020,State House,15,0.0,691.0,691.0
+Arizona,2020,State House,16,0.0,504.0,504.0
+Arizona,2020,State House,17,0.0,476.0,476.0
+Arizona,2020,State House,18,62.0,238.0,176.0
+Arizona,2020,State House,19,34.0,2061.0,2027.0
+Arizona,2020,State House,20,0.0,502.0,502.0
+Arizona,2020,State House,21,0.0,573.0,573.0
+Arizona,2020,State House,22,0.0,134.0,134.0
+Arizona,2020,State House,23,56.0,456.0,400.0
+Arizona,2020,State House,24,0.0,170.0,170.0
+Arizona,2020,State House,25,0.0,415.0,415.0
+Arizona,2020,State House,26,0.0,191.0,191.0
+Arizona,2020,State House,27,0.0,339.0,339.0
+Arizona,2020,State House,28,0.0,154.0,154.0
+Arizona,2020,State House,29,0.0,118.0,118.0
+Arizona,2020,State House,30,0.0,1963.0,1963.0
+Arizona,2020,State Senate,1,0.0,36.0,36.0
+Arizona,2020,State Senate,3,0.0,1849.0,1849.0
+Arizona,2020,State Senate,4,0.0,61.0,61.0
+Arizona,2020,State Senate,9,0.0,3086.0,3086.0
+Arizona,2020,State Senate,10,0.0,218.0,218.0
+Arizona,2020,State Senate,11,0.0,167.0,167.0
+Arizona,2020,State Senate,12,0.0,140.0,140.0
+Arizona,2020,State Senate,13,199.0,1997.0,1798.0
+Arizona,2020,State Senate,14,0.0,45.0,45.0
+Arizona,2020,State Senate,15,1342.0,5089.0,3747.0
+Arizona,2020,State Senate,16,3124.0,3946.0,822.0
+Arizona,2020,State Senate,17,0.0,122.0,122.0
+Arizona,2020,State Senate,18,0.0,133.0,133.0
+Arizona,2020,State Senate,19,0.0,1699.0,1699.0
+Arizona,2020,State Senate,20,0.0,150.0,150.0
+Arizona,2020,State Senate,21,0.0,3182.0,3182.0
+Arizona,2020,State Senate,22,0.0,119.0,119.0
+Arizona,2020,State Senate,23,13.0,132.0,119.0
+Arizona,2020,State Senate,24,0.0,167.0,167.0
+Arizona,2020,State Senate,25,0.0,101.0,101.0
+Arizona,2020,State Senate,26,0.0,168.0,168.0
+Arizona,2020,State Senate,27,0.0,134.0,134.0
+Arizona,2020,State Senate,28,0.0,135.0,135.0
+Arizona,2020,State Senate,29,18.0,102.0,84.0
+Arizona,2020,State Senate,30,0.0,1694.0,1694.0
+Arizona,2024,State House,1,0.0,3.0,3.0
+Arizona,2024,State House,2,0.0,233.0,233.0
+Arizona,2024,State House,3,0.0,516.0,516.0
+Arizona,2024,State House,4,0.0,174.0,174.0
+Arizona,2024,State House,5,88.0,521.0,433.0
+Arizona,2024,State House,6,0.0,212.0,212.0
+Arizona,2024,State House,7,0.0,283.0,283.0
+Arizona,2024,State House,8,0.0,361.0,361.0
+Arizona,2024,State House,9,0.0,120.0,120.0
+Arizona,2024,State House,10,0.0,124.0,124.0
+Arizona,2024,State House,11,0.0,137.0,137.0
+Arizona,2024,State House,12,124.0,772.0,648.0
+Arizona,2024,State House,13,0.0,119.0,119.0
+Arizona,2024,State House,14,0.0,1780.0,1780.0
+Arizona,2024,State House,15,0.0,462.0,462.0
+Arizona,2024,State House,16,0.0,459.0,459.0
+Arizona,2024,State House,17,0.0,690.0,690.0
+Arizona,2024,State House,18,0.0,838.0,838.0
+Arizona,2024,State House,19,0.0,458.0,458.0
+Arizona,2024,State House,20,0.0,2519.0,2519.0
+Arizona,2024,State House,21,0.0,783.0,783.0
+Arizona,2024,State House,22,0.0,106.0,106.0
+Arizona,2024,State House,23,0.0,439.0,439.0
+Arizona,2024,State House,24,0.0,1769.0,1769.0
+Arizona,2024,State House,25,0.0,625.0,625.0
+Arizona,2024,State House,26,0.0,102.0,102.0
+Arizona,2024,State House,27,0.0,598.0,598.0
+Arizona,2024,State House,28,0.0,650.0,650.0
+Arizona,2024,State House,29,0.0,175.0,175.0
+Arizona,2024,State House,30,0.0,230.0,230.0
+Arizona,2024,State Senate,1,0.0,2.0,2.0
+Arizona,2024,State Senate,2,0.0,98.0,98.0
+Arizona,2024,State Senate,3,0.0,2289.0,2289.0
+Arizona,2024,State Senate,4,0.0,152.0,152.0
+Arizona,2024,State Senate,5,0.0,128.0,128.0
+Arizona,2024,State Senate,6,0.0,2229.0,2229.0
+Arizona,2024,State Senate,7,0.0,250.0,250.0
+Arizona,2024,State Senate,8,0.0,165.0,165.0
+Arizona,2024,State Senate,9,0.0,125.0,125.0
+Arizona,2024,State Senate,10,0.0,148.0,148.0
+Arizona,2024,State Senate,11,0.0,107.0,107.0
+Arizona,2024,State Senate,12,0.0,136.0,136.0
+Arizona,2024,State Senate,13,0.0,117.0,117.0
+Arizona,2024,State Senate,14,0.0,163.0,163.0
+Arizona,2024,State Senate,15,0.0,87.0,87.0
+Arizona,2024,State Senate,16,0.0,187.0,187.0
+Arizona,2024,State Senate,17,0.0,314.0,314.0
+Arizona,2024,State Senate,18,0.0,3566.0,3566.0
+Arizona,2024,State Senate,19,0.0,177.0,177.0
+Arizona,2024,State Senate,20,0.0,1949.0,1949.0
+Arizona,2024,State Senate,21,0.0,3171.0,3171.0
+Arizona,2024,State Senate,22,0.0,81.0,81.0
+Arizona,2024,State Senate,23,0.0,122.0,122.0
+Arizona,2024,State Senate,24,0.0,1375.0,1375.0
+Arizona,2024,State Senate,25,0.0,2633.0,2633.0
+Arizona,2024,State Senate,26,0.0,92.0,92.0
+Arizona,2024,State Senate,27,0.0,2663.0,2663.0
+Arizona,2024,State Senate,28,1112.0,3339.0,2227.0
+Arizona,2024,State Senate,29,0.0,141.0,141.0
+Arizona,2024,State Senate,30,0.0,235.0,235.0
+Arkansas,2006,State House,97,51.0,51.0,0.0
+Arkansas,2008,State House,14,54.0,54.0,0.0
+Arkansas,2008,State House,39,509.0,864.0,355.0
+Colorado,2010,State House,40,282.0,282.0,0.0
+Colorado,2010,State House,44,127.0,127.0,0.0
+Colorado,2010,State House,60,57.0,57.0,0.0
+Colorado,2010,State House,61,0.0,9298.0,9298.0
+Colorado,2012,State House,60,281.0,281.0,0.0
+Colorado,2014,State House,2,22.0,22.0,0.0
+Colorado,2014,State House,60,1236.0,1236.0,0.0
+Colorado,2016,State House,32,10.0,10.0,0.0
+Colorado,2016,State Senate,21,352.0,352.0,0.0
+Colorado,2020,State House,30,0.0,0.0,0.0
+Colorado,2020,State House,31,0.0,0.0,0.0
+Colorado,2020,State House,32,0.0,0.0,0.0
+Colorado,2020,State House,34,0.0,0.0,0.0
+Colorado,2020,State House,35,0.0,0.0,0.0
+Colorado,2020,State House,51,2390.0,2390.0,0.0
+Colorado,2020,State House,56,0.0,0.0,0.0
+Colorado,2020,State Senate,17,19.0,19.0,0.0
+Colorado,2020,State Senate,21,0.0,0.0,0.0
+Colorado,2020,State Senate,25,0.0,0.0,0.0
+Colorado,2022,State House,6,20.0,20.0,0.0
+Colorado,2022,State House,23,0.0,0.0,0.0
+Colorado,2022,State House,24,0.0,0.0,0.0
+Colorado,2022,State House,25,0.0,0.0,0.0
+Colorado,2022,State House,27,0.0,0.0,0.0
+Colorado,2022,State House,28,0.0,0.0,0.0
+Colorado,2022,State House,29,0.0,0.0,0.0
+Colorado,2022,State House,30,0.0,0.0,0.0
+Colorado,2022,State House,35,0.0,0.0,0.0
+Colorado,2022,State House,38,0.0,0.0,0.0
+Colorado,2022,State House,46,0.0,0.0,0.0
+Colorado,2022,State House,47,0.0,0.0,0.0
+Colorado,2022,State House,60,0.0,0.0,0.0
+Colorado,2022,State House,62,0.0,0.0,0.0
+Colorado,2022,State Senate,3,90.0,97.0,7.0
+Colorado,2022,State Senate,4,0.0,0.0,0.0
+Colorado,2022,State Senate,20,0.0,0.0,0.0
+Colorado,2022,State Senate,22,0.0,0.0,0.0
+Colorado,2022,State Senate,27,21.0,21.0,0.0
+Colorado,2022,State Senate,32,0.0,0.0,0.0
+Colorado,2024,State House,1,0.0,0.0,0.0
+Colorado,2024,State House,2,0.0,0.0,0.0
+Colorado,2024,State House,3,14.0,14.0,0.0
+Colorado,2024,State House,4,0.0,0.0,0.0
+Colorado,2024,State House,5,0.0,0.0,0.0
+Colorado,2024,State House,6,0.0,0.0,0.0
+Colorado,2024,State House,7,9.0,9.0,0.0
+Colorado,2024,State House,8,33.0,33.0,0.0
+Colorado,2024,State House,9,0.0,0.0,0.0
+Colorado,2024,State House,37,861.0,861.0,0.0
+Colorado,2024,State Senate,16,12.0,12.0,0.0
+Colorado,2024,State Senate,23,1731.0,1731.0,0.0
+Colorado,2024,State Senate,26,0.0,0.0,0.0
+Colorado,2024,State Senate,31,0.0,0.0,0.0
+Colorado,2024,State Senate,33,0.0,0.0,0.0
+Connecticut,2024,State House,5,12.0,12.0,0.0
+Connecticut,2024,State House,80,0.0,0.0,0.0
+Connecticut,2024,State House,89,0.0,0.0,0.0
+Connecticut,2024,State Senate,13,0.0,0.0,0.0
+Connecticut,2024,State Senate,22,0.0,0.0,0.0
+Delaware,2020,State House,17,334.0,334.0,0.0
+Delaware,2020,State House,20,1541.0,1541.0,0.0
+Delaware,2020,State House,27,7.0,7.0,0.0
+Delaware,2022,State House,22,290.0,290.0,0.0
+Delaware,2024,State Senate,16,181.0,181.0,0.0
+Florida,2006,State House,5,119.0,348.0,229.0
+Florida,2006,State House,6,1.0,1.0,0.0
+Florida,2006,State House,15,24.0,24.0,0.0
+Florida,2006,State House,32,36.0,36.0,0.0
+Florida,2006,State House,35,41.0,41.0,0.0
+Florida,2006,State House,39,20.0,20.0,0.0
+Florida,2006,State House,71,12.0,12.0,0.0
+Florida,2006,State House,86,8.0,8.0,0.0
+Florida,2006,State House,93,1.0,1.0,0.0
+Florida,2006,State House,99,4.0,4.0,0.0
+Florida,2006,State House,102,9.0,597.0,588.0
+Florida,2006,State House,104,0.0,167.0,167.0
+Florida,2006,State House,109,3.0,131.0,128.0
+Florida,2006,State House,110,3.0,289.0,286.0
+Florida,2006,State House,111,10.0,549.0,539.0
+Florida,2006,State House,112,26.0,332.0,306.0
+Florida,2006,State House,113,2.0,486.0,484.0
+Florida,2006,State House,119,1.0,534.0,533.0
+Florida,2006,State House,120,1.0,6.0,5.0
+Florida,2006,State Senate,8,344.0,344.0,0.0
+Florida,2006,State Senate,10,10.0,10.0,0.0
+Florida,2006,State Senate,18,24.0,24.0,0.0
+Florida,2006,State Senate,30,2.0,2.0,0.0
+Florida,2006,State Senate,32,40.0,40.0,0.0
+Florida,2006,State Senate,36,30.0,2186.0,2156.0
+Florida,2006,State Senate,38,0.0,242.0,242.0
+Florida,2008,State House,1,108.0,108.0,0.0
+Florida,2008,State House,12,50.0,50.0,0.0
+Florida,2008,State House,17,16.0,16.0,0.0
+Florida,2008,State House,31,323.0,323.0,0.0
+Florida,2008,State House,42,180.0,180.0,0.0
+Florida,2008,State House,47,117.0,117.0,0.0
+Florida,2008,State House,55,526.0,526.0,0.0
+Florida,2008,State House,64,511.0,511.0,0.0
+Florida,2008,State House,75,186.0,186.0,0.0
+Florida,2008,State House,79,4.0,4.0,0.0
+Florida,2008,State House,93,54.0,54.0,0.0
+Florida,2008,State House,95,21.0,21.0,0.0
+Florida,2008,State House,99,35.0,35.0,0.0
+Florida,2008,State House,102,4.0,1133.0,1129.0
+Florida,2008,State House,106,6.0,1120.0,1114.0
+Florida,2008,State House,112,23.0,117.0,94.0
+Florida,2008,State House,117,21.0,1687.0,1666.0
+Florida,2008,State Senate,29,17.0,17.0,0.0
+Florida,2008,State Senate,31,10.0,10.0,0.0
+Florida,2010,State House,2,99.0,99.0,0.0
+Florida,2010,State House,17,138.0,138.0,0.0
+Florida,2010,State House,28,114.0,114.0,0.0
+Florida,2010,State House,36,11.0,11.0,0.0
+Florida,2010,State House,55,42.0,42.0,0.0
+Florida,2010,State House,56,5.0,5.0,0.0
+Florida,2010,State House,66,37.0,37.0,0.0
+Florida,2010,State House,79,1.0,1.0,0.0
+Florida,2010,State House,80,218.0,218.0,0.0
+Florida,2010,State House,88,1276.0,1276.0,0.0
+Florida,2010,State House,92,27.0,27.0,0.0
+Florida,2010,State House,94,17.0,17.0,0.0
+Florida,2010,State House,102,1.0,860.0,859.0
+Florida,2010,State House,116,463.0,1778.0,1315.0
+Florida,2010,State Senate,2,310.0,310.0,0.0
+Florida,2010,State Senate,6,10.0,10.0,0.0
+Florida,2010,State Senate,8,110.0,110.0,0.0
+Florida,2010,State Senate,10,661.0,661.0,0.0
+Florida,2010,State Senate,12,712.0,712.0,0.0
+Florida,2010,State Senate,36,37.0,5157.0,5120.0
+Florida,2010,State Senate,40,20.0,2302.0,2282.0
+Florida,2012,State House,3,100.0,1733.0,1633.0
+Florida,2012,State House,5,2.0,94.0,92.0
+Florida,2012,State House,11,8.0,127.0,119.0
+Florida,2012,State House,20,504.0,2329.0,1825.0
+Florida,2012,State House,36,52.0,1607.0,1555.0
+Florida,2012,State House,45,7.0,83.0,76.0
+Florida,2012,State House,82,212.0,1135.0,923.0
+Florida,2012,State House,83,326.0,2497.0,2171.0
+Florida,2012,State House,102,1.0,462.0,461.0
+Florida,2012,State House,103,12.0,1409.0,1397.0
+Florida,2012,State House,105,41.0,1604.0,1563.0
+Florida,2012,State House,107,0.0,776.0,776.0
+Florida,2012,State House,110,14.0,1617.0,1603.0
+Florida,2012,State House,111,7.0,1407.0,1400.0
+Florida,2012,State House,116,11.0,2221.0,2210.0
+Florida,2012,State House,117,0.0,704.0,704.0
+Florida,2012,State House,118,26.0,2374.0,2348.0
+Florida,2012,State House,119,17.0,2098.0,2081.0
+Florida,2012,State Senate,2,234.0,6976.0,6742.0
+Florida,2012,State Senate,4,0.0,311.0,311.0
+Florida,2012,State Senate,10,5.0,34.0,29.0
+Florida,2012,State Senate,22,481.0,11320.0,10839.0
+Florida,2012,State Senate,24,3.0,311.0,308.0
+Florida,2012,State Senate,27,105.0,105.0,0.0
+Florida,2012,State Senate,33,2.0,2.0,0.0
+Florida,2016,State House,4,70.0,2077.0,2007.0
+Florida,2016,State House,5,0.0,29.0,29.0
+Florida,2016,State House,6,127.0,2310.0,2183.0
+Florida,2016,State House,8,51.0,965.0,914.0
+Florida,2016,State House,11,46.0,1686.0,1640.0
+Florida,2016,State House,12,59.0,2454.0,2395.0
+Florida,2016,State House,15,105.0,3113.0,3008.0
+Florida,2016,State House,16,69.0,2679.0,2610.0
+Florida,2016,State House,19,0.0,137.0,137.0
+Florida,2016,State House,21,3.0,185.0,182.0
+Florida,2016,State House,43,30.0,1321.0,1291.0
+Florida,2016,State House,46,12.0,605.0,593.0
+Florida,2016,State House,54,43.0,2229.0,2186.0
+Florida,2016,State House,80,7.0,1671.0,1664.0
+Florida,2016,State House,91,17.0,17.0,0.0
+Florida,2016,State House,106,14.0,1403.0,1389.0
+Florida,2022,State House,3,203.0,2173.0,1970.0
+Florida,2022,State House,15,733.0,4752.0,4019.0
+Florida,2022,State House,16,190.0,4194.0,4004.0
+Florida,2022,State House,30,125.0,3591.0,3466.0
+Florida,2022,State Senate,5,0.0,450.0,450.0
+Florida,2022,State Senate,33,1693.0,7241.0,5548.0
+Florida,2024,State House,13,149.0,3215.0,3066.0
+Florida,2024,State House,14,183.0,2993.0,2810.0
+Florida,2024,State House,55,60.0,199.0,139.0
+Florida,2024,State House,80,67.0,168.0,101.0
+Florida,2024,State Senate,5,703.0,10568.0,9865.0
+Georgia,2006,State House,57,0.0,32.0,32.0
+Georgia,2006,State House,58,0.0,50.0,50.0
+Georgia,2006,State House,60,0.0,2.0,2.0
+Georgia,2006,State House,66,0.0,88.0,88.0
+Georgia,2006,State House,72,0.0,8.0,8.0
+Georgia,2006,State House,73,0.0,22.0,22.0
+Georgia,2006,State House,74,0.0,113.0,113.0
+Georgia,2006,State House,77,0.0,21.0,21.0
+Georgia,2006,State House,79,0.0,5.0,5.0
+Georgia,2006,State House,80,0.0,10.0,10.0
+Georgia,2006,State House,81,0.0,6.0,6.0
+Georgia,2006,State House,82,0.0,4.0,4.0
+Georgia,2006,State House,83,0.0,172.0,172.0
+Georgia,2006,State House,84,0.0,71.0,71.0
+Georgia,2006,State House,85,0.0,60.0,60.0
+Georgia,2006,State House,86,0.0,29.0,29.0
+Georgia,2006,State House,87,0.0,40.0,40.0
+Georgia,2006,State House,88,0.0,58.0,58.0
+Georgia,2006,State House,89,0.0,16.0,16.0
+Georgia,2006,State House,90,0.0,15.0,15.0
+Georgia,2006,State House,91,0.0,12.0,12.0
+Georgia,2006,State House,92,0.0,12.0,12.0
+Georgia,2006,State House,93,0.0,14.0,14.0
+Georgia,2006,State House,94,0.0,8.0,8.0
+Georgia,2006,State House,159,0.0,70.0,70.0
+Georgia,2006,State House,160,0.0,41.0,41.0
+Georgia,2006,State House,161,0.0,66.0,66.0
+Georgia,2006,State House,162,0.0,73.0,73.0
+Georgia,2006,State House,163,0.0,147.0,147.0
+Georgia,2006,State House,164,0.0,67.0,67.0
+Georgia,2006,State Senate,1,0.0,106.0,106.0
+Georgia,2006,State Senate,2,0.0,325.0,325.0
+Georgia,2006,State Senate,5,0.0,5.0,5.0
+Georgia,2006,State Senate,10,0.0,66.0,66.0
+Georgia,2006,State Senate,16,0.0,176.0,176.0
+Georgia,2006,State Senate,34,0.0,231.0,231.0
+Georgia,2006,State Senate,40,0.0,16.0,16.0
+Georgia,2006,State Senate,41,0.0,13.0,13.0
+Georgia,2006,State Senate,42,0.0,30.0,30.0
+Georgia,2006,State Senate,43,0.0,12.0,12.0
+Georgia,2006,State Senate,55,0.0,108.0,108.0
+Georgia,2012,State House,79,0.0,339.0,339.0
+Georgia,2012,State House,80,0.0,336.0,336.0
+Georgia,2012,State House,81,0.0,26.0,26.0
+Georgia,2012,State House,82,0.0,228.0,228.0
+Georgia,2012,State House,83,0.0,144.0,144.0
+Georgia,2012,State House,84,0.0,121.0,121.0
+Georgia,2012,State House,85,0.0,112.0,112.0
+Georgia,2012,State House,86,0.0,14.0,14.0
+Georgia,2012,State House,87,0.0,122.0,122.0
+Georgia,2012,State House,88,0.0,109.0,109.0
+Georgia,2012,State House,89,0.0,129.0,129.0
+Georgia,2012,State House,90,0.0,29.0,29.0
+Georgia,2012,State House,91,0.0,15.0,15.0
+Georgia,2012,State House,92,0.0,16.0,16.0
+Georgia,2012,State House,93,0.0,4.0,4.0
+Georgia,2012,State House,94,0.0,15.0,15.0
+Georgia,2012,State House,161,0.0,119.0,119.0
+Georgia,2012,State House,162,0.0,95.0,95.0
+Georgia,2012,State House,163,0.0,137.0,137.0
+Georgia,2012,State House,164,0.0,6.0,6.0
+Georgia,2012,State House,165,0.0,148.0,148.0
+Georgia,2012,State House,166,0.0,183.0,183.0
+Georgia,2012,State Senate,1,0.0,372.0,372.0
+Georgia,2012,State Senate,2,0.0,493.0,493.0
+Georgia,2012,State Senate,10,0.0,63.0,63.0
+Georgia,2012,State Senate,40,0.0,995.0,995.0
+Georgia,2012,State Senate,41,0.0,289.0,289.0
+Georgia,2012,State Senate,42,0.0,78.0,78.0
+Georgia,2012,State Senate,43,0.0,47.0,47.0
+Georgia,2012,State Senate,44,0.0,69.0,69.0
+Georgia,2012,State Senate,55,0.0,70.0,70.0
+Georgia,2014,State House,79,0.0,352.0,352.0
+Georgia,2014,State House,80,0.0,290.0,290.0
+Georgia,2014,State House,81,0.0,3.0,3.0
+Georgia,2014,State House,82,0.0,253.0,253.0
+Georgia,2014,State House,83,0.0,17.0,17.0
+Georgia,2014,State House,84,0.0,130.0,130.0
+Georgia,2014,State House,85,0.0,133.0,133.0
+Georgia,2014,State House,86,0.0,151.0,151.0
+Georgia,2014,State House,87,0.0,173.0,173.0
+Georgia,2014,State House,88,0.0,152.0,152.0
+Georgia,2014,State House,89,0.0,127.0,127.0
+Georgia,2014,State House,90,0.0,32.0,32.0
+Georgia,2014,State House,91,0.0,19.0,19.0
+Georgia,2014,State House,92,0.0,6.0,6.0
+Georgia,2014,State House,93,0.0,21.0,21.0
+Georgia,2014,State House,94,0.0,3.0,3.0
+Georgia,2014,State House,117,0.0,240.0,240.0
+Georgia,2014,State House,118,0.0,126.0,126.0
+Georgia,2014,State House,119,0.0,252.0,252.0
+Georgia,2014,State House,161,0.0,112.0,112.0
+Georgia,2014,State House,162,0.0,116.0,116.0
+Georgia,2014,State House,163,0.0,154.0,154.0
+Georgia,2014,State House,164,0.0,125.0,125.0
+Georgia,2014,State House,165,0.0,202.0,202.0
+Georgia,2014,State House,166,0.0,176.0,176.0
+Georgia,2014,State Senate,1,0.0,418.0,418.0
+Georgia,2014,State Senate,2,0.0,583.0,583.0
+Georgia,2014,State Senate,10,0.0,63.0,63.0
+Georgia,2014,State Senate,40,0.0,34.0,34.0
+Georgia,2014,State Senate,41,0.0,364.0,364.0
+Georgia,2014,State Senate,42,0.0,49.0,49.0
+Georgia,2014,State Senate,43,0.0,53.0,53.0
+Georgia,2014,State Senate,44,0.0,53.0,53.0
+Georgia,2014,State Senate,46,0.0,712.0,712.0
+Georgia,2014,State Senate,47,0.0,372.0,372.0
+Georgia,2014,State Senate,55,0.0,73.0,73.0
+Georgia,2016,State House,79,0.0,781.0,781.0
+Georgia,2016,State House,80,0.0,21.0,21.0
+Georgia,2016,State House,81,0.0,14.0,14.0
+Georgia,2016,State House,82,0.0,343.0,343.0
+Georgia,2016,State House,83,0.0,189.0,189.0
+Georgia,2016,State House,84,0.0,150.0,150.0
+Georgia,2016,State House,85,0.0,130.0,130.0
+Georgia,2016,State House,86,0.0,166.0,166.0
+Georgia,2016,State House,87,0.0,157.0,157.0
+Georgia,2016,State House,88,0.0,168.0,168.0
+Georgia,2016,State House,89,0.0,149.0,149.0
+Georgia,2016,State House,90,0.0,36.0,36.0
+Georgia,2016,State House,91,0.0,25.0,25.0
+Georgia,2016,State House,92,0.0,20.0,20.0
+Georgia,2016,State House,93,0.0,26.0,26.0
+Georgia,2016,State House,94,0.0,32.0,32.0
+Georgia,2016,State House,117,0.0,438.0,438.0
+Georgia,2016,State House,118,0.0,211.0,211.0
+Georgia,2016,State House,119,0.0,523.0,523.0
+Georgia,2016,State House,161,0.0,197.0,197.0
+Georgia,2016,State House,162,0.0,142.0,142.0
+Georgia,2016,State House,163,0.0,193.0,193.0
+Georgia,2016,State House,164,0.0,204.0,204.0
+Georgia,2016,State House,165,0.0,214.0,214.0
+Georgia,2016,State House,166,0.0,228.0,228.0
+Georgia,2016,State Senate,1,0.0,560.0,560.0
+Georgia,2016,State Senate,2,0.0,671.0,671.0
+Georgia,2016,State Senate,10,0.0,97.0,97.0
+Georgia,2016,State Senate,40,0.0,86.0,86.0
+Georgia,2016,State Senate,41,0.0,389.0,389.0
+Georgia,2016,State Senate,42,0.0,100.0,100.0
+Georgia,2016,State Senate,43,0.0,19.0,19.0
+Georgia,2016,State Senate,44,0.0,83.0,83.0
+Georgia,2016,State Senate,46,0.0,1438.0,1438.0
+Georgia,2016,State Senate,47,0.0,659.0,659.0
+Georgia,2016,State Senate,55,0.0,21.0,21.0
+Georgia,2018,State House,79,0.0,10.0,10.0
+Georgia,2018,State House,80,0.0,7.0,7.0
+Georgia,2018,State House,81,0.0,2.0,2.0
+Georgia,2018,State House,82,0.0,343.0,343.0
+Georgia,2018,State House,83,0.0,197.0,197.0
+Georgia,2018,State House,84,0.0,136.0,136.0
+Georgia,2018,State House,85,0.0,148.0,148.0
+Georgia,2018,State House,86,0.0,194.0,194.0
+Georgia,2018,State House,87,0.0,179.0,179.0
+Georgia,2018,State House,88,0.0,226.0,226.0
+Georgia,2018,State House,89,0.0,146.0,146.0
+Georgia,2018,State House,90,0.0,13.0,13.0
+Georgia,2018,State House,91,0.0,62.0,62.0
+Georgia,2018,State House,92,0.0,6.0,6.0
+Georgia,2018,State House,93,0.0,22.0,22.0
+Georgia,2018,State House,94,0.0,44.0,44.0
+Georgia,2018,State House,117,0.0,10.0,10.0
+Georgia,2018,State House,118,0.0,262.0,262.0
+Georgia,2018,State House,119,0.0,10.0,10.0
+Georgia,2018,State House,161,0.0,8.0,8.0
+Georgia,2018,State House,162,0.0,231.0,231.0
+Georgia,2018,State House,163,0.0,246.0,246.0
+Georgia,2018,State House,164,0.0,6.0,6.0
+Georgia,2018,State House,165,0.0,326.0,326.0
+Georgia,2018,State House,166,0.0,616.0,616.0
+Georgia,2018,State Senate,1,0.0,24.0,24.0
+Georgia,2018,State Senate,2,0.0,1013.0,1013.0
+Georgia,2018,State Senate,10,0.0,103.0,103.0
+Georgia,2018,State Senate,40,0.0,30.0,30.0
+Georgia,2018,State Senate,41,0.0,476.0,476.0
+Georgia,2018,State Senate,42,0.0,1059.0,1059.0
+Georgia,2018,State Senate,43,0.0,52.0,52.0
+Georgia,2018,State Senate,44,0.0,77.0,77.0
+Georgia,2018,State Senate,46,0.0,25.0,25.0
+Georgia,2018,State Senate,47,0.0,14.0,14.0
+Georgia,2018,State Senate,55,0.0,13.0,13.0
+Georgia,2020,State House,22,0.0,1.0,1.0
+Georgia,2020,State House,25,0.0,1.0,1.0
+Georgia,2020,State House,34,0.0,27.0,27.0
+Georgia,2020,State House,35,0.0,41.0,41.0
+Georgia,2020,State House,36,0.0,38.0,38.0
+Georgia,2020,State House,37,0.0,34.0,34.0
+Georgia,2020,State House,38,0.0,712.0,712.0
+Georgia,2020,State House,39,0.0,35.0,35.0
+Georgia,2020,State House,40,0.0,43.0,43.0
+Georgia,2020,State House,41,0.0,22.0,22.0
+Georgia,2020,State House,42,0.0,540.0,540.0
+Georgia,2020,State House,43,0.0,44.0,44.0
+Georgia,2020,State House,44,0.0,34.0,34.0
+Georgia,2020,State House,45,0.0,40.0,40.0
+Georgia,2020,State House,46,0.0,26.0,26.0
+Georgia,2020,State House,47,0.0,29.0,29.0
+Georgia,2020,State House,48,0.0,35.0,35.0
+Georgia,2020,State House,49,0.0,27.0,27.0
+Georgia,2020,State House,50,0.0,37.0,37.0
+Georgia,2020,State House,51,0.0,30.0,30.0
+Georgia,2020,State House,52,0.0,23.0,23.0
+Georgia,2020,State House,53,0.0,454.0,454.0
+Georgia,2020,State House,54,0.0,32.0,32.0
+Georgia,2020,State House,55,0.0,305.0,305.0
+Georgia,2020,State House,56,0.0,203.0,203.0
+Georgia,2020,State House,57,0.0,387.0,387.0
+Georgia,2020,State House,58,0.0,252.0,252.0
+Georgia,2020,State House,59,0.0,235.0,235.0
+Georgia,2020,State House,60,0.0,81.0,81.0
+Georgia,2020,State House,61,0.0,140.0,140.0
+Georgia,2020,State House,62,0.0,118.0,118.0
+Georgia,2020,State House,63,0.0,11.0,11.0
+Georgia,2020,State House,64,0.0,63.0,63.0
+Georgia,2020,State House,65,0.0,209.0,209.0
+Georgia,2020,State House,79,0.0,11.0,11.0
+Georgia,2020,State House,80,0.0,14.0,14.0
+Georgia,2020,State House,81,0.0,343.0,343.0
+Georgia,2020,State House,82,0.0,292.0,292.0
+Georgia,2020,State House,83,0.0,172.0,172.0
+Georgia,2020,State House,84,0.0,128.0,128.0
+Georgia,2020,State House,85,0.0,177.0,177.0
+Georgia,2020,State House,86,0.0,207.0,207.0
+Georgia,2020,State House,87,0.0,198.0,198.0
+Georgia,2020,State House,88,0.0,184.0,184.0
+Georgia,2020,State House,89,0.0,140.0,140.0
+Georgia,2020,State House,90,0.0,80.0,80.0
+Georgia,2020,State House,91,0.0,29.0,29.0
+Georgia,2020,State House,92,0.0,19.0,19.0
+Georgia,2020,State House,93,0.0,6.0,6.0
+Georgia,2020,State House,94,0.0,39.0,39.0
+Georgia,2020,State House,95,0.0,1.0,1.0
+Georgia,2020,State Senate,6,0.0,150.0,150.0
+Georgia,2020,State Senate,10,0.0,179.0,179.0
+Georgia,2020,State Senate,14,0.0,11.0,11.0
+Georgia,2020,State Senate,21,0.0,1876.0,1876.0
+Georgia,2020,State Senate,28,0.0,101.0,101.0
+Georgia,2020,State Senate,32,0.0,121.0,121.0
+Georgia,2020,State Senate,33,0.0,2832.0,2832.0
+Georgia,2020,State Senate,35,0.0,341.0,341.0
+Georgia,2020,State Senate,36,0.0,1035.0,1035.0
+Georgia,2020,State Senate,37,0.0,122.0,122.0
+Georgia,2020,State Senate,38,0.0,1798.0,1798.0
+Georgia,2020,State Senate,40,0.0,52.0,52.0
+Georgia,2020,State Senate,41,0.0,46.0,46.0
+Georgia,2020,State Senate,42,0.0,1188.0,1188.0
+Georgia,2020,State Senate,43,0.0,18.0,18.0
+Georgia,2020,State Senate,44,0.0,31.0,31.0
+Georgia,2020,State Senate,48,0.0,33.0,33.0
+Georgia,2020,State Senate,55,0.0,171.0,171.0
+Georgia,2020,State Senate,56,0.0,94.0,94.0
+Georgia,2022,State House,22,0.0,11.0,11.0
+Georgia,2022,State House,34,0.0,22.0,22.0
+Georgia,2022,State House,35,0.0,5.0,5.0
+Georgia,2022,State House,36,0.0,32.0,32.0
+Georgia,2022,State House,37,0.0,18.0,18.0
+Georgia,2022,State House,38,0.0,577.0,577.0
+Georgia,2022,State House,39,0.0,30.0,30.0
+Georgia,2022,State House,40,0.0,24.0,24.0
+Georgia,2022,State House,41,0.0,20.0,20.0
+Georgia,2022,State House,42,0.0,636.0,636.0
+Georgia,2022,State House,43,0.0,14.0,14.0
+Georgia,2022,State House,44,0.0,23.0,23.0
+Georgia,2022,State House,45,0.0,17.0,17.0
+Georgia,2022,State House,46,0.0,12.0,12.0
+Georgia,2022,State House,106,1.0,1.0,0.0
+Georgia,2022,State House,121,0.0,4.0,4.0
+Georgia,2022,State House,122,0.0,364.0,364.0
+Georgia,2022,State House,124,0.0,1.0,1.0
+Georgia,2022,State House,145,19.0,19.0,0.0
+Georgia,2022,State House,152,42.0,42.0,0.0
+Georgia,2022,State Senate,6,0.0,22.0,22.0
+Georgia,2022,State Senate,32,0.0,30.0,30.0
+Georgia,2022,State Senate,33,0.0,1785.0,1785.0
+Georgia,2022,State Senate,37,0.0,75.0,75.0
+Georgia,2022,State Senate,38,0.0,1407.0,1407.0
+Georgia,2022,State Senate,46,0.0,6.0,6.0
+Georgia,2022,State Senate,47,0.0,16.0,16.0
+Georgia,2022,State Senate,56,0.0,24.0,24.0
+Georgia,2024,State House,8,0.0,8.0,8.0
+Georgia,2024,State House,9,0.0,17.0,17.0
+Georgia,2024,State House,19,0.0,7.0,7.0
+Georgia,2024,State House,22,0.0,24.0,24.0
+Georgia,2024,State House,25,0.0,4.0,4.0
+Georgia,2024,State House,30,0.0,7.0,7.0
+Georgia,2024,State House,34,0.0,36.0,36.0
+Georgia,2024,State House,35,0.0,42.0,42.0
+Georgia,2024,State House,36,0.0,1729.0,1729.0
+Georgia,2024,State House,37,0.0,31.0,31.0
+Georgia,2024,State House,38,0.0,606.0,606.0
+Georgia,2024,State House,39,0.0,442.0,442.0
+Georgia,2024,State House,40,0.0,13.0,13.0
+Georgia,2024,State House,41,0.0,29.0,29.0
+Georgia,2024,State House,42,0.0,52.0,52.0
+Georgia,2024,State House,43,0.0,776.0,776.0
+Georgia,2024,State House,44,0.0,32.0,32.0
+Georgia,2024,State House,45,0.0,32.0,32.0
+Georgia,2024,State House,46,0.0,38.0,38.0
+Georgia,2024,State House,47,0.0,43.0,43.0
+Georgia,2024,State House,48,0.0,45.0,45.0
+Georgia,2024,State House,49,0.0,47.0,47.0
+Georgia,2024,State House,50,0.0,26.0,26.0
+Georgia,2024,State House,51,0.0,42.0,42.0
+Georgia,2024,State House,52,0.0,14.0,14.0
+Georgia,2024,State House,53,0.0,24.0,24.0
+Georgia,2024,State House,54,0.0,28.0,28.0
+Georgia,2024,State House,55,0.0,44.0,44.0
+Georgia,2024,State House,56,0.0,37.0,37.0
+Georgia,2024,State House,57,0.0,27.0,27.0
+Georgia,2024,State House,58,0.0,278.0,278.0
+Georgia,2024,State House,59,0.0,30.0,30.0
+Georgia,2024,State House,60,0.0,29.0,29.0
+Georgia,2024,State House,61,0.0,620.0,620.0
+Georgia,2024,State House,62,0.0,209.0,209.0
+Georgia,2024,State House,63,0.0,187.0,187.0
+Georgia,2024,State House,64,0.0,42.0,42.0
+Georgia,2024,State House,65,0.0,219.0,219.0
+Georgia,2024,State House,66,0.0,485.0,485.0
+Georgia,2024,State House,67,0.0,26.0,26.0
+Georgia,2024,State House,68,0.0,1149.0,1149.0
+Georgia,2024,State House,69,0.0,808.0,808.0
+Georgia,2024,State House,73,0.0,9.0,9.0
+Georgia,2024,State House,82,0.0,15.0,15.0
+Georgia,2024,State House,88,0.0,4.0,4.0
+Georgia,2024,State House,93,0.0,352.0,352.0
+Georgia,2024,State House,94,0.0,579.0,579.0
+Georgia,2024,State House,95,0.0,397.0,397.0
+Georgia,2024,State House,96,0.0,503.0,503.0
+Georgia,2024,State House,97,0.0,31.0,31.0
+Georgia,2024,State House,98,0.0,273.0,273.0
+Georgia,2024,State House,99,0.0,34.0,34.0
+Georgia,2024,State House,100,0.0,20.0,20.0
+Georgia,2024,State House,102,0.0,56.0,56.0
+Georgia,2024,State House,103,0.0,34.0,34.0
+Georgia,2024,State House,104,0.0,831.0,831.0
+Georgia,2024,State House,105,0.0,1.0,1.0
+Georgia,2024,State House,106,0.0,770.0,770.0
+Georgia,2024,State House,107,0.0,41.0,41.0
+Georgia,2024,State House,108,0.0,51.0,51.0
+Georgia,2024,State House,109,0.0,313.0,313.0
+Georgia,2024,State House,110,0.0,46.0,46.0
+Georgia,2024,State House,111,0.0,48.0,48.0
+Georgia,2024,State House,112,0.0,921.0,921.0
+Georgia,2024,State House,114,0.0,88.0,88.0
+Georgia,2024,State House,120,0.0,12.0,12.0
+Georgia,2024,State House,122,0.0,452.0,452.0
+Georgia,2024,State House,124,0.0,6.0,6.0
+Georgia,2024,State House,139,0.0,40.0,40.0
+Georgia,2024,State House,161,0.0,648.0,648.0
+Georgia,2024,State House,162,0.0,23.0,23.0
+Georgia,2024,State House,163,0.0,413.0,413.0
+Georgia,2024,State House,164,0.0,664.0,664.0
+Georgia,2024,State House,165,0.0,376.0,376.0
+Georgia,2024,State House,166,0.0,22.0,22.0
+Georgia,2024,State Senate,1,0.0,1257.0,1257.0
+Georgia,2024,State Senate,2,0.0,1473.0,1473.0
+Georgia,2024,State Senate,4,0.0,437.0,437.0
+Georgia,2024,State Senate,5,0.0,106.0,106.0
+Georgia,2024,State Senate,7,0.0,125.0,125.0
+Georgia,2024,State Senate,9,0.0,119.0,119.0
+Georgia,2024,State Senate,14,0.0,3258.0,3258.0
+Georgia,2024,State Senate,16,0.0,38.0,38.0
+Georgia,2024,State Senate,21,0.0,78.0,78.0
+Georgia,2024,State Senate,28,0.0,1711.0,1711.0
+Georgia,2024,State Senate,30,0.0,24.0,24.0
+Georgia,2024,State Senate,32,0.0,2536.0,2536.0
+Georgia,2024,State Senate,33,0.0,2261.0,2261.0
+Georgia,2024,State Senate,34,0.0,17.0,17.0
+Georgia,2024,State Senate,35,0.0,1752.0,1752.0
+Georgia,2024,State Senate,36,0.0,920.0,920.0
+Georgia,2024,State Senate,37,0.0,147.0,147.0
+Georgia,2024,State Senate,38,0.0,1746.0,1746.0
+Georgia,2024,State Senate,39,0.0,960.0,960.0
+Georgia,2024,State Senate,40,0.0,12.0,12.0
+Georgia,2024,State Senate,42,0.0,21.0,21.0
+Georgia,2024,State Senate,43,0.0,590.0,590.0
+Georgia,2024,State Senate,45,0.0,3840.0,3840.0
+Georgia,2024,State Senate,46,0.0,59.0,59.0
+Georgia,2024,State Senate,47,0.0,37.0,37.0
+Georgia,2024,State Senate,48,0.0,127.0,127.0
+Georgia,2024,State Senate,50,0.0,1.0,1.0
+Georgia,2024,State Senate,51,0.0,42.0,42.0
+Georgia,2024,State Senate,55,0.0,70.0,70.0
+Georgia,2024,State Senate,56,0.0,65.0,65.0
+Idaho,2024,State House,6,3.0,101.0,98.0
+Idaho,2024,State House,9,11.0,57.0,46.0
+Idaho,2024,State House,14,5.0,98.0,93.0
+Idaho,2024,State Senate,28,66.0,116.0,50.0
+Illinois,2006,State House,4,28.0,28.0,0.0
+Illinois,2006,State House,37,0.0,82.0,82.0
+Illinois,2006,State House,48,0.0,53.0,53.0
+Illinois,2006,State House,60,4.0,4.0,0.0
+Illinois,2006,State House,63,6.0,6.0,0.0
+Illinois,2006,State House,75,0.0,11.0,11.0
+Illinois,2006,State House,79,0.0,10.0,10.0
+Illinois,2006,State House,80,0.0,7.0,7.0
+Illinois,2006,State House,81,2.0,635.0,633.0
+Illinois,2006,State House,82,0.0,0.0,0.0
+Illinois,2006,State House,84,0.0,672.0,672.0
+Illinois,2006,State House,85,0.0,37.0,37.0
+Illinois,2006,State House,86,0.0,310.0,310.0
+Illinois,2006,State House,96,0.0,162.0,162.0
+Illinois,2006,State House,100,9.0,9.0,0.0
+Illinois,2006,State Senate,19,0.0,4.0,4.0
+Illinois,2006,State Senate,24,0.0,60.0,60.0
+Illinois,2006,State Senate,40,0.0,16.0,16.0
+Illinois,2006,State Senate,42,0.0,41.0,41.0
+Illinois,2006,State Senate,43,0.0,37.0,37.0
+Illinois,2006,State Senate,48,0.0,164.0,164.0
+Illinois,2006,State Senate,57,12.0,12.0,0.0
+Illinois,2008,State House,32,36.0,36.0,0.0
+Illinois,2008,State Senate,18,58.0,58.0,0.0
+Illinois,2008,State Senate,23,58.0,58.0,0.0
+Illinois,2010,State House,18,114.0,114.0,0.0
+Illinois,2010,State House,30,151.0,151.0,0.0
+Illinois,2010,State House,36,8.0,8.0,0.0
+Illinois,2010,State House,60,643.0,643.0,0.0
+Illinois,2010,State House,64,14.0,14.0,0.0
+Illinois,2010,State House,69,12.0,12.0,0.0
+Illinois,2010,State House,81,7.0,133.0,126.0
+Illinois,2012,State House,2,10.0,429.0,419.0
+Illinois,2012,State House,6,0.0,273.0,273.0
+Illinois,2012,State House,8,10.0,357.0,347.0
+Illinois,2012,State House,12,17.0,843.0,826.0
+Illinois,2012,State House,14,18.0,443.0,425.0
+Illinois,2012,State House,15,22.0,664.0,642.0
+Illinois,2012,State House,25,4.0,281.0,277.0
+Illinois,2012,State House,34,129.0,589.0,460.0
+Illinois,2012,State House,35,0.0,92.0,92.0
+Illinois,2012,State House,43,2.0,101.0,99.0
+Illinois,2012,State House,63,296.0,0.0,0.0
+Illinois,2012,State House,78,39.0,399.0,360.0
+Illinois,2012,State House,96,34.0,0.0,0.0
+Illinois,2012,State Senate,1,8.0,622.0,614.0
+Illinois,2012,State Senate,2,6.0,771.0,765.0
+Illinois,2012,State Senate,5,19.0,980.0,961.0
+Illinois,2012,State Senate,6,79.0,2194.0,2115.0
+Illinois,2012,State Senate,7,13.0,949.0,936.0
+Illinois,2012,State Senate,8,172.0,1389.0,1217.0
+Illinois,2012,State Senate,17,28.0,907.0,879.0
+Illinois,2012,State Senate,20,73.0,931.0,858.0
+Illinois,2012,State Senate,27,0.0,116.0,116.0
+Illinois,2012,State Senate,49,1.0,92.0,91.0
+Illinois,2016,State Senate,10,0.0,2070.0,2070.0
+Illinois,2016,State Senate,47,112.0,820.0,708.0
+Illinois,2020,State House,22,0.0,877.0,877.0
+Illinois,2020,State House,26,0.0,282.0,282.0
+Illinois,2020,State House,28,0.0,706.0,706.0
+Illinois,2020,State House,39,0.0,337.0,337.0
+Illinois,2020,State House,44,0.0,310.0,310.0
+Illinois,2020,State House,75,1.0,412.0,411.0
+Illinois,2020,State Senate,37,273.0,1016.0,743.0
+Illinois,2022,State House,5,0.0,231.0,231.0
+Illinois,2022,State House,10,0.0,339.0,339.0
+Illinois,2022,State House,11,0.0,33.0,33.0
+Illinois,2022,State House,19,0.0,48.0,48.0
+Illinois,2022,State House,28,0.0,37.0,37.0
+Illinois,2022,State House,33,0.0,31.0,31.0
+Illinois,2022,State House,59,0.0,3.0,3.0
+Illinois,2022,State House,98,0.0,53.0,53.0
+Illinois,2024,State House,27,0.0,0.0,0.0
+Illinois,2024,State House,29,17.0,985.0,968.0
+Illinois,2024,State House,34,0.0,0.0,0.0
+Illinois,2024,State House,37,0.0,0.0,0.0
+Illinois,2024,State House,38,0.0,0.0,0.0
+Illinois,2024,State House,39,2.0,2.0,0.0
+Illinois,2024,State House,41,0.0,0.0,0.0
+Illinois,2024,State House,42,198.0,5534.0,5336.0
+Illinois,2024,State House,60,10.0,1181.0,1171.0
+Illinois,2024,State House,75,0.0,0.0,0.0
+Illinois,2024,State House,79,0.0,0.0,0.0
+Illinois,2024,State House,80,0.0,0.0,0.0
+Illinois,2024,State House,82,0.0,0.0,0.0
+Illinois,2024,State House,84,0.0,0.0,0.0
+Illinois,2024,State House,85,0.0,0.0,0.0
+Illinois,2024,State House,86,0.0,0.0,0.0
+Illinois,2024,State House,97,0.0,0.0,0.0
+Illinois,2024,State House,98,0.0,0.0,0.0
+Illinois,2024,State House,106,0.0,0.0,0.0
+Illinois,2024,State Senate,19,0.0,0.0,0.0
+Illinois,2024,State Senate,40,0.0,0.0,0.0
+Illinois,2024,State Senate,43,0.0,0.0,0.0
+Illinois,2024,State Senate,49,0.0,0.0,0.0
+Indiana,2012,State Senate,34,0.0,0.0,0.0
+Indiana,2018,State Senate,21,0.0,15.0,15.0
+Indiana,2020,State House,16,0.0,0.0,0.0
+Indiana,2020,State House,17,0.0,0.0,0.0
+Indiana,2020,State House,23,0.0,0.0,0.0
+Indiana,2020,State Senate,18,0.0,0.0,0.0
+Indiana,2022,State House,81,38.0,38.0,0.0
+Indiana,2022,State House,90,259.0,259.0,0.0
+Indiana,2024,State House,13,0.0,0.0,0.0
+Indiana,2024,State House,30,0.0,44.0,44.0
+Indiana,2024,State House,38,0.0,11.0,11.0
+Indiana,2024,State House,42,0.0,0.0,0.0
+Indiana,2024,State Senate,18,0.0,103.0,103.0
+Iowa,2024,State House,1,11.0,11.0,0.0
+Iowa,2024,State House,2,18.0,18.0,0.0
+Iowa,2024,State House,3,24.0,24.0,0.0
+Iowa,2024,State House,4,272.0,272.0,0.0
+Iowa,2024,State House,5,36.0,36.0,0.0
+Iowa,2024,State House,6,234.0,234.0,0.0
+Iowa,2024,State House,7,66.0,66.0,0.0
+Iowa,2024,State House,8,272.0,272.0,0.0
+Iowa,2024,State House,9,21.0,21.0,0.0
+Iowa,2024,State House,10,251.0,251.0,0.0
+Iowa,2024,State House,11,14.0,14.0,0.0
+Iowa,2024,State House,12,18.0,18.0,0.0
+Iowa,2024,State House,13,31.0,31.0,0.0
+Iowa,2024,State House,14,285.0,285.0,0.0
+Iowa,2024,State House,15,31.0,31.0,0.0
+Iowa,2024,State House,16,31.0,31.0,0.0
+Iowa,2024,State House,17,209.0,209.0,0.0
+Iowa,2024,State House,18,46.0,46.0,0.0
+Iowa,2024,State House,19,26.0,26.0,0.0
+Iowa,2024,State House,20,7.0,7.0,0.0
+Iowa,2024,State House,21,23.0,23.0,0.0
+Iowa,2024,State House,22,30.0,30.0,0.0
+Iowa,2024,State House,23,36.0,36.0,0.0
+Iowa,2024,State House,24,35.0,35.0,0.0
+Iowa,2024,State House,25,12.0,12.0,0.0
+Iowa,2024,State House,26,32.0,32.0,0.0
+Iowa,2024,State House,27,18.0,18.0,0.0
+Iowa,2024,State House,28,27.0,27.0,0.0
+Iowa,2024,State House,29,355.0,355.0,0.0
+Iowa,2024,State House,30,53.0,53.0,0.0
+Iowa,2024,State House,31,513.0,513.0,0.0
+Iowa,2024,State House,32,500.0,500.0,0.0
+Iowa,2024,State House,33,156.0,156.0,0.0
+Iowa,2024,State House,34,52.0,52.0,0.0
+Iowa,2024,State House,35,45.0,45.0,0.0
+Iowa,2024,State House,36,315.0,315.0,0.0
+Iowa,2024,State House,37,258.0,258.0,0.0
+Iowa,2024,State House,38,8.0,8.0,0.0
+Iowa,2024,State House,39,35.0,35.0,0.0
+Iowa,2024,State House,40,24.0,24.0,0.0
+Iowa,2024,State House,41,33.0,33.0,0.0
+Iowa,2024,State House,42,27.0,27.0,0.0
+Iowa,2024,State House,43,23.0,23.0,0.0
+Iowa,2024,State House,44,122.0,122.0,0.0
+Iowa,2024,State House,45,40.0,40.0,0.0
+Iowa,2024,State House,46,20.0,20.0,0.0
+Iowa,2024,State House,47,25.0,25.0,0.0
+Iowa,2024,State House,48,29.0,29.0,0.0
+Iowa,2024,State House,49,92.0,92.0,0.0
+Iowa,2024,State House,50,363.0,363.0,0.0
+Iowa,2024,State House,51,31.0,31.0,0.0
+Iowa,2024,State House,52,10.0,10.0,0.0
+Iowa,2024,State House,53,24.0,24.0,0.0
+Iowa,2024,State House,54,211.0,211.0,0.0
+Iowa,2024,State House,55,228.0,228.0,0.0
+Iowa,2024,State House,56,23.0,23.0,0.0
+Iowa,2024,State House,57,18.0,18.0,0.0
+Iowa,2024,State House,58,21.0,21.0,0.0
+Iowa,2024,State House,59,15.0,15.0,0.0
+Iowa,2024,State House,60,240.0,240.0,0.0
+Iowa,2024,State House,61,215.0,215.0,0.0
+Iowa,2024,State House,62,67.0,67.0,0.0
+Iowa,2024,State House,63,288.0,288.0,0.0
+Iowa,2024,State House,64,45.0,45.0,0.0
+Iowa,2024,State House,65,20.0,20.0,0.0
+Iowa,2024,State House,66,13.0,13.0,0.0
+Iowa,2024,State House,67,265.0,265.0,0.0
+Iowa,2024,State House,68,14.0,14.0,0.0
+Iowa,2024,State House,69,9.0,9.0,0.0
+Iowa,2024,State House,70,22.0,22.0,0.0
+Iowa,2024,State House,71,21.0,21.0,0.0
+Iowa,2024,State House,72,26.0,26.0,0.0
+Iowa,2024,State House,73,574.0,574.0,0.0
+Iowa,2024,State House,74,427.0,427.0,0.0
+Iowa,2024,State House,75,271.0,271.0,0.0
+Iowa,2024,State House,76,19.0,19.0,0.0
+Iowa,2024,State House,77,330.0,330.0,0.0
+Iowa,2024,State House,78,365.0,365.0,0.0
+Iowa,2024,State House,79,19.0,19.0,0.0
+Iowa,2024,State House,80,17.0,17.0,0.0
+Iowa,2024,State House,81,576.0,576.0,0.0
+Iowa,2024,State House,82,9.0,9.0,0.0
+Iowa,2024,State House,83,14.0,14.0,0.0
+Iowa,2024,State House,84,99.0,99.0,0.0
+Iowa,2024,State House,85,326.0,326.0,0.0
+Iowa,2024,State House,86,26.0,26.0,0.0
+Iowa,2024,State House,87,25.0,25.0,0.0
+Iowa,2024,State House,88,284.0,284.0,0.0
+Iowa,2024,State House,89,155.0,155.0,0.0
+Iowa,2024,State House,90,219.0,219.0,0.0
+Iowa,2024,State House,91,16.0,16.0,0.0
+Iowa,2024,State House,92,26.0,26.0,0.0
+Iowa,2024,State House,93,24.0,24.0,0.0
+Iowa,2024,State House,94,27.0,27.0,0.0
+Iowa,2024,State House,95,34.0,34.0,0.0
+Iowa,2024,State House,96,19.0,19.0,0.0
+Iowa,2024,State House,97,17.0,17.0,0.0
+Iowa,2024,State House,98,29.0,29.0,0.0
+Iowa,2024,State House,99,38.0,38.0,0.0
+Iowa,2024,State House,100,46.0,46.0,0.0
+Iowa,2024,State Senate,2,245.0,245.0,0.0
+Iowa,2024,State Senate,4,531.0,531.0,0.0
+Iowa,2024,State Senate,6,90.0,90.0,0.0
+Iowa,2024,State Senate,8,73.0,73.0,0.0
+Iowa,2024,State Senate,10,27.0,27.0,0.0
+Iowa,2024,State Senate,12,43.0,43.0,0.0
+Iowa,2024,State Senate,14,59.0,59.0,0.0
+Iowa,2024,State Senate,16,296.0,296.0,0.0
+Iowa,2024,State Senate,18,766.0,766.0,0.0
+Iowa,2024,State Senate,20,66.0,66.0,0.0
+Iowa,2024,State Senate,22,64.0,64.0,0.0
+Iowa,2024,State Senate,24,50.0,50.0,0.0
+Iowa,2024,State Senate,26,48.0,48.0,0.0
+Iowa,2024,State Senate,28,58.0,58.0,0.0
+Iowa,2024,State Senate,30,58.0,58.0,0.0
+Iowa,2024,State Senate,32,27.0,27.0,0.0
+Iowa,2024,State Senate,34,36.0,36.0,0.0
+Iowa,2024,State Senate,36,43.0,43.0,0.0
+Iowa,2024,State Senate,38,38.0,38.0,0.0
+Iowa,2024,State Senate,40,30.0,30.0,0.0
+Iowa,2024,State Senate,42,792.0,792.0,0.0
+Iowa,2024,State Senate,44,81.0,81.0,0.0
+Iowa,2024,State Senate,46,38.0,38.0,0.0
+Iowa,2024,State Senate,48,45.0,45.0,0.0
+Iowa,2024,State Senate,50,50.0,50.0,0.0
+Kansas,2006,State House,81,0.0,6.0,6.0
+Kansas,2006,State House,82,0.0,3.0,3.0
+Kansas,2006,State House,83,0.0,8.0,8.0
+Kansas,2006,State House,84,0.0,24.0,24.0
+Kansas,2006,State House,85,0.0,1.0,1.0
+Kansas,2006,State House,86,0.0,3.0,3.0
+Kansas,2006,State House,87,0.0,5.0,5.0
+Kansas,2006,State House,88,0.0,2.0,2.0
+Kansas,2006,State House,89,0.0,31.0,31.0
+Kansas,2006,State House,90,0.0,0.0,0.0
+Kansas,2006,State House,91,0.0,6.0,6.0
+Kansas,2006,State House,92,0.0,4.0,4.0
+Kansas,2006,State House,93,0.0,4.0,4.0
+Kansas,2006,State House,94,0.0,66.0,66.0
+Kansas,2006,State House,95,0.0,1.0,1.0
+Kansas,2006,State House,96,0.0,1.0,1.0
+Kansas,2006,State House,97,0.0,5.0,5.0
+Kansas,2006,State House,98,0.0,39.0,39.0
+Kansas,2006,State House,99,0.0,1.0,1.0
+Kansas,2006,State House,100,0.0,6.0,6.0
+Kansas,2006,State House,103,0.0,30.0,30.0
+Kansas,2006,State House,105,0.0,2.0,2.0
+Kansas,2008,State House,81,0.0,6.0,6.0
+Kansas,2008,State House,82,0.0,7.0,7.0
+Kansas,2008,State House,83,0.0,13.0,13.0
+Kansas,2008,State House,84,0.0,59.0,59.0
+Kansas,2008,State House,85,0.0,11.0,11.0
+Kansas,2008,State House,86,0.0,8.0,8.0
+Kansas,2008,State House,87,0.0,4.0,4.0
+Kansas,2008,State House,88,0.0,3.0,3.0
+Kansas,2008,State House,89,0.0,100.0,100.0
+Kansas,2008,State House,90,0.0,7.0,7.0
+Kansas,2008,State House,91,0.0,11.0,11.0
+Kansas,2008,State House,92,0.0,11.0,11.0
+Kansas,2008,State House,93,0.0,9.0,9.0
+Kansas,2008,State House,94,0.0,104.0,104.0
+Kansas,2008,State House,95,0.0,6.0,6.0
+Kansas,2008,State House,96,0.0,7.0,7.0
+Kansas,2008,State House,97,0.0,6.0,6.0
+Kansas,2008,State House,98,0.0,61.0,61.0
+Kansas,2008,State House,99,0.0,10.0,10.0
+Kansas,2008,State House,100,0.0,14.0,14.0
+Kansas,2008,State House,103,0.0,59.0,59.0
+Kansas,2008,State House,105,0.0,11.0,11.0
+Kansas,2008,State House,118,2716.0,2716.0,0.0
+Kansas,2008,State Senate,25,0.0,49.0,49.0
+Kansas,2008,State Senate,26,0.0,34.0,34.0
+Kansas,2008,State Senate,27,0.0,32.0,32.0
+Kansas,2008,State Senate,28,0.0,13.0,13.0
+Kansas,2008,State Senate,29,0.0,49.0,49.0
+Kansas,2008,State Senate,30,0.0,30.0,30.0
+Kansas,2008,State Senate,31,0.0,20.0,20.0
+Kansas,2008,State Senate,32,0.0,4.0,4.0
+Kansas,2010,State House,81,0.0,6.0,6.0
+Kansas,2010,State House,82,0.0,9.0,9.0
+Kansas,2010,State House,83,0.0,33.0,33.0
+Kansas,2010,State House,84,0.0,4.0,4.0
+Kansas,2010,State House,85,0.0,74.0,74.0
+Kansas,2010,State House,86,0.0,4.0,4.0
+Kansas,2010,State House,87,0.0,14.0,14.0
+Kansas,2010,State House,88,0.0,5.0,5.0
+Kansas,2010,State House,89,0.0,101.0,101.0
+Kansas,2010,State House,90,0.0,76.0,76.0
+Kansas,2010,State House,91,0.0,9.0,9.0
+Kansas,2010,State House,92,0.0,10.0,10.0
+Kansas,2010,State House,93,0.0,35.0,35.0
+Kansas,2010,State House,94,0.0,80.0,80.0
+Kansas,2010,State House,95,0.0,2.0,2.0
+Kansas,2010,State House,96,0.0,12.0,12.0
+Kansas,2010,State House,97,0.0,16.0,16.0
+Kansas,2010,State House,98,0.0,4.0,4.0
+Kansas,2010,State House,99,0.0,50.0,50.0
+Kansas,2010,State House,100,0.0,56.0,56.0
+Kansas,2010,State House,103,0.0,51.0,51.0
+Kansas,2010,State House,105,0.0,3.0,3.0
+Kansas,2012,State House,81,0.0,4.0,4.0
+Kansas,2012,State House,82,0.0,142.0,142.0
+Kansas,2012,State House,83,0.0,12.0,12.0
+Kansas,2012,State House,84,0.0,7.0,7.0
+Kansas,2012,State House,85,0.0,10.0,10.0
+Kansas,2012,State House,86,0.0,9.0,9.0
+Kansas,2012,State House,87,0.0,12.0,12.0
+Kansas,2012,State House,88,0.0,9.0,9.0
+Kansas,2012,State House,89,0.0,19.0,19.0
+Kansas,2012,State House,90,0.0,5.0,5.0
+Kansas,2012,State House,91,0.0,14.0,14.0
+Kansas,2012,State House,92,0.0,26.0,26.0
+Kansas,2012,State House,93,0.0,4.0,4.0
+Kansas,2012,State House,94,0.0,86.0,86.0
+Kansas,2012,State House,95,0.0,8.0,8.0
+Kansas,2012,State House,96,0.0,9.0,9.0
+Kansas,2012,State House,97,0.0,9.0,9.0
+Kansas,2012,State House,98,0.0,17.0,17.0
+Kansas,2012,State House,99,0.0,36.0,36.0
+Kansas,2012,State House,100,0.0,9.0,9.0
+Kansas,2012,State House,101,0.0,40.0,40.0
+Kansas,2012,State House,103,0.0,44.0,44.0
+Kansas,2012,State House,105,0.0,4.0,4.0
+Kansas,2012,State Senate,16,0.0,130.0,130.0
+Kansas,2012,State Senate,25,0.0,136.0,136.0
+Kansas,2012,State Senate,26,0.0,294.0,294.0
+Kansas,2012,State Senate,27,0.0,30.0,30.0
+Kansas,2012,State Senate,28,0.0,91.0,91.0
+Kansas,2012,State Senate,29,0.0,22.0,22.0
+Kansas,2012,State Senate,30,0.0,29.0,29.0
+Kansas,2012,State Senate,31,0.0,202.0,202.0
+Kansas,2012,State Senate,32,0.0,2.0,2.0
+Kansas,2014,State House,81,0.0,8.0,8.0
+Kansas,2014,State House,82,0.0,10.0,10.0
+Kansas,2014,State House,83,0.0,6.0,6.0
+Kansas,2014,State House,84,0.0,11.0,11.0
+Kansas,2014,State House,85,0.0,3.0,3.0
+Kansas,2014,State House,86,0.0,15.0,15.0
+Kansas,2014,State House,87,0.0,7.0,7.0
+Kansas,2014,State House,88,0.0,4.0,4.0
+Kansas,2014,State House,89,0.0,10.0,10.0
+Kansas,2014,State House,90,0.0,84.0,84.0
+Kansas,2014,State House,91,0.0,83.0,83.0
+Kansas,2014,State House,92,0.0,8.0,8.0
+Kansas,2014,State House,93,0.0,6.0,6.0
+Kansas,2014,State House,94,0.0,79.0,79.0
+Kansas,2014,State House,95,0.0,6.0,6.0
+Kansas,2014,State House,96,0.0,4.0,4.0
+Kansas,2014,State House,97,0.0,78.0,78.0
+Kansas,2014,State House,98,0.0,12.0,12.0
+Kansas,2014,State House,99,0.0,51.0,51.0
+Kansas,2014,State House,100,0.0,11.0,11.0
+Kansas,2014,State House,101,0.0,42.0,42.0
+Kansas,2014,State House,103,0.0,51.0,51.0
+Kansas,2014,State House,105,0.0,8.0,8.0
+Kansas,2016,State House,81,0.0,3.0,3.0
+Kansas,2016,State House,82,0.0,11.0,11.0
+Kansas,2016,State House,83,0.0,14.0,14.0
+Kansas,2016,State House,84,0.0,87.0,87.0
+Kansas,2016,State House,85,0.0,9.0,9.0
+Kansas,2016,State House,86,0.0,9.0,9.0
+Kansas,2016,State House,87,0.0,34.0,34.0
+Kansas,2016,State House,88,0.0,15.0,15.0
+Kansas,2016,State House,89,0.0,147.0,147.0
+Kansas,2016,State House,90,0.0,11.0,11.0
+Kansas,2016,State House,91,0.0,112.0,112.0
+Kansas,2016,State House,92,0.0,140.0,140.0
+Kansas,2016,State House,93,0.0,12.0,12.0
+Kansas,2016,State House,94,0.0,12.0,12.0
+Kansas,2016,State House,95,0.0,7.0,7.0
+Kansas,2016,State House,96,0.0,120.0,120.0
+Kansas,2016,State House,97,0.0,10.0,10.0
+Kansas,2016,State House,98,0.0,10.0,10.0
+Kansas,2016,State House,99,0.0,84.0,84.0
+Kansas,2016,State House,100,0.0,14.0,14.0
+Kansas,2016,State House,101,0.0,10.0,10.0
+Kansas,2016,State House,103,0.0,67.0,67.0
+Kansas,2016,State House,105,0.0,15.0,15.0
+Kansas,2016,State Senate,16,0.0,17.0,17.0
+Kansas,2016,State Senate,25,0.0,39.0,39.0
+Kansas,2016,State Senate,26,0.0,37.0,37.0
+Kansas,2016,State Senate,27,0.0,61.0,61.0
+Kansas,2016,State Senate,28,0.0,34.0,34.0
+Kansas,2016,State Senate,29,0.0,336.0,336.0
+Kansas,2016,State Senate,30,0.0,72.0,72.0
+Kansas,2016,State Senate,31,0.0,65.0,65.0
+Kansas,2016,State Senate,32,0.0,3.0,3.0
+Kansas,2018,State House,8,0.0,8.0,8.0
+Kansas,2018,State House,14,0.0,12.0,12.0
+Kansas,2018,State House,15,0.0,46.0,46.0
+Kansas,2018,State House,16,0.0,20.0,20.0
+Kansas,2018,State House,17,0.0,9.0,9.0
+Kansas,2018,State House,18,0.0,10.0,10.0
+Kansas,2018,State House,19,0.0,41.0,41.0
+Kansas,2018,State House,20,0.0,30.0,30.0
+Kansas,2018,State House,21,0.0,446.0,446.0
+Kansas,2018,State House,22,0.0,398.0,398.0
+Kansas,2018,State House,23,0.0,29.0,29.0
+Kansas,2018,State House,24,0.0,385.0,385.0
+Kansas,2018,State House,25,0.0,38.0,38.0
+Kansas,2018,State House,26,0.0,23.0,23.0
+Kansas,2018,State House,27,0.0,11.0,11.0
+Kansas,2018,State House,28,0.0,3.0,3.0
+Kansas,2018,State House,29,0.0,7.0,7.0
+Kansas,2018,State House,30,0.0,13.0,13.0
+Kansas,2018,State House,38,0.0,1.0,1.0
+Kansas,2018,State House,39,0.0,18.0,18.0
+Kansas,2018,State House,43,0.0,8.0,8.0
+Kansas,2018,State House,48,0.0,7.0,7.0
+Kansas,2018,State House,49,0.0,6.0,6.0
+Kansas,2018,State House,78,0.0,8.0,8.0
+Kansas,2018,State House,81,0.0,9.0,9.0
+Kansas,2018,State House,82,0.0,7.0,7.0
+Kansas,2018,State House,83,0.0,5.0,5.0
+Kansas,2018,State House,84,0.0,143.0,143.0
+Kansas,2018,State House,85,0.0,31.0,31.0
+Kansas,2018,State House,86,0.0,18.0,18.0
+Kansas,2018,State House,87,0.0,344.0,344.0
+Kansas,2018,State House,88,0.0,206.0,206.0
+Kansas,2018,State House,89,0.0,212.0,212.0
+Kansas,2018,State House,90,0.0,212.0,212.0
+Kansas,2018,State House,91,0.0,36.0,36.0
+Kansas,2018,State House,92,0.0,213.0,213.0
+Kansas,2018,State House,93,0.0,32.0,32.0
+Kansas,2018,State House,94,0.0,7.0,7.0
+Kansas,2018,State House,95,0.0,179.0,179.0
+Kansas,2018,State House,96,0.0,196.0,196.0
+Kansas,2018,State House,97,0.0,8.0,8.0
+Kansas,2018,State House,98,0.0,8.0,8.0
+Kansas,2018,State House,99,0.0,5.0,5.0
+Kansas,2018,State House,100,0.0,20.0,20.0
+Kansas,2018,State House,101,0.0,142.0,142.0
+Kansas,2018,State House,103,0.0,96.0,96.0
+Kansas,2018,State House,105,0.0,250.0,250.0
+Kansas,2018,State House,121,0.0,13.0,13.0
+Kansas,2020,State Senate,6,0.0,61.0,61.0
+Kansas,2020,State Senate,7,0.0,104.0,104.0
+Kansas,2020,State Senate,8,0.0,42.0,42.0
+Kansas,2020,State Senate,9,0.0,57.0,57.0
+Kansas,2020,State Senate,10,0.0,60.0,60.0
+Kansas,2020,State Senate,11,0.0,49.0,49.0
+Kansas,2020,State Senate,16,0.0,38.0,38.0
+Kansas,2020,State Senate,18,0.0,28.0,28.0
+Kansas,2020,State Senate,19,0.0,24.0,24.0
+Kansas,2020,State Senate,20,0.0,92.0,92.0
+Kansas,2020,State Senate,21,0.0,61.0,61.0
+Kansas,2020,State Senate,23,0.0,68.0,68.0
+Kansas,2020,State Senate,25,0.0,35.0,35.0
+Kansas,2020,State Senate,26,0.0,459.0,459.0
+Kansas,2020,State Senate,27,0.0,29.0,29.0
+Kansas,2020,State Senate,28,0.0,40.0,40.0
+Kansas,2020,State Senate,29,0.0,33.0,33.0
+Kansas,2020,State Senate,30,0.0,46.0,46.0
+Kansas,2020,State Senate,31,0.0,305.0,305.0
+Kansas,2020,State Senate,32,0.0,3.0,3.0
+Kansas,2020,State Senate,37,0.0,56.0,56.0
+Kansas,2022,State House,5,0.0,43.0,43.0
+Kansas,2022,State House,8,0.0,1.0,1.0
+Kansas,2022,State House,14,0.0,2.0,2.0
+Kansas,2022,State House,15,0.0,2.0,2.0
+Kansas,2022,State House,16,0.0,6.0,6.0
+Kansas,2022,State House,17,0.0,3.0,3.0
+Kansas,2022,State House,18,0.0,6.0,6.0
+Kansas,2022,State House,19,0.0,6.0,6.0
+Kansas,2022,State House,20,0.0,4.0,4.0
+Kansas,2022,State House,21,0.0,350.0,350.0
+Kansas,2022,State House,22,0.0,8.0,8.0
+Kansas,2022,State House,23,0.0,350.0,350.0
+Kansas,2022,State House,24,0.0,328.0,328.0
+Kansas,2022,State House,25,0.0,574.0,574.0
+Kansas,2022,State House,26,0.0,6.0,6.0
+Kansas,2022,State House,27,0.0,4.0,4.0
+Kansas,2022,State House,28,0.0,10.0,10.0
+Kansas,2022,State House,29,0.0,11.0,11.0
+Kansas,2022,State House,30,0.0,3.0,3.0
+Kansas,2022,State House,31,0.0,3.0,3.0
+Kansas,2022,State House,32,0.0,65.0,65.0
+Kansas,2022,State House,33,0.0,5.0,5.0
+Kansas,2022,State House,34,0.0,6.0,6.0
+Kansas,2022,State House,35,0.0,10.0,10.0
+Kansas,2022,State House,36,0.0,11.0,11.0
+Kansas,2022,State House,37,0.0,17.0,17.0
+Kansas,2022,State House,38,0.0,17.0,17.0
+Kansas,2022,State House,39,0.0,8.0,8.0
+Kansas,2022,State House,43,0.0,5.0,5.0
+Kansas,2022,State House,48,0.0,4.0,4.0
+Kansas,2022,State House,49,0.0,4.0,4.0
+Kansas,2022,State House,50,0.0,257.0,257.0
+Kansas,2022,State House,52,0.0,13.0,13.0
+Kansas,2022,State House,53,0.0,14.0,14.0
+Kansas,2022,State House,54,0.0,9.0,9.0
+Kansas,2022,State House,55,0.0,6.0,6.0
+Kansas,2022,State House,56,0.0,451.0,451.0
+Kansas,2022,State House,57,0.0,291.0,291.0
+Kansas,2022,State House,58,0.0,324.0,324.0
+Kansas,2022,State House,78,0.0,13.0,13.0
+Kansas,2022,State House,108,0.0,348.0,348.0
+Kansas,2022,State House,117,0.0,4.0,4.0
+Kansas,2022,State House,121,0.0,7.0,7.0
+Kansas,2024,State House,1,0.0,12.0,12.0
+Kansas,2024,State House,2,0.0,10.0,10.0
+Kansas,2024,State House,3,0.0,18.0,18.0
+Kansas,2024,State House,5,0.0,6.0,6.0
+Kansas,2024,State House,8,0.0,16.0,16.0
+Kansas,2024,State House,10,0.0,167.0,167.0
+Kansas,2024,State House,13,0.0,0.0,0.0
+Kansas,2024,State House,14,0.0,15.0,15.0
+Kansas,2024,State House,15,0.0,10.0,10.0
+Kansas,2024,State House,16,0.0,525.0,525.0
+Kansas,2024,State House,17,0.0,108.0,108.0
+Kansas,2024,State House,18,0.0,7.0,7.0
+Kansas,2024,State House,19,0.0,11.0,11.0
+Kansas,2024,State House,20,0.0,13.0,13.0
+Kansas,2024,State House,21,0.0,415.0,415.0
+Kansas,2024,State House,22,0.0,313.0,313.0
+Kansas,2024,State House,23,0.0,285.0,285.0
+Kansas,2024,State House,24,0.0,13.0,13.0
+Kansas,2024,State House,25,0.0,9.0,9.0
+Kansas,2024,State House,26,0.0,366.0,366.0
+Kansas,2024,State House,27,0.0,13.0,13.0
+Kansas,2024,State House,28,0.0,11.0,11.0
+Kansas,2024,State House,29,0.0,320.0,320.0
+Kansas,2024,State House,30,0.0,7.0,7.0
+Kansas,2024,State House,31,0.0,17.0,17.0
+Kansas,2024,State House,32,0.0,9.0,9.0
+Kansas,2024,State House,33,0.0,13.0,13.0
+Kansas,2024,State House,34,0.0,98.0,98.0
+Kansas,2024,State House,35,0.0,138.0,138.0
+Kansas,2024,State House,36,0.0,19.0,19.0
+Kansas,2024,State House,37,0.0,16.0,16.0
+Kansas,2024,State House,38,0.0,1.0,1.0
+Kansas,2024,State House,39,0.0,7.0,7.0
+Kansas,2024,State House,42,0.0,8.0,8.0
+Kansas,2024,State House,43,0.0,356.0,356.0
+Kansas,2024,State House,44,0.0,291.0,291.0
+Kansas,2024,State House,45,0.0,303.0,303.0
+Kansas,2024,State House,46,0.0,113.0,113.0
+Kansas,2024,State House,47,0.0,2.0,2.0
+Kansas,2024,State House,48,0.0,14.0,14.0
+Kansas,2024,State House,49,0.0,23.0,23.0
+Kansas,2024,State House,50,0.0,14.0,14.0
+Kansas,2024,State House,51,0.0,0.0,0.0
+Kansas,2024,State House,52,0.0,10.0,10.0
+Kansas,2024,State House,53,0.0,11.0,11.0
+Kansas,2024,State House,54,0.0,12.0,12.0
+Kansas,2024,State House,55,0.0,8.0,8.0
+Kansas,2024,State House,56,0.0,18.0,18.0
+Kansas,2024,State House,57,0.0,5.0,5.0
+Kansas,2024,State House,58,0.0,3.0,3.0
+Kansas,2024,State House,60,0.0,21.0,21.0
+Kansas,2024,State House,61,0.0,11.0,11.0
+Kansas,2024,State House,64,0.0,44.0,44.0
+Kansas,2024,State House,66,0.0,169.0,169.0
+Kansas,2024,State House,67,0.0,38.0,38.0
+Kansas,2024,State House,68,0.0,0.0,0.0
+Kansas,2024,State House,69,0.0,17.0,17.0
+Kansas,2024,State House,71,0.0,264.0,264.0
+Kansas,2024,State House,72,0.0,1.0,1.0
+Kansas,2024,State House,76,0.0,35.0,35.0
+Kansas,2024,State House,78,0.0,11.0,11.0
+Kansas,2024,State House,79,0.0,6.0,6.0
+Kansas,2024,State House,80,0.0,211.0,211.0
+Kansas,2024,State House,81,0.0,117.0,117.0
+Kansas,2024,State House,82,0.0,9.0,9.0
+Kansas,2024,State House,83,0.0,17.0,17.0
+Kansas,2024,State House,84,0.0,122.0,122.0
+Kansas,2024,State House,85,0.0,18.0,18.0
+Kansas,2024,State House,86,0.0,141.0,141.0
+Kansas,2024,State House,87,0.0,14.0,14.0
+Kansas,2024,State House,88,0.0,13.0,13.0
+Kansas,2024,State House,89,0.0,197.0,197.0
+Kansas,2024,State House,90,0.0,9.0,9.0
+Kansas,2024,State House,91,0.0,9.0,9.0
+Kansas,2024,State House,92,0.0,212.0,212.0
+Kansas,2024,State House,93,0.0,9.0,9.0
+Kansas,2024,State House,94,0.0,123.0,123.0
+Kansas,2024,State House,95,0.0,6.0,6.0
+Kansas,2024,State House,96,0.0,10.0,10.0
+Kansas,2024,State House,97,0.0,10.0,10.0
+Kansas,2024,State House,98,0.0,16.0,16.0
+Kansas,2024,State House,99,0.0,78.0,78.0
+Kansas,2024,State House,100,0.0,8.0,8.0
+Kansas,2024,State House,101,0.0,76.0,76.0
+Kansas,2024,State House,103,0.0,80.0,80.0
+Kansas,2024,State House,105,0.0,9.0,9.0
+Kansas,2024,State House,107,0.0,61.0,61.0
+Kansas,2024,State House,108,0.0,345.0,345.0
+Kansas,2024,State House,116,0.0,47.0,47.0
+Kansas,2024,State House,117,0.0,9.0,9.0
+Kansas,2024,State House,121,0.0,7.0,7.0
+Kansas,2024,State House,122,0.0,136.0,136.0
+Kansas,2024,State House,123,0.0,13.0,13.0
+Kansas,2024,State Senate,2,0.0,70.0,70.0
+Kansas,2024,State Senate,3,0.0,17.0,17.0
+Kansas,2024,State Senate,4,0.0,432.0,432.0
+Kansas,2024,State Senate,5,0.0,21.0,21.0
+Kansas,2024,State Senate,6,0.0,31.0,31.0
+Kansas,2024,State Senate,7,0.0,38.0,38.0
+Kansas,2024,State Senate,8,0.0,53.0,53.0
+Kansas,2024,State Senate,9,0.0,28.0,28.0
+Kansas,2024,State Senate,10,0.0,28.0,28.0
+Kansas,2024,State Senate,11,0.0,47.0,47.0
+Kansas,2024,State Senate,13,0.0,28.0,28.0
+Kansas,2024,State Senate,16,0.0,34.0,34.0
+Kansas,2024,State Senate,17,0.0,15.0,15.0
+Kansas,2024,State Senate,18,0.0,16.0,16.0
+Kansas,2024,State Senate,19,0.0,46.0,46.0
+Kansas,2024,State Senate,20,0.0,77.0,77.0
+Kansas,2024,State Senate,21,0.0,1055.0,1055.0
+Kansas,2024,State Senate,22,0.0,26.0,26.0
+Kansas,2024,State Senate,23,0.0,44.0,44.0
+Kansas,2024,State Senate,24,0.0,30.0,30.0
+Kansas,2024,State Senate,25,0.0,18.0,18.0
+Kansas,2024,State Senate,26,0.0,19.0,19.0
+Kansas,2024,State Senate,27,0.0,22.0,22.0
+Kansas,2024,State Senate,28,0.0,364.0,364.0
+Kansas,2024,State Senate,29,0.0,365.0,365.0
+Kansas,2024,State Senate,30,0.0,23.0,23.0
+Kansas,2024,State Senate,31,0.0,17.0,17.0
+Kansas,2024,State Senate,32,0.0,15.0,15.0
+Kansas,2024,State Senate,35,0.0,62.0,62.0
+Kansas,2024,State Senate,37,0.0,15.0,15.0
+Kansas,2024,State Senate,39,0.0,18.0,18.0
+Kentucky,2010,State House,28,0.0,10.0,10.0
+Kentucky,2010,State House,29,0.0,8.0,8.0
+Kentucky,2010,State House,30,0.0,19.0,19.0
+Kentucky,2010,State House,31,0.0,234.0,234.0
+Kentucky,2010,State House,32,0.0,8.0,8.0
+Kentucky,2010,State House,33,0.0,11.0,11.0
+Kentucky,2010,State House,34,0.0,292.0,292.0
+Kentucky,2010,State House,35,0.0,46.0,46.0
+Kentucky,2010,State House,37,0.0,25.0,25.0
+Kentucky,2010,State House,38,0.0,14.0,14.0
+Kentucky,2010,State House,40,0.0,108.0,108.0
+Kentucky,2010,State House,41,6.0,20.0,14.0
+Kentucky,2010,State House,42,0.0,137.0,137.0
+Kentucky,2010,State House,43,0.0,24.0,24.0
+Kentucky,2010,State House,44,0.0,11.0,11.0
+Kentucky,2010,State House,46,0.0,10.0,10.0
+Kentucky,2010,State House,48,0.0,356.0,356.0
+Kentucky,2010,State House,59,0.0,63.0,63.0
+Kentucky,2010,State Senate,10,0.0,5.0,5.0
+Kentucky,2010,State Senate,26,0.0,1.0,1.0
+Kentucky,2010,State Senate,36,0.0,47.0,47.0
+Kentucky,2010,State Senate,38,0.0,29.0,29.0
+Kentucky,2012,State Senate,19,0.0,1012.0,1012.0
+Kentucky,2012,State Senate,29,0.0,7.0,7.0
+Kentucky,2012,State Senate,31,0.0,12.0,12.0
+Kentucky,2012,State Senate,33,0.0,127.0,127.0
+Kentucky,2012,State Senate,35,0.0,408.0,408.0
+Kentucky,2012,State Senate,37,0.0,92.0,92.0
+Kentucky,2014,State House,28,0.0,203.0,203.0
+Kentucky,2014,State House,29,0.0,13.0,13.0
+Kentucky,2014,State House,30,0.0,163.0,163.0
+Kentucky,2014,State House,31,0.0,12.0,12.0
+Kentucky,2014,State House,32,0.0,13.0,13.0
+Kentucky,2014,State House,33,0.0,336.0,336.0
+Kentucky,2014,State House,34,0.0,21.0,21.0
+Kentucky,2014,State House,35,0.0,24.0,24.0
+Kentucky,2014,State House,36,0.0,10.0,10.0
+Kentucky,2014,State House,37,0.0,11.0,11.0
+Kentucky,2014,State House,38,0.0,175.0,175.0
+Kentucky,2014,State House,40,0.0,19.0,19.0
+Kentucky,2014,State House,41,0.0,107.0,107.0
+Kentucky,2014,State House,42,0.0,19.0,19.0
+Kentucky,2014,State House,43,0.0,16.0,16.0
+Kentucky,2014,State House,44,0.0,151.0,151.0
+Kentucky,2014,State House,46,0.0,10.0,10.0
+Kentucky,2014,State House,48,0.0,7.0,7.0
+Kentucky,2014,State House,91,0.0,4.0,4.0
+Kentucky,2014,State House,97,0.0,2.0,2.0
+Kentucky,2014,State Senate,10,0.0,57.0,57.0
+Kentucky,2014,State Senate,14,0.0,194.0,194.0
+Kentucky,2014,State Senate,20,0.0,242.0,242.0
+Kentucky,2014,State Senate,26,0.0,484.0,484.0
+Kentucky,2014,State Senate,30,0.0,8.0,8.0
+Kentucky,2014,State Senate,36,0.0,44.0,44.0
+Kentucky,2014,State Senate,38,0.0,331.0,331.0
+Kentucky,2016,State House,4,0.0,26.0,26.0
+Kentucky,2016,State House,28,0.0,18.0,18.0
+Kentucky,2016,State House,29,0.0,541.0,541.0
+Kentucky,2016,State House,30,0.0,28.0,28.0
+Kentucky,2016,State House,31,0.0,17.0,17.0
+Kentucky,2016,State House,32,0.0,540.0,540.0
+Kentucky,2016,State House,33,0.0,35.0,35.0
+Kentucky,2016,State House,34,0.0,516.0,516.0
+Kentucky,2016,State House,35,0.0,374.0,374.0
+Kentucky,2016,State House,36,0.0,508.0,508.0
+Kentucky,2016,State House,37,0.0,31.0,31.0
+Kentucky,2016,State House,38,0.0,16.0,16.0
+Kentucky,2016,State House,40,0.0,37.0,37.0
+Kentucky,2016,State House,41,0.0,249.0,249.0
+Kentucky,2016,State House,42,0.0,23.0,23.0
+Kentucky,2016,State House,43,0.0,24.0,24.0
+Kentucky,2016,State House,44,0.0,272.0,272.0
+Kentucky,2016,State House,46,0.0,23.0,23.0
+Kentucky,2016,State House,48,0.0,24.0,24.0
+Kentucky,2016,State House,90,0.0,19.0,19.0
+Kentucky,2016,State Senate,19,0.0,88.0,88.0
+Kentucky,2016,State Senate,25,0.0,27.0,27.0
+Kentucky,2016,State Senate,33,0.0,59.0,59.0
+Kentucky,2016,State Senate,35,0.0,548.0,548.0
+Kentucky,2016,State Senate,37,0.0,1068.0,1068.0
+Kentucky,2022,State House,2,2300.0,2300.0,0.0
+Kentucky,2022,State House,10,135.0,135.0,0.0
+Kentucky,2022,State House,28,0.0,14.0,14.0
+Kentucky,2022,State House,29,66.0,99.0,33.0
+Kentucky,2022,State House,30,0.0,207.0,207.0
+Kentucky,2022,State House,31,2.0,16.0,14.0
+Kentucky,2022,State House,32,0.0,392.0,392.0
+Kentucky,2022,State House,33,0.0,11.0,11.0
+Kentucky,2022,State House,34,0.0,400.0,400.0
+Kentucky,2022,State House,35,0.0,271.0,271.0
+Kentucky,2022,State House,36,0.0,531.0,531.0
+Kentucky,2022,State House,37,0.0,12.0,12.0
+Kentucky,2022,State House,38,0.0,17.0,17.0
+Kentucky,2022,State House,40,0.0,161.0,161.0
+Kentucky,2022,State House,41,0.0,17.0,17.0
+Kentucky,2022,State House,42,0.0,117.0,117.0
+Kentucky,2022,State House,43,0.0,118.0,118.0
+Kentucky,2022,State House,44,0.0,237.0,237.0
+Kentucky,2022,State House,46,0.0,18.0,18.0
+Kentucky,2022,State House,48,0.0,9.0,9.0
+Kentucky,2022,State House,61,0.0,1.0,1.0
+Kentucky,2022,State House,63,0.0,161.0,161.0
+Kentucky,2022,State House,64,0.0,18.0,18.0
+Kentucky,2022,State House,65,0.0,4.0,4.0
+Kentucky,2022,State House,69,0.0,8.0,8.0
+Kentucky,2022,State House,71,0.0,191.0,191.0
+Kentucky,2022,State House,74,0.0,0.0,0.0
+Kentucky,2022,State House,78,0.0,33.0,33.0
+Kentucky,2022,State House,81,0.0,355.0,355.0
+Kentucky,2022,State House,82,0.0,6.0,6.0
+Kentucky,2022,State House,85,0.0,4.0,4.0
+Kentucky,2022,State House,86,0.0,17.0,17.0
+Kentucky,2022,State House,89,0.0,6.0,6.0
+Kentucky,2022,State House,90,0.0,19.0,19.0
+Kentucky,2022,State House,91,0.0,8.0,8.0
+Kentucky,2022,State House,92,0.0,17.0,17.0
+Kentucky,2022,State House,95,0.0,13.0,13.0
+Kentucky,2022,State House,99,0.0,2.0,2.0
+Kentucky,2022,State House,100,5.0,5.0,0.0
+Kentucky,2022,State Senate,6,1797.0,2420.0,623.0
+Kentucky,2022,State Senate,10,0.0,16.0,16.0
+Kentucky,2022,State Senate,20,0.0,1.0,1.0
+Kentucky,2022,State Senate,24,0.0,1.0,1.0
+Kentucky,2022,State Senate,26,0.0,36.0,36.0
+Kentucky,2022,State Senate,28,551.0,565.0,14.0
+Kentucky,2022,State Senate,30,0.0,3.0,3.0
+Kentucky,2022,State Senate,34,0.0,30.0,30.0
+Kentucky,2022,State Senate,36,0.0,1559.0,1559.0
+Kentucky,2022,State Senate,38,0.0,413.0,413.0
+Kentucky,2024,State House,12,0.0,0.0,0.0
+Kentucky,2024,State House,28,0.0,32.0,32.0
+Kentucky,2024,State House,29,0.0,26.0,26.0
+Kentucky,2024,State House,30,0.0,381.0,381.0
+Kentucky,2024,State House,31,0.0,22.0,22.0
+Kentucky,2024,State House,32,0.0,525.0,525.0
+Kentucky,2024,State House,33,0.0,26.0,26.0
+Kentucky,2024,State House,34,0.0,531.0,531.0
+Kentucky,2024,State House,35,0.0,458.0,458.0
+Kentucky,2024,State House,36,0.0,29.0,29.0
+Kentucky,2024,State House,37,0.0,26.0,26.0
+Kentucky,2024,State House,38,0.0,45.0,45.0
+Kentucky,2024,State House,40,0.0,239.0,239.0
+Kentucky,2024,State House,41,0.0,39.0,39.0
+Kentucky,2024,State House,42,0.0,166.0,166.0
+Kentucky,2024,State House,43,0.0,170.0,170.0
+Kentucky,2024,State House,44,0.0,371.0,371.0
+Kentucky,2024,State House,46,0.0,51.0,51.0
+Kentucky,2024,State House,48,0.0,19.0,19.0
+Kentucky,2024,State House,61,0.0,8.0,8.0
+Kentucky,2024,State House,63,0.0,231.0,231.0
+Kentucky,2024,State House,64,0.0,34.0,34.0
+Kentucky,2024,State House,65,0.0,21.0,21.0
+Kentucky,2024,State House,69,0.0,5.0,5.0
+Kentucky,2024,State House,71,0.0,28.0,28.0
+Kentucky,2024,State House,74,0.0,53.0,53.0
+Kentucky,2024,State House,78,0.0,17.0,17.0
+Kentucky,2024,State House,81,0.0,261.0,261.0
+Kentucky,2024,State House,82,0.0,11.0,11.0
+Kentucky,2024,State House,83,0.0,8.0,8.0
+Kentucky,2024,State House,84,0.0,3.0,3.0
+Kentucky,2024,State House,85,0.0,38.0,38.0
+Kentucky,2024,State House,86,0.0,126.0,126.0
+Kentucky,2024,State House,89,0.0,133.0,133.0
+Kentucky,2024,State House,90,0.0,82.0,82.0
+Kentucky,2024,State House,91,0.0,223.0,223.0
+Kentucky,2024,State House,92,0.0,140.0,140.0
+Kentucky,2024,State House,94,0.0,217.0,217.0
+Kentucky,2024,State House,95,0.0,83.0,83.0
+Kentucky,2024,State House,97,0.0,80.0,80.0
+Kentucky,2024,State House,99,0.0,42.0,42.0
+Kentucky,2024,State Senate,1,0.0,0.0,0.0
+Kentucky,2024,State Senate,7,0.0,14.0,14.0
+Kentucky,2024,State Senate,15,0.0,7.0,7.0
+Kentucky,2024,State Senate,17,0.0,9.0,9.0
+Kentucky,2024,State Senate,19,0.0,1230.0,1230.0
+Kentucky,2024,State Senate,21,0.0,170.0,170.0
+Kentucky,2024,State Senate,23,0.0,40.0,40.0
+Kentucky,2024,State Senate,25,0.0,166.0,166.0
+Kentucky,2024,State Senate,29,19402.0,20098.0,696.0
+Kentucky,2024,State Senate,31,0.0,105.0,105.0
+Kentucky,2024,State Senate,33,0.0,711.0,711.0
+Kentucky,2024,State Senate,35,0.0,803.0,803.0
+Kentucky,2024,State Senate,37,0.0,81.0,81.0
+Maine,2024,State House,41,0.0,2.0,2.0
+Maine,2024,State House,64,0.0,6.0,6.0
+Maine,2024,State House,65,5.0,34.0,29.0
+Maine,2024,State House,110,0.0,0.0,0.0
+Maine,2024,State Senate,12,0.0,1.0,1.0
+Maine,2024,State Senate,16,0.0,22.0,22.0
+Maine,2024,State Senate,25,0.0,0.0,0.0
+Michigan,2010,State Senate,2,0.0,0.0,0.0
+Michigan,2010,State Senate,32,0.0,25.0,25.0
+Michigan,2016,State House,2,3.0,3.0,0.0
+Michigan,2016,State House,8,2.0,2.0,0.0
+Michigan,2016,State House,84,26.0,26.0,0.0
+Michigan,2016,State House,85,3.0,14.0,11.0
+Michigan,2016,State House,94,0.0,124.0,124.0
+Michigan,2016,State House,95,0.0,155.0,155.0
+Michigan,2016,State House,106,3.0,3.0,0.0
+Michigan,2020,State House,18,7.0,7.0,0.0
+Michigan,2020,State House,59,901.0,901.0,0.0
+Michigan,2020,State House,60,1980.0,1980.0,0.0
+Michigan,2020,State House,63,6.0,6.0,0.0
+Michigan,2020,State House,73,1.0,1.0,0.0
+Michigan,2020,State House,82,15.0,15.0,0.0
+Michigan,2020,State House,85,0.0,58.0,58.0
+Michigan,2020,State House,94,0.0,156.0,156.0
+Michigan,2020,State House,95,0.0,131.0,131.0
+Michigan,2020,State House,109,0.0,0.0,0.0
+Michigan,2024,State House,1,0.0,171.0,171.0
+Michigan,2024,State House,2,0.0,228.0,228.0
+Michigan,2024,State House,3,0.0,245.0,245.0
+Michigan,2024,State House,4,0.0,567.0,567.0
+Michigan,2024,State House,5,0.0,133.0,133.0
+Michigan,2024,State House,6,0.0,0.0,0.0
+Michigan,2024,State House,7,0.0,235.0,235.0
+Michigan,2024,State House,8,0.0,123.0,123.0
+Michigan,2024,State House,9,0.0,202.0,202.0
+Michigan,2024,State House,10,0.0,233.0,233.0
+Michigan,2024,State House,11,0.0,294.0,294.0
+Michigan,2024,State House,12,0.0,55.0,55.0
+Michigan,2024,State House,13,0.0,196.0,196.0
+Michigan,2024,State House,14,0.0,270.0,270.0
+Michigan,2024,State House,15,0.0,720.0,720.0
+Michigan,2024,State House,16,0.0,118.0,118.0
+Michigan,2024,State House,17,0.0,231.0,231.0
+Michigan,2024,State House,18,0.0,0.0,0.0
+Michigan,2024,State House,19,0.0,0.0,0.0
+Michigan,2024,State House,20,0.0,0.0,0.0
+Michigan,2024,State House,21,0.0,0.0,0.0
+Michigan,2024,State House,22,0.0,154.0,154.0
+Michigan,2024,State House,23,0.0,17.0,17.0
+Michigan,2024,State House,24,0.0,240.0,240.0
+Michigan,2024,State House,25,0.0,310.0,310.0
+Michigan,2024,State House,26,0.0,268.0,268.0
+Michigan,2024,State House,27,0.0,163.0,163.0
+Michigan,2024,State House,28,0.0,265.0,265.0
+Michigan,2024,State House,29,0.0,180.0,180.0
+Michigan,2024,State House,30,0.0,272.0,272.0
+Michigan,2024,State House,31,0.0,194.0,194.0
+Michigan,2024,State House,32,0.0,0.0,0.0
+Michigan,2024,State House,33,0.0,0.0,0.0
+Michigan,2024,State House,34,0.0,235.0,235.0
+Michigan,2024,State House,35,0.0,6.0,6.0
+Michigan,2024,State House,36,0.0,50.0,50.0
+Michigan,2024,State House,37,0.0,194.0,194.0
+Michigan,2024,State House,38,0.0,163.0,163.0
+Michigan,2024,State House,39,0.0,210.0,210.0
+Michigan,2024,State House,40,0.0,159.0,159.0
+Michigan,2024,State House,41,0.0,128.0,128.0
+Michigan,2024,State House,42,0.0,173.0,173.0
+Michigan,2024,State House,43,0.0,159.0,159.0
+Michigan,2024,State House,44,0.0,163.0,163.0
+Michigan,2024,State House,45,0.0,120.0,120.0
+Michigan,2024,State House,46,0.0,0.0,0.0
+Michigan,2024,State House,47,0.0,0.0,0.0
+Michigan,2024,State House,48,0.0,0.0,0.0
+Michigan,2024,State House,49,0.0,0.0,0.0
+Michigan,2024,State House,50,0.0,0.0,0.0
+Michigan,2024,State House,51,0.0,0.0,0.0
+Michigan,2024,State House,52,0.0,0.0,0.0
+Michigan,2024,State House,53,0.0,0.0,0.0
+Michigan,2024,State House,54,0.0,0.0,0.0
+Michigan,2024,State House,55,0.0,0.0,0.0
+Michigan,2024,State House,56,0.0,0.0,0.0
+Michigan,2024,State House,57,0.0,129.0,129.0
+Michigan,2024,State House,58,0.0,307.0,307.0
+Michigan,2024,State House,59,0.0,298.0,298.0
+Michigan,2024,State House,60,0.0,285.0,285.0
+Michigan,2024,State House,61,0.0,263.0,263.0
+Michigan,2024,State House,62,0.0,288.0,288.0
+Michigan,2024,State House,63,0.0,253.0,253.0
+Michigan,2024,State House,64,0.0,207.0,207.0
+Michigan,2024,State House,65,0.0,236.0,236.0
+Michigan,2024,State House,66,0.0,94.0,94.0
+Michigan,2024,State House,67,0.0,127.0,127.0
+Michigan,2024,State House,68,0.0,0.0,0.0
+Michigan,2024,State House,70,187.0,187.0,0.0
+Michigan,2024,State House,71,0.0,14.0,14.0
+Michigan,2024,State House,72,0.0,0.0,0.0
+Michigan,2024,State House,73,0.0,185.0,185.0
+Michigan,2024,State House,74,0.0,89.0,89.0
+Michigan,2024,State House,75,0.0,118.0,118.0
+Michigan,2024,State House,76,0.0,0.0,0.0
+Michigan,2024,State House,77,0.0,141.0,141.0
+Michigan,2024,State House,78,0.0,20.0,20.0
+Michigan,2024,State House,79,0.0,153.0,153.0
+Michigan,2024,State House,80,0.0,148.0,148.0
+Michigan,2024,State House,81,0.0,187.0,187.0
+Michigan,2024,State House,82,0.0,177.0,177.0
+Michigan,2024,State House,83,0.0,174.0,174.0
+Michigan,2024,State House,84,0.0,152.0,152.0
+Michigan,2024,State House,86,0.0,8.0,8.0
+Michigan,2024,State House,89,0.0,6.0,6.0
+Michigan,2024,State House,90,0.0,205.0,205.0
+Michigan,2024,State House,91,0.0,68.0,68.0
+Michigan,2024,State House,92,0.0,149.0,149.0
+Michigan,2024,State House,93,0.0,137.0,137.0
+Michigan,2024,State House,94,0.0,153.0,153.0
+Michigan,2024,State House,95,0.0,130.0,130.0
+Michigan,2024,State House,96,0.0,0.0,0.0
+Michigan,2024,State House,97,0.0,177.0,177.0
+Michigan,2024,State House,98,0.0,67.0,67.0
+Michigan,2024,State House,99,0.0,0.0,0.0
+Michigan,2024,State House,100,0.0,54.0,54.0
+Michigan,2024,State House,101,0.0,152.0,152.0
+Michigan,2024,State House,102,0.0,35.0,35.0
+Michigan,2024,State House,103,0.0,106.0,106.0
+Michigan,2024,State House,104,0.0,26.0,26.0
+Michigan,2024,State House,105,0.0,16.0,16.0
+Michigan,2024,State House,106,0.0,13.0,13.0
+Michigan,2024,State House,107,0.0,51.0,51.0
+Michigan,2024,State House,108,0.0,53.0,53.0
+Michigan,2024,State House,109,0.0,23.0,23.0
+Michigan,2024,State House,110,0.0,289.0,289.0
+Minnesota,2024,State House,1,29.0,29.0,0.0
+Minnesota,2024,State House,2,36.0,36.0,0.0
+Minnesota,2024,State House,3,100.0,100.0,0.0
+Minnesota,2024,State House,4,48.0,48.0,0.0
+Minnesota,2024,State House,5,43.0,43.0,0.0
+Minnesota,2024,State House,6,51.0,51.0,0.0
+Minnesota,2024,State House,7,46.0,46.0,0.0
+Minnesota,2024,State House,8,84.0,84.0,0.0
+Minnesota,2024,State House,9,59.0,59.0,0.0
+Minnesota,2024,State House,10,158.0,158.0,0.0
+Minnesota,2024,State House,11,116.0,116.0,0.0
+Minnesota,2024,State House,12,700.0,700.0,0.0
+Minnesota,2024,State House,13,43.0,43.0,0.0
+Minnesota,2024,State House,14,93.0,93.0,0.0
+Minnesota,2024,State House,15,32.0,32.0,0.0
+Minnesota,2024,State House,16,44.0,44.0,0.0
+Minnesota,2024,State House,17,49.0,49.0,0.0
+Minnesota,2024,State House,18,77.0,77.0,0.0
+Minnesota,2024,State House,19,44.0,44.0,0.0
+Minnesota,2024,State House,20,39.0,39.0,0.0
+Minnesota,2024,State House,21,79.0,79.0,0.0
+Minnesota,2024,State House,22,37.0,37.0,0.0
+Minnesota,2024,State House,23,38.0,38.0,0.0
+Minnesota,2024,State House,24,44.0,44.0,0.0
+Minnesota,2024,State House,25,69.0,69.0,0.0
+Minnesota,2024,State House,26,111.0,111.0,0.0
+Minnesota,2024,State House,27,67.0,67.0,0.0
+Minnesota,2024,State House,28,76.0,76.0,0.0
+Minnesota,2024,State House,29,56.0,56.0,0.0
+Minnesota,2024,State House,30,40.0,40.0,0.0
+Minnesota,2024,State House,31,79.0,79.0,0.0
+Minnesota,2024,State House,32,89.0,89.0,0.0
+Minnesota,2024,State House,33,53.0,53.0,0.0
+Minnesota,2024,State House,34,73.0,73.0,0.0
+Minnesota,2024,State House,35,84.0,84.0,0.0
+Minnesota,2024,State House,36,66.0,66.0,0.0
+Minnesota,2024,State House,37,40.0,40.0,0.0
+Minnesota,2024,State House,38,90.0,90.0,0.0
+Minnesota,2024,State House,39,99.0,99.0,0.0
+Minnesota,2024,State House,40,790.0,790.0,0.0
+Minnesota,2024,State House,41,82.0,82.0,0.0
+Minnesota,2024,State House,42,62.0,62.0,0.0
+Minnesota,2024,State House,43,74.0,74.0,0.0
+Minnesota,2024,State House,44,64.0,64.0,0.0
+Minnesota,2024,State House,45,1020.0,1020.0,0.0
+Minnesota,2024,State House,46,76.0,76.0,0.0
+Minnesota,2024,State House,47,56.0,56.0,0.0
+Minnesota,2024,State House,48,45.0,45.0,0.0
+Minnesota,2024,State House,49,58.0,58.0,0.0
+Minnesota,2024,State House,50,73.0,73.0,0.0
+Minnesota,2024,State House,51,102.0,102.0,0.0
+Minnesota,2024,State House,52,57.0,57.0,0.0
+Minnesota,2024,State House,53,64.0,64.0,0.0
+Minnesota,2024,State House,54,54.0,54.0,0.0
+Minnesota,2024,State House,55,48.0,48.0,0.0
+Minnesota,2024,State House,56,43.0,43.0,0.0
+Minnesota,2024,State House,57,42.0,42.0,0.0
+Minnesota,2024,State House,58,51.0,51.0,0.0
+Minnesota,2024,State House,59,299.0,299.0,0.0
+Minnesota,2024,State House,60,101.0,101.0,0.0
+Minnesota,2024,State House,61,270.0,270.0,0.0
+Minnesota,2024,State House,62,104.0,104.0,0.0
+Minnesota,2024,State House,63,313.0,313.0,0.0
+Minnesota,2024,State House,64,103.0,103.0,0.0
+Minnesota,2024,State House,65,367.0,367.0,0.0
+Minnesota,2024,State House,66,122.0,122.0,0.0
+Minnesota,2024,State House,67,93.0,93.0,0.0
+Missouri,2010,State House,72,598.0,598.0,0.0
+Missouri,2022,State House,44,0.0,4.0,4.0
+Missouri,2022,State House,45,0.0,49.0,49.0
+Missouri,2022,State House,46,0.0,101.0,101.0
+Missouri,2022,State House,47,0.0,4.0,4.0
+Missouri,2022,State House,50,0.0,6.0,6.0
+Missouri,2022,State House,146,0.0,210.0,210.0
+Missouri,2022,State House,147,0.0,12.0,12.0
+Missouri,2022,State House,151,0.0,21.0,21.0
+Missouri,2022,State House,158,10.0,10.0,0.0
+Missouri,2022,State Senate,14,24.0,24.0,0.0
+Missouri,2024,State House,8,0.0,14.0,14.0
+Missouri,2024,State House,15,0.0,23.0,23.0
+Missouri,2024,State House,16,0.0,18.0,18.0
+Missouri,2024,State House,17,0.0,26.0,26.0
+Missouri,2024,State House,18,0.0,636.0,636.0
+Missouri,2024,State House,38,0.0,22.0,22.0
+Missouri,2024,State House,39,0.0,811.0,811.0
+Missouri,2024,State House,44,0.0,8.0,8.0
+Missouri,2024,State House,45,0.0,110.0,110.0
+Missouri,2024,State House,46,0.0,153.0,153.0
+Missouri,2024,State House,47,0.0,5.0,5.0
+Missouri,2024,State House,50,0.0,7.0,7.0
+Missouri,2024,State House,54,0.0,29.0,29.0
+Missouri,2024,State House,57,0.0,6.0,6.0
+Missouri,2024,State House,63,0.0,53.0,53.0
+Missouri,2024,State House,64,45.0,860.0,815.0
+Missouri,2024,State House,65,0.0,673.0,673.0
+Missouri,2024,State House,69,0.0,25.0,25.0
+Missouri,2024,State House,102,0.0,44.0,44.0
+Missouri,2024,State House,103,0.0,29.0,29.0
+Missouri,2024,State House,104,0.0,38.0,38.0
+Missouri,2024,State House,105,0.0,35.0,35.0
+Missouri,2024,State House,106,0.0,41.0,41.0
+Missouri,2024,State House,107,0.0,52.0,52.0
+Missouri,2024,State House,108,0.0,38.0,38.0
+Missouri,2024,State House,130,0.0,25.0,25.0
+Missouri,2024,State House,131,0.0,26.0,26.0
+Missouri,2024,State House,132,0.0,23.0,23.0
+Missouri,2024,State House,133,0.0,17.0,17.0
+Missouri,2024,State House,134,0.0,688.0,688.0
+Missouri,2024,State House,135,0.0,36.0,36.0
+Missouri,2024,State House,136,0.0,24.0,24.0
+Missouri,2024,State House,137,0.0,19.0,19.0
+Missouri,2024,State House,146,0.0,334.0,334.0
+Missouri,2024,State House,147,0.0,26.0,26.0
+Missouri,2024,State House,148,0.0,305.0,305.0
+Missouri,2024,State House,151,0.0,3.0,3.0
+Missouri,2024,State Senate,17,0.0,112.0,112.0
+Missouri,2024,State Senate,19,0.0,35.0,35.0
+Missouri,2024,State Senate,21,0.0,37.0,37.0
+Missouri,2024,State Senate,23,0.0,134.0,134.0
+Missouri,2024,State Senate,27,0.0,1304.0,1304.0
+Missouri,2024,State Senate,31,0.0,24.0,24.0
+Montana,2024,State House,17,0.0,9.0,9.0
+Montana,2024,State House,22,34.0,34.0,0.0
+Montana,2024,State House,33,263.0,263.0,0.0
+Montana,2024,State House,41,1.0,1.0,0.0
+Montana,2024,State House,57,0.0,2.0,2.0
+Montana,2024,State House,59,0.0,7.0,7.0
+Montana,2024,State House,60,0.0,6.0,6.0
+Montana,2024,State House,61,0.0,8.0,8.0
+Montana,2024,State House,62,0.0,5.0,5.0
+Montana,2024,State House,63,0.0,7.0,7.0
+Montana,2024,State House,64,0.0,6.0,6.0
+Montana,2024,State House,65,0.0,7.0,7.0
+Montana,2024,State House,66,0.0,2.0,2.0
+Montana,2024,State House,67,0.0,6.0,6.0
+Montana,2024,State House,68,0.0,3.0,3.0
+Montana,2024,State House,69,0.0,30.0,30.0
+Montana,2024,State House,76,0.0,1.0,1.0
+Montana,2024,State House,77,0.0,8.0,8.0
+Montana,2024,State House,79,0.0,12.0,12.0
+Montana,2024,State House,80,0.0,8.0,8.0
+Montana,2024,State House,81,0.0,12.0,12.0
+Montana,2024,State House,82,0.0,17.0,17.0
+Montana,2024,State House,83,0.0,15.0,15.0
+Montana,2024,State House,84,0.0,11.0,11.0
+Montana,2024,State House,85,0.0,15.0,15.0
+Montana,2024,State House,86,0.0,21.0,21.0
+Montana,2024,State House,87,0.0,8.0,8.0
+Montana,2024,State House,88,0.0,20.0,20.0
+Montana,2024,State Senate,30,0.0,15.0,15.0
+Montana,2024,State Senate,33,0.0,11.0,11.0
+Montana,2024,State Senate,35,0.0,31.0,31.0
+Montana,2024,State Senate,38,0.0,0.0,0.0
+Montana,2024,State Senate,39,0.0,4.0,4.0
+Montana,2024,State Senate,40,0.0,21.0,21.0
+Montana,2024,State Senate,44,0.0,108.0,108.0
+Nebraska,2024,State Senate,1,0.0,96.0,96.0
+Nebraska,2024,State Senate,3,0.0,106.0,106.0
+Nebraska,2024,State Senate,5,0.0,149.0,149.0
+Nebraska,2024,State Senate,7,0.0,127.0,127.0
+Nebraska,2024,State Senate,9,0.0,90.0,90.0
+Nebraska,2024,State Senate,11,373.0,373.0,0.0
+Nebraska,2024,State Senate,13,0.0,161.0,161.0
+Nebraska,2024,State Senate,15,0.0,92.0,92.0
+Nebraska,2024,State Senate,17,0.0,78.0,78.0
+Nebraska,2024,State Senate,19,0.0,93.0,93.0
+Nebraska,2024,State Senate,21,0.0,108.0,108.0
+Nebraska,2024,State Senate,23,0.0,176.0,176.0
+Nebraska,2024,State Senate,25,0.0,85.0,85.0
+Nebraska,2024,State Senate,27,0.0,100.0,100.0
+Nebraska,2024,State Senate,29,0.0,494.0,494.0
+Nebraska,2024,State Senate,31,0.0,112.0,112.0
+Nebraska,2024,State Senate,33,0.0,11.0,11.0
+Nebraska,2024,State Senate,35,0.0,38.0,38.0
+Nebraska,2024,State Senate,39,0.0,139.0,139.0
+Nebraska,2024,State Senate,41,0.0,46.0,46.0
+Nebraska,2024,State Senate,43,0.0,22.0,22.0
+Nebraska,2024,State Senate,45,0.0,91.0,91.0
+Nebraska,2024,State Senate,47,0.0,48.0,48.0
+Nebraska,2024,State Senate,49,0.0,66.0,66.0
+New Mexico,2006,State House,57,0.0,567.0,567.0
+New Mexico,2012,State House,49,187.0,187.0,0.0
+New Mexico,2020,State House,12,1482.0,1482.0,0.0
+New Mexico,2020,State House,27,21.0,21.0,0.0
+New Mexico,2022,State House,8,160.0,160.0,0.0
+New Mexico,2022,State House,34,162.0,162.0,0.0
+New York,2024,State House,1,26.0,26.0,0.0
+New York,2024,State House,2,28.0,28.0,0.0
+New York,2024,State House,3,14.0,14.0,0.0
+New York,2024,State House,4,36.0,36.0,0.0
+New York,2024,State House,5,47.0,47.0,0.0
+New York,2024,State House,6,16.0,16.0,0.0
+New York,2024,State House,7,18.0,18.0,0.0
+New York,2024,State House,8,28.0,28.0,0.0
+New York,2024,State House,9,21.0,21.0,0.0
+New York,2024,State House,10,45.0,45.0,0.0
+New York,2024,State House,11,27.0,27.0,0.0
+New York,2024,State House,12,53.0,53.0,0.0
+New York,2024,State House,13,99.0,99.0,0.0
+New York,2024,State House,14,55.0,55.0,0.0
+New York,2024,State House,15,103.0,103.0,0.0
+New York,2024,State House,16,111.0,111.0,0.0
+New York,2024,State House,17,79.0,79.0,0.0
+New York,2024,State House,18,40.0,40.0,0.0
+New York,2024,State House,19,88.0,88.0,0.0
+New York,2024,State House,20,57.0,57.0,0.0
+New York,2024,State House,21,75.0,75.0,0.0
+New York,2024,State House,22,227.0,227.0,0.0
+New York,2024,State House,23,92.0,92.0,0.0
+New York,2024,State House,24,131.0,131.0,0.0
+New York,2024,State House,25,135.0,135.0,0.0
+New York,2024,State House,26,142.0,142.0,0.0
+New York,2024,State House,27,96.0,96.0,0.0
+New York,2024,State House,28,117.0,117.0,0.0
+New York,2024,State House,29,142.0,142.0,0.0
+New York,2024,State House,30,94.0,94.0,0.0
+New York,2024,State House,31,172.0,172.0,0.0
+New York,2024,State House,32,184.0,184.0,0.0
+New York,2024,State House,33,443.0,443.0,0.0
+New York,2024,State House,34,491.0,491.0,0.0
+New York,2024,State House,35,252.0,252.0,0.0
+New York,2024,State House,36,596.0,596.0,0.0
+New York,2024,State House,37,533.0,533.0,0.0
+New York,2024,State House,38,519.0,519.0,0.0
+New York,2024,State House,39,525.0,525.0,0.0
+New York,2024,State House,40,68.0,68.0,0.0
+New York,2024,State House,41,345.0,345.0,0.0
+New York,2024,State House,42,471.0,471.0,0.0
+New York,2024,State House,43,243.0,243.0,0.0
+New York,2024,State House,44,284.0,284.0,0.0
+New York,2024,State House,45,138.0,138.0,0.0
+New York,2024,State House,46,160.0,160.0,0.0
+New York,2024,State House,47,121.0,121.0,0.0
+New York,2024,State House,48,279.0,279.0,0.0
+New York,2024,State House,49,425.0,425.0,0.0
+New York,2024,State House,50,749.0,749.0,0.0
+New York,2024,State House,51,91.0,91.0,0.0
+New York,2024,State House,52,176.0,176.0,0.0
+New York,2024,State House,53,245.0,245.0,0.0
+New York,2024,State House,54,277.0,277.0,0.0
+New York,2024,State House,55,51.0,51.0,0.0
+New York,2024,State House,56,371.0,371.0,0.0
+New York,2024,State House,57,317.0,317.0,0.0
+New York,2024,State House,58,71.0,71.0,0.0
+New York,2024,State House,59,190.0,190.0,0.0
+New York,2024,State House,60,103.0,103.0,0.0
+New York,2024,State House,61,704.0,704.0,0.0
+New York,2024,State House,62,696.0,696.0,0.0
+New York,2024,State House,63,247.0,247.0,0.0
+New York,2024,State House,64,1157.0,1157.0,0.0
+New York,2024,State House,65,303.0,303.0,0.0
+New York,2024,State House,66,515.0,515.0,0.0
+New York,2024,State House,67,633.0,633.0,0.0
+New York,2024,State House,68,420.0,420.0,0.0
+New York,2024,State House,69,434.0,434.0,0.0
+New York,2024,State House,70,144.0,144.0,0.0
+New York,2024,State House,71,167.0,167.0,0.0
+New York,2024,State House,72,254.0,254.0,0.0
+New York,2024,State House,73,93.0,93.0,0.0
+New York,2024,State House,74,445.0,445.0,0.0
+New York,2024,State House,75,404.0,404.0,0.0
+New York,2024,State House,76,584.0,584.0,0.0
+New York,2024,State House,77,53.0,53.0,0.0
+New York,2024,State House,78,47.0,47.0,0.0
+New York,2024,State House,79,39.0,39.0,0.0
+New York,2024,State House,80,123.0,123.0,0.0
+New York,2024,State House,81,298.0,298.0,0.0
+New York,2024,State House,82,87.0,87.0,0.0
+New York,2024,State House,83,41.0,41.0,0.0
+New York,2024,State House,84,59.0,59.0,0.0
+New York,2024,State House,85,61.0,61.0,0.0
+New York,2024,State House,86,47.0,47.0,0.0
+New York,2024,State House,87,208.0,208.0,0.0
+New York,2024,State House,88,29.0,29.0,0.0
+New York,2024,State House,89,69.0,69.0,0.0
+New York,2024,State House,90,17.0,17.0,0.0
+New York,2024,State House,91,11.0,11.0,0.0
+New York,2024,State House,92,36.0,36.0,0.0
+New York,2024,State House,93,161.0,161.0,0.0
+New York,2024,State House,94,16.0,16.0,0.0
+New York,2024,State House,95,29.0,29.0,0.0
+New York,2024,State House,96,47.0,47.0,0.0
+New York,2024,State House,97,118.0,118.0,0.0
+New York,2024,State House,98,427.0,427.0,0.0
+New York,2024,State House,99,26.0,26.0,0.0
+New York,2024,State House,100,24.0,24.0,0.0
+New York,2024,State House,101,428.0,428.0,0.0
+New York,2024,State House,102,36.0,36.0,0.0
+New York,2024,State House,103,107.0,107.0,0.0
+New York,2024,State House,104,237.0,237.0,0.0
+New York,2024,State House,105,515.0,515.0,0.0
+New York,2024,State House,106,100.0,100.0,0.0
+New York,2024,State House,107,67.0,67.0,0.0
+New York,2024,State House,108,432.0,432.0,0.0
+New York,2024,State House,109,206.0,206.0,0.0
+New York,2024,State House,110,88.0,88.0,0.0
+New York,2024,State House,111,73.0,73.0,0.0
+New York,2024,State House,112,30.0,30.0,0.0
+New York,2024,State House,113,29.0,29.0,0.0
+New York,2024,State House,114,387.0,387.0,0.0
+New York,2024,State House,115,275.0,275.0,0.0
+New York,2024,State House,116,315.0,315.0,0.0
+New York,2024,State House,117,155.0,155.0,0.0
+New York,2024,State House,118,432.0,432.0,0.0
+New York,2024,State House,119,26.0,26.0,0.0
+New York,2024,State House,120,588.0,588.0,0.0
+New York,2024,State House,121,56.0,56.0,0.0
+New York,2024,State House,122,35.0,35.0,0.0
+New York,2024,State House,123,64.0,64.0,0.0
+New York,2024,State House,124,344.0,344.0,0.0
+New York,2024,State House,125,1131.0,1131.0,0.0
+New York,2024,State House,126,31.0,31.0,0.0
+New York,2024,State House,127,41.0,41.0,0.0
+New York,2024,State House,128,47.0,47.0,0.0
+New York,2024,State House,129,527.0,527.0,0.0
+New York,2024,State House,130,16.0,16.0,0.0
+New York,2024,State House,131,383.0,383.0,0.0
+New York,2024,State House,132,385.0,385.0,0.0
+New York,2024,State House,133,27.0,27.0,0.0
+New York,2024,State House,134,314.0,314.0,0.0
+New York,2024,State House,135,27.0,27.0,0.0
+New York,2024,State House,136,32.0,32.0,0.0
+New York,2024,State House,137,17.0,17.0,0.0
+New York,2024,State House,138,28.0,28.0,0.0
+New York,2024,State House,139,204.0,204.0,0.0
+New York,2024,State House,140,354.0,354.0,0.0
+New York,2024,State House,141,287.0,287.0,0.0
+New York,2024,State House,142,83.0,83.0,0.0
+New York,2024,State House,143,64.0,64.0,0.0
+New York,2024,State House,144,35.0,35.0,0.0
+New York,2024,State House,145,22.0,22.0,0.0
+New York,2024,State House,146,60.0,60.0,0.0
+New York,2024,State House,147,49.0,49.0,0.0
+New York,2024,State House,148,14.0,14.0,0.0
+New York,2024,State House,149,449.0,449.0,0.0
+New York,2024,State House,150,25.0,25.0,0.0
+New York,2024,State Senate,1,49.0,49.0,0.0
+New York,2024,State Senate,2,123.0,123.0,0.0
+New York,2024,State Senate,3,56.0,56.0,0.0
+New York,2024,State Senate,4,72.0,72.0,0.0
+New York,2024,State Senate,5,222.0,222.0,0.0
+New York,2024,State Senate,6,117.0,117.0,0.0
+New York,2024,State Senate,7,251.0,251.0,0.0
+New York,2024,State Senate,8,58.0,58.0,0.0
+New York,2024,State Senate,9,334.0,334.0,0.0
+New York,2024,State Senate,10,144.0,144.0,0.0
+New York,2024,State Senate,11,439.0,439.0,0.0
+New York,2024,State Senate,12,290.0,290.0,0.0
+New York,2024,State Senate,13,810.0,810.0,0.0
+New York,2024,State Senate,14,912.0,912.0,0.0
+New York,2024,State Senate,15,348.0,348.0,0.0
+New York,2024,State Senate,16,286.0,286.0,0.0
+New York,2024,State Senate,17,240.0,240.0,0.0
+New York,2024,State Senate,18,585.0,585.0,0.0
+New York,2024,State Senate,19,313.0,313.0,0.0
+New York,2024,State Senate,20,714.0,714.0,0.0
+New York,2024,State Senate,21,1307.0,1307.0,0.0
+New York,2024,State Senate,22,689.0,689.0,0.0
+New York,2024,State Senate,23,394.0,394.0,0.0
+New York,2024,State Senate,24,2167.0,2167.0,0.0
+New York,2024,State Senate,25,525.0,525.0,0.0
+New York,2024,State Senate,26,357.0,357.0,0.0
+New York,2024,State Senate,27,807.0,807.0,0.0
+New York,2024,State Senate,28,229.0,229.0,0.0
+New York,2024,State Senate,29,165.0,165.0,0.0
+New York,2024,State Senate,30,427.0,427.0,0.0
+New York,2024,State Senate,31,476.0,476.0,0.0
+New York,2024,State Senate,32,125.0,125.0,0.0
+New York,2024,State Senate,33,194.0,194.0,0.0
+New York,2024,State Senate,34,208.0,208.0,0.0
+New York,2024,State Senate,35,55.0,55.0,0.0
+New York,2024,State Senate,36,133.0,133.0,0.0
+New York,2024,State Senate,37,59.0,59.0,0.0
+New York,2024,State Senate,38,159.0,159.0,0.0
+New York,2024,State Senate,39,63.0,63.0,0.0
+New York,2024,State Senate,40,59.0,59.0,0.0
+New York,2024,State Senate,41,84.0,84.0,0.0
+New York,2024,State Senate,42,77.0,77.0,0.0
+New York,2024,State Senate,43,112.0,112.0,0.0
+New York,2024,State Senate,44,85.0,85.0,0.0
+New York,2024,State Senate,45,1056.0,1056.0,0.0
+New York,2024,State Senate,46,155.0,155.0,0.0
+New York,2024,State Senate,47,280.0,280.0,0.0
+New York,2024,State Senate,48,144.0,144.0,0.0
+New York,2024,State Senate,49,599.0,599.0,0.0
+New York,2024,State Senate,50,114.0,114.0,0.0
+New York,2024,State Senate,51,93.0,93.0,0.0
+New York,2024,State Senate,52,140.0,140.0,0.0
+New York,2024,State Senate,53,71.0,71.0,0.0
+New York,2024,State Senate,54,51.0,51.0,0.0
+New York,2024,State Senate,55,45.0,45.0,0.0
+New York,2024,State Senate,56,69.0,69.0,0.0
+New York,2024,State Senate,57,481.0,481.0,0.0
+New York,2024,State Senate,58,894.0,894.0,0.0
+New York,2024,State Senate,59,1142.0,1142.0,0.0
+New York,2024,State Senate,60,1424.0,1424.0,0.0
+New York,2024,State Senate,61,160.0,160.0,0.0
+New York,2024,State Senate,62,716.0,716.0,0.0
+New York,2024,State Senate,63,180.0,180.0,0.0
+North Carolina,2024,State House,18,6922.0,6922.0,0.0
+North Carolina,2024,State House,84,1134.0,1134.0,0.0
+North Carolina,2024,State Senate,31,193.0,193.0,0.0
+North Dakota,2024,State House,2,106.0,106.0,0.0
+North Dakota,2024,State House,4,58.0,58.0,0.0
+North Dakota,2024,State House,6,239.0,239.0,0.0
+North Dakota,2024,State House,8,186.0,186.0,0.0
+North Dakota,2024,State House,10,70.0,70.0,0.0
+North Dakota,2024,State House,12,94.0,94.0,0.0
+North Dakota,2024,State House,14,123.0,123.0,0.0
+North Dakota,2024,State House,16,22.0,22.0,0.0
+North Dakota,2024,State House,18,14.0,14.0,0.0
+North Dakota,2024,State House,20,141.0,141.0,0.0
+North Dakota,2024,State House,22,103.0,103.0,0.0
+North Dakota,2024,State House,24,16.0,16.0,0.0
+North Dakota,2024,State House,26,104.0,104.0,0.0
+North Dakota,2024,State House,28,32.0,32.0,0.0
+North Dakota,2024,State House,30,217.0,217.0,0.0
+North Dakota,2024,State House,32,94.0,94.0,0.0
+North Dakota,2024,State House,34,129.0,129.0,0.0
+North Dakota,2024,State House,36,54.0,54.0,0.0
+North Dakota,2024,State House,38,43.0,43.0,0.0
+North Dakota,2024,State House,40,35.0,35.0,0.0
+North Dakota,2024,State House,42,19.0,19.0,0.0
+North Dakota,2024,State House,44,334.0,334.0,0.0
+North Dakota,2024,State House,46,42.0,42.0,0.0
+North Dakota,2024,State Senate,2,26.0,26.0,0.0
+North Dakota,2024,State Senate,4,199.0,199.0,0.0
+North Dakota,2024,State Senate,6,65.0,65.0,0.0
+North Dakota,2024,State Senate,8,213.0,213.0,0.0
+North Dakota,2024,State Senate,10,11.0,11.0,0.0
+North Dakota,2024,State Senate,12,13.0,13.0,0.0
+North Dakota,2024,State Senate,14,60.0,60.0,0.0
+North Dakota,2024,State Senate,16,16.0,16.0,0.0
+North Dakota,2024,State Senate,18,10.0,10.0,0.0
+North Dakota,2024,State Senate,20,17.0,17.0,0.0
+North Dakota,2024,State Senate,22,213.0,213.0,0.0
+North Dakota,2024,State Senate,24,12.0,12.0,0.0
+North Dakota,2024,State Senate,26,68.0,68.0,0.0
+North Dakota,2024,State Senate,28,19.0,19.0,0.0
+North Dakota,2024,State Senate,30,46.0,46.0,0.0
+North Dakota,2024,State Senate,32,215.0,215.0,0.0
+North Dakota,2024,State Senate,34,17.0,17.0,0.0
+North Dakota,2024,State Senate,36,56.0,56.0,0.0
+North Dakota,2024,State Senate,38,137.0,137.0,0.0
+North Dakota,2024,State Senate,40,112.0,112.0,0.0
+North Dakota,2024,State Senate,42,14.0,14.0,0.0
+North Dakota,2024,State Senate,44,307.0,307.0,0.0
+North Dakota,2024,State Senate,46,19.0,19.0,0.0
+Ohio,2008,State House,35,254.0,254.0,0.0
+Ohio,2008,State House,76,712.0,712.0,0.0
+Ohio,2008,State House,96,68.0,68.0,0.0
+Ohio,2010,State House,20,13.0,13.0,0.0
+Ohio,2014,State House,69,49.0,49.0,0.0
+Ohio,2016,State House,2,20.0,20.0,0.0
+Ohio,2016,State House,17,16.0,16.0,0.0
+Ohio,2016,State House,25,2.0,57.0,55.0
+Ohio,2016,State House,68,20.0,20.0,0.0
+Ohio,2016,State Senate,22,11.0,11.0,0.0
+Ohio,2020,State House,29,792.0,792.0,0.0
+Ohio,2020,State House,48,1361.0,1361.0,0.0
+Ohio,2020,State House,51,2514.0,2514.0,0.0
+Ohio,2020,State House,55,56.0,56.0,0.0
+Ohio,2020,State House,65,506.0,828.0,322.0
+Ohio,2020,State House,66,2096.0,2621.0,525.0
+Ohio,2020,State House,72,12922.0,12922.0,0.0
+Ohio,2020,State House,74,2119.0,2119.0,0.0
+Ohio,2020,State House,81,1249.0,1249.0,0.0
+Ohio,2020,State House,82,1462.0,1462.0,0.0
+Ohio,2020,State House,83,1903.0,1903.0,0.0
+Ohio,2020,State House,85,3933.0,3933.0,0.0
+Ohio,2020,State House,93,838.0,838.0,0.0
+Ohio,2020,State House,99,150.0,150.0,0.0
+Ohio,2020,State Senate,4,1126.0,1126.0,0.0
+Ohio,2020,State Senate,26,824.0,824.0,0.0
+Ohio,2022,State House,12,114.0,253.0,139.0
+Ohio,2022,State House,15,4346.0,4346.0,0.0
+Ohio,2022,State House,36,53.0,53.0,0.0
+Ohio,2022,State House,37,4237.0,4237.0,0.0
+Ohio,2022,State House,59,5.0,5.0,0.0
+Ohio,2022,State House,68,595.0,595.0,0.0
+Ohio,2022,State House,79,33.0,33.0,0.0
+Ohio,2022,State House,80,606.0,606.0,0.0
+Ohio,2022,State House,98,1164.0,1164.0,0.0
+Ohio,2022,State Senate,5,3742.0,3742.0,0.0
+Ohio,2022,State Senate,29,2730.0,2730.0,0.0
+Ohio,2024,State House,2,150.0,231.0,81.0
+Ohio,2024,State House,7,50.0,570.0,520.0
+Ohio,2024,State House,18,5.0,38.0,33.0
+Ohio,2024,State House,28,5.0,5.0,0.0
+Ohio,2024,State House,54,8.0,53.0,45.0
+Ohio,2024,State House,76,11.0,16.0,5.0
+Ohio,2024,State House,94,10.0,35.0,25.0
+Oregon,2024,State House,1,94.0,94.0,0.0
+Oregon,2024,State House,2,111.0,111.0,0.0
+Oregon,2024,State House,3,873.0,873.0,0.0
+Oregon,2024,State House,4,70.0,70.0,0.0
+Oregon,2024,State House,5,34.0,34.0,0.0
+Oregon,2024,State House,6,40.0,40.0,0.0
+Oregon,2024,State House,7,59.0,59.0,0.0
+Oregon,2024,State House,8,670.0,670.0,0.0
+Oregon,2024,State House,9,86.0,86.0,0.0
+Oregon,2024,State House,10,775.0,775.0,0.0
+Oregon,2024,State House,11,112.0,112.0,0.0
+Oregon,2024,State House,12,62.0,62.0,0.0
+Oregon,2024,State House,13,52.0,52.0,0.0
+Oregon,2024,State House,14,1392.0,1392.0,0.0
+Oregon,2024,State House,15,43.0,43.0,0.0
+Oregon,2024,State House,16,388.0,388.0,0.0
+Oregon,2024,State House,17,52.0,52.0,0.0
+Oregon,2024,State House,18,61.0,61.0,0.0
+Oregon,2024,State House,19,45.0,45.0,0.0
+Oregon,2024,State House,20,73.0,73.0,0.0
+Oregon,2024,State House,21,49.0,49.0,0.0
+Oregon,2024,State House,22,36.0,36.0,0.0
+Oregon,2024,State House,23,49.0,49.0,0.0
+Oregon,2024,State House,24,55.0,55.0,0.0
+Oregon,2024,State House,25,60.0,60.0,0.0
+Oregon,2024,State House,26,31.0,31.0,0.0
+Oregon,2024,State House,27,35.0,35.0,0.0
+Oregon,2024,State House,28,60.0,60.0,0.0
+Oregon,2024,State House,29,758.0,758.0,0.0
+Oregon,2024,State House,30,750.0,750.0,0.0
+Oregon,2024,State House,31,93.0,93.0,0.0
+Oregon,2024,State House,32,68.0,68.0,0.0
+Oregon,2024,State House,33,58.0,58.0,0.0
+Oregon,2024,State House,34,44.0,44.0,0.0
+Oregon,2024,State House,35,45.0,45.0,0.0
+Oregon,2024,State House,36,40.0,40.0,0.0
+Oregon,2024,State House,37,65.0,65.0,0.0
+Oregon,2024,State House,38,664.0,664.0,0.0
+Oregon,2024,State House,39,75.0,75.0,0.0
+Oregon,2024,State House,40,60.0,60.0,0.0
+Oregon,2024,State House,41,64.0,64.0,0.0
+Oregon,2024,State House,42,491.0,491.0,0.0
+Oregon,2024,State House,43,97.0,97.0,0.0
+Oregon,2024,State House,44,474.0,474.0,0.0
+Oregon,2024,State House,45,582.0,582.0,0.0
+Oregon,2024,State House,46,58.0,58.0,0.0
+Oregon,2024,State House,47,784.0,784.0,0.0
+Oregon,2024,State House,48,69.0,69.0,0.0
+Oregon,2024,State House,49,71.0,71.0,0.0
+Oregon,2024,State House,50,67.0,67.0,0.0
+Oregon,2024,State House,51,1737.0,1737.0,0.0
+Oregon,2024,State House,52,40.0,40.0,0.0
+Oregon,2024,State House,53,46.0,46.0,0.0
+Oregon,2024,State House,54,1040.0,1040.0,0.0
+Oregon,2024,State House,55,45.0,45.0,0.0
+Oregon,2024,State House,56,866.0,866.0,0.0
+Oregon,2024,State House,57,489.0,489.0,0.0
+Oregon,2024,State House,58,476.0,476.0,0.0
+Oregon,2024,State House,59,100.0,100.0,0.0
+Oregon,2024,State House,60,318.0,318.0,0.0
+Oregon,2024,State Senate,1,254.0,254.0,0.0
+Oregon,2024,State Senate,2,123.0,123.0,0.0
+Oregon,2024,State Senate,5,109.0,109.0,0.0
+Oregon,2024,State Senate,9,111.0,111.0,0.0
+Oregon,2024,State Senate,12,50.0,50.0,0.0
+Oregon,2024,State Senate,14,456.0,456.0,0.0
+Oregon,2024,State Senate,18,65.0,65.0,0.0
+Oregon,2024,State Senate,21,1174.0,1174.0,0.0
+Oregon,2024,State Senate,22,149.0,149.0,0.0
+Oregon,2024,State Senate,23,1372.0,1372.0,0.0
+Oregon,2024,State Senate,25,130.0,130.0,0.0
+Oregon,2024,State Senate,27,47.0,47.0,0.0
+Oregon,2024,State Senate,28,100.0,100.0,0.0
+Oregon,2024,State Senate,29,253.0,253.0,0.0
+Oregon,2024,State Senate,30,946.0,946.0,0.0
+Pennsylvania,2006,State House,5,0.0,4.0,4.0
+Pennsylvania,2006,State House,6,0.0,37.0,37.0
+Pennsylvania,2006,State House,7,0.0,85.0,85.0
+Pennsylvania,2006,State House,8,0.0,242.0,242.0
+Pennsylvania,2006,State House,9,0.0,174.0,174.0
+Pennsylvania,2006,State House,10,0.0,352.0,352.0
+Pennsylvania,2006,State House,11,0.0,23.0,23.0
+Pennsylvania,2006,State House,12,0.0,1377.0,1377.0
+Pennsylvania,2006,State House,13,0.0,37.0,37.0
+Pennsylvania,2006,State House,14,0.0,50.0,50.0
+Pennsylvania,2006,State House,15,0.0,44.0,44.0
+Pennsylvania,2006,State House,16,0.0,259.0,259.0
+Pennsylvania,2006,State House,17,0.0,16.0,16.0
+Pennsylvania,2006,State House,26,0.0,163.0,163.0
+Pennsylvania,2006,State House,37,0.0,26.0,26.0
+Pennsylvania,2006,State House,41,0.0,57.0,57.0
+Pennsylvania,2006,State House,43,0.0,239.0,239.0
+Pennsylvania,2006,State House,46,0.0,1.0,1.0
+Pennsylvania,2006,State House,47,0.0,227.0,227.0
+Pennsylvania,2006,State House,50,0.0,13.0,13.0
+Pennsylvania,2006,State House,52,0.0,5.0,5.0
+Pennsylvania,2006,State House,54,0.0,60.0,60.0
+Pennsylvania,2006,State House,55,0.0,146.0,146.0
+Pennsylvania,2006,State House,56,0.0,12.0,12.0
+Pennsylvania,2006,State House,57,0.0,16.0,16.0
+Pennsylvania,2006,State House,58,0.0,8.0,8.0
+Pennsylvania,2006,State House,59,0.0,166.0,166.0
+Pennsylvania,2006,State House,64,0.0,21.0,21.0
+Pennsylvania,2006,State House,65,0.0,177.0,177.0
+Pennsylvania,2006,State House,67,0.0,49.0,49.0
+Pennsylvania,2006,State House,68,0.0,133.0,133.0
+Pennsylvania,2006,State House,69,0.0,224.0,224.0
+Pennsylvania,2006,State House,72,0.0,11.0,11.0
+Pennsylvania,2006,State House,74,0.0,29.0,29.0
+Pennsylvania,2006,State House,75,0.0,37.0,37.0
+Pennsylvania,2006,State House,79,0.0,170.0,170.0
+Pennsylvania,2006,State House,80,0.0,61.0,61.0
+Pennsylvania,2006,State House,82,0.0,31.0,31.0
+Pennsylvania,2006,State House,83,0.0,16.0,16.0
+Pennsylvania,2006,State House,84,0.0,21.0,21.0
+Pennsylvania,2006,State House,85,0.0,4.0,4.0
+Pennsylvania,2006,State House,87,0.0,40.0,40.0
+Pennsylvania,2006,State House,88,0.0,34.0,34.0
+Pennsylvania,2006,State House,89,0.0,8.0,8.0
+Pennsylvania,2006,State House,91,0.0,40.0,40.0
+Pennsylvania,2006,State House,92,0.0,70.0,70.0
+Pennsylvania,2006,State House,93,0.0,345.0,345.0
+Pennsylvania,2006,State House,94,0.0,15.0,15.0
+Pennsylvania,2006,State House,95,0.0,34.0,34.0
+Pennsylvania,2006,State House,96,0.0,28.0,28.0
+Pennsylvania,2006,State House,97,0.0,60.0,60.0
+Pennsylvania,2006,State House,98,0.0,165.0,165.0
+Pennsylvania,2006,State House,99,0.0,12.0,12.0
+Pennsylvania,2006,State House,100,0.0,203.0,203.0
+Pennsylvania,2006,State House,101,0.0,68.0,68.0
+Pennsylvania,2006,State House,102,0.0,68.0,68.0
+Pennsylvania,2006,State House,107,0.0,200.0,200.0
+Pennsylvania,2006,State House,108,0.0,5.0,5.0
+Pennsylvania,2006,State House,109,0.0,8.0,8.0
+Pennsylvania,2006,State House,110,0.0,19.0,19.0
+Pennsylvania,2006,State House,111,0.0,31.0,31.0
+Pennsylvania,2006,State House,114,0.0,15.0,15.0
+Pennsylvania,2006,State House,115,0.0,45.0,45.0
+Pennsylvania,2006,State House,116,0.0,31.0,31.0
+Pennsylvania,2006,State House,117,0.0,48.0,48.0
+Pennsylvania,2006,State House,118,0.0,20.0,20.0
+Pennsylvania,2006,State House,119,0.0,14.0,14.0
+Pennsylvania,2006,State House,120,0.0,20.0,20.0
+Pennsylvania,2006,State House,121,0.0,12.0,12.0
+Pennsylvania,2006,State House,125,0.0,12.0,12.0
+Pennsylvania,2006,State House,139,0.0,74.0,74.0
+Pennsylvania,2006,State House,155,0.0,828.0,828.0
+Pennsylvania,2006,State House,156,0.0,36.0,36.0
+Pennsylvania,2006,State House,157,0.0,22.0,22.0
+Pennsylvania,2006,State House,158,0.0,43.0,43.0
+Pennsylvania,2006,State House,159,0.0,17.0,17.0
+Pennsylvania,2006,State House,160,0.0,20.0,20.0
+Pennsylvania,2006,State House,161,0.0,10.0,10.0
+Pennsylvania,2006,State House,162,0.0,14.0,14.0
+Pennsylvania,2006,State House,163,0.0,17.0,17.0
+Pennsylvania,2006,State House,164,0.0,7.0,7.0
+Pennsylvania,2006,State House,165,0.0,18.0,18.0
+Pennsylvania,2006,State House,166,0.0,14.0,14.0
+Pennsylvania,2006,State House,167,0.0,64.0,64.0
+Pennsylvania,2006,State House,168,0.0,20.0,20.0
+Pennsylvania,2006,State House,176,0.0,3.0,3.0
+Pennsylvania,2006,State House,185,0.0,7.0,7.0
+Pennsylvania,2006,State House,189,0.0,4.0,4.0
+Pennsylvania,2006,State House,191,0.0,5.0,5.0
+Pennsylvania,2006,State House,193,0.0,4.0,4.0
+Pennsylvania,2006,State House,196,0.0,26.0,26.0
+Pennsylvania,2006,State House,199,0.0,18.0,18.0
+Pennsylvania,2008,State House,7,0.0,133.0,133.0
+Pennsylvania,2008,State House,8,0.0,195.0,195.0
+Pennsylvania,2008,State House,9,0.0,244.0,244.0
+Pennsylvania,2008,State House,10,0.0,21.0,21.0
+Pennsylvania,2008,State House,11,0.0,23.0,23.0
+Pennsylvania,2008,State House,12,0.0,57.0,57.0
+Pennsylvania,2008,State House,13,0.0,34.0,34.0
+Pennsylvania,2008,State House,14,0.0,23.0,23.0
+Pennsylvania,2008,State House,15,0.0,48.0,48.0
+Pennsylvania,2008,State House,16,0.0,509.0,509.0
+Pennsylvania,2008,State House,17,0.0,24.0,24.0
+Pennsylvania,2008,State House,19,0.0,168.0,168.0
+Pennsylvania,2008,State House,20,0.0,69.0,69.0
+Pennsylvania,2008,State House,21,0.0,87.0,87.0
+Pennsylvania,2008,State House,22,0.0,288.0,288.0
+Pennsylvania,2008,State House,23,0.0,138.0,138.0
+Pennsylvania,2008,State House,24,0.0,270.0,270.0
+Pennsylvania,2008,State House,25,0.0,143.0,143.0
+Pennsylvania,2008,State House,26,0.0,42.0,42.0
+Pennsylvania,2008,State House,27,0.0,96.0,96.0
+Pennsylvania,2008,State House,28,0.0,25.0,25.0
+Pennsylvania,2008,State House,30,0.0,323.0,323.0
+Pennsylvania,2008,State House,32,0.0,38.0,38.0
+Pennsylvania,2008,State House,33,0.0,19.0,19.0
+Pennsylvania,2008,State House,34,0.0,226.0,226.0
+Pennsylvania,2008,State House,35,0.0,53.0,53.0
+Pennsylvania,2008,State House,36,0.0,209.0,209.0
+Pennsylvania,2008,State House,37,0.0,254.0,254.0
+Pennsylvania,2008,State House,38,0.0,16.0,16.0
+Pennsylvania,2008,State House,39,0.0,17.0,17.0
+Pennsylvania,2008,State House,40,0.0,248.0,248.0
+Pennsylvania,2008,State House,41,0.0,460.0,460.0
+Pennsylvania,2008,State House,42,0.0,18.0,18.0
+Pennsylvania,2008,State House,43,0.0,314.0,314.0
+Pennsylvania,2008,State House,44,0.0,35.0,35.0
+Pennsylvania,2008,State House,45,0.0,315.0,315.0
+Pennsylvania,2008,State House,46,0.0,78.0,78.0
+Pennsylvania,2008,State House,47,0.0,259.0,259.0
+Pennsylvania,2008,State House,48,0.0,358.0,358.0
+Pennsylvania,2008,State House,49,0.0,222.0,222.0
+Pennsylvania,2008,State House,50,0.0,26.0,26.0
+Pennsylvania,2008,State House,63,0.0,13.0,13.0
+Pennsylvania,2008,State House,64,0.0,46.0,46.0
+Pennsylvania,2008,State House,65,0.0,216.0,216.0
+Pennsylvania,2008,State House,66,0.0,26.0,26.0
+Pennsylvania,2008,State House,67,0.0,60.0,60.0
+Pennsylvania,2008,State House,68,0.0,21.0,21.0
+Pennsylvania,2008,State House,69,0.0,22.0,22.0
+Pennsylvania,2008,State House,72,0.0,17.0,17.0
+Pennsylvania,2008,State House,74,0.0,17.0,17.0
+Pennsylvania,2008,State House,75,0.0,20.0,20.0
+Pennsylvania,2008,State House,78,0.0,3.0,3.0
+Pennsylvania,2008,State House,79,0.0,190.0,190.0
+Pennsylvania,2008,State House,80,0.0,86.0,86.0
+Pennsylvania,2008,State House,81,0.0,194.0,194.0
+Pennsylvania,2008,State House,82,0.0,208.0,208.0
+Pennsylvania,2008,State House,83,0.0,84.0,84.0
+Pennsylvania,2008,State House,84,0.0,131.0,131.0
+Pennsylvania,2008,State House,85,0.0,14.0,14.0
+Pennsylvania,2008,State House,87,0.0,46.0,46.0
+Pennsylvania,2008,State House,88,0.0,80.0,80.0
+Pennsylvania,2008,State House,89,0.0,114.0,114.0
+Pennsylvania,2008,State House,92,0.0,281.0,281.0
+Pennsylvania,2008,State House,93,0.0,51.0,51.0
+Pennsylvania,2008,State House,94,0.0,14.0,14.0
+Pennsylvania,2008,State House,95,0.0,23.0,23.0
+Pennsylvania,2008,State House,96,0.0,503.0,503.0
+Pennsylvania,2008,State House,97,0.0,309.0,309.0
+Pennsylvania,2008,State House,98,0.0,31.0,31.0
+Pennsylvania,2008,State House,99,0.0,160.0,160.0
+Pennsylvania,2008,State House,100,0.0,131.0,131.0
+Pennsylvania,2008,State House,101,0.0,258.0,258.0
+Pennsylvania,2008,State House,102,0.0,238.0,238.0
+Pennsylvania,2008,State House,107,0.0,5.0,5.0
+Pennsylvania,2008,State House,109,0.0,34.0,34.0
+Pennsylvania,2008,State House,110,0.0,207.0,207.0
+Pennsylvania,2008,State House,111,0.0,96.0,96.0
+Pennsylvania,2008,State House,112,0.0,522.0,522.0
+Pennsylvania,2008,State House,113,0.0,137.0,137.0
+Pennsylvania,2008,State House,114,0.0,821.0,821.0
+Pennsylvania,2008,State House,115,0.0,339.0,339.0
+Pennsylvania,2008,State House,116,0.0,214.0,214.0
+Pennsylvania,2008,State House,117,0.0,34.0,34.0
+Pennsylvania,2008,State House,118,0.0,122.0,122.0
+Pennsylvania,2008,State House,119,0.0,164.0,164.0
+Pennsylvania,2008,State House,120,0.0,318.0,318.0
+Pennsylvania,2008,State House,121,0.0,216.0,216.0
+Pennsylvania,2008,State House,122,0.0,13.0,13.0
+Pennsylvania,2008,State House,124,0.0,6.0,6.0
+Pennsylvania,2008,State House,125,0.0,1.0,1.0
+Pennsylvania,2008,State House,126,0.0,70.0,70.0
+Pennsylvania,2008,State House,127,0.0,31.0,31.0
+Pennsylvania,2008,State House,128,0.0,9.0,9.0
+Pennsylvania,2008,State House,129,0.0,76.0,76.0
+Pennsylvania,2008,State House,130,0.0,8.0,8.0
+Pennsylvania,2008,State House,131,0.0,6.0,6.0
+Pennsylvania,2008,State House,133,0.0,31.0,31.0
+Pennsylvania,2008,State House,134,0.0,7.0,7.0
+Pennsylvania,2008,State House,135,0.0,35.0,35.0
+Pennsylvania,2008,State House,136,0.0,9.0,9.0
+Pennsylvania,2008,State House,137,0.0,64.0,64.0
+Pennsylvania,2008,State House,138,0.0,41.0,41.0
+Pennsylvania,2008,State House,139,0.0,78.0,78.0
+Pennsylvania,2008,State House,155,0.0,742.0,742.0
+Pennsylvania,2008,State House,156,0.0,33.0,33.0
+Pennsylvania,2008,State House,157,0.0,46.0,46.0
+Pennsylvania,2008,State House,158,0.0,698.0,698.0
+Pennsylvania,2008,State House,159,0.0,14.0,14.0
+Pennsylvania,2008,State House,160,0.0,177.0,177.0
+Pennsylvania,2008,State House,161,0.0,11.0,11.0
+Pennsylvania,2008,State House,162,0.0,11.0,11.0
+Pennsylvania,2008,State House,163,0.0,6.0,6.0
+Pennsylvania,2008,State House,164,0.0,48.0,48.0
+Pennsylvania,2008,State House,165,0.0,11.0,11.0
+Pennsylvania,2008,State House,166,0.0,9.0,9.0
+Pennsylvania,2008,State House,167,0.0,64.0,64.0
+Pennsylvania,2008,State House,168,0.0,23.0,23.0
+Pennsylvania,2008,State House,183,0.0,9.0,9.0
+Pennsylvania,2008,State House,185,0.0,6.0,6.0
+Pennsylvania,2008,State House,187,0.0,4.0,4.0
+Pennsylvania,2008,State House,191,0.0,7.0,7.0
+Pennsylvania,2008,State House,193,0.0,73.0,73.0
+Pennsylvania,2008,State House,196,0.0,1080.0,1080.0
+Pennsylvania,2008,State House,199,0.0,37.0,37.0
+Pennsylvania,2010,State House,1,0.0,146.0,146.0
+Pennsylvania,2010,State House,2,0.0,302.0,302.0
+Pennsylvania,2010,State House,3,0.0,23.0,23.0
+Pennsylvania,2010,State House,4,0.0,23.0,23.0
+Pennsylvania,2010,State House,5,0.0,179.0,179.0
+Pennsylvania,2010,State House,6,0.0,4.0,4.0
+Pennsylvania,2010,State House,7,0.0,86.0,86.0
+Pennsylvania,2010,State House,8,0.0,54.0,54.0
+Pennsylvania,2010,State House,9,0.0,352.0,352.0
+Pennsylvania,2010,State House,10,0.0,15.0,15.0
+Pennsylvania,2010,State House,13,0.0,26.0,26.0
+Pennsylvania,2010,State House,14,0.0,34.0,34.0
+Pennsylvania,2010,State House,15,0.0,34.0,34.0
+Pennsylvania,2010,State House,16,0.0,517.0,517.0
+Pennsylvania,2010,State House,17,0.0,182.0,182.0
+Pennsylvania,2010,State House,19,0.0,186.0,186.0
+Pennsylvania,2010,State House,20,0.0,112.0,112.0
+Pennsylvania,2010,State House,21,0.0,405.0,405.0
+Pennsylvania,2010,State House,22,0.0,373.0,373.0
+Pennsylvania,2010,State House,23,0.0,78.0,78.0
+Pennsylvania,2010,State House,24,0.0,246.0,246.0
+Pennsylvania,2010,State House,25,0.0,11.0,11.0
+Pennsylvania,2010,State House,26,0.0,116.0,116.0
+Pennsylvania,2010,State House,27,0.0,114.0,114.0
+Pennsylvania,2010,State House,28,0.0,32.0,32.0
+Pennsylvania,2010,State House,30,0.0,339.0,339.0
+Pennsylvania,2010,State House,32,0.0,586.0,586.0
+Pennsylvania,2010,State House,33,0.0,28.0,28.0
+Pennsylvania,2010,State House,34,0.0,371.0,371.0
+Pennsylvania,2010,State House,35,0.0,256.0,256.0
+Pennsylvania,2010,State House,36,0.0,263.0,263.0
+Pennsylvania,2010,State House,37,0.0,203.0,203.0
+Pennsylvania,2010,State House,38,0.0,377.0,377.0
+Pennsylvania,2010,State House,39,0.0,23.0,23.0
+Pennsylvania,2010,State House,40,0.0,282.0,282.0
+Pennsylvania,2010,State House,41,0.0,31.0,31.0
+Pennsylvania,2010,State House,42,0.0,21.0,21.0
+Pennsylvania,2010,State House,43,0.0,177.0,177.0
+Pennsylvania,2010,State House,44,0.0,34.0,34.0
+Pennsylvania,2010,State House,45,0.0,20.0,20.0
+Pennsylvania,2010,State House,46,0.0,2.0,2.0
+Pennsylvania,2010,State House,50,0.0,128.0,128.0
+Pennsylvania,2010,State House,54,0.0,2.0,2.0
+Pennsylvania,2010,State House,55,0.0,13.0,13.0
+Pennsylvania,2010,State House,60,0.0,24.0,24.0
+Pennsylvania,2010,State House,62,0.0,354.0,354.0
+Pennsylvania,2010,State House,63,0.0,37.0,37.0
+Pennsylvania,2010,State House,64,0.0,58.0,58.0
+Pennsylvania,2010,State House,65,0.0,865.0,865.0
+Pennsylvania,2010,State House,66,0.0,1.0,1.0
+Pennsylvania,2010,State House,67,0.0,9.0,9.0
+Pennsylvania,2010,State House,68,0.0,276.0,276.0
+Pennsylvania,2010,State House,74,0.0,28.0,28.0
+Pennsylvania,2010,State House,75,0.0,3.0,3.0
+Pennsylvania,2010,State House,78,0.0,2.0,2.0
+Pennsylvania,2010,State House,81,0.0,151.0,151.0
+Pennsylvania,2010,State House,82,0.0,283.0,283.0
+Pennsylvania,2010,State House,85,0.0,31.0,31.0
+Pennsylvania,2010,State House,86,0.0,145.0,145.0
+Pennsylvania,2010,State House,87,0.0,48.0,48.0
+Pennsylvania,2010,State House,88,0.0,467.0,467.0
+Pennsylvania,2010,State House,89,0.0,20.0,20.0
+Pennsylvania,2010,State House,92,0.0,79.0,79.0
+Pennsylvania,2010,State House,96,0.0,35.0,35.0
+Pennsylvania,2010,State House,97,0.0,25.0,25.0
+Pennsylvania,2010,State House,98,0.0,180.0,180.0
+Pennsylvania,2010,State House,99,0.0,88.0,88.0
+Pennsylvania,2010,State House,100,0.0,122.0,122.0
+Pennsylvania,2010,State House,107,0.0,5.0,5.0
+Pennsylvania,2010,State House,108,0.0,14.0,14.0
+Pennsylvania,2010,State House,109,0.0,22.0,22.0
+Pennsylvania,2010,State House,110,0.0,355.0,355.0
+Pennsylvania,2010,State House,111,0.0,2.0,2.0
+Pennsylvania,2010,State House,114,0.0,0.0,0.0
+Pennsylvania,2010,State House,115,0.0,10.0,10.0
+Pennsylvania,2010,State House,116,0.0,24.0,24.0
+Pennsylvania,2010,State House,117,0.0,22.0,22.0
+Pennsylvania,2010,State House,118,0.0,12.0,12.0
+Pennsylvania,2010,State House,119,0.0,9.0,9.0
+Pennsylvania,2010,State House,120,0.0,9.0,9.0
+Pennsylvania,2010,State House,121,0.0,36.0,36.0
+Pennsylvania,2010,State House,123,0.0,43.0,43.0
+Pennsylvania,2010,State House,124,0.0,10.0,10.0
+Pennsylvania,2010,State House,125,0.0,15.0,15.0
+Pennsylvania,2010,State House,131,0.0,6.0,6.0
+Pennsylvania,2010,State House,133,0.0,2.0,2.0
+Pennsylvania,2010,State House,135,0.0,72.0,72.0
+Pennsylvania,2010,State House,136,0.0,9.0,9.0
+Pennsylvania,2010,State House,137,0.0,23.0,23.0
+Pennsylvania,2010,State House,138,0.0,45.0,45.0
+Pennsylvania,2010,State House,139,0.0,57.0,57.0
+Pennsylvania,2010,State House,155,0.0,32.0,32.0
+Pennsylvania,2010,State House,156,0.0,26.0,26.0
+Pennsylvania,2010,State House,157,0.0,42.0,42.0
+Pennsylvania,2010,State House,158,0.0,57.0,57.0
+Pennsylvania,2010,State House,159,0.0,19.0,19.0
+Pennsylvania,2010,State House,160,0.0,13.0,13.0
+Pennsylvania,2010,State House,161,0.0,6.0,6.0
+Pennsylvania,2010,State House,162,0.0,5.0,5.0
+Pennsylvania,2010,State House,163,0.0,7.0,7.0
+Pennsylvania,2010,State House,164,0.0,16.0,16.0
+Pennsylvania,2010,State House,165,0.0,47.0,47.0
+Pennsylvania,2010,State House,166,0.0,9.0,9.0
+Pennsylvania,2010,State House,167,0.0,18.0,18.0
+Pennsylvania,2010,State House,168,0.0,16.0,16.0
+Pennsylvania,2010,State House,171,0.0,4.0,4.0
+Pennsylvania,2010,State House,183,0.0,11.0,11.0
+Pennsylvania,2010,State House,185,0.0,3.0,3.0
+Pennsylvania,2010,State House,191,0.0,6.0,6.0
+Pennsylvania,2010,State House,199,0.0,22.0,22.0
+Pennsylvania,2010,State Senate,8,0.0,12.0,12.0
+Pennsylvania,2010,State Senate,14,0.0,33.0,33.0
+Pennsylvania,2010,State Senate,16,0.0,7.0,7.0
+Pennsylvania,2010,State Senate,18,0.0,35.0,35.0
+Pennsylvania,2010,State Senate,20,0.0,479.0,479.0
+Pennsylvania,2010,State Senate,22,0.0,5.0,5.0
+Pennsylvania,2010,State Senate,24,0.0,10.0,10.0
+Pennsylvania,2010,State Senate,26,0.0,39.0,39.0
+Pennsylvania,2010,State Senate,30,0.0,146.0,146.0
+Pennsylvania,2010,State Senate,34,0.0,40.0,40.0
+Pennsylvania,2010,State Senate,36,0.0,602.0,602.0
+Pennsylvania,2010,State Senate,38,0.0,1000.0,1000.0
+Pennsylvania,2010,State Senate,40,0.0,160.0,160.0
+Pennsylvania,2010,State Senate,42,0.0,1334.0,1334.0
+Pennsylvania,2010,State Senate,44,0.0,42.0,42.0
+Pennsylvania,2010,State Senate,46,0.0,101.0,101.0
+Pennsylvania,2010,State Senate,48,0.0,18.0,18.0
+Pennsylvania,2010,State Senate,50,0.0,158.0,158.0
+Pennsylvania,2012,State House,7,0.0,128.0,128.0
+Pennsylvania,2012,State House,8,0.0,89.0,89.0
+Pennsylvania,2012,State House,16,0.0,16.0,16.0
+Pennsylvania,2012,State House,17,0.0,178.0,178.0
+Pennsylvania,2012,State House,19,0.0,257.0,257.0
+Pennsylvania,2012,State House,20,0.0,184.0,184.0
+Pennsylvania,2012,State House,21,0.0,446.0,446.0
+Pennsylvania,2012,State House,22,0.0,70.0,70.0
+Pennsylvania,2012,State House,23,0.0,403.0,403.0
+Pennsylvania,2012,State House,24,0.0,172.0,172.0
+Pennsylvania,2012,State House,25,0.0,17.0,17.0
+Pennsylvania,2012,State House,27,0.0,411.0,411.0
+Pennsylvania,2012,State House,28,0.0,961.0,961.0
+Pennsylvania,2012,State House,30,0.0,32.0,32.0
+Pennsylvania,2012,State House,32,0.0,53.0,53.0
+Pennsylvania,2012,State House,33,0.0,40.0,40.0
+Pennsylvania,2012,State House,34,0.0,341.0,341.0
+Pennsylvania,2012,State House,35,0.0,230.0,230.0
+Pennsylvania,2012,State House,36,0.0,276.0,276.0
+Pennsylvania,2012,State House,37,0.0,56.0,56.0
+Pennsylvania,2012,State House,38,0.0,291.0,291.0
+Pennsylvania,2012,State House,39,0.0,41.0,41.0
+Pennsylvania,2012,State House,40,0.0,354.0,354.0
+Pennsylvania,2012,State House,41,0.0,33.0,33.0
+Pennsylvania,2012,State House,42,0.0,632.0,632.0
+Pennsylvania,2012,State House,43,0.0,44.0,44.0
+Pennsylvania,2012,State House,44,0.0,48.0,48.0
+Pennsylvania,2012,State House,45,0.0,38.0,38.0
+Pennsylvania,2012,State House,46,0.0,22.0,22.0
+Pennsylvania,2012,State House,47,0.0,34.0,34.0
+Pennsylvania,2012,State House,49,0.0,6.0,6.0
+Pennsylvania,2012,State House,50,0.0,23.0,23.0
+Pennsylvania,2012,State House,51,0.0,31.0,31.0
+Pennsylvania,2012,State House,52,0.0,155.0,155.0
+Pennsylvania,2012,State House,54,0.0,1.0,1.0
+Pennsylvania,2012,State House,55,0.0,3.0,3.0
+Pennsylvania,2012,State House,58,0.0,17.0,17.0
+Pennsylvania,2012,State House,60,0.0,28.0,28.0
+Pennsylvania,2012,State House,62,0.0,516.0,516.0
+Pennsylvania,2012,State House,63,0.0,28.0,28.0
+Pennsylvania,2012,State House,64,0.0,347.0,347.0
+Pennsylvania,2012,State House,65,0.0,422.0,422.0
+Pennsylvania,2012,State House,66,0.0,67.0,67.0
+Pennsylvania,2012,State House,67,0.0,17.0,17.0
+Pennsylvania,2012,State House,69,0.0,136.0,136.0
+Pennsylvania,2012,State House,72,0.0,122.0,122.0
+Pennsylvania,2012,State House,74,0.0,23.0,23.0
+Pennsylvania,2012,State House,75,0.0,127.0,127.0
+Pennsylvania,2012,State House,78,0.0,5.0,5.0
+Pennsylvania,2012,State House,80,0.0,119.0,119.0
+Pennsylvania,2012,State House,81,0.0,249.0,249.0
+Pennsylvania,2012,State House,82,0.0,278.0,278.0
+Pennsylvania,2012,State House,83,0.0,61.0,61.0
+Pennsylvania,2012,State House,84,0.0,195.0,195.0
+Pennsylvania,2012,State House,91,0.0,716.0,716.0
+Pennsylvania,2012,State House,92,0.0,29.0,29.0
+Pennsylvania,2012,State House,93,0.0,80.0,80.0
+Pennsylvania,2012,State House,94,0.0,602.0,602.0
+Pennsylvania,2012,State House,95,0.0,78.0,78.0
+Pennsylvania,2012,State House,96,0.0,19.0,19.0
+Pennsylvania,2012,State House,97,0.0,528.0,528.0
+Pennsylvania,2012,State House,98,0.0,288.0,288.0
+Pennsylvania,2012,State House,99,0.0,156.0,156.0
+Pennsylvania,2012,State House,100,0.0,206.0,206.0
+Pennsylvania,2012,State House,101,0.0,403.0,403.0
+Pennsylvania,2012,State House,102,0.0,353.0,353.0
+Pennsylvania,2012,State House,107,0.0,9.0,9.0
+Pennsylvania,2012,State House,108,0.0,167.0,167.0
+Pennsylvania,2012,State House,110,0.0,81.0,81.0
+Pennsylvania,2012,State House,111,0.0,26.0,26.0
+Pennsylvania,2012,State House,114,0.0,25.0,25.0
+Pennsylvania,2012,State House,116,0.0,19.0,19.0
+Pennsylvania,2012,State House,117,0.0,199.0,199.0
+Pennsylvania,2012,State House,118,0.0,10.0,10.0
+Pennsylvania,2012,State House,119,0.0,16.0,16.0
+Pennsylvania,2012,State House,120,0.0,31.0,31.0
+Pennsylvania,2012,State House,121,0.0,283.0,283.0
+Pennsylvania,2012,State House,193,0.0,57.0,57.0
+Pennsylvania,2012,State House,196,0.0,418.0,418.0
+Pennsylvania,2012,State Senate,13,0.0,250.0,250.0
+Pennsylvania,2012,State Senate,15,0.0,12.0,12.0
+Pennsylvania,2012,State Senate,21,0.0,432.0,432.0
+Pennsylvania,2012,State Senate,23,0.0,66.0,66.0
+Pennsylvania,2012,State Senate,25,0.0,314.0,314.0
+Pennsylvania,2012,State Senate,27,0.0,296.0,296.0
+Pennsylvania,2012,State Senate,31,0.0,152.0,152.0
+Pennsylvania,2012,State Senate,33,0.0,101.0,101.0
+Pennsylvania,2012,State Senate,35,0.0,14.0,14.0
+Pennsylvania,2012,State Senate,37,0.0,186.0,186.0
+Pennsylvania,2012,State Senate,41,0.0,726.0,726.0
+Pennsylvania,2012,State Senate,43,0.0,1311.0,1311.0
+Pennsylvania,2012,State Senate,45,0.0,985.0,985.0
+Pennsylvania,2012,State Senate,47,0.0,1.0,1.0
+Pennsylvania,2014,State House,7,0.0,114.0,114.0
+Pennsylvania,2014,State House,8,0.0,179.0,179.0
+Pennsylvania,2014,State House,16,0.0,19.0,19.0
+Pennsylvania,2014,State House,17,0.0,12.0,12.0
+Pennsylvania,2014,State House,19,0.0,86.0,86.0
+Pennsylvania,2014,State House,20,0.0,101.0,101.0
+Pennsylvania,2014,State House,21,0.0,387.0,387.0
+Pennsylvania,2014,State House,23,0.0,302.0,302.0
+Pennsylvania,2014,State House,24,0.0,164.0,164.0
+Pennsylvania,2014,State House,25,0.0,17.0,17.0
+Pennsylvania,2014,State House,27,0.0,254.0,254.0
+Pennsylvania,2014,State House,28,0.0,484.0,484.0
+Pennsylvania,2014,State House,30,0.0,387.0,387.0
+Pennsylvania,2014,State House,32,0.0,388.0,388.0
+Pennsylvania,2014,State House,33,0.0,8.0,8.0
+Pennsylvania,2014,State House,34,0.0,309.0,309.0
+Pennsylvania,2014,State House,35,0.0,49.0,49.0
+Pennsylvania,2014,State House,36,0.0,338.0,338.0
+Pennsylvania,2014,State House,38,0.0,354.0,354.0
+Pennsylvania,2014,State House,39,0.0,25.0,25.0
+Pennsylvania,2014,State House,40,0.0,293.0,293.0
+Pennsylvania,2014,State House,42,0.0,418.0,418.0
+Pennsylvania,2014,State House,44,0.0,396.0,396.0
+Pennsylvania,2014,State House,45,0.0,39.0,39.0
+Pennsylvania,2014,State House,46,0.0,32.0,32.0
+Pennsylvania,2014,State House,54,0.0,3.0,3.0
+Pennsylvania,2014,State House,68,0.0,4.0,4.0
+Pennsylvania,2014,State Senate,38,0.0,2009.0,2009.0
+Pennsylvania,2014,State Senate,42,0.0,1134.0,1134.0
+Pennsylvania,2014,State Senate,46,0.0,19.0,19.0
+Pennsylvania,2014,State Senate,50,0.0,43.0,43.0
+Pennsylvania,2016,State House,7,0.0,125.0,125.0
+Pennsylvania,2016,State House,8,0.0,10.0,10.0
+Pennsylvania,2016,State House,16,0.0,30.0,30.0
+Pennsylvania,2016,State House,17,0.0,8.0,8.0
+Pennsylvania,2016,State House,19,0.0,351.0,351.0
+Pennsylvania,2016,State House,20,0.0,181.0,181.0
+Pennsylvania,2016,State House,21,0.0,550.0,550.0
+Pennsylvania,2016,State House,23,0.0,486.0,486.0
+Pennsylvania,2016,State House,24,0.0,233.0,233.0
+Pennsylvania,2016,State House,25,0.0,30.0,30.0
+Pennsylvania,2016,State House,27,0.0,494.0,494.0
+Pennsylvania,2016,State House,28,0.0,32.0,32.0
+Pennsylvania,2016,State House,30,0.0,292.0,292.0
+Pennsylvania,2016,State House,32,0.0,588.0,588.0
+Pennsylvania,2016,State House,33,0.0,435.0,435.0
+Pennsylvania,2016,State House,34,0.0,442.0,442.0
+Pennsylvania,2016,State House,35,0.0,92.0,92.0
+Pennsylvania,2016,State House,36,0.0,463.0,463.0
+Pennsylvania,2016,State House,38,0.0,50.0,50.0
+Pennsylvania,2016,State House,39,0.0,27.0,27.0
+Pennsylvania,2016,State House,40,0.0,26.0,26.0
+Pennsylvania,2016,State House,42,0.0,642.0,642.0
+Pennsylvania,2016,State House,44,0.0,693.0,693.0
+Pennsylvania,2016,State House,45,0.0,294.0,294.0
+Pennsylvania,2016,State House,46,0.0,23.0,23.0
+Pennsylvania,2016,State House,54,0.0,132.0,132.0
+Pennsylvania,2016,State House,170,0.0,5.0,5.0
+Pennsylvania,2016,State House,172,0.0,3.0,3.0
+Pennsylvania,2016,State House,173,0.0,14.0,14.0
+Pennsylvania,2016,State House,174,0.0,23.0,23.0
+Pennsylvania,2016,State House,175,0.0,43.0,43.0
+Pennsylvania,2016,State House,177,0.0,3.0,3.0
+Pennsylvania,2016,State House,179,0.0,9.0,9.0
+Pennsylvania,2016,State House,180,0.0,12.0,12.0
+Pennsylvania,2016,State House,181,0.0,19.0,19.0
+Pennsylvania,2016,State House,182,0.0,61.0,61.0
+Pennsylvania,2016,State House,184,0.0,25.0,25.0
+Pennsylvania,2016,State House,185,0.0,8.0,8.0
+Pennsylvania,2016,State House,186,0.0,32.0,32.0
+Pennsylvania,2016,State House,188,0.0,36.0,36.0
+Pennsylvania,2016,State House,190,0.0,12.0,12.0
+Pennsylvania,2016,State House,191,0.0,5.0,5.0
+Pennsylvania,2016,State House,192,0.0,8.0,8.0
+Pennsylvania,2016,State House,194,0.0,9.0,9.0
+Pennsylvania,2016,State House,195,0.0,35.0,35.0
+Pennsylvania,2016,State House,197,0.0,49.0,49.0
+Pennsylvania,2016,State House,198,0.0,13.0,13.0
+Pennsylvania,2016,State House,200,0.0,11.0,11.0
+Pennsylvania,2016,State House,201,0.0,12.0,12.0
+Pennsylvania,2016,State House,202,0.0,12.0,12.0
+Pennsylvania,2016,State House,203,0.0,11.0,11.0
+Pennsylvania,2016,State Senate,1,0.0,217.0,217.0
+Pennsylvania,2016,State Senate,3,0.0,68.0,68.0
+Pennsylvania,2016,State Senate,5,0.0,17.0,17.0
+Pennsylvania,2016,State Senate,7,0.0,59.0,59.0
+Pennsylvania,2016,State Senate,37,0.0,140.0,140.0
+Pennsylvania,2016,State Senate,43,0.0,1695.0,1695.0
+Pennsylvania,2016,State Senate,45,0.0,1582.0,1582.0
+Pennsylvania,2018,State House,7,0.0,147.0,147.0
+Pennsylvania,2018,State House,8,0.0,16.0,16.0
+Pennsylvania,2018,State House,9,0.0,48.0,48.0
+Pennsylvania,2018,State House,10,0.0,28.0,28.0
+Pennsylvania,2018,State House,13,0.0,10.0,10.0
+Pennsylvania,2018,State House,16,0.0,44.0,44.0
+Pennsylvania,2018,State House,17,0.0,162.0,162.0
+Pennsylvania,2018,State House,19,0.0,309.0,309.0
+Pennsylvania,2018,State House,20,0.0,711.0,711.0
+Pennsylvania,2018,State House,21,0.0,3584.0,3584.0
+Pennsylvania,2018,State House,23,0.0,293.0,293.0
+Pennsylvania,2018,State House,24,0.0,230.0,230.0
+Pennsylvania,2018,State House,25,0.0,30.0,30.0
+Pennsylvania,2018,State House,26,0.0,30.0,30.0
+Pennsylvania,2018,State House,27,0.0,460.0,460.0
+Pennsylvania,2018,State House,28,0.0,22.0,22.0
+Pennsylvania,2018,State House,30,0.0,75.0,75.0
+Pennsylvania,2018,State House,32,0.0,737.0,737.0
+Pennsylvania,2018,State House,33,0.0,14.0,14.0
+Pennsylvania,2018,State House,34,0.0,1045.0,1045.0
+Pennsylvania,2018,State House,35,0.0,513.0,513.0
+Pennsylvania,2018,State House,36,0.0,572.0,572.0
+Pennsylvania,2018,State House,38,0.0,729.0,729.0
+Pennsylvania,2018,State House,39,0.0,37.0,37.0
+Pennsylvania,2018,State House,40,0.0,23.0,23.0
+Pennsylvania,2018,State House,42,0.0,661.0,661.0
+Pennsylvania,2018,State House,44,0.0,31.0,31.0
+Pennsylvania,2018,State House,45,0.0,1003.0,1003.0
+Pennsylvania,2018,State House,46,0.0,12.0,12.0
+Pennsylvania,2018,State House,54,0.0,5.0,5.0
+Pennsylvania,2018,State House,74,0.0,42.0,42.0
+Pennsylvania,2018,State House,76,0.0,7.0,7.0
+Pennsylvania,2018,State House,77,0.0,413.0,413.0
+Pennsylvania,2018,State House,81,0.0,4.0,4.0
+Pennsylvania,2018,State House,155,0.0,30.0,30.0
+Pennsylvania,2018,State House,156,0.0,17.0,17.0
+Pennsylvania,2018,State House,157,0.0,18.0,18.0
+Pennsylvania,2018,State House,158,0.0,24.0,24.0
+Pennsylvania,2018,State House,160,0.0,6.0,6.0
+Pennsylvania,2018,State House,167,0.0,36.0,36.0
+Pennsylvania,2018,State House,171,0.0,15.0,15.0
+Pennsylvania,2018,State Senate,26,0.0,7.0,7.0
+Pennsylvania,2018,State Senate,34,0.0,60.0,60.0
+Pennsylvania,2018,State Senate,38,0.0,294.0,294.0
+Pennsylvania,2018,State Senate,42,0.0,2154.0,2154.0
+Pennsylvania,2018,State Senate,44,0.0,30.0,30.0
+Pennsylvania,2018,State Senate,46,0.0,10.0,10.0
+Pennsylvania,2018,State Senate,50,0.0,33.0,33.0
+Pennsylvania,2020,State House,7,0.0,625.0,625.0
+Pennsylvania,2020,State House,8,0.0,21.0,21.0
+Pennsylvania,2020,State House,9,0.0,34.0,34.0
+Pennsylvania,2020,State House,10,0.0,28.0,28.0
+Pennsylvania,2020,State House,15,0.0,8.0,8.0
+Pennsylvania,2020,State House,16,0.0,3.0,3.0
+Pennsylvania,2020,State House,17,0.0,205.0,205.0
+Pennsylvania,2020,State House,18,0.0,53.0,53.0
+Pennsylvania,2020,State House,19,0.0,621.0,621.0
+Pennsylvania,2020,State House,20,0.0,1594.0,1594.0
+Pennsylvania,2020,State House,21,0.0,79.0,79.0
+Pennsylvania,2020,State House,23,0.0,314.0,314.0
+Pennsylvania,2020,State House,24,0.0,353.0,353.0
+Pennsylvania,2020,State House,25,0.0,64.0,64.0
+Pennsylvania,2020,State House,27,0.0,1064.0,1064.0
+Pennsylvania,2020,State House,28,0.0,40.0,40.0
+Pennsylvania,2020,State House,29,0.0,33.0,33.0
+Pennsylvania,2020,State House,30,0.0,44.0,44.0
+Pennsylvania,2020,State House,31,0.0,44.0,44.0
+Pennsylvania,2020,State House,32,0.0,1214.0,1214.0
+Pennsylvania,2020,State House,33,0.0,42.0,42.0
+Pennsylvania,2020,State House,34,0.0,1258.0,1258.0
+Pennsylvania,2020,State House,35,0.0,1725.0,1725.0
+Pennsylvania,2020,State House,36,0.0,58.0,58.0
+Pennsylvania,2020,State House,38,0.0,75.0,75.0
+Pennsylvania,2020,State House,39,0.0,47.0,47.0
+Pennsylvania,2020,State House,40,0.0,21.0,21.0
+Pennsylvania,2020,State House,42,0.0,65.0,65.0
+Pennsylvania,2020,State House,44,0.0,54.0,54.0
+Pennsylvania,2020,State House,45,0.0,67.0,67.0
+Pennsylvania,2020,State House,46,0.0,33.0,33.0
+Pennsylvania,2020,State House,48,0.0,18.0,18.0
+Pennsylvania,2020,State House,49,0.0,106.0,106.0
+Pennsylvania,2020,State House,50,0.0,2.0,2.0
+Pennsylvania,2020,State House,54,0.0,303.0,303.0
+Pennsylvania,2020,State House,68,0.0,27.0,27.0
+Pennsylvania,2020,State House,101,0.0,41.0,41.0
+Pennsylvania,2020,State House,102,0.0,66.0,66.0
+Pennsylvania,2020,State House,104,0.0,1.0,1.0
+Pennsylvania,2020,State House,107,0.0,122.0,122.0
+Pennsylvania,2020,State House,108,0.0,508.0,508.0
+Pennsylvania,2020,State House,109,0.0,29.0,29.0
+Pennsylvania,2020,State House,110,0.0,188.0,188.0
+Pennsylvania,2020,State House,116,0.0,14.0,14.0
+Pennsylvania,2020,State House,117,0.0,138.0,138.0
+Pennsylvania,2020,State House,118,0.0,11.0,11.0
+Pennsylvania,2020,State House,119,0.0,12.0,12.0
+Pennsylvania,2020,State House,120,0.0,16.0,16.0
+Pennsylvania,2020,State House,121,0.0,564.0,564.0
+Pennsylvania,2020,State House,140,0.0,49.0,49.0
+Pennsylvania,2020,State House,141,0.0,51.0,51.0
+Pennsylvania,2020,State House,142,0.0,59.0,59.0
+Pennsylvania,2020,State House,143,0.0,52.0,52.0
+Pennsylvania,2020,State House,144,0.0,37.0,37.0
+Pennsylvania,2020,State House,145,0.0,41.0,41.0
+Pennsylvania,2020,State House,178,0.0,51.0,51.0
+Pennsylvania,2020,State Senate,27,0.0,51.0,51.0
+Pennsylvania,2020,State Senate,37,0.0,140.0,140.0
+Pennsylvania,2020,State Senate,43,0.0,3092.0,3092.0
+Pennsylvania,2020,State Senate,45,0.0,135.0,135.0
+Pennsylvania,2020,State Senate,47,0.0,59.0,59.0
+Pennsylvania,2022,State House,1,0.0,161.0,161.0
+Pennsylvania,2022,State House,2,0.0,45.0,45.0
+Pennsylvania,2022,State House,3,0.0,50.0,50.0
+Pennsylvania,2022,State House,4,0.0,36.0,36.0
+Pennsylvania,2022,State House,6,0.0,5.0,5.0
+Pennsylvania,2022,State House,7,0.0,25.0,25.0
+Pennsylvania,2022,State House,8,0.0,618.0,618.0
+Pennsylvania,2022,State House,9,0.0,44.0,44.0
+Pennsylvania,2022,State House,13,0.0,46.0,46.0
+Pennsylvania,2022,State House,14,0.0,74.0,74.0
+Pennsylvania,2022,State House,15,0.0,1433.0,1433.0
+Pennsylvania,2022,State House,16,0.0,45.0,45.0
+Pennsylvania,2022,State House,17,0.0,863.0,863.0
+Pennsylvania,2022,State House,18,0.0,50.0,50.0
+Pennsylvania,2022,State House,19,0.0,454.0,454.0
+Pennsylvania,2022,State House,20,0.0,61.0,61.0
+Pennsylvania,2022,State House,21,0.0,58.0,58.0
+Pennsylvania,2022,State House,23,0.0,307.0,307.0
+Pennsylvania,2022,State House,24,0.0,464.0,464.0
+Pennsylvania,2022,State House,25,0.0,50.0,50.0
+Pennsylvania,2022,State House,26,0.0,45.0,45.0
+Pennsylvania,2022,State House,27,0.0,45.0,45.0
+Pennsylvania,2022,State House,28,0.0,26.0,26.0
+Pennsylvania,2022,State House,29,0.0,20.0,20.0
+Pennsylvania,2022,State House,30,0.0,36.0,36.0
+Pennsylvania,2022,State House,31,0.0,47.0,47.0
+Pennsylvania,2022,State House,32,0.0,1009.0,1009.0
+Pennsylvania,2022,State House,33,0.0,65.0,65.0
+Pennsylvania,2022,State House,34,0.0,1707.0,1707.0
+Pennsylvania,2022,State House,35,0.0,71.0,71.0
+Pennsylvania,2022,State House,36,0.0,254.0,254.0
+Pennsylvania,2022,State House,38,0.0,1234.0,1234.0
+Pennsylvania,2022,State House,39,0.0,65.0,65.0
+Pennsylvania,2022,State House,40,0.0,88.0,88.0
+Pennsylvania,2022,State House,42,0.0,43.0,43.0
+Pennsylvania,2022,State House,44,0.0,42.0,42.0
+Pennsylvania,2022,State House,45,0.0,41.0,41.0
+Pennsylvania,2022,State House,46,0.0,1094.0,1094.0
+Pennsylvania,2022,State House,48,0.0,699.0,699.0
+Pennsylvania,2022,State House,50,0.0,52.0,52.0
+Pennsylvania,2022,State House,69,0.0,646.0,646.0
+Pennsylvania,2022,State House,71,0.0,106.0,106.0
+Pennsylvania,2022,State House,74,0.0,39.0,39.0
+Pennsylvania,2022,State House,75,0.0,11.0,11.0
+Pennsylvania,2022,State House,98,0.0,10.0,10.0
+Pennsylvania,2022,State House,101,0.0,27.0,27.0
+Pennsylvania,2022,State House,102,0.0,73.0,73.0
+Pennsylvania,2022,State House,108,0.0,295.0,295.0
+Pennsylvania,2022,State House,115,0.0,51.0,51.0
+Pennsylvania,2022,State House,140,0.0,1160.0,1160.0
+Pennsylvania,2022,State House,141,0.0,15.0,15.0
+Pennsylvania,2022,State House,142,0.0,63.0,63.0
+Pennsylvania,2022,State House,143,0.0,46.0,46.0
+Pennsylvania,2022,State House,144,0.0,33.0,33.0
+Pennsylvania,2022,State House,145,0.0,10.0,10.0
+Pennsylvania,2022,State House,155,0.0,43.0,43.0
+Pennsylvania,2022,State House,156,0.0,36.0,36.0
+Pennsylvania,2022,State House,157,0.0,32.0,32.0
+Pennsylvania,2022,State House,158,0.0,37.0,37.0
+Pennsylvania,2022,State House,160,0.0,11.0,11.0
+Pennsylvania,2022,State House,167,0.0,46.0,46.0
+Pennsylvania,2022,State House,176,0.0,36.0,36.0
+Pennsylvania,2022,State House,178,0.0,60.0,60.0
+Pennsylvania,2022,State House,189,0.0,39.0,39.0
+Pennsylvania,2022,State Senate,6,0.0,75.0,75.0
+Pennsylvania,2022,State Senate,10,0.0,148.0,148.0
+Pennsylvania,2022,State Senate,16,0.0,60.0,60.0
+Pennsylvania,2022,State Senate,32,0.0,37.0,37.0
+Pennsylvania,2022,State Senate,38,0.0,182.0,182.0
+Pennsylvania,2022,State Senate,40,0.0,86.0,86.0
+Pennsylvania,2022,State Senate,42,0.0,3512.0,3512.0
+Pennsylvania,2022,State Senate,44,0.0,97.0,97.0
+Pennsylvania,2022,State Senate,46,0.0,3090.0,3090.0
+Pennsylvania,2022,State Senate,48,0.0,80.0,80.0
+Pennsylvania,2022,State Senate,50,0.0,81.0,81.0
+Pennsylvania,2024,State House,1,0.0,636.0,636.0
+Pennsylvania,2024,State House,2,0.0,39.0,39.0
+Pennsylvania,2024,State House,3,0.0,62.0,62.0
+Pennsylvania,2024,State House,4,0.0,56.0,56.0
+Pennsylvania,2024,State House,5,0.0,36.0,36.0
+Pennsylvania,2024,State House,6,0.0,7.0,7.0
+Pennsylvania,2024,State House,7,0.0,1037.0,1037.0
+Pennsylvania,2024,State House,8,0.0,1359.0,1359.0
+Pennsylvania,2024,State House,9,0.0,1524.0,1524.0
+Pennsylvania,2024,State House,10,0.0,217.0,217.0
+Pennsylvania,2024,State House,11,0.0,373.0,373.0
+Pennsylvania,2024,State House,12,0.0,71.0,71.0
+Pennsylvania,2024,State House,13,0.0,35.0,35.0
+Pennsylvania,2024,State House,14,0.0,97.0,97.0
+Pennsylvania,2024,State House,15,0.0,47.0,47.0
+Pennsylvania,2024,State House,16,0.0,77.0,77.0
+Pennsylvania,2024,State House,17,0.0,764.0,764.0
+Pennsylvania,2024,State House,18,0.0,78.0,78.0
+Pennsylvania,2024,State House,19,0.0,647.0,647.0
+Pennsylvania,2024,State House,20,0.0,66.0,66.0
+Pennsylvania,2024,State House,21,0.0,1722.0,1722.0
+Pennsylvania,2024,State House,23,0.0,699.0,699.0
+Pennsylvania,2024,State House,24,0.0,563.0,563.0
+Pennsylvania,2024,State House,25,0.0,62.0,62.0
+Pennsylvania,2024,State House,26,0.0,68.0,68.0
+Pennsylvania,2024,State House,27,0.0,1317.0,1317.0
+Pennsylvania,2024,State House,28,0.0,41.0,41.0
+Pennsylvania,2024,State House,29,0.0,55.0,55.0
+Pennsylvania,2024,State House,30,0.0,34.0,34.0
+Pennsylvania,2024,State House,31,0.0,68.0,68.0
+Pennsylvania,2024,State House,32,0.0,879.0,879.0
+Pennsylvania,2024,State House,33,0.0,63.0,63.0
+Pennsylvania,2024,State House,34,0.0,789.0,789.0
+Pennsylvania,2024,State House,35,0.0,1128.0,1128.0
+Pennsylvania,2024,State House,36,0.0,359.0,359.0
+Pennsylvania,2024,State House,38,0.0,57.0,57.0
+Pennsylvania,2024,State House,39,0.0,58.0,58.0
+Pennsylvania,2024,State House,40,0.0,64.0,64.0
+Pennsylvania,2024,State House,42,0.0,86.0,86.0
+Pennsylvania,2024,State House,44,0.0,41.0,41.0
+Pennsylvania,2024,State House,45,0.0,59.0,59.0
+Pennsylvania,2024,State House,46,0.0,32.0,32.0
+Pennsylvania,2024,State House,48,0.0,896.0,896.0
+Pennsylvania,2024,State House,50,0.0,79.0,79.0
+Pennsylvania,2024,State House,53,0.0,75.0,75.0
+Pennsylvania,2024,State House,54,0.0,87.0,87.0
+Pennsylvania,2024,State House,55,0.0,91.0,91.0
+Pennsylvania,2024,State House,56,0.0,978.0,978.0
+Pennsylvania,2024,State House,57,0.0,1153.0,1153.0
+Pennsylvania,2024,State House,58,0.0,61.0,61.0
+Pennsylvania,2024,State House,59,0.0,55.0,55.0
+Pennsylvania,2024,State House,60,0.0,844.0,844.0
+Pennsylvania,2024,State House,61,0.0,41.0,41.0
+Pennsylvania,2024,State House,63,0.0,98.0,98.0
+Pennsylvania,2024,State House,65,0.0,5.0,5.0
+Pennsylvania,2024,State House,67,0.0,0.0,0.0
+Pennsylvania,2024,State House,69,0.0,775.0,775.0
+Pennsylvania,2024,State House,70,0.0,70.0,70.0
+Pennsylvania,2024,State House,71,0.0,127.0,127.0
+Pennsylvania,2024,State House,73,0.0,341.0,341.0
+Pennsylvania,2024,State House,74,0.0,52.0,52.0
+Pennsylvania,2024,State House,75,0.0,351.0,351.0
+Pennsylvania,2024,State House,76,0.0,47.0,47.0
+Pennsylvania,2024,State House,77,0.0,46.0,46.0
+Pennsylvania,2024,State House,79,0.0,1170.0,1170.0
+Pennsylvania,2024,State House,80,0.0,1208.0,1208.0
+Pennsylvania,2024,State House,82,0.0,54.0,54.0
+Pennsylvania,2024,State House,84,0.0,56.0,56.0
+Pennsylvania,2024,State House,85,0.0,32.0,32.0
+Pennsylvania,2024,State House,86,0.0,704.0,704.0
+Pennsylvania,2024,State House,91,0.0,1982.0,1982.0
+Pennsylvania,2024,State House,99,0.0,215.0,215.0
+Pennsylvania,2024,State House,107,0.0,794.0,794.0
+Pennsylvania,2024,State House,108,0.0,1053.0,1053.0
+Pennsylvania,2024,State House,116,0.0,24.0,24.0
+Pennsylvania,2024,State House,123,0.0,74.0,74.0
+Pennsylvania,2024,State House,124,0.0,51.0,51.0
+Pennsylvania,2024,State House,126,0.0,31.0,31.0
+Pennsylvania,2024,State House,127,0.0,409.0,409.0
+Pennsylvania,2024,State House,128,0.0,1166.0,1166.0
+Pennsylvania,2024,State House,129,0.0,40.0,40.0
+Pennsylvania,2024,State House,130,0.0,34.0,34.0
+Pennsylvania,2024,State House,131,0.0,19.0,19.0
+Pennsylvania,2024,State House,140,0.0,84.0,84.0
+Pennsylvania,2024,State House,141,0.0,58.0,58.0
+Pennsylvania,2024,State House,142,0.0,59.0,59.0
+Pennsylvania,2024,State House,143,0.0,61.0,61.0
+Pennsylvania,2024,State House,144,0.0,80.0,80.0
+Pennsylvania,2024,State House,145,0.0,47.0,47.0
+Pennsylvania,2024,State House,146,0.0,52.0,52.0
+Pennsylvania,2024,State House,147,0.0,62.0,62.0
+Pennsylvania,2024,State House,148,0.0,1695.0,1695.0
+Pennsylvania,2024,State House,149,0.0,1840.0,1840.0
+Pennsylvania,2024,State House,150,0.0,87.0,87.0
+Pennsylvania,2024,State House,151,0.0,68.0,68.0
+Pennsylvania,2024,State House,152,0.0,70.0,70.0
+Pennsylvania,2024,State House,153,0.0,81.0,81.0
+Pennsylvania,2024,State House,154,0.0,91.0,91.0
+Pennsylvania,2024,State House,155,0.0,59.0,59.0
+Pennsylvania,2024,State House,156,0.0,41.0,41.0
+Pennsylvania,2024,State House,157,0.0,61.0,61.0
+Pennsylvania,2024,State House,158,0.0,48.0,48.0
+Pennsylvania,2024,State House,160,0.0,13.0,13.0
+Pennsylvania,2024,State House,167,0.0,60.0,60.0
+Pennsylvania,2024,State House,170,0.0,268.0,268.0
+Pennsylvania,2024,State House,171,0.0,794.0,794.0
+Pennsylvania,2024,State House,172,0.0,12.0,12.0
+Pennsylvania,2024,State House,173,0.0,140.0,140.0
+Pennsylvania,2024,State House,174,0.0,135.0,135.0
+Pennsylvania,2024,State House,175,0.0,198.0,198.0
+Pennsylvania,2024,State House,177,0.0,196.0,196.0
+Pennsylvania,2024,State House,178,0.0,74.0,74.0
+Pennsylvania,2024,State House,179,0.0,48.0,48.0
+Pennsylvania,2024,State House,180,0.0,43.0,43.0
+Pennsylvania,2024,State House,181,0.0,188.0,188.0
+Pennsylvania,2024,State House,182,0.0,204.0,204.0
+Pennsylvania,2024,State House,184,0.0,128.0,128.0
+Pennsylvania,2024,State House,185,0.0,89.0,89.0
+Pennsylvania,2024,State House,186,0.0,155.0,155.0
+Pennsylvania,2024,State House,188,0.0,216.0,216.0
+Pennsylvania,2024,State House,190,0.0,39.0,39.0
+Pennsylvania,2024,State House,191,0.0,31.0,31.0
+Pennsylvania,2024,State House,192,0.0,78.0,78.0
+Pennsylvania,2024,State House,193,0.0,646.0,646.0
+Pennsylvania,2024,State House,194,0.0,223.0,223.0
+Pennsylvania,2024,State House,195,0.0,114.0,114.0
+Pennsylvania,2024,State House,197,0.0,43.0,43.0
+Pennsylvania,2024,State House,198,0.0,60.0,60.0
+Pennsylvania,2024,State House,200,0.0,93.0,93.0
+Pennsylvania,2024,State House,201,0.0,62.0,62.0
+Pennsylvania,2024,State House,202,0.0,57.0,57.0
+Pennsylvania,2024,State House,203,0.0,58.0,58.0
+Pennsylvania,2024,State Senate,1,0.0,751.0,751.0
+Pennsylvania,2024,State Senate,3,0.0,259.0,259.0
+Pennsylvania,2024,State Senate,5,0.0,65.0,65.0
+Pennsylvania,2024,State Senate,7,0.0,1202.0,1202.0
+Pennsylvania,2024,State Senate,9,0.0,37.0,37.0
+Pennsylvania,2024,State Senate,11,0.0,68.0,68.0
+Pennsylvania,2024,State Senate,13,0.0,9.0,9.0
+Pennsylvania,2024,State Senate,17,0.0,214.0,214.0
+Pennsylvania,2024,State Senate,19,0.0,168.0,168.0
+Pennsylvania,2024,State Senate,21,0.0,1986.0,1986.0
+Pennsylvania,2024,State Senate,23,0.0,6.0,6.0
+Pennsylvania,2024,State Senate,25,0.0,98.0,98.0
+Pennsylvania,2024,State Senate,27,0.0,77.0,77.0
+Pennsylvania,2024,State Senate,29,0.0,115.0,115.0
+Pennsylvania,2024,State Senate,33,0.0,93.0,93.0
+Pennsylvania,2024,State Senate,35,0.0,2186.0,2186.0
+Pennsylvania,2024,State Senate,37,0.0,188.0,188.0
+Pennsylvania,2024,State Senate,39,0.0,4117.0,4117.0
+Pennsylvania,2024,State Senate,41,0.0,1875.0,1875.0
+Pennsylvania,2024,State Senate,43,0.0,3130.0,3130.0
+Pennsylvania,2024,State Senate,45,0.0,218.0,218.0
+Pennsylvania,2024,State Senate,47,0.0,210.0,210.0
+Pennsylvania,2024,State Senate,49,0.0,123.0,123.0
+Rhode Island,2024,State House,1,67.0,67.0,0.0
+Rhode Island,2024,State House,2,117.0,117.0,0.0
+Rhode Island,2024,State House,3,120.0,120.0,0.0
+Rhode Island,2024,State House,4,168.0,168.0,0.0
+Rhode Island,2024,State House,5,145.0,145.0,0.0
+Rhode Island,2024,State House,6,181.0,181.0,0.0
+Rhode Island,2024,State House,7,170.0,170.0,0.0
+Rhode Island,2024,State House,8,95.0,95.0,0.0
+Rhode Island,2024,State House,9,112.0,112.0,0.0
+Rhode Island,2024,State House,10,122.0,122.0,0.0
+Rhode Island,2024,State House,11,133.0,133.0,0.0
+Rhode Island,2024,State House,12,107.0,107.0,0.0
+Rhode Island,2024,State House,13,189.0,189.0,0.0
+Rhode Island,2024,State House,14,198.0,198.0,0.0
+Rhode Island,2024,State House,15,19.0,19.0,0.0
+Rhode Island,2024,State House,16,18.0,18.0,0.0
+Rhode Island,2024,State House,17,283.0,283.0,0.0
+Rhode Island,2024,State House,18,209.0,209.0,0.0
+Rhode Island,2024,State House,19,338.0,338.0,0.0
+Rhode Island,2024,State House,20,319.0,319.0,0.0
+Rhode Island,2024,State House,21,10.0,10.0,0.0
+Rhode Island,2024,State House,22,14.0,14.0,0.0
+Rhode Island,2024,State House,23,363.0,363.0,0.0
+Rhode Island,2024,State House,24,355.0,355.0,0.0
+Rhode Island,2024,State House,25,334.0,334.0,0.0
+Rhode Island,2024,State House,26,13.0,13.0,0.0
+Rhode Island,2024,State House,27,11.0,11.0,0.0
+Rhode Island,2024,State House,28,12.0,12.0,0.0
+Rhode Island,2024,State House,29,175.0,175.0,0.0
+Rhode Island,2024,State House,30,394.0,394.0,0.0
+Rhode Island,2024,State House,31,21.0,21.0,0.0
+Rhode Island,2024,State House,32,331.0,331.0,0.0
+Rhode Island,2024,State House,33,26.0,26.0,0.0
+Rhode Island,2024,State House,34,18.0,18.0,0.0
+Rhode Island,2024,State House,35,11.0,11.0,0.0
+Rhode Island,2024,State House,36,246.0,246.0,0.0
+Rhode Island,2024,State House,37,226.0,226.0,0.0
+Rhode Island,2024,State House,38,227.0,227.0,0.0
+Rhode Island,2024,State House,39,7.0,7.0,0.0
+Rhode Island,2024,State House,40,9.0,9.0,0.0
+Rhode Island,2024,State House,41,9.0,9.0,0.0
+Rhode Island,2024,State House,42,17.0,17.0,0.0
+Rhode Island,2024,State House,43,31.0,31.0,0.0
+Rhode Island,2024,State House,44,18.0,18.0,0.0
+Rhode Island,2024,State House,45,362.0,362.0,0.0
+Rhode Island,2024,State House,46,20.0,20.0,0.0
+Rhode Island,2024,State House,47,10.0,10.0,0.0
+Rhode Island,2024,State House,48,220.0,220.0,0.0
+Rhode Island,2024,State House,49,34.0,34.0,0.0
+Rhode Island,2024,State House,50,186.0,186.0,0.0
+Rhode Island,2024,State House,51,174.0,174.0,0.0
+Rhode Island,2024,State House,52,302.0,302.0,0.0
+Rhode Island,2024,State House,53,18.0,18.0,0.0
+Rhode Island,2024,State House,54,230.0,230.0,0.0
+Rhode Island,2024,State House,55,210.0,210.0,0.0
+Rhode Island,2024,State House,56,55.0,55.0,0.0
+Rhode Island,2024,State House,57,21.0,21.0,0.0
+Rhode Island,2024,State House,58,126.0,126.0,0.0
+Rhode Island,2024,State House,59,91.0,91.0,0.0
+Rhode Island,2024,State House,60,119.0,119.0,0.0
+Rhode Island,2024,State House,61,20.0,20.0,0.0
+Rhode Island,2024,State House,62,186.0,186.0,0.0
+Rhode Island,2024,State House,63,276.0,276.0,0.0
+Rhode Island,2024,State House,64,204.0,204.0,0.0
+Rhode Island,2024,State House,65,276.0,276.0,0.0
+Rhode Island,2024,State House,66,18.0,18.0,0.0
+Rhode Island,2024,State House,67,340.0,340.0,0.0
+Rhode Island,2024,State House,68,38.0,38.0,0.0
+Rhode Island,2024,State House,69,22.0,22.0,0.0
+Rhode Island,2024,State House,70,9.0,9.0,0.0
+Rhode Island,2024,State House,71,239.0,239.0,0.0
+Rhode Island,2024,State House,72,234.0,234.0,0.0
+Rhode Island,2024,State House,73,125.0,125.0,0.0
+Rhode Island,2024,State House,74,195.0,195.0,0.0
+Rhode Island,2024,State House,75,125.0,125.0,0.0
+Rhode Island,2024,State Senate,1,277.0,277.0,0.0
+Rhode Island,2024,State Senate,2,224.0,224.0,0.0
+Rhode Island,2024,State Senate,3,198.0,198.0,0.0
+Rhode Island,2024,State Senate,4,580.0,580.0,0.0
+Rhode Island,2024,State Senate,5,57.0,57.0,0.0
+Rhode Island,2024,State Senate,6,236.0,236.0,0.0
+Rhode Island,2024,State Senate,7,264.0,264.0,0.0
+Rhode Island,2024,State Senate,8,71.0,71.0,0.0
+Rhode Island,2024,State Senate,9,703.0,703.0,0.0
+Rhode Island,2024,State Senate,10,36.0,36.0,0.0
+Rhode Island,2024,State Senate,11,448.0,448.0,0.0
+Rhode Island,2024,State Senate,12,408.0,408.0,0.0
+Rhode Island,2024,State Senate,13,25.0,25.0,0.0
+Rhode Island,2024,State Senate,14,554.0,554.0,0.0
+Rhode Island,2024,State Senate,15,242.0,242.0,0.0
+Rhode Island,2024,State Senate,16,140.0,140.0,0.0
+Rhode Island,2024,State Senate,17,43.0,43.0,0.0
+Rhode Island,2024,State Senate,18,479.0,479.0,0.0
+Rhode Island,2024,State Senate,19,58.0,58.0,0.0
+Rhode Island,2024,State Senate,20,390.0,390.0,0.0
+Rhode Island,2024,State Senate,21,598.0,598.0,0.0
+Rhode Island,2024,State Senate,22,574.0,574.0,0.0
+Rhode Island,2024,State Senate,23,16.0,16.0,0.0
+Rhode Island,2024,State Senate,24,24.0,24.0,0.0
+Rhode Island,2024,State Senate,25,37.0,37.0,0.0
+Rhode Island,2024,State Senate,26,33.0,33.0,0.0
+Rhode Island,2024,State Senate,27,715.0,715.0,0.0
+Rhode Island,2024,State Senate,28,451.0,451.0,0.0
+Rhode Island,2024,State Senate,29,34.0,34.0,0.0
+Rhode Island,2024,State Senate,30,774.0,774.0,0.0
+Rhode Island,2024,State Senate,31,35.0,35.0,0.0
+Rhode Island,2024,State Senate,32,642.0,642.0,0.0
+Rhode Island,2024,State Senate,33,43.0,43.0,0.0
+Rhode Island,2024,State Senate,34,23.0,23.0,0.0
+Rhode Island,2024,State Senate,35,752.0,752.0,0.0
+Rhode Island,2024,State Senate,36,602.0,602.0,0.0
+Rhode Island,2024,State Senate,37,31.0,31.0,0.0
+Rhode Island,2024,State Senate,38,14.0,14.0,0.0
+South Carolina,2024,State House,1,179.0,179.0,0.0
+South Carolina,2024,State House,2,717.0,717.0,0.0
+South Carolina,2024,State House,3,15.0,15.0,0.0
+South Carolina,2024,State House,4,198.0,198.0,0.0
+South Carolina,2024,State House,5,305.0,305.0,0.0
+South Carolina,2024,State House,6,57.0,57.0,0.0
+South Carolina,2024,State House,7,54.0,54.0,0.0
+South Carolina,2024,State House,8,67.0,67.0,0.0
+South Carolina,2024,State House,9,199.0,199.0,0.0
+South Carolina,2024,State House,10,234.0,234.0,0.0
+South Carolina,2024,State House,11,78.0,78.0,0.0
+South Carolina,2024,State House,12,9.0,9.0,0.0
+South Carolina,2024,State House,13,17.0,17.0,0.0
+South Carolina,2024,State House,14,450.0,450.0,0.0
+South Carolina,2024,State House,15,20.0,20.0,0.0
+South Carolina,2024,State House,16,230.0,230.0,0.0
+South Carolina,2024,State House,17,190.0,190.0,0.0
+South Carolina,2024,State House,18,203.0,203.0,0.0
+South Carolina,2024,State House,19,235.0,235.0,0.0
+South Carolina,2024,State House,20,40.0,40.0,0.0
+South Carolina,2024,State House,21,319.0,319.0,0.0
+South Carolina,2024,State House,22,39.0,39.0,0.0
+South Carolina,2024,State House,23,53.0,53.0,0.0
+South Carolina,2024,State House,24,35.0,35.0,0.0
+South Carolina,2024,State House,25,19.0,19.0,0.0
+South Carolina,2024,State House,26,66.0,66.0,0.0
+South Carolina,2024,State House,27,12.0,12.0,0.0
+South Carolina,2024,State House,28,33.0,33.0,0.0
+South Carolina,2024,State House,29,127.0,127.0,0.0
+South Carolina,2024,State House,30,15.0,15.0,0.0
+South Carolina,2024,State House,31,133.0,133.0,0.0
+South Carolina,2024,State House,32,250.0,250.0,0.0
+South Carolina,2024,State House,33,45.0,45.0,0.0
+South Carolina,2024,State House,34,269.0,269.0,0.0
+South Carolina,2024,State House,35,380.0,380.0,0.0
+South Carolina,2024,State House,36,251.0,251.0,0.0
+South Carolina,2024,State House,37,248.0,248.0,0.0
+South Carolina,2024,State House,38,40.0,40.0,0.0
+South Carolina,2024,State House,39,133.0,133.0,0.0
+South Carolina,2024,State House,40,242.0,242.0,0.0
+South Carolina,2024,State House,41,293.0,293.0,0.0
+South Carolina,2024,State House,42,29.0,29.0,0.0
+South Carolina,2024,State House,43,159.0,159.0,0.0
+South Carolina,2024,State House,44,30.0,30.0,0.0
+South Carolina,2024,State House,45,32.0,32.0,0.0
+South Carolina,2024,State House,46,16.0,16.0,0.0
+South Carolina,2024,State House,47,236.0,236.0,0.0
+South Carolina,2024,State House,48,359.0,359.0,0.0
+South Carolina,2024,State House,49,238.0,238.0,0.0
+South Carolina,2024,State House,50,259.0,259.0,0.0
+South Carolina,2024,State House,51,153.0,153.0,0.0
+South Carolina,2024,State House,52,335.0,335.0,0.0
+South Carolina,2024,State House,53,22.0,22.0,0.0
+South Carolina,2024,State House,54,20.0,20.0,0.0
+South Carolina,2024,State House,55,173.0,173.0,0.0
+South Carolina,2024,State House,56,205.0,205.0,0.0
+South Carolina,2024,State House,57,50.0,50.0,0.0
+South Carolina,2024,State House,58,140.0,140.0,0.0
+South Carolina,2024,State House,59,198.0,198.0,0.0
+South Carolina,2024,State House,60,157.0,157.0,0.0
+South Carolina,2024,State House,61,168.0,168.0,0.0
+South Carolina,2024,State House,62,263.0,263.0,0.0
+South Carolina,2024,State House,63,15.0,15.0,0.0
+South Carolina,2024,State House,64,12.0,12.0,0.0
+South Carolina,2024,State House,65,121.0,121.0,0.0
+South Carolina,2024,State House,66,1618.0,1618.0,0.0
+South Carolina,2024,State House,67,221.0,221.0,0.0
+South Carolina,2024,State House,68,183.0,183.0,0.0
+South Carolina,2024,State House,69,108.0,108.0,0.0
+South Carolina,2024,State House,70,388.0,388.0,0.0
+South Carolina,2024,State House,71,374.0,374.0,0.0
+South Carolina,2024,State House,72,87.0,87.0,0.0
+South Carolina,2024,State House,73,124.0,124.0,0.0
+South Carolina,2024,State House,74,197.0,197.0,0.0
+South Carolina,2024,State House,75,15.0,15.0,0.0
+South Carolina,2024,State House,76,48.0,48.0,0.0
+South Carolina,2024,State House,77,165.0,165.0,0.0
+South Carolina,2024,State House,78,193.0,193.0,0.0
+South Carolina,2024,State House,79,21.0,21.0,0.0
+South Carolina,2024,State House,80,13.0,13.0,0.0
+South Carolina,2024,State House,81,29.0,29.0,0.0
+South Carolina,2024,State House,82,7.0,7.0,0.0
+South Carolina,2024,State House,83,220.0,220.0,0.0
+South Carolina,2024,State House,84,179.0,179.0,0.0
+South Carolina,2024,State House,85,343.0,343.0,0.0
+South Carolina,2024,State House,86,175.0,175.0,0.0
+South Carolina,2024,State House,87,84.0,84.0,0.0
+South Carolina,2024,State House,88,1104.0,1104.0,0.0
+South Carolina,2024,State House,89,23.0,23.0,0.0
+South Carolina,2024,State House,90,22.0,22.0,0.0
+South Carolina,2024,State House,91,10.0,10.0,0.0
+South Carolina,2024,State House,92,271.0,271.0,0.0
+South Carolina,2024,State House,93,38.0,38.0,0.0
+South Carolina,2024,State House,94,250.0,250.0,0.0
+South Carolina,2024,State House,95,221.0,221.0,0.0
+South Carolina,2024,State House,96,131.0,131.0,0.0
+South Carolina,2024,State House,97,146.0,146.0,0.0
+South Carolina,2024,State House,98,36.0,36.0,0.0
+South Carolina,2024,State House,99,249.0,249.0,0.0
+South Carolina,2024,State House,100,205.0,205.0,0.0
+South Carolina,2024,State House,101,197.0,197.0,0.0
+South Carolina,2024,State House,102,27.0,27.0,0.0
+South Carolina,2024,State House,103,185.0,185.0,0.0
+South Carolina,2024,State House,104,155.0,155.0,0.0
+South Carolina,2024,State House,105,146.0,146.0,0.0
+South Carolina,2024,State House,106,324.0,324.0,0.0
+South Carolina,2024,State House,107,219.0,219.0,0.0
+South Carolina,2024,State House,108,144.0,144.0,0.0
+South Carolina,2024,State House,109,204.0,204.0,0.0
+South Carolina,2024,State House,110,20.0,20.0,0.0
+South Carolina,2024,State House,111,58.0,58.0,0.0
+South Carolina,2024,State House,112,23.0,23.0,0.0
+South Carolina,2024,State House,113,262.0,262.0,0.0
+South Carolina,2024,State House,114,30.0,30.0,0.0
+South Carolina,2024,State House,115,11.0,11.0,0.0
+South Carolina,2024,State House,116,11.0,11.0,0.0
+South Carolina,2024,State House,117,349.0,349.0,0.0
+South Carolina,2024,State House,118,13.0,13.0,0.0
+South Carolina,2024,State House,119,28.0,28.0,0.0
+South Carolina,2024,State House,120,21.0,21.0,0.0
+South Carolina,2024,State House,121,18.0,18.0,0.0
+South Carolina,2024,State House,122,12.0,12.0,0.0
+South Carolina,2024,State House,123,15.0,15.0,0.0
+South Carolina,2024,State House,124,26.0,26.0,0.0
+South Carolina,2024,State Senate,1,455.0,455.0,0.0
+South Carolina,2024,State Senate,2,530.0,530.0,0.0
+South Carolina,2024,State Senate,3,62.0,62.0,0.0
+South Carolina,2024,State Senate,4,280.0,280.0,0.0
+South Carolina,2024,State Senate,5,549.0,549.0,0.0
+South Carolina,2024,State Senate,6,1025.0,1025.0,0.0
+South Carolina,2024,State Senate,7,906.0,906.0,0.0
+South Carolina,2024,State Senate,8,64.0,64.0,0.0
+South Carolina,2024,State Senate,9,62.0,62.0,0.0
+South Carolina,2024,State Senate,10,99.0,99.0,0.0
+South Carolina,2024,State Senate,11,51.0,51.0,0.0
+South Carolina,2024,State Senate,12,70.0,70.0,0.0
+South Carolina,2024,State Senate,13,714.0,714.0,0.0
+South Carolina,2024,State Senate,14,402.0,402.0,0.0
+South Carolina,2024,State Senate,15,246.0,246.0,0.0
+South Carolina,2024,State Senate,16,298.0,298.0,0.0
+South Carolina,2024,State Senate,17,54.0,54.0,0.0
+South Carolina,2024,State Senate,18,726.0,726.0,0.0
+South Carolina,2024,State Senate,19,136.0,136.0,0.0
+South Carolina,2024,State Senate,20,209.0,209.0,0.0
+South Carolina,2024,State Senate,21,540.0,540.0,0.0
+South Carolina,2024,State Senate,22,609.0,609.0,0.0
+South Carolina,2024,State Senate,23,879.0,879.0,0.0
+South Carolina,2024,State Senate,24,30.0,30.0,0.0
+South Carolina,2024,State Senate,25,441.0,441.0,0.0
+South Carolina,2024,State Senate,26,62.0,62.0,0.0
+South Carolina,2024,State Senate,27,57.0,57.0,0.0
+South Carolina,2024,State Senate,28,498.0,498.0,0.0
+South Carolina,2024,State Senate,29,53.0,53.0,0.0
+South Carolina,2024,State Senate,30,54.0,54.0,0.0
+South Carolina,2024,State Senate,31,31.0,31.0,0.0
+South Carolina,2024,State Senate,32,571.0,571.0,0.0
+South Carolina,2024,State Senate,33,124.0,124.0,0.0
+South Carolina,2024,State Senate,34,581.0,581.0,0.0
+South Carolina,2024,State Senate,35,77.0,77.0,0.0
+South Carolina,2024,State Senate,36,61.0,61.0,0.0
+South Carolina,2024,State Senate,37,731.0,731.0,0.0
+South Carolina,2024,State Senate,38,655.0,655.0,0.0
+South Carolina,2024,State Senate,39,124.0,124.0,0.0
+South Carolina,2024,State Senate,40,40.0,40.0,0.0
+South Carolina,2024,State Senate,41,116.0,116.0,0.0
+South Carolina,2024,State Senate,42,477.0,477.0,0.0
+South Carolina,2024,State Senate,43,51.0,51.0,0.0
+South Carolina,2024,State Senate,44,49.0,49.0,0.0
+South Carolina,2024,State Senate,45,746.0,746.0,0.0
+South Carolina,2024,State Senate,46,37.0,37.0,0.0
+Tennessee,2006,State Senate,11,0.0,111.0,111.0
+Tennessee,2006,State Senate,29,0.0,0.0,0.0
+Tennessee,2012,State Senate,10,0.0,202.0,202.0
+Tennessee,2012,State Senate,18,0.0,16.0,16.0
+Tennessee,2012,State Senate,20,0.0,157.0,157.0
+Tennessee,2024,State House,10,212.0,212.0,0.0
+Tennessee,2024,State House,11,0.0,11.0,11.0
+Tennessee,2024,State House,14,0.0,0.0,0.0
+Tennessee,2024,State House,15,0.0,0.0,0.0
+Tennessee,2024,State House,16,0.0,0.0,0.0
+Tennessee,2024,State House,17,0.0,187.0,187.0
+Tennessee,2024,State House,18,0.0,0.0,0.0
+Tennessee,2024,State House,19,0.0,0.0,0.0
+Tennessee,2024,State House,50,0.0,48.0,48.0
+Tennessee,2024,State House,51,0.0,257.0,257.0
+Tennessee,2024,State House,52,0.0,41.0,41.0
+Tennessee,2024,State House,53,0.0,47.0,47.0
+Tennessee,2024,State House,54,0.0,454.0,454.0
+Tennessee,2024,State House,55,0.0,462.0,462.0
+Tennessee,2024,State House,56,0.0,1128.0,1128.0
+Tennessee,2024,State House,58,0.0,460.0,460.0
+Tennessee,2024,State House,59,0.0,1948.0,1948.0
+Tennessee,2024,State House,60,0.0,64.0,64.0
+Tennessee,2024,State House,85,19.0,19.0,0.0
+Tennessee,2024,State House,89,0.0,0.0,0.0
+Tennessee,2024,State House,90,51.0,51.0,0.0
+Tennessee,2024,State House,97,0.0,0.0,0.0
+Tennessee,2024,State Senate,6,0.0,0.0,0.0
+Tennessee,2024,State Senate,8,0.0,76.0,76.0
+Tennessee,2024,State Senate,20,0.0,149.0,149.0
+Tennessee,2024,State Senate,26,11.0,11.0,0.0
+Tennessee,2024,State Senate,30,0.0,235.0,235.0
+Tennessee,2024,State Senate,32,0.0,1318.0,1318.0
+Texas,2020,State House,132,116.0,116.0,0.0
+Texas,2024,State House,5,910.0,1291.0,381.0
+Texas,2024,State House,10,928.0,2024.0,1096.0
+Texas,2024,State House,87,55.0,64.0,9.0
+Texas,2024,State House,126,616.0,616.0,0.0
+Utah,2006,State House,6,0.0,6.0,6.0
+Utah,2006,State House,7,0.0,107.0,107.0
+Utah,2006,State House,8,0.0,3.0,3.0
+Utah,2006,State House,9,0.0,5.0,5.0
+Utah,2006,State House,10,0.0,3.0,3.0
+Utah,2006,State House,11,0.0,6.0,6.0
+Utah,2006,State House,12,0.0,6.0,6.0
+Utah,2006,State House,19,0.0,1.0,1.0
+Utah,2006,State House,20,0.0,0.0,0.0
+Utah,2006,State House,22,0.0,5.0,5.0
+Utah,2006,State House,23,0.0,3.0,3.0
+Utah,2006,State House,24,0.0,47.0,47.0
+Utah,2006,State House,25,0.0,16.0,16.0
+Utah,2006,State House,26,0.0,4.0,4.0
+Utah,2006,State House,28,0.0,20.0,20.0
+Utah,2006,State House,29,0.0,2.0,2.0
+Utah,2006,State House,30,0.0,2.0,2.0
+Utah,2006,State House,31,0.0,4.0,4.0
+Utah,2006,State House,32,0.0,1.0,1.0
+Utah,2006,State House,33,0.0,7.0,7.0
+Utah,2006,State House,34,0.0,91.0,91.0
+Utah,2006,State House,35,0.0,1.0,1.0
+Utah,2006,State House,36,0.0,9.0,9.0
+Utah,2006,State House,37,0.0,5.0,5.0
+Utah,2006,State House,38,0.0,4.0,4.0
+Utah,2006,State House,39,0.0,98.0,98.0
+Utah,2006,State House,40,0.0,6.0,6.0
+Utah,2006,State House,41,0.0,84.0,84.0
+Utah,2006,State House,42,0.0,38.0,38.0
+Utah,2006,State House,43,0.0,24.0,24.0
+Utah,2006,State House,44,0.0,7.0,7.0
+Utah,2006,State House,45,0.0,4.0,4.0
+Utah,2006,State House,46,0.0,11.0,11.0
+Utah,2006,State House,47,0.0,4.0,4.0
+Utah,2006,State House,48,0.0,11.0,11.0
+Utah,2006,State House,49,0.0,8.0,8.0
+Utah,2006,State House,50,0.0,31.0,31.0
+Utah,2006,State House,51,0.0,4.0,4.0
+Utah,2006,State House,52,0.0,8.0,8.0
+Utah,2006,State House,53,0.0,1.0,1.0
+Utah,2006,State Senate,2,0.0,15.0,15.0
+Utah,2006,State Senate,3,0.0,8.0,8.0
+Utah,2006,State Senate,4,0.0,21.0,21.0
+Utah,2006,State Senate,5,0.0,139.0,139.0
+Utah,2006,State Senate,7,0.0,17.0,17.0
+Utah,2006,State Senate,9,0.0,18.0,18.0
+Utah,2006,State Senate,11,0.0,8.0,8.0
+Utah,2006,State Senate,12,0.0,4.0,4.0
+Utah,2006,State Senate,18,0.0,31.0,31.0
+Utah,2006,State Senate,26,0.0,6.0,6.0
+Utah,2008,State Senate,1,0.0,20.0,20.0
+Utah,2008,State Senate,6,0.0,25.0,25.0
+Utah,2008,State Senate,8,0.0,13.0,13.0
+Utah,2008,State Senate,10,0.0,26.0,26.0
+Utah,2008,State Senate,19,0.0,32.0,32.0
+Utah,2008,State Senate,20,0.0,25.0,25.0
+Utah,2008,State Senate,25,0.0,53.0,53.0
+Utah,2010,State Senate,2,0.0,40.0,40.0
+Utah,2010,State Senate,3,0.0,22.0,22.0
+Utah,2010,State Senate,4,0.0,28.0,28.0
+Utah,2010,State Senate,5,0.0,6.0,6.0
+Utah,2010,State Senate,7,0.0,17.0,17.0
+Utah,2010,State Senate,9,0.0,32.0,32.0
+Utah,2010,State Senate,11,0.0,24.0,24.0
+Utah,2010,State Senate,12,0.0,26.0,26.0
+Utah,2010,State Senate,18,0.0,23.0,23.0
+Utah,2010,State Senate,26,0.0,2.0,2.0
+Utah,2012,State House,1,0.0,2.0,2.0
+Utah,2012,State House,3,0.0,18.0,18.0
+Utah,2012,State House,4,0.0,45.0,45.0
+Utah,2012,State House,5,0.0,33.0,33.0
+Utah,2012,State House,7,0.0,20.0,20.0
+Utah,2012,State House,8,0.0,6.0,6.0
+Utah,2012,State House,9,0.0,6.0,6.0
+Utah,2012,State House,10,0.0,18.0,18.0
+Utah,2012,State House,11,0.0,18.0,18.0
+Utah,2012,State House,12,0.0,10.0,10.0
+Utah,2012,State House,22,0.0,47.0,47.0
+Utah,2012,State House,23,0.0,3.0,3.0
+Utah,2012,State House,24,0.0,20.0,20.0
+Utah,2012,State House,25,0.0,17.0,17.0
+Utah,2012,State House,26,0.0,10.0,10.0
+Utah,2012,State House,28,0.0,23.0,23.0
+Utah,2012,State House,29,0.0,6.0,6.0
+Utah,2012,State House,30,0.0,11.0,11.0
+Utah,2012,State House,31,0.0,6.0,6.0
+Utah,2012,State House,32,0.0,14.0,14.0
+Utah,2012,State House,33,0.0,10.0,10.0
+Utah,2012,State House,34,0.0,15.0,15.0
+Utah,2012,State House,35,0.0,14.0,14.0
+Utah,2012,State House,36,0.0,12.0,12.0
+Utah,2012,State House,37,0.0,14.0,14.0
+Utah,2012,State House,38,0.0,14.0,14.0
+Utah,2012,State House,39,0.0,15.0,15.0
+Utah,2012,State House,40,0.0,14.0,14.0
+Utah,2012,State House,41,0.0,191.0,191.0
+Utah,2012,State House,42,0.0,168.0,168.0
+Utah,2012,State House,43,0.0,19.0,19.0
+Utah,2012,State House,44,0.0,11.0,11.0
+Utah,2012,State House,45,0.0,14.0,14.0
+Utah,2012,State House,46,0.0,16.0,16.0
+Utah,2012,State House,47,0.0,11.0,11.0
+Utah,2012,State House,49,0.0,16.0,16.0
+Utah,2012,State House,50,0.0,26.0,26.0
+Utah,2012,State House,51,0.0,12.0,12.0
+Utah,2012,State House,52,0.0,14.0,14.0
+Utah,2012,State House,53,0.0,205.0,205.0
+Utah,2012,State House,54,0.0,4.0,4.0
+Utah,2020,State House,40,7.0,33.0,26.0
+Utah,2020,State House,59,11.0,61.0,50.0
+Utah,2020,State House,62,160.0,160.0,0.0
+Utah,2020,State House,70,10.0,10.0,0.0
+Utah,2020,State Senate,23,2656.0,3010.0,354.0
+Utah,2022,State Senate,9,213.0,213.0,0.0
+Washington,2024,State House,1,2494.0,2494.0,0.0
+Washington,2024,State House,2,5037.0,5037.0,0.0
+Washington,2024,State House,3,4380.0,4380.0,0.0
+Washington,2024,State House,4,693.0,693.0,0.0
+Washington,2024,State House,5,134.0,134.0,0.0
+Washington,2024,State House,6,262.0,262.0,0.0
+Washington,2024,State House,7,834.0,834.0,0.0
+Washington,2024,State House,8,1633.0,1633.0,0.0
+Washington,2024,State House,9,334.0,334.0,0.0
+Washington,2024,State House,10,290.0,290.0,0.0
+Washington,2024,State House,11,2519.0,2519.0,0.0
+Washington,2024,State House,12,1863.0,1863.0,0.0
+Washington,2024,State House,13,2616.0,2616.0,0.0
+Washington,2024,State House,14,302.0,302.0,0.0
+Washington,2024,State House,15,1944.0,1944.0,0.0
+Washington,2024,State House,16,75.0,75.0,0.0
+Washington,2024,State House,17,4193.0,4193.0,0.0
+Washington,2024,State House,18,250.0,250.0,0.0
+Washington,2024,State House,19,153.0,153.0,0.0
+Washington,2024,State House,20,4092.0,4092.0,0.0
+Washington,2024,State House,21,325.0,325.0,0.0
+Washington,2024,State House,22,2600.0,2600.0,0.0
+Washington,2024,State House,23,251.0,251.0,0.0
+Washington,2024,State House,24,240.0,240.0,0.0
+Washington,2024,State House,25,92.0,92.0,0.0
+Washington,2024,State House,26,316.0,316.0,0.0
+Washington,2024,State House,27,1332.0,1332.0,0.0
+Washington,2024,State House,28,141.0,141.0,0.0
+Washington,2024,State House,29,4082.0,4082.0,0.0
+Washington,2024,State House,30,123.0,123.0,0.0
+Washington,2024,State House,31,175.0,175.0,0.0
+Washington,2024,State House,32,238.0,238.0,0.0
+Washington,2024,State House,33,370.0,370.0,0.0
+Washington,2024,State House,34,239.0,239.0,0.0
+Washington,2024,State House,35,3701.0,3701.0,0.0
+Washington,2024,State House,36,1270.0,1270.0,0.0
+Washington,2024,State House,37,1456.0,1456.0,0.0
+Washington,2024,State House,38,2081.0,2081.0,0.0
+Washington,2024,State House,39,2626.0,2626.0,0.0
+Washington,2024,State House,40,5393.0,5393.0,0.0
+Washington,2024,State House,41,196.0,196.0,0.0
+Washington,2024,State House,42,158.0,158.0,0.0
+Washington,2024,State House,43,1569.0,1569.0,0.0
+Washington,2024,State House,44,3593.0,3593.0,0.0
+Washington,2024,State House,45,3902.0,3902.0,0.0
+Washington,2024,State House,46,365.0,365.0,0.0
+Washington,2024,State House,47,207.0,207.0,0.0
+Washington,2024,State House,48,2039.0,2039.0,0.0
+Washington,2024,State House,49,291.0,291.0,0.0
+Washington,2024,State Senate,1,2490.0,2490.0,0.0
+Washington,2024,State Senate,2,118.0,118.0,0.0
+Washington,2024,State Senate,3,95.0,95.0,0.0
+Washington,2024,State Senate,4,131.0,131.0,0.0
+Washington,2024,State Senate,5,66.0,66.0,0.0
+Washington,2024,State Senate,9,2967.0,2967.0,0.0
+Washington,2024,State Senate,10,140.0,140.0,0.0
+Washington,2024,State Senate,11,2036.0,2036.0,0.0
+Washington,2024,State Senate,12,50.0,50.0,0.0
+Washington,2024,State Senate,14,90.0,90.0,0.0
+Washington,2024,State Senate,16,54.0,54.0,0.0
+Washington,2024,State Senate,17,135.0,135.0,0.0
+Washington,2024,State Senate,18,189.0,189.0,0.0
+Washington,2024,State Senate,19,74.0,74.0,0.0
+Washington,2024,State Senate,20,2490.0,2490.0,0.0
+Washington,2024,State Senate,22,1618.0,1618.0,0.0
+Washington,2024,State Senate,23,89.0,89.0,0.0
+Washington,2024,State Senate,24,120.0,120.0,0.0
+Washington,2024,State Senate,25,64.0,64.0,0.0
+Washington,2024,State Senate,27,124.0,124.0,0.0
+Washington,2024,State Senate,28,88.0,88.0,0.0
+Washington,2024,State Senate,39,83.0,83.0,0.0
+Washington,2024,State Senate,40,118.0,118.0,0.0
+Washington,2024,State Senate,41,155.0,155.0,0.0
+Washington,2024,State Senate,49,170.0,170.0,0.0
+West Virginia,2024,State House,10,0.0,57.0,57.0
+West Virginia,2024,State House,11,0.0,64.0,64.0
+West Virginia,2024,State House,12,0.0,49.0,49.0
+West Virginia,2024,State House,13,0.0,50.0,50.0
+West Virginia,2024,State House,14,0.0,7.0,7.0
+West Virginia,2024,State House,18,0.0,0.0,0.0
+West Virginia,2024,State House,19,0.0,90.0,90.0
+West Virginia,2024,State House,20,0.0,7.0,7.0
+West Virginia,2024,State House,21,0.0,7.0,7.0
+West Virginia,2024,State House,22,0.0,125.0,125.0
+West Virginia,2024,State House,23,0.0,0.0,0.0
+West Virginia,2024,State House,24,0.0,10.0,10.0
+West Virginia,2024,State House,25,0.0,4.0,4.0
+West Virginia,2024,State House,26,0.0,86.0,86.0
+West Virginia,2024,State House,27,0.0,1.0,1.0
+West Virginia,2024,State House,28,115.0,115.0,0.0
+West Virginia,2024,State House,37,0.0,1.0,1.0
+West Virginia,2024,State House,38,0.0,8.0,8.0
+West Virginia,2024,State House,39,0.0,6.0,6.0
+West Virginia,2024,State House,41,0.0,0.0,0.0
+West Virginia,2024,State House,52,0.0,4.0,4.0
+West Virginia,2024,State House,53,0.0,0.0,0.0
+West Virginia,2024,State House,54,0.0,17.0,17.0
+West Virginia,2024,State House,55,0.0,5.0,5.0
+West Virginia,2024,State House,56,0.0,5.0,5.0
+West Virginia,2024,State House,57,0.0,4.0,4.0
+West Virginia,2024,State House,58,0.0,98.0,98.0
+West Virginia,2024,State House,59,0.0,100.0,100.0
+West Virginia,2024,State House,60,0.0,48.0,48.0
+West Virginia,2024,State House,61,0.0,53.0,53.0
+West Virginia,2024,State House,77,0.0,60.0,60.0
+West Virginia,2024,State House,78,0.0,3.0,3.0
+West Virginia,2024,State House,79,0.0,72.0,72.0
+West Virginia,2024,State House,80,0.0,4.0,4.0
+West Virginia,2024,State House,81,0.0,55.0,55.0
+West Virginia,2024,State House,82,0.0,9.0,9.0
+West Virginia,2024,State House,97,0.0,4.0,4.0
+West Virginia,2024,State House,98,0.0,7.0,7.0
+West Virginia,2024,State House,99,0.0,7.0,7.0
+West Virginia,2024,State House,100,0.0,8.0,8.0
+West Virginia,2024,State Senate,2,0.0,180.0,180.0
+West Virginia,2024,State Senate,3,0.0,337.0,337.0
+West Virginia,2024,State Senate,4,0.0,23.0,23.0
+West Virginia,2024,State Senate,5,0.0,15.0,15.0
+West Virginia,2024,State Senate,6,0.0,11.0,11.0
+West Virginia,2024,State Senate,7,0.0,79.0,79.0
+West Virginia,2024,State Senate,8,0.0,335.0,335.0
+West Virginia,2024,State Senate,10,20.0,20.0,0.0
+West Virginia,2024,State Senate,13,0.0,12.0,12.0
+West Virginia,2024,State Senate,16,0.0,14.0,14.0
+West Virginia,2024,State Senate,17,0.0,24.0,24.0
+Wisconsin,2024,State House,1,27.0,27.0,0.0
+Wisconsin,2024,State House,2,21.0,21.0,0.0
+Wisconsin,2024,State House,3,28.0,28.0,0.0
+Wisconsin,2024,State House,4,26.0,26.0,0.0
+Wisconsin,2024,State House,5,6.0,6.0,0.0
+Wisconsin,2024,State House,6,32.0,32.0,0.0
+Wisconsin,2024,State House,7,74.0,74.0,0.0
+Wisconsin,2024,State House,8,228.0,228.0,0.0
+Wisconsin,2024,State House,9,54.0,54.0,0.0
+Wisconsin,2024,State House,10,340.0,340.0,0.0
+Wisconsin,2024,State House,11,254.0,254.0,0.0
+Wisconsin,2024,State House,12,134.0,134.0,0.0
+Wisconsin,2024,State House,13,48.0,48.0,0.0
+Wisconsin,2024,State House,14,43.0,43.0,0.0
+Wisconsin,2024,State House,15,44.0,44.0,0.0
+Wisconsin,2024,State House,16,271.0,271.0,0.0
+Wisconsin,2024,State House,17,385.0,385.0,0.0
+Wisconsin,2024,State House,18,76.0,76.0,0.0
+Wisconsin,2024,State House,19,736.0,736.0,0.0
+Wisconsin,2024,State House,20,53.0,53.0,0.0
+Wisconsin,2024,State House,21,93.0,93.0,0.0
+Wisconsin,2024,State House,22,48.0,48.0,0.0
+Wisconsin,2024,State House,23,43.0,43.0,0.0
+Wisconsin,2024,State House,24,61.0,61.0,0.0
+Wisconsin,2024,State House,25,26.0,26.0,0.0
+Wisconsin,2024,State House,26,64.0,64.0,0.0
+Wisconsin,2024,State House,27,41.0,41.0,0.0
+Wisconsin,2024,State House,28,32.0,32.0,0.0
+Wisconsin,2024,State House,29,20.0,20.0,0.0
+Wisconsin,2024,State House,30,38.0,38.0,0.0
+Wisconsin,2024,State House,31,68.0,68.0,0.0
+Wisconsin,2024,State House,32,43.0,43.0,0.0
+Wisconsin,2024,State House,33,46.0,46.0,0.0
+Wisconsin,2024,State House,34,24.0,24.0,0.0
+Wisconsin,2024,State House,35,18.0,18.0,0.0
+Wisconsin,2024,State House,36,103.0,103.0,0.0
+Wisconsin,2024,State House,37,4.0,4.0,0.0
+Wisconsin,2024,State House,38,40.0,40.0,0.0
+Wisconsin,2024,State House,39,28.0,28.0,0.0
+Wisconsin,2024,State House,40,16.0,16.0,0.0
+Wisconsin,2024,State House,41,24.0,24.0,0.0
+Wisconsin,2024,State House,42,38.0,38.0,0.0
+Wisconsin,2024,State House,43,39.0,39.0,0.0
+Wisconsin,2024,State House,44,37.0,37.0,0.0
+Wisconsin,2024,State House,45,855.0,855.0,0.0
+Wisconsin,2024,State House,46,32.0,32.0,0.0
+Wisconsin,2024,State House,47,539.0,539.0,0.0
+Wisconsin,2024,State House,48,54.0,54.0,0.0
+Wisconsin,2024,State House,49,29.0,29.0,0.0
+Wisconsin,2024,State House,50,27.0,27.0,0.0
+Wisconsin,2024,State House,51,24.0,24.0,0.0
+Wisconsin,2024,State House,52,0.0,0.0,0.0
+Wisconsin,2024,State House,53,42.0,42.0,0.0
+Wisconsin,2024,State House,54,42.0,42.0,0.0
+Wisconsin,2024,State House,55,40.0,40.0,0.0
+Wisconsin,2024,State House,56,6.0,6.0,0.0
+Wisconsin,2024,State House,57,24.0,24.0,0.0
+Wisconsin,2024,State House,58,42.0,42.0,0.0
+Wisconsin,2024,State House,59,35.0,35.0,0.0
+Wisconsin,2024,State House,60,15.0,15.0,0.0
+Wisconsin,2024,State House,61,54.0,54.0,0.0
+Wisconsin,2024,State House,62,953.0,953.0,0.0
+Wisconsin,2024,State House,63,897.0,897.0,0.0
+Wisconsin,2024,State House,64,57.0,57.0,0.0
+Wisconsin,2024,State House,65,52.0,52.0,0.0
+Wisconsin,2024,State House,66,67.0,67.0,0.0
+Wisconsin,2024,State House,67,13.0,13.0,0.0
+Wisconsin,2024,State House,68,22.0,22.0,0.0
+Wisconsin,2024,State House,69,16.0,16.0,0.0
+Wisconsin,2024,State House,70,18.0,18.0,0.0
+Wisconsin,2024,State House,71,18.0,18.0,0.0
+Wisconsin,2024,State House,72,21.0,21.0,0.0
+Wisconsin,2024,State House,73,48.0,48.0,0.0
+Wisconsin,2024,State House,74,21.0,21.0,0.0
+Wisconsin,2024,State House,75,0.0,0.0,0.0
+Wisconsin,2024,State House,76,398.0,398.0,0.0
+Wisconsin,2024,State House,77,500.0,500.0,0.0
+Wisconsin,2024,State House,78,560.0,560.0,0.0
+Wisconsin,2024,State House,79,458.0,458.0,0.0
+Wisconsin,2024,State House,80,36.0,36.0,0.0
+Wisconsin,2024,State House,81,717.0,717.0,0.0
+Wisconsin,2024,State House,82,37.0,37.0,0.0
+Wisconsin,2024,State House,83,53.0,53.0,0.0
+Wisconsin,2024,State House,84,45.0,45.0,0.0
+Wisconsin,2024,State House,85,38.0,38.0,0.0
+Wisconsin,2024,State House,86,33.0,33.0,0.0
+Wisconsin,2024,State House,87,34.0,34.0,0.0
+Wisconsin,2024,State House,88,22.0,22.0,0.0
+Wisconsin,2024,State House,89,47.0,47.0,0.0
+Wisconsin,2024,State House,90,25.0,25.0,0.0
+Wisconsin,2024,State House,91,55.0,55.0,0.0
+Wisconsin,2024,State House,92,22.0,22.0,0.0
+Wisconsin,2024,State House,93,43.0,43.0,0.0
+Wisconsin,2024,State House,94,2.0,2.0,0.0
+Wisconsin,2024,State House,95,8.0,8.0,0.0
+Wisconsin,2024,State House,96,17.0,17.0,0.0
+Wisconsin,2024,State House,97,51.0,51.0,0.0
+Wisconsin,2024,State House,98,30.0,30.0,0.0
+Wisconsin,2024,State House,99,830.0,830.0,0.0
+Wisconsin,2024,State Senate,2,50.0,50.0,0.0
+Wisconsin,2024,State Senate,4,1061.0,1061.0,0.0
+Wisconsin,2024,State Senate,6,1043.0,1043.0,0.0
+Wisconsin,2024,State Senate,8,160.0,160.0,0.0
+Wisconsin,2024,State Senate,10,89.0,89.0,0.0
+Wisconsin,2024,State Senate,12,146.0,146.0,0.0
+Wisconsin,2024,State Senate,14,101.0,101.0,0.0
+Wisconsin,2024,State Senate,16,2361.0,2361.0,0.0
+Wisconsin,2024,State Senate,18,75.0,75.0,0.0
+Wisconsin,2024,State Senate,20,106.0,106.0,0.0
+Wisconsin,2024,State Senate,22,3077.0,3077.0,0.0
+Wisconsin,2024,State Senate,24,47.0,47.0,0.0
+Wisconsin,2024,State Senate,26,1526.0,1526.0,0.0
+Wisconsin,2024,State Senate,28,98.0,98.0,0.0
+Wisconsin,2024,State Senate,30,86.0,86.0,0.0
+Wisconsin,2024,State Senate,32,23.0,23.0,0.0
+Wyoming,2024,State House,1,124.0,124.0,0.0
+Wyoming,2024,State House,2,248.0,248.0,0.0
+Wyoming,2024,State House,3,36.0,36.0,0.0
+Wyoming,2024,State House,4,80.0,80.0,0.0
+Wyoming,2024,State House,5,303.0,303.0,0.0
+Wyoming,2024,State House,6,290.0,290.0,0.0
+Wyoming,2024,State House,7,53.0,53.0,0.0
+Wyoming,2024,State House,8,345.0,345.0,0.0
+Wyoming,2024,State House,9,276.0,276.0,0.0
+Wyoming,2024,State House,10,39.0,39.0,0.0
+Wyoming,2024,State House,11,13.0,13.0,0.0
+Wyoming,2024,State House,12,139.0,139.0,0.0
+Wyoming,2024,State House,13,6.0,6.0,0.0
+Wyoming,2024,State House,14,8.0,8.0,0.0
+Wyoming,2024,State House,15,97.0,97.0,0.0
+Wyoming,2024,State House,16,121.0,121.0,0.0
+Wyoming,2024,State House,17,122.0,122.0,0.0
+Wyoming,2024,State House,18,115.0,115.0,0.0
+Wyoming,2024,State House,19,918.0,918.0,0.0
+Wyoming,2024,State House,20,232.0,232.0,0.0
+Wyoming,2024,State House,21,48.0,48.0,0.0
+Wyoming,2024,State House,22,140.0,140.0,0.0
+Wyoming,2024,State House,23,229.0,229.0,0.0
+Wyoming,2024,State House,24,755.0,755.0,0.0
+Wyoming,2024,State House,25,240.0,240.0,0.0
+Wyoming,2024,State House,26,100.0,100.0,0.0
+Wyoming,2024,State House,27,105.0,105.0,0.0
+Wyoming,2024,State House,28,12.0,12.0,0.0
+Wyoming,2024,State House,29,23.0,23.0,0.0
+Wyoming,2024,State House,30,143.0,143.0,0.0
+Wyoming,2024,State House,31,116.0,116.0,0.0
+Wyoming,2024,State House,32,110.0,110.0,0.0
+Wyoming,2024,State House,33,13.0,13.0,0.0
+Wyoming,2024,State House,34,116.0,116.0,0.0
+Wyoming,2024,State House,35,242.0,242.0,0.0
+Wyoming,2024,State House,36,84.0,84.0,0.0
+Wyoming,2024,State House,37,184.0,184.0,0.0
+Wyoming,2024,State House,38,148.0,148.0,0.0
+Wyoming,2024,State House,39,108.0,108.0,0.0
+Wyoming,2024,State House,40,251.0,251.0,0.0
+Wyoming,2024,State House,41,16.0,16.0,0.0
+Wyoming,2024,State House,42,86.0,86.0,0.0
+Wyoming,2024,State House,43,314.0,314.0,0.0
+Wyoming,2024,State House,44,155.0,155.0,0.0
+Wyoming,2024,State House,45,14.0,14.0,0.0
+Wyoming,2024,State House,46,18.0,18.0,0.0
+Wyoming,2024,State House,47,16.0,16.0,0.0
+Wyoming,2024,State House,48,99.0,99.0,0.0
+Wyoming,2024,State House,49,344.0,344.0,0.0
+Wyoming,2024,State House,50,260.0,260.0,0.0
+Wyoming,2024,State House,51,222.0,222.0,0.0
+Wyoming,2024,State House,52,42.0,42.0,0.0
+Wyoming,2024,State House,53,52.0,52.0,0.0
+Wyoming,2024,State House,54,371.0,371.0,0.0
+Wyoming,2024,State House,55,363.0,363.0,0.0
+Wyoming,2024,State House,56,160.0,160.0,0.0
+Wyoming,2024,State House,57,200.0,200.0,0.0
+Wyoming,2024,State House,58,95.0,95.0,0.0
+Wyoming,2024,State House,59,91.0,91.0,0.0
+Wyoming,2024,State House,60,45.0,45.0,0.0
+Wyoming,2024,State House,61,168.0,168.0,0.0
+Wyoming,2024,State House,62,66.0,66.0,0.0
+Wyoming,2024,State Senate,2,138.0,138.0,0.0
+Wyoming,2024,State Senate,4,307.0,307.0,0.0
+Wyoming,2024,State Senate,6,402.0,402.0,0.0
+Wyoming,2024,State Senate,8,39.0,39.0,0.0
+Wyoming,2024,State Senate,10,30.0,30.0,0.0
+Wyoming,2024,State Senate,12,43.0,43.0,0.0
+Wyoming,2024,State Senate,14,494.0,494.0,0.0
+Wyoming,2024,State Senate,16,274.0,274.0,0.0
+Wyoming,2024,State Senate,18,505.0,505.0,0.0
+Wyoming,2024,State Senate,20,240.0,240.0,0.0
+Wyoming,2024,State Senate,22,554.0,554.0,0.0
+Wyoming,2024,State Senate,24,452.0,452.0,0.0
+Wyoming,2024,State Senate,26,224.0,224.0,0.0
+Wyoming,2024,State Senate,28,312.0,312.0,0.0
+Wyoming,2024,State Senate,30,213.0,213.0,0.0

@@ -61,7 +61,7 @@ The pipeline has three stages, and the paper is built from their output:
    - `output/prose_numbers.tex`: LaTeX macros for the numbers quoted in the text. Both documents load it.
 3. **`sensitivity_analyses/`** (Python) reruns `figuresHQ.ipynb` with groups of contests removed, for Supplementary Material section H. It writes `output/sensitivity_numbers.tex` and `output/supplementary/sensitivity_exclusions.tex`. It has its own README.
 
-Every hand correction to the election-return and skip files is listed cell by cell in `data/corrections_log/`.
+Every hand correction to the election-return and skip files is listed cell by cell in `data/corrections_log/`. The state-legislative write-in votes added on Dec 6, 2026 are documented in `data/misc./writein_full_pass/`, with every source line, the netting against write-ins already in the returns, and the scripts that made the change.
 
 `tables_and_figures/` also holds two folders:
 
