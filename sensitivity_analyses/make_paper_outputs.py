@@ -11,6 +11,7 @@ next to prose_numbers.tex.
 """
 import re
 import os
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -18,6 +19,8 @@ import pandas as pd
 HERE = Path(__file__).resolve().parent
 RES = HERE / "results"
 OUT = HERE.parent / "tables_and_figures" / "output"
+sys.path.insert(0, str(HERE.parent / "tables_and_figures"))
+from table_align import align_decimals  # decimal points line up in each column
 
 COLS = [("base", "Base"), ("A1_list_mismatch", "List errors"), ("A1_nonmajor", "Runner-up unlisted"),
         ("A1_all", "Section C"), ("U_gt90", r"Won $>$90\%"),
@@ -209,6 +212,7 @@ t += [r"\bottomrule", r"\end{tabular}", r"\begin{tablenotes}", r"\footnotesize",
       r"percentage points; $\beta$ is the change in RMSE per calendar year. Estimates of change for the four "
       r"variables are averaged across variables and years, relative to matching alone.",
       r"\end{tablenotes}", r"\end{threeparttable}%", r"}", r"\end{table}"]
+t = align_decimals(t)
 (OUT / "supplementary" / "sensitivity_exclusions.tex").write_text("\n".join(t) + "\n")
 print((OUT / "sensitivity_numbers.tex").read_text())
 print("\n".join(t))
