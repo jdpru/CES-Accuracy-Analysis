@@ -9,6 +9,7 @@ This folder holds all inputs for the CES Accuracy Analysis. Most large or extern
 | **CES Data/** | CES common-content microdata (Stata `.dta`) by year. **Not in repo**—must be downloaded. |
 | **Benchmarks/** | Election returns and demographic/turnout benchmarks used to evaluate CES accuracy. |
 | **misc./** | Auxiliary files: recoding helpers, exclusion lists, and one-off CES files. |
+| **corrections_log/** | `benchmark_corrections_log.csv`: every cell-level change to the benchmark files above since they were first tracked, with the reason for each; the script that builds it. See its README. |
 | **IPUMS CPS Artifacts/** | CPS extract metadata and downloads from the IPUMS API. **Not in repo**—created when you run the IPUMS chunk in `analysisHQ.Rmd`. |
 
 ---
