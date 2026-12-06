@@ -1972,6 +1972,152 @@ demovote_errors_national_modal_long <- demovote_errors_national_modal %>%
   pivot_errors_long()
 ```
 
+## National sample-size subsampling
+Error of each national estimate when only k of its respondents are used. figuresHQ compares it with a simple random sample of the same size (Figures 4 and 5, Table 11).
+
+```{r}
+# Subsamples each national estimate to see how its error changes with the
+# number of respondents. figuresHQ draws Figures 4 and 5 and Table 11 from the
+# two tables this writes, and compares them with a simple random sample (SRS).
+#
+# Estimates: the national modal-category estimates above (demographics, voting
+# method, turnout), plus the national presidential popular vote. As for every
+# other contest, the category is the winner: the share of the party that won
+# the national popular vote (Democratic 2008-2020, Republican 2024). The
+# benchmark is summed from the state returns, using the same non-vote removal
+# and fusion-line collapsing as the state benchmarks.
+#
+# Design: from each estimate's respondents, draw k at random without
+# replacement, for k in national_k_grid (every estimate has more than 20,000
+# respondents, so every estimate appears at every k), 20 draws per k, and
+# record the mean squared error over the draws, unweighted and with the CES
+# weights held at their full-sample values. The full sample is added as its
+# own row (full = TRUE).
+#
+# Also records, for each estimate, the Kish design effect of the CES weights
+# and the CPS benchmark's sampling variance Vb (percentage points squared):
+# Kish deff x D x p(1 - p) / m, where m is the number of CPS records and D
+# counts repeated monthly records of a person (8 for WTFINL, 2 for EARNWT,
+# 1 for VOSUPPWT). Vb is zero for VEP turnout and the returns.
+national_k_grid <- c(25, 50, 100, 250, 500, 1000, 2500, 5000, 10000, 20000)
+national_draws  <- 20
+set.seed(20261130)
+
+national_var_cols <- c(
+  "Age Group" = "AGE_GROUP_rc", "Education" = "EDUC_rc", "Employment Status" = "EMPSTAT_rc",
+  "Family Income" = "FAMINC_rc", "Hispanic Origin" = "HISPAN_rc", "Residence Duration" = "VOTERES_rc",
+  "Sex" = "SEX_rc", "Union Membership" = "UNION_rc", "Veteran Status" = "VETSTAT_rc",
+  "Voting Method" = "VOTEHOW_rc", "Voting Turnout" = "VOTED_rc"
+)
+national_cps_D <- c(WTFINL = 8, EARNWT = 2, VOSUPPWT = 1)
+
+national_demo_units <- demovote_errors_national_modal_long %>%
+  filter(Weighting_Method == "CES-Unweighted") %>%
+  select(Year, Class, Variable, Category, Benchmark, ref_unw = CES_Unweighted,
+         ref_w = CES_Weighted, ref_n = n_respondents)
+stopifnot(setequal(unique(national_demo_units$Variable), names(national_var_cols)))
+
+national_pres_returns <- drop_president_nonvotes(President_0820) %>% collapse_fusion_lines()
+# After fusion lines are collapsed, each state has one Democratic and one Republican row.
+stopifnot(all(count(filter(national_pres_returns, party_simplified %in% c("DEM", "REP")),
+                    year, state, party_simplified)$n == 1))
+national_pres_units <- national_pres_returns %>%
+  group_by(Year = as.integer(year)) %>%
+  summarise(dem = 100 * sum(candidatevotes[party_simplified == "DEM"]) / sum(candidatevotes),
+            rep = 100 * sum(candidatevotes[party_simplified == "REP"]) / sum(candidatevotes),
+            .groups = "drop") %>%
+  mutate(Class = "Candidate Choice", Variable = "President",
+         Category = if_else(dem > rep, "Democrat", "Republican"), Benchmark = pmax(dem, rep))
+stopifnot(all(national_pres_units$Benchmark > 45 & national_pres_units$Benchmark < 55))
+
+national_units <- bind_rows(national_demo_units, select(national_pres_units, -dem, -rep)) %>%
+  arrange(Variable, Year) %>%
+  mutate(unit_id = row_number())
+
+# One respondent per row: x = 1 if the respondent is in the estimate's category.
+national_target <- function(ces, variable, year, category) {
+  if (variable == "President") {
+    # 2008 has the presidential vote by candidate only.
+    v <- if (year == 2008) as.character(ces$PRES_CANDIDATE_rc) else as.character(ces$PRES_PARTY_rc)
+    hit <- if (year == 2008) c(Democrat = "Barack Obama", Republican = "John McCain")[[category]] else category
+  } else {
+    v <- as.character(ces[[national_var_cols[[variable]]]])
+    hit <- category
+  }
+  keep <- !is.na(v)
+  stopifnot(any(v[keep] == hit))
+  list(keep = keep, x = as.numeric(v[keep] == hit))
+}
+
+national_year_index <- setNames(seq_along(list_all_years), sapply(list_all_years, `[[`, "year"))
+national_long <- bind_rows(lapply(seq_len(nrow(national_units)), function(i) {
+  u <- national_units[i, ]
+  ces <- list_all_years[[national_year_index[[as.character(u$Year)]]]]$CES
+  tx <- national_target(ces, u$Variable, u$Year, u$Category)
+  w <- as.numeric(ces[[yearly_ces_wt_vars[[as.character(u$Year)]][1]]])[tx$keep]
+  tibble(unit_id = u$unit_id, x = tx$x, w = coalesce(w, 0))
+})) %>% arrange(unit_id)
+
+national_n <- tabulate(national_long$unit_id, nbins = nrow(national_units))
+national_start <- cumsum(c(1, head(national_n, -1)))
+national_units <- national_units %>% mutate(
+  n_respondents = national_n,
+  CES_Unweighted = 100 * rowsum(national_long$x, national_long$unit_id)[, 1] / national_n,
+  CES_Weighted = 100 * rowsum(national_long$w * national_long$x, national_long$unit_id)[, 1] /
+    rowsum(national_long$w, national_long$unit_id)[, 1],
+  kish_deff = national_n * rowsum(national_long$w^2, national_long$unit_id)[, 1] /
+    rowsum(national_long$w, national_long$unit_id)[, 1]^2
+)
+
+# The full-sample estimates must reproduce the national table exactly.
+national_check <- filter(national_units, Variable != "President")
+stopifnot(all(national_check$n_respondents == national_check$ref_n),
+          max(abs(national_check$CES_Unweighted - national_check$ref_unw)) < 1e-9,
+          max(abs(national_check$CES_Weighted - national_check$ref_w)) < 1e-9)
+stopifnot(min(national_units$n_respondents) > max(national_k_grid))
+
+national_units$Vb <- sapply(seq_len(nrow(national_units)), function(i) {
+  u <- national_units[i, ]
+  if (u$Variable %in% c("Voting Turnout", "President")) return(0)
+  col <- national_var_cols[[u$Variable]]
+  wv <- if (col %in% names(cps_wtvar_dict)) cps_wtvar_dict[[col]] else "WTFINL"
+  cps <- list_all_years[[national_year_index[[as.character(u$Year)]]]]$CPS
+  keep <- !is.na(cps[[col]]) & !is.na(cps[[wv]]) & cps[[wv]] > 0
+  w <- cps[[wv]][keep]
+  p <- sum(w * (as.character(cps[[col]][keep]) == u$Category)) / sum(w)
+  stopifnot(abs(100 * p - u$Benchmark) < 1e-6)
+  1e4 * p * (1 - p) / length(w) * (length(w) * sum(w^2) / sum(w)^2) * national_cps_D[[wv]]
+})
+
+# Squared error at every k (and the full sample) for one random order of each
+# estimate's respondents; the first k in that order are the subsample.
+national_grid <- bind_rows(
+  expand_grid(unit_id = national_units$unit_id, k = national_k_grid) %>% mutate(full = FALSE),
+  tibble(unit_id = national_units$unit_id, k = national_n, full = TRUE)
+) %>% mutate(row = national_start[unit_id] + k - 1)
+national_p <- national_units$Benchmark / 100
+national_sq_err <- function(ord) {
+  xs <- national_long$x[ord]; ws <- national_long$w[ord]
+  within <- function(v) { cs <- cumsum(v); cs - rep(cs[national_start] - v[national_start], national_n) }
+  cx <- within(xs); cwx <- within(ws * xs); cw <- within(ws)
+  g <- national_grid
+  cbind(unw = (100 * (cx[g$row] / g$k - national_p[g$unit_id]))^2,
+        w = (100 * (cwx[g$row] / cw[g$row] - national_p[g$unit_id]))^2)
+}
+national_acc <- 0
+for (b in seq_len(national_draws)) {
+  national_acc <- national_acc + national_sq_err(order(national_long$unit_id, runif(nrow(national_long))))
+}
+
+national_sample_size_estimates <- national_units %>%
+  select(unit_id, Year, Class, Variable, Category, n_respondents, Benchmark,
+         CES_Unweighted, CES_Weighted, kish_deff, Vb)
+national_sample_size_subsamples <- national_grid %>%
+  transmute(unit_id, k, full, draws = national_draws,
+            mse_unweighted = national_acc[, "unw"] / national_draws,
+            mse_ces_weights = national_acc[, "w"] / national_draws)
+```
+
 ## Keep modal category only, combine, pivot
 ```{r}
 # Candidate is already modal
@@ -2150,6 +2296,11 @@ write_xlsx(
 write_xlsx(
   vars_used_by_anesrake,
   here("tables_and_figures/input_tables", "vars_used_by_anesrake.xlsx")
+)
+
+write_xlsx(
+  list(estimates = national_sample_size_estimates, subsamples = national_sample_size_subsamples),
+  here("tables_and_figures/input_tables", "national_sample_size.xlsx")
 )
 ```
 
