@@ -46,7 +46,7 @@ These notes are copies of docs in JD's claude.ai Project "CES Accuracy Analysis"
   - Also in, on Nov 29: the recodes for respondents who chose Hispanic on the race item and for non-registrants on turnout, all years.
   - Also in, Dec 3: `data/misc./ces_ballot_list_errors.csv`, one row for each of the 49 contests whose CES candidate list did not match the ballot. JD's rule: keep a contest if its winner was listed. Under it, 6 are excluded (analysisHQ adds them to the skip conditions, or drops the House districts) and 43 are kept and flagged for Supplement H. figuresHQ builds Table S.4 from it. Also in: the MN/OK/AR state-legislative returns, the reinstated chamber-years, and the 8 remaining nominee overrides. Decisions and evidence are in `notes/agent_outputs/skip_verification_2026-11-30/DECISIONS.md`, and open items in `TODO.md` there.
 - **Still to do:**
-  - Re-run figuresHQ, then the sensitivity analyses. The input tables were regenerated on Dec 3; figuresHQ and the sensitivity outputs predate them.
-  - Then add the Supplement H sentence on the 43 kept list-error contests and the main-text sentences (`TODO.md` item 7).
-  - Then re-check the sentences that interpret results, for example manuscript l.692 on anesrake and the state legislature by year.
+  - The Dec 3 re-runs and the paper-text pass were done Dec 5 (commits 53d8765, d402ce5).
+  - Re-run analysisHQ, figuresHQ and the sensitivity analyses after the Dec 5 removal of the March 2018 Oklahoma HD51 special (`mixed_in_special_election_candidates.xlsx`, 133 rows). It moves the OK 2018 House benchmark by 0.03 points; JD deferred the re-run. Afterwards, re-check the numbers in the sentences that interpret results.
+  - Update rules 8, 15 and B4 in `notes/2024-defect-catalog.md` to the Dec 3 winner-listed rule (`TODO.md` item 6).
 - **R runs from the shell:** set `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8`; otherwise accented candidate names come out garbled.
