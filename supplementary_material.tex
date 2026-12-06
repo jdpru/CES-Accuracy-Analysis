@@ -711,44 +711,74 @@ This section gives the details behind Appendix~A's disclosure for the three data
 \subsubsection*{CES Variables}
 Table~\ref{tab:ces_variable_map} lists, for each benchmarked item and year, the CES variable used, verified against the variable labels in the released data files. Wording and response options for several items differ across years; each year's responses were recoded to the benchmark categories as described in ``Measuring Error.''
 
-\begin{table}[htbp]
+\begin{table}[p]
 \centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\newcommand{\stk}[2]{\begin{tabular}[t]{@{}l@{}}#1\\#2\end{tabular}}
+\begin{threeparttable}
 \caption{CES variables used for each benchmarked item, by year.}
 \label{tab:ces_variable_map}
-\resizebox{\textwidth}{!}{%
-\begin{tabular}{lllllllllll}
+\begin{tabular}{llllll}
 \toprule
-Item & 2006 & 2008 & 2010 & 2012 & 2014 & 2016 & 2018 & 2020 & 2022 & 2024 \\
+Item & 2006 & 2008 & 2010 & 2012 & 2014 \\
 \midrule
-Age group & \texttt{v2020}$^a$ & \texttt{V207}$^a$ & \texttt{V207}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ \\
-Sex & \texttt{v2004} & \texttt{V208} & \texttt{V208} & \texttt{gender} & \texttt{gender} & \texttt{gender} & \texttt{gender} & \texttt{gender} & \texttt{gender4} & \texttt{gender4} \\
-Education & \texttt{v2018} & \texttt{V213} & \texttt{V213} & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} \\
-Hispanic origin$^c$ & -- & -- & \texttt{V290}, \texttt{V211} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} \\
-Employment status & \texttt{v2030} & \texttt{V209} & \texttt{V209} & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} \\
-Family income & \texttt{v2032} & \texttt{V246} & \texttt{V246} & \texttt{faminc} & \texttt{faminc} & \texttt{faminc} & \texttt{faminc\_new} & \texttt{faminc\_new} & \texttt{faminc\_new} & \texttt{faminc\_new} \\
-Union membership & \texttt{v2082} & \texttt{CC329} & \texttt{V264} & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} \\
-Veteran status & \texttt{v3083} & \texttt{CC328\_3} & \texttt{V254} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} \\
-Residence duration & -- & \texttt{CC334} & \texttt{CC351} & \texttt{CC351} & \texttt{CC351} & \texttt{CC16\_361} & -- & \texttt{CC20\_361} & \texttt{CC22\_361} & \texttt{CC24\_368} \\
-Voting turnout$^d$ & \texttt{v4004} & \texttt{CC403} & \texttt{CC401}, \texttt{V203\_post} & \texttt{CC401}, \texttt{votereg\_post} & \texttt{CC401}, \texttt{votereg\_post} & \texttt{CC16\_401}, \texttt{votereg\_post} & \texttt{CC18\_401}, \texttt{votereg\_post} & \texttt{CC20\_401}, \texttt{votereg\_post} & \texttt{CC22\_401}, \texttt{votereg\_post} & \texttt{CC24\_401}, \texttt{votereg\_post} \\
-Voting method & \texttt{v4006} & \texttt{CC405} & \texttt{CC403} & \texttt{CC403} & \texttt{CC403} & \texttt{CC16\_403} & \texttt{CC18\_403} & \texttt{CC20\_403} & \texttt{CC22\_403} & \texttt{CC24\_403} \\
-President & -- & \texttt{CC410} & -- & \texttt{CC410a} & -- & \texttt{CC16\_410a} & -- & \texttt{CC20\_410} & -- & \texttt{CC24\_410} \\
-US Senate & \texttt{v4014} & \texttt{CC411} & \texttt{CC410a} & \texttt{CC410b} & \texttt{CC410b} & \texttt{CC16\_410b} & \texttt{CC18\_410b} & \texttt{CC20\_411} & \texttt{CC22\_411} & \texttt{CC24\_411} \\
-US House & \texttt{v4015} & \texttt{CC412} & \texttt{CC412} & \texttt{CC412} & \texttt{CC412} & \texttt{CC16\_412} & \texttt{CC18\_412} & \texttt{CC20\_412} & \texttt{CC22\_412} & \texttt{CC24\_412} \\
-Governor & \texttt{v4013} & \texttt{CC413} & \texttt{CC411} & \texttt{CC411} & \texttt{CC411} & \texttt{CC16\_411} & \texttt{CC18\_411} & \texttt{CC20\_413} & \texttt{CC22\_413} & \texttt{CC24\_413} \\
-Attorney general & \texttt{v4017} & -- & \texttt{CC413a} & \texttt{CC413a} & \texttt{CC413a} & \texttt{CC16\_413a} & \texttt{CC18\_420a} & \texttt{CC20\_414a} & \texttt{CC22\_414a} & \texttt{CC24\_414a} \\
-Secretary of state & \texttt{v4018} & -- & \texttt{CC413b} & \texttt{CC413b} & \texttt{CC413b} & \texttt{CC16\_413b} & \texttt{CC18\_420b} & \texttt{CC20\_414b} & \texttt{CC22\_414b} & \texttt{CC24\_414b} \\
-State senator & \texttt{v4021} & \texttt{CC414\_2} & \texttt{CC413c} & \texttt{CC413c} & \texttt{CC413c} & \texttt{CC16\_413c} & \texttt{CC18\_413c} & \texttt{CC20\_415c} & \texttt{CC22\_415c} & \texttt{CC24\_415c} \\
-State representative & \texttt{v4020} & \texttt{CC414\_1} & \texttt{CC413d} & \texttt{CC413d} & \texttt{CC413d} & \texttt{CC16\_413d} & \texttt{CC18\_413d} & \texttt{CC20\_415d} & \texttt{CC22\_415d} & \texttt{CC24\_415d} \\
+Age group & \texttt{v2020}$^a$ & \texttt{V207}$^a$ & \texttt{V207}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ \\
+Sex & \texttt{v2004} & \texttt{V208} & \texttt{V208} & \texttt{gender} & \texttt{gender} \\
+Education & \texttt{v2018} & \texttt{V213} & \texttt{V213} & \texttt{educ} & \texttt{educ} \\
+Hispanic origin$^c$ & -- & -- & \texttt{V290}, \texttt{V211} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} \\
+Employment status & \texttt{v2030} & \texttt{V209} & \texttt{V209} & \texttt{employ} & \texttt{employ} \\
+Family income & \texttt{v2032} & \texttt{V246} & \texttt{V246} & \texttt{faminc} & \texttt{faminc} \\
+Union membership & \texttt{v2082} & \texttt{CC329} & \texttt{V264} & \texttt{union} & \texttt{union} \\
+Veteran status & \texttt{v3083} & \texttt{CC328\_3} & \texttt{V254} & \texttt{milstat\_3} & \texttt{milstat\_3} \\
+Residence duration & -- & \texttt{CC334} & \texttt{CC351} & \texttt{CC351} & \texttt{CC351} \\
+Voting turnout$^d$ & \texttt{v4004} & \texttt{CC403} & \texttt{CC401}, \texttt{V203\_post} & \stk{\texttt{CC401},}{\texttt{votereg\_post}} & \stk{\texttt{CC401},}{\texttt{votereg\_post}} \\
+Voting method & \texttt{v4006} & \texttt{CC405} & \texttt{CC403} & \texttt{CC403} & \texttt{CC403} \\
+President & -- & \texttt{CC410} & -- & \texttt{CC410a} & -- \\
+US Senate & \texttt{v4014} & \texttt{CC411} & \texttt{CC410a} & \texttt{CC410b} & \texttt{CC410b} \\
+US House & \texttt{v4015} & \texttt{CC412} & \texttt{CC412} & \texttt{CC412} & \texttt{CC412} \\
+Governor & \texttt{v4013} & \texttt{CC413} & \texttt{CC411} & \texttt{CC411} & \texttt{CC411} \\
+Attorney general & \texttt{v4017} & -- & \texttt{CC413a} & \texttt{CC413a} & \texttt{CC413a} \\
+Secretary of state & \texttt{v4018} & -- & \texttt{CC413b} & \texttt{CC413b} & \texttt{CC413b} \\
+State senator & \texttt{v4021} & \texttt{CC414\_2} & \texttt{CC413c} & \texttt{CC413c} & \texttt{CC413c} \\
+State representative & \texttt{v4020} & \texttt{CC414\_1} & \texttt{CC413d} & \texttt{CC413d} & \texttt{CC413d} \\
 \midrule
-Citizenship & \texttt{v3086} & \texttt{CC332} & \texttt{V263} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} \\
-State assignment & \texttt{v1002}$^b$ & \texttt{V259} & \texttt{V206\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} \\
-Congressional district & \texttt{v1003} & \texttt{V264} & \texttt{V276\_post} & \texttt{cdid113\_post} & \texttt{cdid\_post} & \texttt{cdid115\_post} & \texttt{cdid116\_post} & \texttt{cdid116\_post} & \texttt{cdid118\_post} & \texttt{cdid119\_post} \\
+Citizenship & \texttt{v3086} & \texttt{CC332} & \texttt{V263} & \texttt{immstat} & \texttt{immstat} \\
+State assignment & \texttt{v1002}$^b$ & \texttt{V259} & \texttt{V206\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} \\
+Congressional district & \texttt{v1003} & \texttt{V264} & \texttt{V276\_post} & \texttt{cdid113\_post} & \texttt{cdid\_post} \\
+\midrule[\heavyrulewidth]
+Item & 2016 & 2018 & 2020 & 2022 & 2024 \\
+\midrule
+Age group & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ & \texttt{birthyr}$^a$ \\
+Sex & \texttt{gender} & \texttt{gender} & \texttt{gender} & \texttt{gender4} & \texttt{gender4} \\
+Education & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} & \texttt{educ} \\
+Hispanic origin$^c$ & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} & \texttt{hispanic}, \texttt{race} \\
+Employment status & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} & \texttt{employ} \\
+Family income & \texttt{faminc} & \texttt{faminc\_new} & \texttt{faminc\_new} & \texttt{faminc\_new} & \texttt{faminc\_new} \\
+Union membership & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} & \texttt{union} \\
+Veteran status & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} \\
+Residence duration & \texttt{CC16\_361} & -- & \texttt{CC20\_361} & \texttt{CC22\_361} & \texttt{CC24\_368} \\
+Voting turnout$^d$ & \stk{\texttt{CC16\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC18\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC20\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC22\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC24\_401},}{\texttt{votereg\_post}} \\
+Voting method & \texttt{CC16\_403} & \texttt{CC18\_403} & \texttt{CC20\_403} & \texttt{CC22\_403} & \texttt{CC24\_403} \\
+President & \texttt{CC16\_410a} & -- & \texttt{CC20\_410} & -- & \texttt{CC24\_410} \\
+US Senate & \texttt{CC16\_410b} & \texttt{CC18\_410b} & \texttt{CC20\_411} & \texttt{CC22\_411} & \texttt{CC24\_411} \\
+US House & \texttt{CC16\_412} & \texttt{CC18\_412} & \texttt{CC20\_412} & \texttt{CC22\_412} & \texttt{CC24\_412} \\
+Governor & \texttt{CC16\_411} & \texttt{CC18\_411} & \texttt{CC20\_413} & \texttt{CC22\_413} & \texttt{CC24\_413} \\
+Attorney general & \texttt{CC16\_413a} & \texttt{CC18\_420a} & \texttt{CC20\_414a} & \texttt{CC22\_414a} & \texttt{CC24\_414a} \\
+Secretary of state & \texttt{CC16\_413b} & \texttt{CC18\_420b} & \texttt{CC20\_414b} & \texttt{CC22\_414b} & \texttt{CC24\_414b} \\
+State senator & \texttt{CC16\_413c} & \texttt{CC18\_413c} & \texttt{CC20\_415c} & \texttt{CC22\_415c} & \texttt{CC24\_415c} \\
+State representative & \texttt{CC16\_413d} & \texttt{CC18\_413d} & \texttt{CC20\_415d} & \texttt{CC22\_415d} & \texttt{CC24\_415d} \\
+\midrule
+Citizenship & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} \\
+State assignment & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} & \texttt{inputstate\_post} \\
+Congressional district & \texttt{cdid115\_post} & \texttt{cdid116\_post} & \texttt{cdid116\_post} & \texttt{cdid118\_post} & \texttt{cdid119\_post} \\
 \bottomrule
-\end{tabular}}
-\par\smallskip
-\begin{minipage}{\linewidth}\footnotesize
-\textit{Note:} Variable names are as they appear in each year's released Common Content file and were verified against the variable labels in those files; question wording is in the corresponding year's Data Guide. Dashes indicate that the item was not measured, or the office was not on the ballot, that year. Vote-choice items are from the post-election wave. $^a$Age group is derived from year of birth. $^b$The 2006 file has no post-election state variable; the pre-election state is used. The 2016 guide's description of how to aggregate vote choice to the state level gives the wrong variable for US Senate; the CES confirmed that the item is \texttt{CC16\_410b}, which we use. $^c$The first variable is the Hispanic-origin item and the second is the race item; respondents who chose Hispanic on the race item are coded Hispanic, including those not asked the Hispanic-origin item (section G). $^d$The second variable is post-election voter registration; respondents who reported not being registered, and so were not asked the turnout item, are coded as not having voted (section G). The 2006 and 2008 turnout items were asked of all respondents.
-\end{minipage}
+\end{tabular}
+\begin{tablenotes}
+\scriptsize
+\item \textit{Note:} Variable names are as they appear in each year's released Common Content file and were verified against the variable labels in those files; question wording is in the corresponding year's Data Guide. Dashes indicate that the item was not measured, or the office was not on the ballot, that year. Vote-choice items are from the post-election wave. $^a$Age group is derived from year of birth. $^b$The 2006 file has no post-election state variable; the pre-election state is used. The 2016 guide's description of how to aggregate vote choice to the state level gives the wrong variable for US Senate; the CES confirmed that the item is \texttt{CC16\_410b}, which we use. $^c$The first variable is the Hispanic-origin item and the second is the race item; respondents who chose Hispanic on the race item are coded Hispanic, including those not asked the Hispanic-origin item (section G). $^d$The second variable is post-election voter registration; respondents who reported not being registered, and so were not asked the turnout item, are coded as not having voted (section G). The 2006 and 2008 turnout items were asked of all respondents.
+\end{tablenotes}
+\end{threeparttable}
 \end{table}
 
 \subsubsection*{Processing of CES Responses}
