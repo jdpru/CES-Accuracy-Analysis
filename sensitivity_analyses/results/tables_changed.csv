@@ -5,7 +5,7 @@ main/neither_by_year_paired.tex,False,True,True,True,True,True,True,True,True,Tr
 main/observation_counts.tex,False,True,True,True,True,True,True,True,True,True,True,True,True,True
 main/office_rmse_progressive_race_exclusion.tex,False,True,True,True,True,True,True,True,True,True,True,True,True,True
 main/rmse_anesrake_full_table.tex,False,True,False,True,True,True,True,True,True,True,True,True,True,False
-main/rmse_trend_primary_secondary_tests.tex,False,True,False,True,True,True,True,True,True,True,True,True,True,False
+main/rmse_trend_primary_secondary_tests.tex,False,True,False,True,True,True,False,True,True,True,True,True,False,False
 main/sample_description.tex,False,False,False,False,False,False,False,False,False,False,False,False,False,False
 main/states_respondents_by_office.tex,False,True,True,True,True,True,True,True,True,True,True,True,True,True
 main/used_by_year_paired.tex,False,True,True,False,True,True,True,True,True,True,True,True,True,False

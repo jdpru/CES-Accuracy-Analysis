@@ -1993,7 +1993,7 @@ Race_Key,Flag,Detail,In_Analysis,Benchmark,CES_Weighted,Error,n_respondents,Spec
 2018|NORTH DAKOTA|State Senator|statewide,party_label_item,,True,62.52247752247753,61.27678999545281,-1.245687527024719,102.0,Party
 2018|OHIO|State Representative|statewide,party_label_item,,True,51.47346835811187,50.17861558590489,-1.294852772206978,1765.0,Party
 2018|OHIO|State Senator|statewide,party_label_item,,True,52.46583124692545,49.66458632647026,-2.801244920455198,1738.0,Party
-2018|OKLAHOMA|State Representative|statewide,party_label_item,,True,58.94375262522091,59.50869297847896,0.5649403532580477,392.0,Party
+2018|OKLAHOMA|State Representative|statewide,party_label_item,,True,58.91261470440705,59.50869297847896,0.5960782740719095,392.0,Party
 2018|OKLAHOMA|State Senator|statewide,party_label_item,,True,58.68288717565108,60.97681906856778,2.293931892916701,374.0,Party
 2018|PENNSYLVANIA|State Senator|statewide,party_label_item,,True,53.83421722819092,52.80359483832352,-1.030622389867397,2014.0,Party
 2018|PENNSYLVANIA|U.S. House|District 3,uncontested_gt90,93.4,True,93.35077378479436,95.1200398047395,1.76926601994515,103.0,Candidate
