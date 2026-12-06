@@ -1,6 +1,0 @@
-"scope","status","missing","next_step"
-"All A/B sources without ballot facsimile","blocked","Exact original ballot typography; official result/manual party labels preserved instead","Inspect contemporaneous county ballots or certified ballot rosters."
-"Arkansas|2006|State House","blocked","HD87 Mark Martin November nomination label for4715 votes","Obtain official final candidate/nominee roster or county ballot; legislative-service R code alone is not nomination proof."
-"Oregon|2008|State Senate","blocked","Signed acceptance or effective certificate for seven opposing-party write-in nominations","Retrieve May2008 nomination register, acceptance forms or issued certificates; no request sent."
-"Utah|2006|State House","source_internal_errata_disclosed","State printed TOTAL cells disagree with their own county rows","Use documented county-corroborated539392 or explicitly retain literal539427; do not mix."
-"Sources that do not publish write-ins","not_reported","Complete statewide scattering where omitted, including NH/WV archive","Do not treat blanks as zero or include unverified scattering in nominee denominator."

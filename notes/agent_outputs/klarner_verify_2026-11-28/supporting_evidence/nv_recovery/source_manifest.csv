@@ -1,3 +1,0 @@
-source_url,accessed,result,used_for,local_copy,notes
-https://www.nvsos.gov/SilverState2008Gen/stateAssembly.aspx,2026-11-28,HTTP 200,All 42 districts and 106 named candidates,official_stateAssembly.html,"Official Nevada Secretary of State preserved electronic statewide Assembly return; detailed anchors AllRace31 through AllRace72 print candidate party and total."
-https://www.nvsos.gov/SOSelectionPages/results/2008StateWideGeneral/ElectionSummary.aspx,2026-11-28,"search-indexed official fragment; direct access blocked",AD35 correction,,"Index exposes Goicoechea total 13,077 and county components; direct document failure is logged in failed_urls.csv."

@@ -1,7 +1,0 @@
-url,method_or_context,outcome,recovery
-https://www.elections.il.gov/Downloads/ElectionInformation/VoteTotals/2014GEOfficialVote.pdf,GET former ISBE path,HTTP 404,Current ElectionOperations PDF and archived former Board PDF succeeded and are byte-identical.
-"https://ballotpedia.org/Illinois_House_of_Representatives_elections,_2014",direct GET for source-link discovery only,HTTP 403,Webfetch of same page succeeded for official link discovery; no secondary vote value used.
-https://web.archive.org/web/20150128022954id_/http://www.elections.il.gov/Downloads/ElectionInformation/VoteTotals/2014GPOfficialVote.pdf,GET guessed archive timestamp for diagnostic primary PDF,Connection failed (curl 7; HTTP 000),Used official GP2014Cty.txt.
-http://www.elections.il.gov/Downloads/ElectionInformation/VoteTotals/2014GPOfficialVote.pdf,GET former ISBE path for diagnostic primary PDF,Redirected to HTTPS; HTTP 404,Used official GP2014Cty.txt.
-https://www.elections.il.gov/Downloads/ElectionInformation/VoteTotals/2014GPOfficialVote.pdf,redirect destination of preceding request,HTTP 404,Used official GP2014Cty.txt.
-https://www.elections.il.gov/Downloads/ElectionOperations/VoteTotals/2014GPOfficialVote.pdf,GET diagnostic primary PDF,HTTP 200 but 4642183 bytes versus 9179797 declared in PDF; invalid xref and unreadable pages,Used complete official primary county text file. No primary PDF values used.

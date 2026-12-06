@@ -1,6 +1,0 @@
-Year,Race,RMSE,source,issue_id
-2024,President,2.05,"2024 guide p.18 Table 3 (Root MSE, vvweight_post, validated voters)",A-02
-2024,U.S. Senate,1.97,"2024 guide p.18 Table 3 (Root MSE, vvweight_post, validated voters)",A-02
-2024,Governor,3.06,"2024 guide p.18 Table 3 (Root MSE, vvweight_post, validated voters)",A-02
-2024,Attorney General,3.67,"2024 guide p.18 Table 3 (Root MSE, vvweight_post, validated voters)",A-02
-2024,Secretary of State,3.15,"2024 guide p.18 Table 3 (Root MSE, vvweight_post, validated voters)",A-02

@@ -50,19 +50,21 @@
 
 This project calculated the accuracy of the Cooperative Election Study (CES) from 2006 to 2024 using election returns. It did so under various weighting scenarios: unweighted, using the CES-provided weights, and using a custom set of weights generated with ANESRake according to marginal demographic distributions from the Current Population Survey (CPS). 
 
-After cloning the repo (instructions below), you will see a top-level directory with the following sub-directories: `code`, `data`, `tables_and_figures`, and `renv`. The paper itself is two LaTeX documents at the top level, `manuscript.tex` and `supplementary_material.tex`.
+After cloning the repo (instructions below), you will see a top-level directory with the following sub-directories: `code`, `data`, `tables_and_figures`, `sensitivity_analyses`, and `renv`. The paper itself is two LaTeX documents at the top level, `manuscript.tex` and `supplementary_material.tex`.
 
-The pipeline has two stages, and the paper is built from their output:
+The pipeline has three stages, and the paper is built from their output:
 
 1. **`code/analysisHQ.Rmd`** (R Markdown) does the recoding and analysis. It can be run straight through, and it writes four summary tables to `tables_and_figures/input_tables/`: `metrics_base.xlsx`, `most_specific.xlsx`, `national_errors.xlsx`, and `vars_used_by_anesrake.xlsx`.
 2. **`tables_and_figures/figuresHQ.ipynb`** (Python, Jupyter) reads `input_tables/` and builds every table, figure, and in-text number the paper uses. Its cells follow the paper's order, and its headings use the paper's table and figure numbers. Output goes to `tables_and_figures/output/`:
    - `output/main/`: tables and figures loaded by `manuscript.tex`.
    - `output/supplementary/`: tables and figures loaded by `supplementary_material.tex`.
    - `output/prose_numbers.tex`: LaTeX macros for the numbers quoted in the text. Both documents load it.
+3. **`sensitivity_analyses/`** (Python) reruns `figuresHQ.ipynb` with groups of contests removed, for Supplementary Material section H. It writes `output/sensitivity_numbers.tex` and `output/supplementary/sensitivity_exclusions.tex`. It has its own README.
 
-`tables_and_figures/` also holds one more notebook and two folders:
+Every hand correction to the election-return and skip files is listed cell by cell in `data/corrections_log/`.
 
-- **`droppedFiguresHQ.ipynb`** is optional and for reference only: exhibits dropped from the paper, earlier versions, robustness checks, and exploratory analyses. Nothing in the paper loads its output (see [Run](#run)).
+`tables_and_figures/` also holds two folders:
+
 - **`process_diagram/`** holds `process_diagram.pdf` (Figure 1, the CES sampling and weighting schematic) and the source to rebuild it. It has its own README.
 - **`guide_evidence/`** holds `evidence01.png` through `evidence12.png`, screenshots from CES guides used in the Supplementary Material.
 
@@ -111,7 +113,7 @@ Once the environment is set up, run the pipeline in this order:
 
 10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It reads from `input_tables/` and writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
 
-11. Optional: **`droppedFiguresHQ.ipynb`** (in `tables_and_figures/`) is for reference only. Its first cell runs `figuresHQ.ipynb`, so the requirements for step 10 apply. It then writes everything to `tables_and_figures/output/dropped/`. Nothing in the paper loads these files.
+11. **`sensitivity_analyses/`**: from that folder, run `python3 build_flags.py && python3 run_variants.py && python3 compare.py && python3 make_paper_outputs.py`. This needs the same Python environment as step 10 and writes the Supplement H numbers and table to `tables_and_figures/output/`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -128,12 +130,13 @@ To compile (for example on Overleaf), the project root needs:
 - `CESBib.bib`
 - `latexmkrc`
 - `output/prose_numbers.tex`
+- `output/sensitivity_numbers.tex`
 - `output/main/`
 - `output/supplementary/`
 - `process_diagram/process_diagram.pdf`
 - `guide_evidence/`
 
-In the repo, `output/`, `process_diagram/`, and `guide_evidence/` live under `tables_and_figures/`. Copy them to the root of the compile directory. `output/dropped/` is not needed.
+In the repo, `output/`, `process_diagram/`, and `guide_evidence/` live under `tables_and_figures/`. Copy them to the root of the compile directory.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

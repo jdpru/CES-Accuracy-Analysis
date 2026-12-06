@@ -1,7 +1,0 @@
-{
-  "input_file": "nh_outreach_years_ours.csv",
-  "input_sha256": "981a069c22365cfd15c1e94c73405f2e9867adfd9512e47014377307577f1a94",
-  "copied_input_sha256": "981a069c22365cfd15c1e94c73405f2e9867adfd9512e47014377307577f1a94",
-  "byte_identical": true,
-  "original_was_read_only": true
-}

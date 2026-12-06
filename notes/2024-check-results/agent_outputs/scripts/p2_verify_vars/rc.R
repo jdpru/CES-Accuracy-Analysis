@@ -1,6 +1,0 @@
-.libPaths(c("/Users/jdpruett/Repos/CES Accuracy Analysis/renv/library/macos/R-4.4/aarch64-apple-darwin20",.libPaths()))
-suppressMessages({library(dplyr);library(tibble)})
-x <- factor(c(1,2,3,4,5,6,8,9,NA))
-key <- c(`1`="Democrat",`2`="Republican",`4`="Other",`5`="NA",`6`="NA",`7`="NA")
-r <- recode(x, !!!key); print(as.character(r)); print(levels(r))
-df <- tibble(a=1:2); out <- tryCatch(df[, c("a","SenCand4Name_post")], error=function(e) conditionMessage(e)); print(out)

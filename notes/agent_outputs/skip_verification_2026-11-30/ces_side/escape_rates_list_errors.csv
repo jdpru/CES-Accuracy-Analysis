@@ -1,5 +1,0 @@
-group,contests,respondents,escape_pct,other_pct,dnv_or_notsure_pct,odds_ratio_vs_one_major_complete,ci_low,ci_high,p
-contested_complete,2507,470196,3.9,0.7,3.2,0.208,0.192,0.224,0.0
-list_error_excluded,5,823,35.0,24.3,10.7,3.31,2.248,4.875,0.0
-list_error_kept,27,4082,14.0,5.1,8.9,0.82,0.642,1.047,0.111
-one_major_complete,333,46306,16.9,3.7,13.2,,,,

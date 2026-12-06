@@ -1,5 +1,0 @@
-weight,label,N,mean,sd,min,max,sum,n_nonmiss_tookpost_yes,n_nonmiss_tookpost_no,n_missing_tookpost_yes,n_zero,n_gt15,n_eq_max,n_nonmiss_TS_voterstatus_missing,n_TS_voterstatus_nonmiss_weight_missing
-commonweight,Weight - Common,60000,1.000000,1.459004,0.000114,14.897042,60000.000000,49432,10568,0,0,0,3,20200,0
-commonpostweight,Weight - Common Post,49432,1.000000,1.712079,0.000098,14.692639,49432.000000,49432,0,0,0,0,2,13435,3803
-vvweight,Weight - Validated Registered Voters,39800,1.000000,1.199691,0.000876,15.093336,39800.000000,35997,3803,13435,0,40,39,0,0
-vvweight_post,Weight - Validated Registered Voters - Post,35997,1.000000,1.358850,0.000101,15.177642,35997.000000,35997,0,13435,0,75,74,0,3803

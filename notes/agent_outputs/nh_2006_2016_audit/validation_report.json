@@ -1,9 +1,0 @@
-{
-  "status": "PASS",
-  "checks": 139039,
-  "errors": [],
-  "input_rows": 3129,
-  "official_candidate_records": 3193,
-  "missing_candidates": 75,
-  "groups": 10
-}

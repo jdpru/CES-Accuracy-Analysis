@@ -1,7 +1,0 @@
-state,chamber,n_amb_candidates,amb_votes,amb_vote_pct,scenarios,max_move_pts,modal_changes,exclude_by_rule10
-NY,state_house,2,78378.0,1.08,"{'amb->D': (np.float64(54.82), np.float64(36.7)), 'amb->R': (np.float64(53.74), np.float64(37.78)), 'amb->Other': (np.float64(53.74), np.float64(36.7))}",1.08,False,True
-NY,state_senate,1,74999.0,1.01,"{'amb->D': (np.float64(51.67), np.float64(39.44)), 'amb->R': (np.float64(50.66), np.float64(40.45)), 'amb->Other': (np.float64(50.66), np.float64(39.44))}",1.01,False,True
-PA,state_house,1,31207.0,0.49,"{'amb->D': (np.float64(47.1), np.float64(52.65)), 'amb->R': (np.float64(46.6), np.float64(53.15)), 'amb->Other': (np.float64(46.6), np.float64(52.65))}",0.5,False,False
-VT,state_house,10,30014.0,6.6,"{'amb->D': (np.float64(63.63), np.float64(31.77)), 'amb->R': (np.float64(57.03), np.float64(38.37)), 'amb->Other': (np.float64(57.03), np.float64(31.77))}",6.6,False,True
-VT,state_senate,3,39892.0,6.03,"{'amb->D': (np.float64(60.81), np.float64(35.05)), 'amb->R': (np.float64(54.78), np.float64(41.08)), 'amb->Other': (np.float64(54.78), np.float64(35.05))}",6.03,False,True
-WA,state_house,1,8295.0,0.12,"{'amb->D': (np.float64(54.2), np.float64(42.97)), 'amb->R': (np.float64(54.08), np.float64(43.09)), 'amb->Other': (np.float64(54.08), np.float64(42.97))}",0.12,False,False
