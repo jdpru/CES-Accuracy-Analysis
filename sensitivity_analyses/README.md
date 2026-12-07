@@ -20,8 +20,8 @@ Use the same Python environment as `figuresHQ.ipynb`. `run_variants.py` works in
 | `nonmajor_not_offered.csv` | Input to `build_flags.py`: contests where the CES did not list a minor-party or independent candidate who finished second. |
 | `run_variants.py` | Reruns `figuresHQ.ipynb` once per variant, with the flagged contests dropped right after the data are loaded. The variants are listed in `VARIANTS` at the top of the script. Each variant's outputs go to `results/<variant>/`. |
 | `compare.py` | Collects the prose numbers and changed tables across variants into `results/`. |
-| `make_paper_outputs.py` | Writes Table H1 (`tables_and_figures/output/supplementary/sensitivity_exclusions.tex`) and the `\Sens*` macros (`tables_and_figures/output/sensitivity_numbers.tex`). It stops with an error if a rerun no longer supports the wording of section H. |
+| `make_paper_outputs.py` | Writes Table S.12 (`tables_and_figures/output/supplementary/sensitivity_exclusions.tex`) and the `\Sens*` macros (`tables_and_figures/output/sensitivity_numbers.tex`). It stops with an error if a rerun no longer supports the wording of section H. |
 
 `results/` is generated and not tracked.
 
-The two question-format variants that drop party-level items (`A2_named_only`, `A2_named_statewide`) remove Governor 2008. The supplementary Governor/Senate weighting table then fails its check, so it is not produced for those variants. Every other output is produced.
+The two question-format variants that drop party-level items (`A2_named_only`, `A2_named_statewide`) remove Governor 2008. A check in the cell that builds Table S.3 and Figure S.1 then fails, so neither is produced for those variants. Every other output is produced.

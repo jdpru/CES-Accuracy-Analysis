@@ -18,7 +18,7 @@ This folder holds all inputs for the CES Accuracy Analysis. Most large or extern
 
 Cooperative Election Study common-content files, one per year. Required for the main analysis.
 
-**You must download these yourself.** See the [main README](../README.md#download-ces-data) for links (CES Dataverse and Tufts). Place each file in `data/CES Data/`. Filenames must match what is loaded in the **CES Datasets** chunk of `code/analysisHQ.Rmd`:
+**You must download these yourself.** See the [main README](../README.md#download-ces-data) for links (CES Dataverse and Tufts). Place each file in `data/CES Data/`. `download_ces_data.sh` (in this folder) fetches the 2006–2022 files from Dataverse, checks each against a pinned MD5, and links the 2018 file to the name below; the 2024 file must be downloaded by hand. Filenames must match what is loaded in the **CES Datasets** chunk of `code/analysisHQ.Rmd`:
 
 | Year | Expected filename |
 |------|--------------------|
@@ -59,6 +59,7 @@ Loaded in `analysisHQ.Rmd` from `data/Benchmarks/Election Returns/` (one `return
 | File | Description |
 |------|-------------|
 | `VEP_including_ineligible_felons.xlsx` | Turnout benchmark read by `analysisHQ.Rmd`: ballots counted divided by McDonald's voting-eligible population with ineligible felons added back (UF Election Lab v1.2 for 2006–2022, v0.4 for 2024; official AL, OK and TN numerators for 2024). Sheets `Statewide`, `National`, `Felon Add-Back`, `Sources & Notes`. |
+| `VEP_Turnout_Rates.xlsx` | VEP turnout rates for 2006–2022 without the felon add-back; not read by the current pipeline. |
 | `VAP_Turnout_Rates.xlsx` | VAP turnout rates (national and statewide); not read by the current pipeline. |
 | `Historical_State_Population_by_Year.xlsx` | State population by year for benchmarking. |
 

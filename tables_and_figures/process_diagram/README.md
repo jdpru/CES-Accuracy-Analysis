@@ -1,4 +1,4 @@
-# Process diagram (figure: fig:ces_process)
+# Process diagram (Figure 1, fig:ces_process)
 
 `process_diagram.pdf` is the paper figure (9 in wide, full landscape page via `sidewaysfigure`).
 `manuscript.tex` includes it as `process_diagram/process_diagram.pdf`.

@@ -48,7 +48,7 @@
 <!-- OVERVIEW -->
 ## Overview
 
-This project calculated the accuracy of the Cooperative Election Study (CES) from 2006 to 2024 using election returns. It did so under various weighting scenarios: unweighted, using the CES-provided weights, and using a custom set of weights generated with ANESRake according to marginal demographic distributions from the Current Population Survey (CPS). 
+This project calculated the accuracy of the Cooperative Election Study (CES) from 2006 to 2024 against election returns, Current Population Survey (CPS) demographics, turnout, and state populations. It did so under various weighting scenarios: unweighted, using the CES-provided weights, and using a custom set of weights generated with ANESRake according to marginal demographic distributions from the CPS.
 
 After cloning the repo (instructions below), you will see a top-level directory with the following sub-directories: `code`, `data`, `tables_and_figures`, `sensitivity_analyses`, and `renv`. The paper itself is two LaTeX documents at the top level, `manuscript.tex` and `supplementary_material.tex`.
 
@@ -81,7 +81,7 @@ Every hand correction to the election-return and skip files is listed cell by ce
    ```
 ### Download CES data
 2. CES data should be downloaded from the CES Dataverse. The Dataverse can be accessed [directly](https://dataverse.harvard.edu/dataverse/cces), though the search can be finicky. [Tufts CES data downloads](https://tischcollege.tufts.edu/research-faculty/research-centers/cooperative-election-study/data-downloads-and-tools-scholars) (under "Download CES Datasets and Documentation") link to each year's release.
-3. Each year's file should be placed in CES Accuracy Analysis/data/CES Data. The CES occasionally releases updates, so just ensure that the name of each file matches whatever is being loaded in the "CES Datasets" chunk of analysisHQ.Rmd.
+3. Each year's file should be placed in `data/CES Data/`. `data/download_ces_data.sh` fetches the nine files for 2006–2022 from Dataverse and checks each against a pinned MD5. The 2024 file must be downloaded by hand and saved under the name given in `data/README.md`. The CES occasionally releases updates, so just ensure that the name of each file matches whatever is being loaded in the "CES Datasets" chunk of analysisHQ.Rmd.
 
 
 ### Get an IPUMS API Key
@@ -89,8 +89,7 @@ Every hand correction to the election-return and skip files is listed cell by ce
 5. Save the key once with `ipumsr::set_ipums_api_key("your key", save = TRUE)`, which stores it as `IPUMS_API_KEY` in your `~/.Renviron`, then restart R. analysisHQ.Rmd reads it from there; do not paste it into the Rmd. The first run downloads the CPS extracts into `data/IPUMS CPS Artifacts/`, and later runs read those files. CPS data can also be [downloaded manually from IPUMS](https://cps.ipums.org/cps-action/variables/group) if preferred.
 
 ### Open the CES Accuracy Analysis.Rproj file
-6. This should recreate the R environment and set up your working directory properly
-Opening the project uses [renv](https://rstudio.github.io/renv/) to restore the package environment. See the renv docs if you run into environment issues.
+6. Opening the project activates [renv](https://rstudio.github.io/renv/), and `renv::restore()` installs the package versions recorded in `renv.lock`. See the renv docs if you run into environment issues.
 
 ### Install necessary packages
 7. The first chunk of analysisHQ.Rmd installs any required package that is missing, from CRAN:
@@ -107,9 +106,9 @@ Once the environment is set up, run the pipeline in this order:
 
 9. **`analysisHQ.Rmd`** (in `code/`) can be run from top to bottom. It writes five tables to `tables_and_figures/input_tables/`.
 
-10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It reads from `input_tables/` and writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
+10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It reads from `input_tables/`, which the repo ships with the tables from the final run, so it can be run without first running analysisHQ.Rmd. It writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
 
-11. **`sensitivity_analyses/`**: from that folder, run `python3 build_flags.py && python3 run_variants.py && python3 compare.py && python3 make_paper_outputs.py`. This needs the same Python environment as step 10 and writes the Supplement H numbers and table to `tables_and_figures/output/`.
+11. **`sensitivity_analyses/`**: from that folder, run `python3 build_flags.py && python3 run_variants.py && python3 compare.py && python3 make_paper_outputs.py`. This needs the same Python environment as step 10 and writes the numbers and table for Supplementary Material section H to `tables_and_figures/output/`.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
