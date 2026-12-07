@@ -106,7 +106,7 @@ Once the environment is set up, run the pipeline in this order:
 
 9. **`analysisHQ.Rmd`** (in `code/`) can be run from top to bottom. It writes five tables to `tables_and_figures/input_tables/`.
 
-10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It reads from `input_tables/`, which the repo ships with the tables from the final run, so it can be run without first running analysisHQ.Rmd. It writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
+10. **`figuresHQ.ipynb`** (in `tables_and_figures/`) can then be run from top to bottom. It needs Python 3.13 with the packages pinned in `requirements.txt`, which `pip install -r requirements.txt` installs. It reads from `input_tables/`, which the repo ships with the tables from the final run, so it can be run without first running analysisHQ.Rmd. It writes the paper's tables, figures, and in-text number macros to `tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). Running it creates the `output/` subfolders. `output/` is git-ignored, so it will not appear in a fresh clone.
 
 11. **`sensitivity_analyses/`**: from that folder, run `python3 build_flags.py && python3 run_variants.py && python3 compare.py && python3 make_paper_outputs.py`. This needs the same Python environment as step 10 and writes the numbers and table for Supplementary Material section H to `tables_and_figures/output/`.
 
