@@ -829,4 +829,23 @@ Five of section C's judgment calls could not be tested. The manual assignment of
 
 \input{output/supplementary/sensitivity_exclusions}
 
+% ==========================================================================
+%  SECTION I: SAMPLE-SIZE ANALYSIS
+% ==========================================================================
+\clearpage
+\subsection*{Section I. Sample-Size Analysis}
+\phantomsection
+\addcontentsline{toc}{subsection}{Section I. Sample-Size Analysis}
+\label{sec:supp_sample_size}
+
+This section gives the details of the sample-size analysis described in the main text. The analysis uses a fixed set of \NatNEstimates{} national estimates of \NatNVariables{} variables, one per variable and year, so the set of estimates is the same at every sample size. Each variable's estimate is its modal category in each year (for the president, the winner's share). For each estimate, we drew random subsamples of its respondents at sizes from \NatKMin{} to \NatKMax{} respondents, with \NatDraws{} draws at each size, and then used the full sample. For every subsample, we recomputed the estimate and its error against the benchmark. At each size, we averaged each estimate's squared error over the \NatDraws{} draws, and the RMSE is the square root of the mean of those values across the variable's national estimates. We did this under matching only and under matching plus weighting. In the weighted subsamples, the CES weights were held at their full-sample values and were not recalculated.
+
+For an estimate whose benchmark share is $p$, an SRS of $k$ respondents has sampling variance $p(1-p)/k$, so its RMSE falls in proportion to $1/\sqrt{k}$. If the CES has an error component $B$ that does not depend on $k$, its expected squared error is $B^2 + p(1-p)/k$, and its RMSE approaches $B$ as $k$ grows. Where the benchmark is a CPS estimate, we added the CPS benchmark's own sampling variance to the SRS line in figure~\ref{fig:national_rmse_by_sample_size}. We did not add it to the simple random sample row of table~\ref{tab:state_national_rmse} or the simple random sample columns of table~\ref{tab:state_national_rmse_by_variable}, because variances for the state CPS estimates were not available.
+
+Effective sample size is $p(1-p)/\mathrm{MSE}$ for a single estimate, where MSE is its mean squared error. For a group of estimates, we divide the mean of $p(1-p)$ across the group by the mean squared error across the group. For an SRS, effective sample size equals the number of respondents, so the SRS line in figure~\ref{fig:national_effective_sample_size} is the diagonal.
+
+Table~\ref{tab:state_national_rmse_by_variable} gives the state, national subsample, and full national RMSEs summarized in table~\ref{tab:state_national_rmse} for each variable.
+
+\input{output/supplementary/state_national_rmse_by_variable}
+
 \end{document}

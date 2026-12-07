@@ -28,15 +28,15 @@ HEADLINE = [
     ("TrendSecWtdP", "Trend, secondary, weighted: p"),
     ("TrendPrimMatchP", "Trend, primary, matching: p"),
     ("TrendPrimWtdP", "Trend, primary, weighted: p"),
-    ("CesThreeVarReduction", "CES weights: RMSE reduction, 4 unweighted vars (Table 13)"),
-    ("AnesThreeVarIncrease", "anesrake: RMSE increase, 4 unweighted vars (Table 13)"),
+    ("CesThreeVarReduction", "CES weights: RMSE reduction, 4 unweighted vars (Table 14)"),
+    ("AnesThreeVarIncrease", "anesrake: RMSE increase, 4 unweighted vars (Table 14)"),
     ("AnesHighestYears", "Years anesrake worst of three (Figure 5)"),
     ("ErrMeanMatching", "Mean |error|, matching (Figure 2)"),
     ("ErrMeanWeighted", "Mean |error|, weighted (Figure 2)"),
     ("ErrMedianWeighted", "Median |error|, weighted (Figure 2)"),
     ("ErrBeyondTwentyWeighted", "Share |error| > 20, weighted (Figure 2)"),
     ("AnchorRmse", "RMSE in smallest-n bin (Figure 4)"),
-    ("GuideGapOverall", "Our RMSE minus CES guide RMSE (Table 12)"),
+    ("GuideGapOverall", "Our RMSE minus CES guide RMSE (Table 13)"),
 ]
 
 
