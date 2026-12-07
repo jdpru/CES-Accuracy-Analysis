@@ -63,7 +63,7 @@ The pipeline has three stages, and the paper is built from their output:
 
 Every hand correction to the election-return and skip files is listed cell by cell in `data/corrections_log/`. The state-legislative write-in votes added on Dec 6, 2026 are documented in `data/misc./writein_full_pass/`, with every source line, the netting against write-ins already in the returns, and the scripts that made the change.
 
-`tables_and_figures/` also holds two folders:
+`tables_and_figures/` also holds `table_align.py`, which lines up the decimal points in the numeric columns of the LaTeX tables. `figuresHQ.ipynb` and `sensitivity_analyses/make_paper_outputs.py` import it, so it must stay in that folder. It also holds two folders:
 
 - **`process_diagram/`** holds `process_diagram.pdf` (Figure 1, the CES sampling and weighting schematic) and the source to rebuild it. It has its own README.
 - **`guide_evidence/`** holds `evidence01.png` through `evidence12.png`, screenshots from CES guides used in the Supplementary Material.

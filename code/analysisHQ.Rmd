@@ -28,7 +28,7 @@ source("code/utilities/accuracy_utilities.R")
 # Packages & working directory
 pckgs <- c("haven", "readxl", "ipumsr", "here", "dplyr", "cdlTools", "anesrake", "writexl", "tidyverse", "rlang", "tibble", "naniar", "weights", "lubridate", "openxlsx", "cpsR", "purrr", "progress", "tidycensus", "humaniformat", "stringdist", "glue", "stringi")
 
-## Uncomment this to download all necessary packages
+## Install any missing packages, then load them all
 if (any(pckgs %notin% rownames(installed.packages())==TRUE)){
 install.packages(pckgs, repos = c(CRAN = "http://cloud.r-project.org"))}
 
