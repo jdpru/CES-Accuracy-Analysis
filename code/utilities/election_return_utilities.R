@@ -111,7 +111,7 @@ calculate_party_proportions <- function(df) {
 
 
 
-## Reclaculate totalvotes
+## Recalculate totalvotes
 recalculate_total_votes <- function(data, level) {
   
   if (level == "statewide") {
@@ -535,7 +535,7 @@ candidate_level_BP_statewide_offices <- function(df) {
   # 2. Pick party from row with MOST votes
   top_party <- df_clean %>%
     group_by(Year, state, office, District, candidate) %>%
-    slice_max(votes, n = 1, with_ties = FALSE) %>%   # <-- FIX IS HERE
+    slice_max(votes, n = 1, with_ties = FALSE) %>%
     select(
       Year, state, office, District, candidate,
       Party_Detailed, Party_Simplified

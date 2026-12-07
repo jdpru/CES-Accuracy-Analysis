@@ -1,5 +1,5 @@
 pre_post_location_vars <- list(
-  # Pre and Post same because non provided
+  # 2006 has one state variable, used for both
   "2006" = list(
     pre_state = "v1002",
     post_state = "v1002"

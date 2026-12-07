@@ -1,5 +1,5 @@
-# Refactored Accuracy Calculation Utilities
-# Simplified, modular approach to calculating CES accuracy errors
+# Accuracy calculation utilities: CES estimates compared with election returns,
+# CPS demographics, VEP turnout and state populations
 
 # ==============================================================================
 # CONFIGURATION MANAGEMENT
@@ -13,11 +13,14 @@
 #' @param yearly_ces_wt_vars Named list of weight variable names by year
 #' @param skip_conditions Data frame with skip conditions
 #' @param NC_flag_df Data frame with NC district flags for 2020
-#' @param ces_stage_crosswalk Data frame containing the CES stage classifications by year and analysis variable
-#' @param ces_weighting_stage_variables Named list (by year) of variables used in CES weighting
-#' @param anesrake_results Named list (by year) with ANESRake results including varsused
+#' @param ces_weighting_stage_variables Data frame of CES matching and weighting
+#'   classifications by year and analysis variable (data/misc./ces_weighting_stage_variables.csv)
+#' @param anesrake_full_results Named list (by year) of run_weighting() results for the full anesrake weights
+#' @param anesrake_restricted_results Named list (by year) of run_weighting() results for the restricted weights
+#' @param selected_weighting_vars Data frame whose Variable column lists the restricted weighting variables
 #'
-#' @return A configuration list for accuracy calculations
+#' @return A configuration list for accuracy calculations. analysisHQ.Rmd adds
+#'   house_district_party_years and house_mismatch_districts after it is built.
 
 create_accuracy_config <- function(yearly_ces_wt_vars,
                                    skip_conditions,
@@ -293,149 +296,6 @@ calculate_party_errors <- function(year_data_list, election_results_df, config) 
   
   bind_rows(result_list)
 }
-#' this function before i edited to make it district aware
-# calculate_party_errors <- function(year_data_list, election_results_df, config) {
-#   race_map <- config$race_maps$party
-#   result_list <- list()
-#   
-#   pb <- progress_bar$new(
-#     format = "Party-level [:year] [:bar] :percent eta: :eta",
-#     total = length(year_data_list),
-#     clear = FALSE,
-#     width = 60
-#   )
-#   
-#   for (year_data in year_data_list) {
-#     
-#     pb$tick(tokens = list(year = year_data$year))
-#     year  <- year_data$year
-# 
-#     ces_df <- year_data$CES
-#     
-#     year_elec <- election_results_df %>% filter(Year == year)
-#     available_races <- intersect(names(ces_df), names(race_map))
-#     
-#     year_results <- tibble()
-#     
-#     for (race_col in available_races) {
-#       
-#       ces_filtered <- filter_nc_if_needed(
-#         ces_df, year, race_col, config$NC_flag_df
-#       )
-#       
-#       office_label <- race_map[[race_col]]
-#       
-#       # Exclude FL-23 from 2014 House party accuracy because CES appears to have
-#       # shown Debbie Wasserman Schultz with the wrong party label. That label error
-#       # may have affected both candidate-choice and derived party-choice responses.
-#       if (
-#         year == "2014" && race_col == "HOUSE_PARTY_rc"
-#       ) {
-#         ces_filtered <- ces_filtered %>%
-#           filter(!(POST_STATE_rc == "FLORIDA" & CDID_post_rc == "23"))
-#       }
-#       
-#       for (state in unique(na.omit(ces_filtered$POST_STATE_rc))) {
-#         
-#         if (should_skip_race(state, year, race_col, config$skip_conditions)) {
-#           next
-#         }
-#         
-#         state_survey <- ces_filtered %>% filter(POST_STATE_rc == state)
-#         n_resp <- sum(!is.na(state_survey[[race_col]]))
-#         if (n_resp == 0) next
-#         
-#         # ---- Benchmark ----
-#         state_returns <- year_elec %>%
-#           filter(State == state, Office == office_label)
-#         
-#         if (nrow(state_returns) == 0) {
-#           stop(glue::glue(
-#             "No election results for {office_label}, {state}, {year}"
-#           ))
-#         }
-#         
-#         benchmark <- c(
-#           Democrat   = state_returns$DEM_Proportion,
-#           Republican = state_returns$REP_Proportion,
-#           Other      = state_returns$OTHER_Proportion
-#         )
-#         
-#         # ---- CES proportions (ALL schemes) ----
-#         ces_props <- calculate_all_weight_proportions(
-#           survey_df     = state_survey,
-#           var_col       = race_col,
-#           year          = year,
-#           config        = config,
-#           ensure_parties = TRUE
-#         )
-#         
-#         # ---- Variable metadata ----
-#         var_meta <- determine_variable_metadata(
-#           var_name = race_col,
-#           year     = year,
-#           config   = config
-#         )
-#         
-#         # ---- One row per party ----
-#         for (party in names(benchmark)) {
-#           
-#           year_results <- bind_rows(
-#             year_results,
-#             tibble(
-#               Year     = year,
-#               State    = state,
-#               Class    = "Candidate Choice",
-#               Variable = office_label,
-#               Category = party,
-#               
-#               # ---- Metadata ----
-#               Variable_Type = var_meta$variable_type,
-#               
-#               Used_in_ANESRake_Full       = var_meta$used_in_anesrake_full,
-#               Used_in_ANESRake_Restricted = var_meta$used_in_anesrake_restricted,
-#               
-#               Valid_for_Accuracy_Full       = var_meta$valid_for_accuracy_full,
-#               Valid_for_Accuracy_Restricted = var_meta$valid_for_accuracy_restricted,
-#               
-#               # ---- Benchmark ----
-#               Benchmark = benchmark[party] * 100,
-#               
-#               # ---- Estimates ----
-#               CES_Unweighted = ces_props$unweighted[party] * 100,
-#               CES_Weighted   = ces_props$ces_weight[party] * 100,
-#               
-#               CES_ANESRake_Full =
-#                 ces_props$anes_full[party] * 100,
-#               
-#               CES_ANESRake_Restricted =
-#                 ces_props$anes_restricted[party] * 100,
-#               
-#               # ---- Errors (CES - Benchmark) ----
-#               Error_Unweighted =
-#                 (ces_props$unweighted[party] - benchmark[party]) * 100,
-#               
-#               Error_CES_Weighted =
-#                 (ces_props$ces_weight[party] - benchmark[party]) * 100,
-#               
-#               Error_ANESRake_Full =
-#                 (ces_props$anes_full[party] - benchmark[party]) * 100,
-#               
-#               Error_ANESRake_Restricted =
-#                 (ces_props$anes_restricted[party] - benchmark[party]) * 100,
-#               
-#               n_respondents = n_resp
-#             )
-#           )
-#         }
-#       }
-#     }
-#     
-#     result_list[[as.character(year)]] <- year_results
-#   }
-#   
-#   bind_rows(result_list)
-# }
 
 #' Calculate candidate-level election errors
 #'
@@ -456,10 +316,6 @@ calculate_candidate_errors <- function(year_data_list,
                                        candidate_returns_df,
                                        config,
                                        return_party_review = FALSE) {
-  
-  # calculate_candidate_errors <- function(year_data_list,
-  #                                        candidate_returns_df,
-  #                                        config) {
   
   race_map <- config$race_maps$candidate
   result_list <- list()
@@ -487,12 +343,6 @@ calculate_candidate_errors <- function(year_data_list,
       office_label <- race_map[[race_col]]
       
       for (state in unique(na.omit(ces_filtered$POST_STATE_rc))) {
-        # Uncomment for helpful debug line
-        # if (current_year == "2014" & state == "FLORIDA" & office_label == "US House") {
-        #   print("arrived at error")
-        #   browser()
-        # }
-        
         if (should_skip_race(state, current_year, race_col, config$skip_conditions)) {
           next
         }
@@ -508,12 +358,6 @@ calculate_candidate_errors <- function(year_data_list,
                                    config$house_mismatch_districts)) {
             next
           }
-          
-          # Uncomment for helpful debug line
-          # if (current_year == "2014" & state == "FLORIDA" & office_label == "US House" & district == "23") {
-          #   print("arrived at error")
-          #   browser()
-          # }
           
           survey <- filter_by_district(state_df, office_label, district)
           n_resp <- sum(!is.na(survey[[race_col]]))
@@ -624,162 +468,6 @@ calculate_candidate_errors <- function(year_data_list,
   }
   bind_rows(result_list)
 }
-# version below: before we changed fuzzy match block to add true_party for district level US House. 
-# 
-# calculate_candidate_errors <- function(year_data_list,
-#                                        candidate_returns_df,
-#                                        config,
-#                                        return_party_review = FALSE) {
-#   
-#   race_map <- config$race_maps$candidate
-#   result_list <- list()
-#   
-#   pb <- progress_bar$new(
-#     format = "Candidate-level [:year] [:bar] :percent eta: :eta",
-#     total = length(year_data_list), clear = FALSE, width = 60
-#   )
-#   
-#   for (year_data in year_data_list) {
-#     pb$tick(tokens = list(year = year_data$year))
-#     current_year <- year_data$year
-#     
-#     # Skip since no candidate data
-#     if (current_year %in% c("2006")) next
-# 
-#     ces_df <- year_data$CES
-#     ces_cols <- intersect(names(ces_df), names(race_map))
-#     year_results <- tibble()
-#     
-#     for (race_col in ces_cols) {
-#       ces_filtered <- filter_nc_if_needed(
-#         ces_df, current_year, race_col, config$NC_flag_df
-#       )
-#       office_label <- race_map[[race_col]]
-#       
-#       for (state in unique(na.omit(ces_filtered$POST_STATE_rc))) {
-#         # Uncomment for helpful debug line
-#         # if (current_year == "2014" & state == "FLORIDA" & office_label == "US House") {
-#         #   print("arrived at error")
-#         #   browser()
-#         # }
-# 
-#         if (should_skip_race(state, current_year, race_col, config$skip_conditions)) {
-#           next
-#         }
-#         
-#         state_df <- ces_filtered %>% filter(POST_STATE_rc == state)
-#         districts <- get_districts_for_office(office_label, state_df)
-#         
-#         # Skip FL-23 in 2014 because the benchmark data correctly identifies
-#         # Debbie Wasserman Schultz as a Democrat, but the CES candidate label
-#         # appears to identify her as a Republican. Respondents may have seen the
-#         # incorrect party label, which could have affected candidate-choice responses.
-#         for (district in districts) {
-#           if (
-#             current_year == "2014" && state == "FLORIDA" && office_label == "US House" && district == "23"
-#           ) {
-#             next
-#           }
-#           
-#           # Uncomment for helpful debug line
-#           # if (current_year == "2014" & state == "FLORIDA" & office_label == "US House" & district == "23") {
-#           #   print("arrived at error")
-#           #   browser()
-#           # }
-#           
-#           survey <- filter_by_district(state_df, office_label, district)
-#           n_resp <- sum(!is.na(survey[[race_col]]))
-#           if (n_resp == 0) next
-#           
-#           # ---- Benchmark candidate ----
-#           top_cand <- get_top_candidate(
-#             candidate_returns_df, current_year, state, office_label, district
-#           )
-#           if (is.null(top_cand)) next
-#           
-#           # ---- Fuzzy match CES → benchmark ----
-#           match_result <- match_candidate_fuzzy(
-#             survey, race_col, top_cand$Candidate
-#           )
-#           
-#           ces_party <- get_candidate_party(
-#             survey, race_col, match_result$matched_ces
-#           )
-#           
-#           # ---- Proportions (ALL weighting schemes) ----
-#           ces_props <- calculate_all_weight_proportions(
-#             survey, race_col, current_year, config, ensure_parties = FALSE
-#           )
-#           
-#           benchmark_pct <- top_cand$Proportion * 100
-#           
-#           ces_unwt <- ces_props$unweighted[match_result$matched_ces] * 100
-#           ces_wt   <- ces_props$ces_weight[match_result$matched_ces] * 100
-#           
-#           anes_full <- ces_props$anes_full[match_result$matched_ces] * 100
-#           anes_res  <- ces_props$anes_restricted[match_result$matched_ces] * 100
-#           
-#           # ---- Variable metadata (NOW TWO VALIDITY FLAGS) ----
-#           var_metadata <- determine_variable_metadata(
-#             race_col, current_year, config
-#           )
-#           
-#           district_display <- if (district %in% c("statewide", "nationwide")) {
-#             district
-#           } else {
-#             paste0("District ", district)
-#           }
-#           
-#           year_results <- bind_rows(
-#             year_results,
-#             tibble(
-#               Year     = current_year,
-#               State    = state,
-#               Class    = "Candidate Choice",
-#               Variable = office_label,
-#               District = district_display,
-#               Category = ces_party,
-#               
-#               # ---- Variable classification ----
-#               Variable_Type = var_metadata$variable_type,
-#               
-#               Used_in_ANESRake_Full       = var_metadata$used_in_anesrake_full,
-#               Used_in_ANESRake_Restricted = var_metadata$used_in_anesrake_restricted,
-#               
-#               Valid_for_Accuracy_Full       = var_metadata$valid_for_accuracy_full,
-#               Valid_for_Accuracy_Restricted = var_metadata$valid_for_accuracy_restricted,
-#               
-#               # ---- Matching diagnostics ----
-#               CES_Candidate  = str_to_title(match_result$matched_ces),
-#               True_Candidate = str_to_title(top_cand$Candidate),
-#               Match_Score    = match_result$score,
-#               
-#               Benchmark = benchmark_pct,
-#               
-#               # ---- Estimates ----
-#               CES_Unweighted             = ces_unwt,
-#               CES_Weighted               = ces_wt,
-#               CES_ANESRake_Full           = anes_full,
-#               CES_ANESRake_Restricted     = anes_res,
-#               
-#               # ---- Errors (CES − Benchmark) ----
-#               Error_Unweighted            = ces_unwt - benchmark_pct,
-#               Error_CES_Weighted          = ces_wt   - benchmark_pct,
-#               Error_ANESRake_Full         = anes_full - benchmark_pct,
-#               Error_ANESRake_Restricted   = anes_res  - benchmark_pct,
-#               
-#               n_respondents = n_resp
-#             )
-#           )
-#         }
-#       }
-#     }
-#     
-#     result_list[[as.character(current_year)]] <- year_results
-#   }
-#   bind_rows(result_list)
-# }
-
 
 #' Calculate demovote errors (CES vs CPS/State Turnout/State Populations)
 #'
@@ -798,6 +486,7 @@ calculate_candidate_errors <- function(year_data_list,
 #'
 #' @param year_data_list List of year data with CES and CPS
 #' @param all_targets Named list of targets by year (used to auto-extract comparison_vars)
+#' @param cps_wtvar_dict Named vector of the CPS weight to use for variables that do not use WTFINL
 #' @param config Configuration object from create_accuracy_config()
 #' @param turnout_statewide Data frame with actual state turnout rates by year (REQUIRED if VOTED_rc in targets)
 #' @param state_populations Data frame with actual state population shares by year (REQUIRED if POST_STATE_rc in targets)
@@ -1048,8 +737,6 @@ calculate_demovote_errors <- function(year_data_list,
 #' @param group_vars Grouping variables (default: Year, State, Variable)
 #'
 #' @return Filtered data frame with only modal categories
-#' keep_modal_only <- function(error_df, group_vars = c("Year", "State", "Variable")) {
-
 keep_modal_only <- function(error_df, group_vars = c("Year", "State", "Variable")) {
   
   modal <- error_df %>%
@@ -1079,7 +766,9 @@ keep_modal_only <- function(error_df, group_vars = c("Year", "State", "Variable"
     2018,  "NORTH DAKOTA",  "Secretary of State",  "Democrat",
     2024,  "MAINE",  "U.S. Senate",  "Republican",
     2024,  "VERMONT",  "U.S. Senate",  "Republican",
-    # Foster Campbell is picked at candidate level, who's a Dem, so we force Dem at party level even thuogh it's as jungle primary
+    # 2016 Louisiana Senate (Democrat, to match Foster Campbell at the candidate
+    # level) and 2018 North Dakota Secretary of State above are now excluded
+    # (data/misc./ces_ballot_list_errors.csv), so these two rows match no estimate.
     2016, "LOUISIANA", "U.S. Senate", "Democrat"
   )
   
@@ -1179,26 +868,6 @@ standardize_variable_names <- function(df, var_map = NULL) {
 # HELPER FUNCTIONS
 # ==============================================================================
 
-#' Determine variable type and weighting usage
-#'
-#' @description
-#' Determines if a variable is "Primary" (used in CES weighting) or "Secondary"
-#' (not used in CES weighting), and whether it was used in ANESRake weighting.
-#'
-#' Also determines if variable is "Valid for Accuracy Assessment":
-#' - Must be Secondary (not used in CES weighting) AND
-#' - Must NOT be used in ANESRake weighting
-#'
-#' Only variables that are valid for accuracy assessment provide unbiased
-#' measures of survey accuracy, since they weren't used to calibrate either
-#' weighting scheme.
-#'
-#' @param var_name Variable name (raw CES variable name like "SEX_rc")
-#' @param year Year as character
-#' @param config Configuration object
-#'
-#' @return List with variable_type, used_in_anesrake_weighting, and valid_for_accuracy
-#' @keywords internal
 # Convert the raw CES variable supplied to the accuracy functions into the
 # standardized analysis-variable name used by the stage-classification table.
 resolve_analysis_variable_name <- function(var_name, config) {
@@ -1221,6 +890,26 @@ resolve_analysis_variable_name <- function(var_name, config) {
 }
 
 
+#' Determine variable type and weighting usage
+#'
+#' @description
+#' Looks up the variable's row in config$ces_weighting_stage_variables:
+#' Variable_Type is "Primary" (used in CES weighting), "Secondary" (not used) or
+#' "Unclassified" (2006, whose guide documents no weighting variables). Also
+#' records whether the full and the restricted anesrake weights used it.
+#'
+#' A variable is valid for an anesrake accuracy subset when it is Secondary or
+#' Unclassified AND that anesrake scheme did not use it, so neither weighting
+#' scheme was calibrated on it.
+#'
+#' @param var_name Variable name (raw CES variable name like "SEX_rc", or a race column)
+#' @param year Year (numeric or character)
+#' @param config Configuration object
+#'
+#' @return List with variable_type, used_in_ces_weighting, used_in_anesrake_full,
+#'   used_in_anesrake_restricted, valid_for_accuracy_full,
+#'   valid_for_accuracy_restricted and the stage flags from the CSV
+#' @keywords internal
 determine_variable_metadata <- function(var_name, year, config) {
   
   year_int <- as.integer(year)
@@ -1436,8 +1125,6 @@ should_skip_race <- function(state, year, race_col, skip_conditions) {
   nrow(skip_row) > 0
 }
 
-#' Calculate proportions for all weighting schemes
-#' @keywords internal
 #' Calculate proportions under all weighting schemes
 #' @keywords internal
 calculate_all_weight_proportions <- function(survey_df,
@@ -1729,32 +1416,6 @@ validate_candidate_benchmark_overrides <- function(candidate_returns,
   
   invisible(check)
 }
-
-#' 
-#' #' Get top candidate from benchmark data
-#' #' @keywords internal
-#' get_top_candidate <- function(candidate_returns, year, state, office, district) {
-#'   
-#'   returns <- candidate_returns %>%
-#'     filter(Year == year, State == state, Office == office, District == district)
-#'   
-#'   if (nrow(returns) == 0) return(NULL)
-#'   
-#'   # Special case: 2010 Alaska Senate (write-in winner not in CES)
-#'   if (year == 2010 && office == "US Senate" && state == "ALASKA") {
-#'     returns %>% filter(Candidate == "JOE MILLER")
-#'     # Special case: 2016 Louisiana Senate (John Kennedy not listed in CES)
-#'   } else if (year == 2016 && office == "US Senate" && state == "LOUISIANA") {
-#'     returns %>% filter(Candidate == "FOSTER CAMPBELL")
-#'     # Special case: 2018 North Dakota Secretary of State
-#'     # Al Jaeger (Republican incumbent) dropped out and ran as an independent
-#'     # Joshua Boschee was the Democratic candidate who received the most votes among major party candidates
-#'   } else if (year == 2018 && office == "Secretary of State" && state == "NORTH DAKOTA") {
-#'     returns %>% filter(Candidate == "Joshua A. Boschee")
-#'   } else {
-#'     returns %>% slice_max(Proportion, n = 1, with_ties = FALSE)
-#'   }
-#' }
 
 #' Map benchmark party labels (DEM/REP or Democrat/Republican) to CES labels
 standardize_major_party <- function(p) {

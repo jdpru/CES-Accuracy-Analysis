@@ -13,8 +13,6 @@ apply_codebook_and_recode <- function(year) {
   
   # Read codebook and recode for CES
   ces_codebook <- read.codebook(codebook_file, base_name, CES)
-  
-  #browser()
   assign(ces_variable_name, recode.df(get(paste0("CES_", base_name, "_raw_subset")), ces_codebook), envir = .GlobalEnv)
   
   # Read codebook and recode for CPS
@@ -209,8 +207,8 @@ add_location_vars <- function(ces_rc_datasets, pre_post_location_vars) {
 
 #' Normalize congressional district codes to one key across CES years and returns.
 #' CES: "01" text (2008/2010, at-large "00"), "1" text (2012-2020, "-1" in 2020),
-#' 1.0 numeric (2022), 0 at-large (2006). Returns: numeric, at-large 0.
-#' Integer on both sides; at-large 0 -> 1; negatives -> NA.
+#' 1.0 numeric (2022), 0 at-large (2006). Election-returns files: numeric, at-large 0.
+#' Output: the district number as text ("1", "12"); at-large 0 -> "1"; negatives -> NA.
 normalize_cd <- function(x) {
   k <- suppressWarnings(as.integer(as.character(x)))
   k[!is.na(k) & k < 0]  <- NA

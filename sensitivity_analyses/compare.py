@@ -30,7 +30,7 @@ HEADLINE = [
     ("TrendPrimWtdP", "Trend, primary, weighted: p"),
     ("CesThreeVarReduction", "CES weights: RMSE reduction, 4 unweighted vars (Table 14)"),
     ("AnesThreeVarIncrease", "anesrake: RMSE increase, 4 unweighted vars (Table 14)"),
-    ("AnesHighestYears", "Years anesrake worst of three (Figure 5)"),
+    ("AnesHighestYears", "Years anesrake worst of three (Figure 6)"),
     ("ErrMeanMatching", "Mean |error|, matching (Figure 2)"),
     ("ErrMeanWeighted", "Mean |error|, weighted (Figure 2)"),
     ("ErrMedianWeighted", "Median |error|, weighted (Figure 2)"),

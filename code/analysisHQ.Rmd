@@ -202,7 +202,7 @@ state_populations <- read_excel("data/Benchmarks/Historical_State_Population_by_
 ### Strata, Matching, and Weighting Variable Classifications
 ```{r}
 # CES matching and weighting classifications by variable and year.
-# Athoritative source for Variable_Type and all
+# Authoritative source for Variable_Type and all
 # weighting-stage-specific classifications.
 ces_weighting_stage_variables <- read_csv(
   here("data", "misc.", "ces_weighting_stage_variables.csv"),
@@ -241,7 +241,7 @@ stage_duplicates <- ces_weighting_stage_variables %>%
 
 if (nrow(stage_duplicates) > 0) {
   stop(
-    "ces_variable_stage_crosswalk.csv contains duplicate Year × Variable rows."
+    "ces_weighting_stage_variables.csv contains duplicate Year × Variable rows."
   )
 }
 ```
@@ -794,7 +794,7 @@ For 2006 and 2008, respondent vote choices could be directly mapped to a party b
 
 This means that error can be calculated in two ways: at the party level (by aggregating across all candidates of a particular party), and at the candidate level (by comparing CES votes for a particular candidate to actual votes received by that specific candidate).
 
-Thus, I create two variables for each CES respondent. The first will be named [RACE]_PARTY_rc and will contain indicate the Party that the respondent voted for. In the cases when a respondent was presented a candidate name, the party will be filled in based on the provided contextual variables. The second will be [RACE]_CANDIDATE_rc and will contain the name of the candidate that the respondent voted for.
+Thus, I create two variables for each CES respondent. The first will be named [RACE]_PARTY_rc and will contain the party that the respondent voted for. In the cases when a respondent was presented a candidate name, the party will be filled in based on the provided contextual variables. The second will be [RACE]_CANDIDATE_rc and will contain the name of the candidate that the respondent voted for.
 
 Note: Once you have run the two functions below once, you cannot run them again on the same dfs. You would need to go back and re-run # Clean up NAs.
 ```{r}
@@ -846,8 +846,8 @@ update_list_all_years()
 #' @details  
 #' - Columns matching `"_PARTY_rc$"` (except those containing `"SENATOR2"` or
 #'   `"SENATOREARLY"`) are always recoded.  
-#' - Columns matching `"_CANDIDATE_rc$"` (same exclusions) are recoded for
-#'   years **other than** 2006 and 2008.  
+#' - Columns matching `"_CANDIDATE_rc$"` (excluding `"PRES"`, `"SENATOR2"`
+#'   and `"SENATOREARLY"`) are recoded for years **other than** 2006.  
 #' - Factor columns in each `CES` frame are coerced to character prior to
 #'   recoding, and the recoded party columns are converted back to factors.
 #'
@@ -894,25 +894,7 @@ recode_party_and_candidate_votes <- function(list_all_years) {
       }
     }
     
-    # # --- CANDIDATE columns (skip 2006 & 2008) ---
-    # if (! year_chr %in% c("2006")) {
-    #   for (col in candidate_cols) {
-    #     for (r in seq_len(nrow(df))) {
-    #       val <- df[[col]][r]
-    #       if (!(val %in% no_recode) && !is.na(val)) {
-    #         if (! val %in% names(df)) {
-    #           stop(sprintf(
-    #             "Year %s: column '%s', row %d: reference '%s' not found",
-    #             year_chr, col, r, val
-    #           ))
-    #         }
-    #         df[[col]][r] <- as.character(df[[ val ]][r])
-    #       }
-    #     }
-    #   }
-    # }
-
-    # --- CANDIDATE columns (skip 2006 & 2008) ---
+    # --- CANDIDATE columns (skip 2006, which has party-only vote items) ---
     if (! year_chr %in% c("2006")) {
       for (col in candidate_cols) {
         for (r in seq_len(nrow(df))) {
@@ -1018,7 +1000,7 @@ push_list_all_years_to_env()
 
 # Election Return Prop Tables
 ## Create Party-level Election Return Prop Tables
-The raw election return files are loaded in the "Election Return Datasets" section. The following code creates a series of "prop" (proportion) tables for each election, then collapses across party to indicate what share of votes each party received in each election. 
+The raw election return files are loaded in the "Election Returns" section. The following code creates a series of "prop" (proportion) tables for each election, then collapses across party to indicate what share of votes each party received in each election. 
 ```{r}
 # US House
 # Drop the votes of US House districts where the CES candidate list did not
@@ -1414,8 +1396,7 @@ create_targets <- function(year_data_list, cps_wtvar_dict) {
     # Create population (cps) numeric values list with level names
     targets <- list()
     for (var in variables) {
-      #browser()
-      # We use actual state turnout figures, not CPS data, for VOTED_rc
+      # VOTED_rc targets use the national VEP turnout rate, not CPS data
       if (var == "VOTED_rc") {
         rate <- turnout_national %>%
           filter(Year == current_year) %>%
@@ -1791,9 +1772,6 @@ candidate_errors_modal <- calculate_candidate_errors(
 ) %>%
   standardize_variable_names() %>%
   mutate(Specificity = "Candidate")
-
-# export to excel sorted by Matching score to review fuzzy matching if needed
-# write_excel_csv(candidate_errors_modal, "candidate_errors_modal.csv")
 ```
 
 
@@ -1973,7 +1951,7 @@ demovote_errors_national_modal_long <- demovote_errors_national_modal %>%
 ```
 
 ## National sample-size subsampling
-Error of each national estimate when only k of its respondents are used. figuresHQ compares it with a simple random sample of the same size (Figures 4 and 5, Table 11).
+Error of each national estimate when only k of its respondents are used. figuresHQ compares it with a simple random sample of the same size (Figures 4 and 5, Table 11). Turnout is written here but left out of that analysis in figuresHQ.
 
 ```{r}
 # Subsamples each national estimate to see how its error changes with the
@@ -1981,7 +1959,8 @@ Error of each national estimate when only k of its respondents are used. figures
 # two tables this writes, and compares them with a simple random sample (SRS).
 #
 # Estimates: the national modal-category estimates above (demographics, voting
-# method, turnout), plus the national presidential popular vote. As for every
+# method, turnout), plus the national presidential popular vote. figuresHQ
+# drops turnout, so the paper's analysis uses the other 11. As for every
 # other contest, the category is the winner: the share of the party that won
 # the national popular vote (Democratic 2008-2020, Republican 2024). The
 # benchmark is summed from the state returns, using the same non-vote removal
@@ -2121,7 +2100,6 @@ national_sample_size_subsamples <- national_grid %>%
 ## Keep modal category only, combine, pivot
 ```{r}
 # Candidate is already modal
-#party_errors_modal <- keep_modal_only(party_errors)
 party_errors_modal <- keep_modal_only(
   party_errors, group_vars = c("Year", "State", "District", "Variable")
 )
