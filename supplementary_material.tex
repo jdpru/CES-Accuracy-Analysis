@@ -453,23 +453,23 @@ Case dispositions and the rates the guides label AAPOR Response Rate 1, which di
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.7cm}>{\raggedright\arraybackslash}p{3.0cm}>{\raggedright\arraybackslash}p{4.7cm}>{\raggedright\arraybackslash}p{1.7cm}>{\raggedright\arraybackslash}p{1.6cm}>{\raggedright\arraybackslash}p{2.9cm}@{}}
 \toprule
-Year & Panels & Dispositions of invited cases (I / P / R / UH / NE) & RR1 & Post-election completes & CES weight used \\
+Year & Panels & Dispositions of invited cases (I / P / R / UH / NE) & RR1 & Post-election completes & CES weights used \\
 \midrule
 2006 & PollingPoint & Not reported & -- & 28,757 & \texttt{v1001} \\
 2008 & PollingPoint; E-Rewards; Western Wats & 49,043 / 13,137 / 627 / 42,007 / 1,082 & 0.468 & 27,021 & \texttt{V201} \\
 2010 & PollingPoint; E-Rewards; Western Wats & 75,450 / 27,155 / 4,645 / 79,723 / 9,262 & 0.404 & 46,684 & \texttt{V101} \\
 2012 & PollingPoint; E-Rewards; Western Wats & 83,583 / 20,229 / 7,754 / 138,624 / 14,267$^a$ & 0.334$^a$ & 45,018 & \texttt{V103} \\
 2014 & YouGov; MyPoints; Research Now; SSI & YouGov: 43,203 / 6,480 / 1,897 / 29,448 / 1,442 \newline External: 52,383 / 28,773 / 7,392 / 238,639 / 19,643 \newline (87,389 in matching pool) & 0.533 / 0.160 / 0.234$^b$ & 48,853 & \texttt{weight} \\
-2016 & YouGov; MyPoints; Research Now; SSI; GMI & YouGov: 53,939 / 7,177 / 2,519 / 64,997 / 982 \newline External: 52,443 / 22,692 / 5,210 / 557,367 / 43,822 & 0.419 / 0.082 / 0.139$^b$ & 52,899 & \texttt{commonweight\_post} \\
-2018 & YouGov; Dynata; Critical Mix; Prodege & YouGov only: 63,301 / 8,341 / 125 / 139,374 / -- & 0.300$^c$ & 51,808 & \texttt{commonpostweight} \\
-2020 & YouGov; Dynata; Critical Mix; Prodege & 60,466 / 7,900 / 1,591 / 28,922 / 1,606 \newline (74,099 in matching pool) & 0.612 & 51,551 & \texttt{commonpostweight} \\
-2022 & YouGov; Dynata; Disqo; Prodege; Generation Lab & 64,957 / 10,771 / 3,102 / 57,676 / 3,017 \newline (80,233 in matching pool) & 0.476 & 50,981 & \texttt{commonpostweight} \\
-2024 & YouGov; Dynata; Critical Mix; Prodege & 97,072 / 9,768 / 3,006 / 182,654 / 4,051 \newline (78,247 in matching pool) & 0.332 & 49,432 & \texttt{commonpostweight} \\
+2016 & YouGov; MyPoints; Research Now; SSI; GMI & YouGov: 53,939 / 7,177 / 2,519 / 64,997 / 982 \newline External: 52,443 / 22,692 / 5,210 / 557,367 / 43,822 & 0.419 / 0.082 / 0.139$^b$ & 52,899 & \texttt{commonweight} \newline \texttt{commonweight\_post} \\
+2018 & YouGov; Dynata; Critical Mix; Prodege & YouGov only: 63,301 / 8,341 / 125 / 139,374 / -- & 0.300$^c$ & 51,808 & \texttt{commonweight} \newline \texttt{commonpostweight} \\
+2020 & YouGov; Dynata; Critical Mix; Prodege & 60,466 / 7,900 / 1,591 / 28,922 / 1,606 \newline (74,099 in matching pool) & 0.612 & 51,551 & \texttt{commonweight} \newline \texttt{commonpostweight} \\
+2022 & YouGov; Dynata; Disqo; Prodege; Generation Lab & 64,957 / 10,771 / 3,102 / 57,676 / 3,017 \newline (80,233 in matching pool) & 0.476 & 50,981 & \texttt{commonweight} \newline \texttt{commonpostweight} \\
+2024 & YouGov; Dynata; Critical Mix; Prodege & 97,072 / 9,768 / 3,006 / 182,654 / 4,051 \newline (78,247 in matching pool) & 0.332 & 49,432 & \texttt{commonweight} \newline \texttt{commonpostweight} \\
 \bottomrule
 \end{tabular}
 \par\smallskip
 \begin{minipage}{\linewidth}\footnotesize
-\textit{Note:} I = complete; P = partial; R = refusal and breakoff; UH = unknown eligibility; NE = not eligible. Dispositions and RR1 are as reported in each year's CES guide; RR1 is reported in the main text as a completion rate. $^a$Common Content sample only; the 2012 guide also reports separate panel and NES samples. $^b$YouGov / external / combined. $^c$YouGov panelists only. The 2014, 2016, and 2018 guides each give the matching pool as ``approximately 87,389.'' We report the figure only for 2014, where it first appears, and treat the 2016 and 2018 figures as incorrectly carried forward without updating (Supplementary Material section F, item 3). Post-election completes are counts of respondents coded as completing the post-election wave (\texttt{v4001}, \texttt{V400}, \texttt{V403}, or \texttt{tookpost}). The 2012 file has no such variable, so its count is respondents with a non-missing post-election state (\texttt{inputstate\_post}).
+\textit{Note:} I = complete; P = partial; R = refusal and breakoff; UH = unknown eligibility; NE = not eligible. Dispositions and RR1 are as reported in each year's CES guide; RR1 is reported in the main text as a completion rate. $^a$Common Content sample only; the 2012 guide also reports separate panel and NES samples. $^b$YouGov / external / combined. $^c$YouGov panelists only. The 2014, 2016, and 2018 guides each give the matching pool as ``approximately 87,389.'' We report the figure only for 2014, where it first appears, and treat the 2016 and 2018 figures as incorrectly carried forward without updating (Supplementary Material section F, item 3). Post-election completes are counts of respondents coded as completing the post-election wave (\texttt{v4001}, \texttt{V400}, \texttt{V403}, or \texttt{tookpost}). The 2012 file has no such variable, so its count is respondents with a non-missing post-election state (\texttt{inputstate\_post}). Each file in 2006--2014 has a single weight, used for all items. From 2016, the first weight listed is used for items from the pre-election questionnaire and the second for items from the post-election questionnaire.
 \end{minipage}
 \end{table}
 
@@ -692,7 +692,7 @@ We follow the printed functions.
 \paragraph*{17. How the post-election weights were computed is not described (2016--2024)}
 The 2016 file includes pre-election and post-election weights, each in versions computed before and after vote validation. From 2018, the files include \texttt{commonweight} for all respondents and \texttt{commonpostweight} for respondents who completed both questionnaires. They also include weights for respondents matched to a validated registration record. The guides describe the target population of each weight but not how the post-election weights were computed (2024 guide, p.~17).
 
-We use the post-election weight for every item in 2016--2024 (Appendix~A, table~\ref{tab:disclosure_by_year}).
+As the guides recommend, we use the pre-election weight (\texttt{commonweight}) for items from the pre-election questionnaire and the post-election weight (\texttt{commonweight\_post} in 2016, \texttt{commonpostweight} from 2018) for items from the post-election questionnaire (Appendix~A, table~\ref{tab:disclosure_by_year}).
 
 \paragraph*{18. The 2024 sampling-and-weighting text repeats the 2020 text (2024)}
 The 2024 guide's ``Sampling Frame and Matching'' and ``Weighting'' sections (pp.~16--17) repeat the 2020 guide's (pp.~15--16) sentence by sentence, with only the numbers changed: the ACS year (2019 to 2023), the CPS years (2018 and 2020 to 2020 and 2022), the matching pool (74,099 to 78,247), and the presidential vote years (2016 and 2020 to 2020 and 2024). The typo ``from the the'' also carries over. Both describe a two-frame, ACS-based frame, entropy balancing on gender, age, race, Hispanic origin, and education, and post-stratification. The 2022 guide instead described a politically representative ``modeled frame'' with modeled political variables, entropy balancing that included 2020 presidential vote and turnout, and raking. The 2024 guide's vote-validation paragraph (p.~17) still refers to ``the politically representative frame,'' which the 2024 guide does not otherwise describe. We therefore cannot tell from the guide whether YouGov returned to the 2020 procedure in 2024 or reused the 2020 text.

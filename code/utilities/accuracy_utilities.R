@@ -10,7 +10,12 @@
 #' @description
 #' Centralizes all configuration for accuracy calculations in one place.
 #'
-#' @param yearly_ces_wt_vars Named list of weight variable names by year
+#' @param yearly_ces_wt_vars Named list of weight variable names by year. The
+#'   first entry is the CES weight for post-election items (election contests,
+#'   turnout, voting method).
+#' @param yearly_ces_pre_wt_vars Named vector of the CES weight for pre-election
+#'   items (demographics, registration, state of residence) by year. Before 2016
+#'   the CES released one weight, the same as in yearly_ces_wt_vars.
 #' @param skip_conditions Data frame with skip conditions
 #' @param NC_flag_df Data frame with NC district flags for 2020
 #' @param ces_weighting_stage_variables Data frame of CES matching and weighting
@@ -23,14 +28,23 @@
 #'   house_district_party_years and house_mismatch_districts after it is built.
 
 create_accuracy_config <- function(yearly_ces_wt_vars,
+                                   yearly_ces_pre_wt_vars,
                                    skip_conditions,
                                    NC_flag_df,
                                    ces_weighting_stage_variables,
                                    anesrake_full_results,
                                    anesrake_restricted_results,
                                    selected_weighting_vars) {
+  stopifnot(identical(names(yearly_ces_pre_wt_vars), names(yearly_ces_wt_vars)))
   list(
     weight_vars = yearly_ces_wt_vars,
+    pre_weight_vars = yearly_ces_pre_wt_vars,
+    # Items asked in the post-election questionnaire. Each is weighted with the
+    # post-election weight and placed in the state reported there; every other
+    # item is weighted with the pre-election weight and placed in the state
+    # reported in the pre-election questionnaire, so respondents who skipped
+    # the post-election wave stay in those estimates.
+    post_wave_vars = c("VOTED_rc", "VOTEHOW_rc"),
     
     race_maps = list(
       party = c(
@@ -70,6 +84,32 @@ create_accuracy_config <- function(yearly_ces_wt_vars,
     
     standard_parties = c("Democrat", "Republican", "Other")
   )
+}
+
+
+
+# ==============================================================================
+# HELPER: WEIGHT AND STATE BY QUESTIONNAIRE WAVE
+# ==============================================================================
+
+#' TRUE if an item was asked in the post-election questionnaire: turnout,
+#' voting method and every election contest (party and candidate variables).
+is_post_wave_var <- function(var, config) {
+  var %in% config$post_wave_vars || grepl("_(PARTY|CANDIDATE)_rc$", var)
+}
+
+#' Name of the CES weight column for an item: the post-election weight for
+#' post-election items, the pre-election weight otherwise.
+ces_weight_var <- function(config, year, var) {
+  year_chr <- as.character(year)
+  if (is_post_wave_var(var, config)) config$weight_vars[[year_chr]][1]
+  else config$pre_weight_vars[[year_chr]]
+}
+
+#' Name of the state column for an item: the state reported in the same
+#' questionnaire as the item.
+ces_state_var <- function(config, var) {
+  if (is_post_wave_var(var, config)) "POST_STATE_rc" else "PRE_STATE_rc"
 }
 
 
@@ -510,7 +550,7 @@ calculate_demovote_errors <- function(year_data_list,
   # ------------------------------------------------------------
   total_steps <- 0
   for (yd in year_data_list) {
-    states <- unique(na.omit(yd$CES$POST_STATE_rc))
+    states <- unique(na.omit(yd$CES$PRE_STATE_rc))
     total_steps <- total_steps + length(states) * length(comparison_vars)
   }
   
@@ -528,7 +568,6 @@ calculate_demovote_errors <- function(year_data_list,
     ces_df <- year_data$CES
     cps_df <- year_data$CPS
     
-    wt_vars <- config$weight_vars[[as.character(year)]]
     
     # ============================================================
     # Special handling for POST_STATE_rc (national distribution)
@@ -539,18 +578,22 @@ calculate_demovote_errors <- function(year_data_list,
         stop("state_populations is REQUIRED for POST_STATE_rc accuracy calculation.")
       }
       
-      ces_states <- unique(na.omit(ces_df$POST_STATE_rc))
+      # State of residence is a pre-election item: use the state reported in
+      # the pre-election questionnaire (reported as Variable "POST_STATE_rc",
+      # the name the targets and the CPS use for the state).
+      res_state <- as.character(ces_df$PRE_STATE_rc)
+      ces_states <- unique(na.omit(res_state))
       
-      ces_unwt_shares <- prop.table(table(factor(ces_df$POST_STATE_rc, levels = ces_states)))
+      ces_unwt_shares <- prop.table(table(factor(res_state, levels = ces_states)))
       ces_wt_shares   <- weighted_prop_zero(
-        ces_df$POST_STATE_rc, ces_df[[wt_vars[1]]], levels = ces_states
+        res_state, ces_df[[ces_weight_var(config, year, "PRE_STATE_rc")]], levels = ces_states
       )
       
       anes_full_shares <- weighted_prop_zero(
-        ces_df$POST_STATE_rc, ces_df$anesrake_weight_full, levels = ces_states
+        res_state, ces_df$anesrake_weight_full, levels = ces_states
       )
       anes_res_shares  <- weighted_prop_zero(
-        ces_df$POST_STATE_rc, ces_df$anesrake_weight_restricted, levels = ces_states
+        res_state, ces_df$anesrake_weight_restricted, levels = ces_states
       )
       
       var_metadata <- determine_variable_metadata("POST_STATE_rc", year, config)
@@ -588,7 +631,7 @@ calculate_demovote_errors <- function(year_data_list,
           Error_ANESRake_Full       = (anes_full_shares[state] - true_pop_share) * 100,
           Error_ANESRake_Restricted = (anes_res_shares[state]  - true_pop_share) * 100,
           
-          n_respondents = sum(ces_df$POST_STATE_rc == state, na.rm = TRUE)
+          n_respondents = sum(res_state == state, na.rm = TRUE)
         )
       }
     }
@@ -596,8 +639,13 @@ calculate_demovote_errors <- function(year_data_list,
     # ============================================================
     # State-level comparisons
     # ============================================================
-    for (state in unique(na.omit(ces_df$POST_STATE_rc))) {
-      ces_state <- filter(ces_df, POST_STATE_rc == state)
+    for (state in unique(na.omit(as.character(ces_df$PRE_STATE_rc)))) {
+      # Respondents in the state as reported in each questionnaire; each item
+      # uses the one from its own questionnaire (ces_state_var()).
+      ces_state_by_wave <- list(
+        PRE_STATE_rc  = filter(ces_df, PRE_STATE_rc == state),
+        POST_STATE_rc = filter(ces_df, POST_STATE_rc == state)
+      )
       cps_state <- filter(cps_df, POST_STATE_rc == state)
       
       for (demo_var in comparison_vars) {
@@ -605,6 +653,9 @@ calculate_demovote_errors <- function(year_data_list,
         pb$tick(tokens = list(year = year, state = state, var = demo_var))
         
         if (demo_var == "POST_STATE_rc") next
+        ces_state <- ces_state_by_wave[[ces_state_var(config, demo_var)]]
+        if (nrow(ces_state) == 0) next
+        wt_col <- ces_weight_var(config, year, demo_var)
         if (!(demo_var %in% names(ces_state)) || !(demo_var %in% names(cps_state))) next
         if (year == 2006 && state == "DISTRICT OF COLUMBIA" && demo_var == "VOTEHOW_rc") next
         
@@ -627,7 +678,7 @@ calculate_demovote_errors <- function(year_data_list,
           categories <- c("Voted", "Did not vote")
           
           ces_unwt <- prop.table(table(factor(ces_state[[demo_var]], levels = categories)))
-          ces_wt   <- weighted_prop_zero(ces_state[[demo_var]], ces_state[[wt_vars[1]]], categories)
+          ces_wt   <- weighted_prop_zero(ces_state[[demo_var]], ces_state[[wt_col]], categories)
           anes_full <- weighted_prop_zero(ces_state[[demo_var]], ces_state$anesrake_weight_full, categories)
           anes_res  <- weighted_prop_zero(ces_state[[demo_var]], ces_state$anesrake_weight_restricted, categories)
           
@@ -676,7 +727,7 @@ calculate_demovote_errors <- function(year_data_list,
           cps_props <- weighted_prop_zero(cps_state[[demo_var]], cps_state[[cps_wt_var]], categories)
           
           ces_unwt <- prop.table(table(factor(ces_state[[demo_var]], levels = categories)))
-          ces_wt   <- weighted_prop_zero(ces_state[[demo_var]], ces_state[[wt_vars[1]]], categories)
+          ces_wt   <- weighted_prop_zero(ces_state[[demo_var]], ces_state[[wt_col]], categories)
           anes_full <- weighted_prop_zero(ces_state[[demo_var]], ces_state$anesrake_weight_full, categories)
           anes_res  <- weighted_prop_zero(ces_state[[demo_var]], ces_state$anesrake_weight_restricted, categories)
           

@@ -1726,12 +1726,26 @@ yearly_ces_wt_vars <- list(
   "2022" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"),
   "2024" = c("commonpostweight", "anesrake_weight_full", "anesrake_weight_restricted"))
 stopifnot(identical(names(yearly_ces_wt_vars), as.character(YEARS)))
+
+# CES weight for items from the pre-election questionnaire (demographics,
+# registration, state of residence), as the CES guides recommend. The first
+# entry of yearly_ces_wt_vars above is the post-election weight, used for
+# election contests, turnout and voting method. The CES released separate
+# post-election weights from 2016 on; before that the files have one weight,
+# so both lists name the same variable and post-election items use that weight
+# restricted to post-election respondents.
+yearly_ces_pre_wt_vars <- c(
+  "2006" = "v1001", "2008" = "V201", "2010" = "V101", "2012" = "V103", "2014" = "weight",
+  "2016" = "commonweight", "2018" = "commonweight", "2020" = "commonweight",
+  "2022" = "commonweight", "2024" = "commonweight")
+stopifnot(identical(names(yearly_ces_pre_wt_vars), as.character(YEARS)))
 ```
 
 ```{r}
 # Create accuracy configuration object
 config <- create_accuracy_config(
   yearly_ces_wt_vars = yearly_ces_wt_vars,
+  yearly_ces_pre_wt_vars = yearly_ces_pre_wt_vars,
   skip_conditions = skip_conditions,
   NC_flag_df = NC_flag_df,
   ces_weighting_stage_variables = ces_weighting_stage_variables,
@@ -1813,8 +1827,6 @@ calculate_demovote_errors_national <- function(year_data_list,
     ces_df <- year_data$CES
     cps_df <- year_data$CPS
 
-    wt_vars <- config$weight_vars[[as.character(year)]]
-
     for (demo_var in comparison_vars) {
 
       # ---------------------------------------
@@ -1874,7 +1886,7 @@ calculate_demovote_errors_national <- function(year_data_list,
 
       ces_wt <- weighted_prop_zero(
         ces_df[[demo_var]],
-        ces_df[[wt_vars[1]]],
+        ces_df[[ces_weight_var(config, year, demo_var)]],
         categories
       )
 
@@ -2033,7 +2045,11 @@ national_long <- bind_rows(lapply(seq_len(nrow(national_units)), function(i) {
   u <- national_units[i, ]
   ces <- list_all_years[[national_year_index[[as.character(u$Year)]]]]$CES
   tx <- national_target(ces, u$Variable, u$Year, u$Category)
-  w <- as.numeric(ces[[yearly_ces_wt_vars[[as.character(u$Year)]][1]]])[tx$keep]
+  # Same CES weight as the national estimates above: pre-election weight for
+  # pre-election items, post-election weight for voting method, turnout and
+  # the presidential vote.
+  rc_var <- if (u$Variable == "President") "PRES_PARTY_rc" else national_var_cols[[u$Variable]]
+  w <- as.numeric(ces[[ces_weight_var(config, u$Year, rc_var)]])[tx$keep]
   tibble(unit_id = u$unit_id, x = tx$x, w = coalesce(w, 0))
 })) %>% arrange(unit_id)
 
