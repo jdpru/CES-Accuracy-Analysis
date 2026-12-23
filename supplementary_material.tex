@@ -40,6 +40,7 @@
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage{chngcntr}
+\usepackage{fancyvrb} % the distance functions reprinted in section E
 
 % --------------------------------------------------
 % Font & spacing
@@ -291,8 +292,6 @@ This section describes the entropy balancing used in the CES weights from 2014 a
 
 \subsubsection*{Entropy Balancing}
 
-This section reconstructs the entropy-balancing procedure used in the first weighting step described in ``CES Sample Matching and Weighting Procedure,'' since the CES guides report the method's balancing conditions only in general terms.
-
 Beginning in 2014, the Cooperative Election Study (CES) weighted the matched sample to the sampling frame using entropy balancing \parencite{hainmueller_entropy_2012}. Entropy balancing is a multivariate reweighting method that assigns scalar weights to individual observations such that the reweighted sample exactly satisfies a set of covariate balance constraints while remaining as close as possible to a set of base weights.
 
 Formally, weights were obtained by minimizing Kullback--Leibler divergence \parencite{kullback_information_1959} between the final weights \( w_i \) and base weights \( q_i \):
@@ -390,13 +389,17 @@ Table~\ref{tab:us_house_rmse_grid} supplements the main-text section ``Error as 
 \addcontentsline{toc}{subsection}{Section E. Year-Specific Details of the CES Sampling and Weighting Procedure}
 \label{app:ces_procedure_by_year}
 
-This section records the year-to-year differences in the procedure described in ``CES Sample Matching and Weighting Procedure,'' as documented in each year's CES guide. The largest weight in each year is given in Appendix~A, and the variables used at each stage in table~\ref{tab:ces_stages}; they are not repeated here.
+The CES guides' description of the sample matching methodology is at times unclear and incomplete (section~F). For that reason, Part~1 of this section records the year-to-year differences in the procedure, as documented in each year's guide, and attempts to synthesize the descriptions of the sample matching and weighting process into a single account.
+
+Part~2 reproduces verbatim what each guide says about each portion of the matching and weighting process in each year.
+
+\subsection*{Part 1. Our Description of the Procedure}
 
 \subsubsection*{The 2006 Survey}
 The 2006 study, conducted by Polimetrix before its acquisition by YouGov, followed a different order from later years. For general-population studies, the 2006 guide describes the target population as adults enumerated in consumer databases maintained by commercial vendors (Acxiom, Experian, and InfoUSA). Later years used the ACS. The target sample was stratified by registration status, state size, and district competitiveness (16 strata), and further by age, race, and gender. Panelists came from a pool of more than 150,000 PollingPoint panelists, and selection had two steps. First, before fielding, several panelists were matched to each target case, until the expected number of responses per case was at least one, using a model of each panelist's probability of responding. Second, when a panelist began the interview, they were assigned to their own target case if it was still open, and otherwise to the closest open target case across all studies then in the field. The matching was thus set up before data collection, but final assignment happened as panelists began the interview. Cases were not matched to a pool of completed interviews. The 2006 guide does not list the matching variables or describe how the released weight (\texttt{v1001}) was built.
 
 \subsubsection*{Sampling Frame}
-Table~\ref{tab:frame_sources_by_year} lists, for each year from 2008, the ACS file from which the frame was drawn and the sources from which political and religious variables were attached. For the CPS data in 2008--2016, the guides state that the data were attached ``using a weighted Euclidean distance metric''; for the other sources, they say only that the data were ``matched.'' The 2022 guide instead describes a ``modeled frame,'' whose political variables were modeled from voter files, the 2020 CPS Voting and Registration Supplement, the 2020 National Election Pool exit poll, and the 2020 CES. The 2024 guide says the frame was constructed by stratified sampling from the full 2023 ACS citizen sample, with selection within strata by weighted sampling with replacement using the person weights on the public use file, and that registration status was matched from the 2020 and 2022 CPS (p.~16). It says YouGov ``employed a combination of two frames'' but describes one (section F, item 12).
+Table~\ref{tab:frame_sources_by_year} lists, for each year from 2008, the ACS file from which the frame was drawn and the sources from which political and religious variables were attached. For the CPS data in 2008--2016, the guides state that the data were attached ``using a weighted Euclidean distance metric''; for the other sources, they say only that the data were ``matched.'' The 2022 guide instead describes a ``modeled frame,'' whose political variables were modeled from voter files, the 2020 CPS Voting and Registration Supplement, the 2020 National Election Pool exit poll, and the 2020 CES. The 2024 guide says YouGov ``employed a combination of two frames'' but describes one (section F, item 12).
 
 Some of these frame descriptions appear to have been carried forward from earlier guides (section F, items 1 and 12).
 
@@ -443,7 +446,7 @@ In 2014 and 2016, the entropy-balancing conditions were age, gender, education, 
 From 2008 through 2012, the frame-weighted sample was post-stratified by gender, race, education, and age; in 2014 and 2016, voter registration was added. In 2018, the variables were age, gender, education, race, born-again status, voter registration, and 2016 presidential vote, and in 2020 the same variables plus 2020 presidential vote. In 2022, the weights were instead raked (iterative proportional fitting) on age, gender, education, race, born-again status, voter registration, 2020 presidential vote, and some joint distributions of these. In 2024, the guide describes post-stratification, not raking, by age, gender, education, race, born-again status, voter registration, 2020 presidential vote, and 2024 presidential vote ``as needed'' (p.~17). The 2024 guide does not list turnout in the frame, the moment conditions, or the post-stratification. The guides' descriptions of the additional state-level adjustment, and the offices it covered, are discussed in section F, item 8.
 
 \subsubsection*{Case Dispositions and Completion Rates}
-Case dispositions and the rates the guides label AAPOR Response Rate 1, which divides completed interviews by all sampled cases not known to be ineligible, are reported in table~\ref{tab:disclosure_by_year} for 2008--\LastYear; the 2006 guide reports none. The population of interest for an opt-in panel is not well defined \parencite[78]{aapor2023}, and the number of people exposed to a recruitment invitation is unknown. These figures are therefore completion rates among invited panelists, not response or participation rates for the population. Unlike a response rate in a probability sample, a high completion rate does not imply reduced risk of nonresponse bias. The 2014 and 2016 guides report YouGov and external-panel cases separately and combined, and the completion rates of external vendors were far lower (\GuideCompletionYouGov{} versus \GuideCompletionExternal{} in 2016). The 2018 guide says explicitly that its figures cover YouGov panelists only. The 2020 and 2022 guides do not, but they appear to, because their disposition tables count fewer completes (60,466 and 64,957) than the pooled YouGov and vendor interviews that entered matching (74,099 and 80,233). The 2024 guide reverses this pattern: its disposition table counts 97,072 completes, more than the 78,247 interviews that entered matching. The clue used to infer a YouGov-only base in 2020 and 2022 therefore does not hold in 2024, and because the table names no panels, the 2024 rate cannot be shown to cover YouGov panelists only and may include external-panel interviews, so we do not compare it with the 2018--2022 rates or include it in the range below. Even among these YouGov-only years, completion rates ranged from \CompletionRateRecentMin{} to \CompletionRateRecentMax{} percent, so the change in reporting base does not account for all of the variation. The 2008--2012 guides do not state which respondents the rate covers. Their sampling sections name external panels alongside YouGov's, and none of their disposition tables separates respondents by sample source. The 2008 table counts slightly fewer completes (49,043) than the roughly 50,800 pre-election interviews that entered matching, the same pattern as in 2020 and 2022; the 2010 guide gives no count of completed interviews entering matching, only a pool of ``over 150,000'' respondents; and the 2012 table is divided by study component rather than by sample source. A participation rate for the population cannot be computed.
+Case dispositions and the rates the guides label AAPOR Response Rate 1, which we call completion rates (Appendix~A), are reported in table~\ref{tab:disclosure_by_year} for 2008--\LastYear; the 2006 guide reports none. Unlike a response rate in a probability sample, a high completion rate does not imply reduced risk of nonresponse bias. The 2014 and 2016 guides report YouGov and external-panel cases separately and combined, and the completion rates of external vendors were far lower (\GuideCompletionYouGov{} versus \GuideCompletionExternal{} in 2016). The 2018 guide says explicitly that its figures cover YouGov panelists only. The 2020 and 2022 guides do not, but they appear to, because their disposition tables count fewer completes (60,466 and 64,957) than the pooled YouGov and vendor interviews that entered matching (74,099 and 80,233). The 2024 guide reverses this pattern: its disposition table counts 97,072 completes, more than the 78,247 interviews that entered matching. The clue used to infer a YouGov-only base in 2020 and 2022 therefore does not hold in 2024, and because the table names no panels, the 2024 rate cannot be shown to cover YouGov panelists only and may include external-panel interviews, so we do not compare it with the 2018--2022 rates or include it in the range below. Even among these YouGov-only years, completion rates ranged from \CompletionRateRecentMin{} to \CompletionRateRecentMax{} percent, so the change in reporting base does not account for all of the variation. The 2008--2012 guides do not state which respondents the rate covers. Their sampling sections name external panels alongside YouGov's, and none of their disposition tables separates respondents by sample source. The 2008 table counts slightly fewer completes (49,043) than the roughly 50,800 pre-election interviews that entered matching, the same pattern as in 2020 and 2022; the 2010 guide gives no count of completed interviews entering matching, only a pool of ``over 150,000'' respondents; and the 2012 table is divided by study component rather than by sample source.
 
 \begin{table}[htbp]
 \centering
@@ -472,6 +475,379 @@ Year & Panels & Dispositions of invited cases (I / P / R / UH / NE) & RR1 & Post
 \textit{Note:} I = complete; P = partial; R = refusal and breakoff; UH = unknown eligibility; NE = not eligible. Dispositions and RR1 are as reported in each year's CES guide; RR1 is reported in the main text as a completion rate. $^a$Common Content sample only; the 2012 guide also reports separate panel and NES samples. $^b$YouGov / external / combined. $^c$YouGov panelists only. The 2014, 2016, and 2018 guides each give the matching pool as ``approximately 87,389.'' We report the figure only for 2014, where it first appears, and treat the 2016 and 2018 figures as incorrectly carried forward without updating (Supplementary Material section F, item 3). Post-election completes are counts of respondents coded as completing the post-election wave (\texttt{v4001}, \texttt{V400}, \texttt{V403}, or \texttt{tookpost}). The 2012 file has no such variable, so its count is respondents with a non-missing post-election state (\texttt{inputstate\_post}). Each file in 2006--2014 has a single weight, used for all items. From 2016, the first weight listed is used for items from the pre-election questionnaire and the second for items from the post-election questionnaire.
 \end{minipage}
 \end{table}
+
+\clearpage
+% --------------------------------------------------------------------------
+%  Part 2 reprints the CES guides verbatim. Do not correct their wording.
+% --------------------------------------------------------------------------
+\makeatletter
+\newenvironment{guidetext}
+  {\@beginparpenalty=10000 % keep the source line with the passage
+   \begin{quote}\begin{singlespace}\small\setlength{\parindent}{0pt}\setlength{\parskip}{0.6em}}
+  {\end{singlespace}\end{quote}}
+\makeatother
+\newcommand{\guidehead}[1]{\par\textbf{#1}\nopagebreak}
+\newenvironment{guidelist}
+  {\begin{itemize}[nosep, leftmargin=1.5em]\raggedright}
+  {\end{itemize}}
+
+\subsection*{Part 2. The Guides' Own Text, by Year}
+\label{app:guide_text_by_year}
+This part reprints the text on sampling, matching, and weighting from each year's CES guide. For 2008 to 2024, each passage is complete and runs from the guide's heading on the sampling frame through the sentences on trimming the weights. We do not reprint the guides' general explanation of sample matching, which precedes these passages. We also do not reprint the description of the separate vote-validation weights, which follows them in the 2018 to 2024 guides and which we do not use. The 2006 guide describes a different procedure and has no section on weighting. For that year we reprint its sections on stratification and on sample matching, and two later excerpts, one on the size of the respondent pool used for matching and one on the sample weights.
+
+The guides' wording and spelling are unchanged, including apparent errors. We removed line breaks, page headers, and hyphens introduced at line ends, and we standardized quotation marks and bullets. Text in square brackets is ours. Page numbers are PDF pages, as in section~F, except for the 2006 and 2008 guides, which are Word files and are cited by their printed page numbers.
+
+\subsubsection*{The 2006 Guide}
+2006 guide, pp.~5--7 and 9. The sections titled ``Stratification'' and ``Sampling and Sample Matching,'' and excerpts from the two sections that follow them.
+\begin{guidetext}
+\guidehead{Stratification}
+
+The sample drawn for the CCES is a stratified national sample of 36,500 adults. There are three types of strata in the sample: Registered and Unregistered Voters, State Size, and Competitive and Uncompetitive Congressional Districts. The choice of strata guarantees that the study achieves adequate samples in all states and sufficient distribution across congressional districts to measure the differences between competitive and uncompetitive races.
+
+By stratifying on registered and unregistered voters we can create a nationally representative sample of US adults using appropriate sample weights. Approximately three fourths of US adults are registered to vote. In midterm elections approximately half of registered adults vote. Surveys tend to experience over reporting of voting behavior. The American National Election Study surveys for 2004 and 2002 report that approximately 78.5\% of respondents said they voted in the 2004 general election, and 71.5\% said they voted in the 2002 midterm election. Actual turnout numbers were in the range of 53\% in 2004 and 42\% in 2002. In the 2006 CCES 68.7\% report voting.
+
+Stratification on state size is required to guarantee adequate sample sizes in small states. There are four strata for state size: one Congressional District states, two Congressional District states, three Congressional District states, and four or more Congressional District states.
+
+Stratification on competitive congressional districts guarantees an adequate number of districts in which there are very active political campaigns in the fall election. The stratification was based on past presidential vote in the districts and judgments by Cook Political Reports as to the most competitive seats in the country as of September 1, 2006. A number of districts became competitive within the final month of the campaign. This was an unusual and unexpected late swing toward the Democrats.
+
+All told, there were16 strata: registration status (2) by state size (4) by competitiveness of the district (2). One might have further stratified on more categories within these variables, such as a finer gradation of competitiveness of districts or all states. This sampling scheme, however, minimizes the number of strata, so as to prevent mistakes, while guaranteeing adequate coverage of all relevant jurisdictions.
+
+Polimetrix further stratifies the sample on age, race, and gender.
+
+\guidehead{Sampling and Sample Matching}
+
+Sample matching is a newly developed methodology for selection of ``representative'' samples from non-randomly selected pools of respondents. It is ideally suited for Web access panels, but could also be used for other types of surveys, such as phone surveys. Sample matching starts with an enumeration of the target population. In other contexts, this is known as the sampling frame, though, unlike conventional sampling, the sample is not drawn from the frame. For a study of registered voters, the target population is the set of registered voters, who are enumerated (with some exceptions) in the registered voter list. For general population studies, the target population is all adults, as enumerated (again with some exceptions) in consumer databases maintained by commercial vendors such as Acxiom, Experian, and InfoUSA. The development of comprehensive consumer and voter databases is a relatively recent phenomenon that has important implications for survey sampling. Traditional sampling, then, selects individuals from the sampling frame at random for participation in the study. This may not be feasible or economical as the contact information, especially email addresses, is not available for all individuals in the frame and refusals to participate increase the costs of sampling in this way.
+
+Sample selection using the matching methodology is a two-stage process. First, a random sample is drawn from the target population. We call this sample the target sample. Details on how the target sample is drawn are provided below, but the essential idea is that this sample is a true probability sample and thus representative of the frame from which it was drawn.
+
+Second, for each member of the target sample, we select one or more matching members from our pool of opt-in respondents. This is called the matched sample. Matching is accomplished using a large set of variables that are available in consumer and voter databases for both the target population and the opt-in panel.
+
+The purpose of matching is to find an available respondent who is as similar as possible to the selected member of the target sample. The result is a sample of respondents who have the same measured characteristics as the target sample. Under certain conditions, described below, the matched sample will have similar properties to a true random sample. That is, the matched sample mimics the characteristics of the target sample. It is, as far as we can tell, ``representative'' of the target population (because it is similar to the target sample).
+
+\guidehead{The Distance Function}
+
+When choosing the matched sample, it is necessary to find the closest matching respondent in the panel of opt-ins to each member of the target sample. Various types of matching could be employed: exact matching, propensity score matching, and proximity matching. Exact matching is impossible if the set of characteristics used for matching is large and, even for a small set of characteristics, requires a very large panel (to find an exact match). Propensity score matching has the disadvantage of requiring estimation of the propensity score. Either a propensity score needs to be estimated for each individual study, so the procedure is automatic, or a single propensity score must be estimated for all studies. If large numbers of variables are used the estimated propensity scores can become unstable and lead to poor samples.
+
+Polimetrix employs proximity matching method. For each variable used for matching, we define a distance function, d(x,y), which describes how ``close'' the values x and y are on a particular attribute. For numerical characteristics, such as age, years of schooling, latitude, longitude, income, etc., the distance function is usually just the absolute value of the difference $|$x -- y$|$, though, occasionally, we use the square of the distance to penalize large discrepancies.
+
+The overall distance between a member of the target sample and a member of the panel is a weighted sum of the individual distance functions on each attribute. The weights can be adjusted for each study based upon which variables are thought to be important for that study, though, for the most part, we have not found the matching procedure to be sensitive to small adjustments of the weights. A large weight, on the other hand, forces the algorithm toward an exact match on that dimension.
+
+Not all respondents in a matched sample will respond to survey invitations. Polimetrix used two procedures to deal with nonresponse: multiple matching and rematching. Instead of selecting a single match for each member of the target sample, they select multiple matches. The number of matches is based on an estimated response probability (using a hazard model to estimate the probability that a panelist responds by the end of the survey field period). The total number of panelists matched to each member of the target sample is determined by matching panelists until the expected number of responses is greater than or equal to one.
+
+Second, Polimetrix used a second round of matching when respondents begin an interview. Though the expected number of respondents who arrive for each target sample element is approximately one, randomness in response patterns will mean that some target sample elements are matched more than once and some none at all. The best matching respondent is assigned to the matching target element if that element has not already been matched. Otherwise, the responding panelist is compared to the target sample elements across all open studies and assigned to the closest matching respondent using a priority assignment algorithm. This minimizes the number of respondents who are turned away (because a match has already been found) and ensures the most accurate matches possible.
+
+\guidehead{Theoretical Background for Sample Matching}
+
+[\ldots] In this study, over 150,000 respondents to PollingPoint Internet surveys were used for the pool from which to construct the matches for the final sample of 36,500.
+
+\guidehead{Time of Interview: A Cautionary Note}
+
+[\ldots] Also, sample weights were not devised to correct for time of response. The sample weighting treats all respondents within a wave similarly.
+\end{guidetext}
+
+\subsubsection*{The 2008 Guide}
+2008 guide, pp.~11--13.
+\begin{guidetext}
+\guidehead{Sampling Frame and Target Sample}
+
+YouGov/Polimetrix constructed a sampling frame of U.S. Citizens from the 2006 American Community Survey, including data on age, race, gender, education, marital status, number of children under 18, family income, employment status, citizenship, state, and metropolitan area. The frame was constructed by stratified sampling from the full 2006 ACS sample with selection within strata by weighted sampling with replacements (using the person weights on the public use file). Data on reported 2004 voter registration and turnout from the November 2004 Current Population Survey was matched to this frame using a weighted Euclidean distance metric. Data on religion, church attendance, born again or evangelical status, news interest, party identification and ideology was matched from the 2007 Pew U.S. Religious Landscape Survey. The target sample was selected by stratification by age, race, gender, education, and by simple random sampling within strata.
+
+\guidehead{Stratification and Matching}
+
+The sample drawn for the CCES were chosen from the YouGov/Polimetrix PollingPoint Panel and the E-Rewards and Western Wats panels using a five-way cross-classification (age x gender x race x education x state). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering approximately 50,800, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distances metric.
+
+The following distance function was used for the match:
+
+\begin{Verbatim}[fontsize=\scriptsize, samepage=true]
+fmatch <- function(target, pool) {
+                1.5*(abs(target$gender - pool$gender)) +
+                (abs(target$age - pool$age)/30) +
+                0.5*(target$age3b - pool$age3b) +
+                10*(target$race4 != pool$race4) +
+                (target$region != pool$region) +
+                (abs(target$educyrs - pool$educyrs)/6) +
+                0.5 * (target$newsint != pool$newsint) +
+                (mat.marstat5.marstat5[target$marstat5,pool$marstat5]/4) +
+                1.5 *(target$pid5 != pool$pid5) +
+                (target$ideo5x != pool$ideo5x) +
+                (target$majrelg != pool$majrelg)/2 +
+                (mat.churatd.churatd[target$churatd8,pool$churatd8]/10) +
+                (mat.income.income[target$income,pool$income]/15) +
+                4*(mat.votereg.votereg[target$votereg,pool$votereg]) +
+                (mat.cbsa3.cbsa3[target$cbsa3,pool$cbsa3]/2)
+        }
+\end{Verbatim}
+
+Where the matching variables were:
+
+\begin{guidelist}
+\item Gender: respondent's gender
+\item Age: respondent's age in years
+\item Age3b: categorical age variable with categories 18-29, 30-64, and 65+
+\item Race4: categorical race variable with categories white, black, Hispanic/Latino, and other
+\item Region: Census region
+\item Educyrs: years of education
+\item Newsint: interest in politics
+\item Marstat5: marital status
+\item Pid5: party identification with categories, Democrat, Independent leaning Democrat, Independent, Independent leaning Republican, Republican, and other
+\item Ideo5x: 5-point ideology
+\item Majrelg: Pew religion recoded into the following categories: evangelical protestants, mainline protestants, black protestants, Catholics, other Christians, other faiths, and unaffiliated
+\item Churatd: 6-point church attendance
+\item Income: household/family income
+\item Votereg: voter registration status
+\item Cbsa3: metropolitan statistical area (metro or non-metro)
+\end{guidelist}
+
+For unordered variables, matrices of distances were used, as indicated above.
+
+\guidehead{Weighting}
+
+The matched cases were then weighted to the sampling frame using propensity scores. The matched cases and the frame were combined and a logistic regression was estimated for inclusion in the frame. The propensity score function included age, years of education, gender, and turnout. The propensity scores were grouped into deciles of the estimated propensity score in the frame and post-stratified according to these deciles. The final weights were then post-stratified by gender, race, education, and age. Weights larger than 7 were trimmed and the final weights normalized to equal sample size.
+\end{guidetext}
+
+\subsubsection*{The 2010 and 2012 Guides}
+2010 guide, pp.~13--15. The 2012 guide, pp.~15--17, prints the same text (section F, item 1).
+\begin{guidetext}
+\guidehead{Sampling Frame and Target Sample}
+
+YouGov/Polimetrix constructed a sampling frame of U.S. Citizens from the 2008 American Community Survey, including data on age, race, gender, education, marital status, number of children under 18, family income, employment status, citizenship, state, and metropolitan area. The frame was constructed by stratified sampling from the full 2008 ACS sample with selection within strata by weighted sampling with replacements (using the person weights on the public use file). Data on reported 2008 voter registration and turnout from the November 2008 Current Population Survey was matched to this frame using a weighted Euclidean distance metric. Data on religion, church attendance, born again or evangelical status, news interest, party identification and ideology was matched from the 2007 Pew U.S. Religious Landscape Survey. The target sample was selected by stratification by age, race, gender, education, and by simple random sampling within strata.
+
+\guidehead{Stratification and Matching}
+
+The sample drawn for the CCES were chosen from the YouGov/Polimetrix PollingPoint Panel and the E-Rewards and Western Wats panels using a five-way cross-classification (age x gender x race x education x state). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews were then matched to the target frame, using a weighted Euclidean distances metric.
+
+The following distance function was used for the match:
+
+\begin{Verbatim}[fontsize=\scriptsize, samepage=true]
+fmatch <- function(target, pool) {
+         1.5*(abs(target$gender - pool$gender)) +
+              (abs(target$age - pool$age)/30) +
+              0.5*(target$age3b - pool$age3b) +
+              10*(target$race4 != pool$race4) +
+              (target$region != pool$region) +
+              (abs(target$educyrs - pool$educyrs)/6) +
+              0.5 * (target$newsint != pool$newsint) +
+              (mat.marstat5.marstat5[target$marstat5,pool$marstat5]/4) +
+              1.5 *(target$pid5 != pool$pid5) +
+              (target$ideo5x != pool$ideo5x) +
+              (target$majrelg != pool$majrelg)/2 +
+              (mat.churatd.churatd[target$churatd8,pool$churatd8]/10) +
+              (mat.income.income[target$income,pool$income]/15) +
+              4*(mat.votereg.votereg[target$votereg,pool$votereg]) +
+              (mat.cbsa3.cbsa3[target$cbsa3,pool$cbsa3]/2)
+       }
+\end{Verbatim}
+
+Where the matching variables were:
+
+\begin{guidelist}
+\item Gender: respondent's gender
+\item Age: respondent's age in years
+\item Age3b: categorical age variable with categories 18-29, 30-64, and 65+
+\item Race4: categorical race variable with categories white, black, Hispanic/Latino, and other
+\item Region: Census region
+\item Educyrs: years of education
+\item Newsint: interest in politics
+\item Marstat5: marital status
+\item Pid5: party identification with categories, Democrat, Independent leaning Democrat, Independent, Independent leaning Republican, Republican, and other
+\item Ideo5x: 5-point ideology
+\item Majrelg: Pew religion recoded into the following categories: evangelical protestants, mainline protestants, black protestants, Catholics, other Christians, other faiths, and unaffiliated
+\item Churatd: 6-point church attendance
+\item Income: household/family income
+\item Votereg: voter registration status
+\item Cbsa3: metropolitan statistical area (metro or non-metro)
+\end{guidelist}
+
+For unordered variables, matrices of distances were used, as indicated above.
+
+\guidehead{Weighting}
+
+The matched cases were then weighted to the sampling frame using propensity scores. The matched cases and the frame were combined and a logistic regression was estimated for inclusion in the frame. The propensity score function included age, years of education, gender, and turnout. The propensity scores were grouped into deciles of the estimated propensity score in the frame and post-stratified according to these deciles. The final weights were then post-stratified by gender, race, education, and age. Weights larger than 7 were trimmed and the final weights normalized to equal sample size.
+\end{guidetext}
+
+\subsubsection*{The 2014 Guide}
+2014 guide, pp.~14--16.
+\begin{guidetext}
+\guidehead{Sampling Frame and Target Sample}
+
+YouGov constructed a sampling frame of U.S. Citizens from the 2010 American Community Survey, including data on age, race, gender, education, marital status, number of children under 18, family income, employment status, citizenship, state, and metropolitan area. The frame was constructed by stratified sampling from the full 2010 ACS sample with selection within strata by weighted sampling with replacement (using the person weights on the public use file). Data on reported 2010 voter registration and turnout from the November 2010 Current Population Survey and on reported 2008 voter registration and turnout from the November 2008 Current Population Survey was matched to this frame using a weighted Euclidean distance metric. Data on religion, church attendance, born again or evangelical status, news interest, party identification and ideology was matched from the 2007 Pew U.S. Religious Landscape Survey. The target sample was selected by stratification by age, race, gender, education, and voter registration, and by simple random sampling within strata.
+
+Stratification and Matching The sample drawn for the CCES were chosen from the YouGov Panel, along with the MyPoints, Research Now, and SSI panels using a five-way cross-classification (age x gender x race x education x state). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering approximately 87,389, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distances metric.
+
+The following distance function was used for the match:
+
+\begin{Verbatim}[fontsize=\scriptsize, samepage=true]
+fmatch <- function(target, pool) {
+    3 * (abs(target$age - pool$age)/20) + #4
+    5 * (target$race3 != pool$race3) + #3
+    8 * (abs(target$educyrs - pool$educyrs)/4) + #2.5
+   25 * (I(target$educyrs == 10) != I(pool$educyrs == 10)) + #2.5
+   25 * (I(target$educyrs == 12) != I(pool$educyrs == 12)) + #2.5
+    2 * (I(target$educyrs < 14) * I(target$race3 != 1) != I(pool$educyrs < 14)
+              * I(pool$race3 != 1)) +
+    4 * (target$gender != pool$gender) +
+    (mat.employ[target$employ, pool$employ]/3) +
+    (2 * mat.ideo5[target$ideo5, pool$ideo5]) +
+    (3 * mat.pid5b[target$pid5b, pool$pid5b]) +
+    1 * (mat.bornagain[target$bornagain, pool$bornagain]) +
+    2 * (I(target$ideo5 %in% c(1,5)) != I(pool$ideo5 %in% c(1,5))) +
+   15 * (target$votereg != pool$votereg) +
+    2 * (target$votereg != pool$votereg)*(target$gender != pool$gender) +
+    (target$race3 != pool$race3)*(abs(target$age - pool$age)/20) +
+    2 * (target$race3 != pool$race3)*(abs(target$educyrs - pool$educyrs)/4) +
+    2 * (mat.ideo5[target$ideo5, pool$ideo5])*(target$gender != pool$gender)
+    3 * (target$gender != pool$gender)*(abs(target$age - pool$age)/20) +
+    2 * (target$tookpost != pool$tookpost)
+    }
+\end{Verbatim}
+
+\begin{guidelist}
+\item Gender: respondent's gender
+\item Age: respondent's age in years
+\item Race3: categorical race variable with categories white/other, black, and Hispanic/Latino
+\item Educyrs: years of education
+\item Newsint: interest in politics
+\item Employ: employment status
+\item Bornagain: evangelical or born again status
+\item Pid5b: baseline party identification (from July 2012) with categories, Democrat, Independent leaning Democrat, Independent, Independent leaning Republican, Republican, and other
+\item Ideo5: 5-point ideology
+\item Tookpost: respondent took both waves of the survey
+\end{guidelist}
+
+For unordered variables, matrices of distances were used, as indicated above.
+
+\guidehead{Weighting}
+
+For each team and the common content, the matched cases were then weighted to the sampling frame using entropy balancing. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions. The moment conditions included age, gender, education, race, voter registration, ideology, baseline party ID, born again status, political interest, plus their interactions. The resultant weights were then post-stratified by age, gender, education, race, and voter registration status, as needed. Additionally, for the common content, the weights were post-stratified across states and statewide political races. Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
+
+\subsubsection*{The 2016 Guide}
+2016 guide, pp.~14--16.
+\begin{guidetext}
+\guidehead{Sampling Frame and Target Sample}
+
+YouGov employed a combination of two frames. The first stage used a sampling frame of U.S. Citizens from the the 2012 American Community survey, including data on age, race, gender, education, marital status, number of children under 18, family income, employment status, citizenship, state, and metropolitan area. The frame was constructed by stratified sampling from the full 2012 ACS sample with selection within strata by weighted sampling with replacement (using the person weights on the public use file). Data on congressional districts was matched to this frame from Census tables. Data on voter registration status, turnout, and vote choice was matched from the 2012 Current Population survey and 2012 national and state exit polls.
+
+The second stage used a sampling frame of U.S. Citizens from the 2010 American Community Survey with a similar set of variables. Data on reported 2010 voter registration and turnout from the November 2010 Current Population Survey and on reported 2008 voter registration and turnout from the November 2008 Current Population Survey was matched to this frame using a weighted Euclidean distance metric. Data on religion, church attendance, born again or evangelical status, news interest, party identification and ideology was matched from the 2007 Pew U.S. Religious Landscape Survey. The target sample was selected by stratification by age, race, gender, education, and voter registration, and by simple random sampling within strata.
+
+\guidehead{Stratification and Matching}
+
+The sample drawn for the CCES were chosen from the YouGov Panel, along with the MyPoints, Research Now, SSI, and GMI panels using a five-way cross-classification (age x gender x race x education x state). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering approximately 87,389, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distances metric.
+
+The following distance function was used for the match:
+
+\begin{Verbatim}[fontsize=\scriptsize, samepage=true]
+fmatch <- function(target, pool) {
+    25 * (abs(target$age - pool$age)/20) + #4
+    5 * (target$race3 != pool$race3) + #3
+    8 * (abs(target$educyrs - pool$educyrs)/4) + #2.5
+   10 * (I(target$educyrs == 10) != I(pool$educyrs == 10)) + #2.5
+   10 * (I(target$educyrs == 12) != I(pool$educyrs == 12)) + #2.5
+    2 * (I(target$educyrs < 14) * I(target$race3 != 1) != I(pool$educyrs < 14) * I(pool
+    4 * (target$gender != pool$gender) +
+    (mat.employ[target$employ, pool$employ]/3) +
+    (2 * mat.ideo5[target$ideo5, pool$ideo5]) +
+    (3 * mat.pid5b[target$pid5b, pool$pid5b]) +
+    1 * (mat.bornagain[target$bornagain, pool$bornagain]) +
+    2 * (I(target$ideo5 \%in\% c(1,5)) != I(pool$ideo5 \%in\% c(1,5))) +
+   15 * (target$votereg != pool$votereg) +
+   25 * (target$tookpost != pool$tookpost)
+    }
+\end{Verbatim}
+
+[In the guide, the line that begins ``2 * (I(target\$educyrs \textless{} 14)'' runs off the edge of the page after ``I(pool''.]
+
+\begin{guidelist}
+\item Gender: respondent's gender
+\item Age: respondent's age in years
+\item Race3: categorical race variable with categories white/other, black, and Hispanic/Latino
+\item Educyrs: years of education
+\item Newsint: interest in politics
+\item Employ: employment status
+\item Bornagain: evangelical or born again status
+\item Pid5b: baseline party identification (from July 2012) with categories, Democrat, Independent leaning Democrat, Independent, Independent leaning Republican, Republican, and other
+\item Ideo5: 5-point ideology
+\item Tookpost: respondent took both waves of the survey
+\end{guidelist}
+
+For unordered variables, matrices of distances were used, as indicated above.
+
+\guidehead{Weighting}
+
+For each team and the common content, the matched cases were then weighted to the sampling frame using entropy balancing. The sample is weighted to adjust for any remaining imbalance that exists among the matched sample. Such imbalance results from the fact that the closest match for a particular individual from the target sample is not necessarily a perfect match across all demographics. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions. The moment conditions included age, gender, education, race, voter registration, ideology, baseline party ID, born again status, political interest, plus their interactions. The resultant weights were then post-stratified by age, gender, education, race, and voter registration status, as needed. Additionally, for the common content, the weights were post-stratified across states and statewide political races. Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
+
+\subsubsection*{The 2018 Guide}
+2018 guide, pp.~13--14.
+\begin{guidetext}
+\guidehead{Sampling Frame and Matching}
+
+YouGov employed a combination of two frames. The first stage used a sampling frame of U.S. Citizens from the the 2017 American Community Survey (ACS), including data on age, race, gender, education, and Hispanic origin. The frame was constructed by stratified sampling from the full 2017 ACS citizen sample with selection within strata by weighted sampling with replacement (using the person weights on the public use file). Data on voter registration status was matched from the 2018 Current Population Survey (CPS).
+
+The sample drawn for the CCES were chosen from the YouGov Panel, along with the Dynata, Critical Mix, and Prodege panels using a six-way cross-classification (age $\times$ gender $\times$ race $\times$ education $\times$ region $\times$ sample source). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering approximately 87,389, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distance metric conditioning on registration status $\times$ age $\times$ race $\times$ gender $\times$ education.
+
+\guidehead{Weighting}
+
+The sample is weighted to adjust for any remaining imbalance that exists among the matched sample. Such imbalance results from the fact that the closest match for a particular individual from the target sample is not necessarily a perfect match across all demographics. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions using the 2017 ACS.
+
+Weighting took place in two stages. First, for each team and the common content, the completed cases were weighted to the sampling frame using entropy balancing. The 2017 ACS was used as the frame for weighting the common content and the team samples. The CCES sample was weighted to match the distributions of the 2017 ACS on gender, age, race, Hispanic origin, and education level.
+
+The moment conditions included age, gender, education, race, plus their interactions. The resultant weights were then post-stratified by age, gender, education, race, ``born again'' status, voter registration status, and 2016 Presidential vote choice, as needed. Additionally, for the common content, the weights were post-stratified across states and statewide political races (for governor and senator). Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
+
+\subsubsection*{The 2020 Guide}
+2020 guide, pp.~15--16.
+\begin{guidetext}
+\guidehead{Sampling Frame and Matching}
+
+YouGov employed a combination of two frames. The first stage used a sampling frame of U.S. Citizens from the the 2019 American Community Survey (ACS), including data on age, race, gender, education, and Hispanic origin. The frame was constructed by stratified sampling from the full 2019 ACS citizen sample with selection within strata by weighted sampling with replacement (using the person weights on the public use file). Data on voter registration status was matched from the 2018 and 2020 Current Population Survey (CPS).
+
+The sample drawn for the CES were chosen from the YouGov Panel, along with the Dynata, Critical Mix, and Prodege panels using a six-way cross-classification (age $\times$ gender $\times$ race $\times$ education $\times$ region $\times$ sample source). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering 74,099, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distance metric conditioning on registration status $\times$ age $\times$ race $\times$ gender $\times$ education.
+
+\guidehead{Weighting}
+
+The sample is weighted to adjust for any remaining imbalance that exists among the matched sample. Such imbalance results from the fact that the closest match for a particular individual from the target sample is not necessarily a perfect match across all demographics. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions using the 2019 ACS.
+
+Weighting took place in two stages. First, for each team and the common content, the completed cases were weighted to the sampling frame using entropy balancing. The 2019 ACS was used as the frame for weighting the common content and the team samples. The CES sample was weighted to match the distributions of the 2019 ACS on gender, age, race, Hispanic origin, and education level.
+
+The moment conditions included age, gender, education, race, plus their interactions. The resultant weights were then post-stratified by age, gender, education, race, ``born again'' status, voter registration status, 2016 Presidential vote choice, and 2020 Presidential vote choice as needed. Additionally, for the common content, the weights were post-stratified across states and statewide political races (for governor and senator). Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
+
+\subsubsection*{The 2022 Guide}
+2022 guide, pp.~15--16.
+\begin{guidetext}
+\guidehead{Sampling Frame and Matching}
+
+YouGov employed a politically representative ``modeled frame'' of U.S. citizens. The sampling frame is based upon the 2019 American Community Survey (ACS) public use microdata file, with modeled political variables, such as voter registration and 2020 Presidential vote, using public voter file records, the 2020 Current Population Survey (CPS) Voting and Registration supplements, the 2020 National Election Pool (NEP) exit poll, and the 2020 CES surveys.
+
+The sample drawn for the CES were chosen from the YouGov Panel, along with the Dynata, Disqo, Prodege, and Generation Lab panels using a six-way cross-classification (age $\times$ gender $\times$ race $\times$ education $\times$ region $\times$ sample source). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering 80,233, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distance metric conditioning on registration status $\times$ age $\times$ race $\times$ gender $\times$ education.
+
+\guidehead{Weighting}
+
+The sample is weighted to adjust for any remaining imbalance that exists among the matched sample. Such imbalance results from the fact that the closest match for a particular individual from the target sample is not necessarily a perfect match across all demographics. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions using the politically representative citizen frame.
+
+Weighting took place in two stages. First, for each team and the common content, the completed cases were weighted to the sampling frame using entropy balancing. The politically representative citizen frame was used as the frame for weighting the common content and the team samples. The CES sample was weighted to match the distributions of the frame on gender, age, race, Hispanic origin, education level, and 2020 presidential vote choice and turnout.
+
+The moment conditions included age, gender, education, race, presidential vote, plus their interactions. The resultant weights were then adjusted by iterative proportional fitting (``raking'') on age, gender, education, race, ``born again'' status, voter registration status, 2020 Presidential vote choice, and some joint distributions of these as needed. Additionally, for the common content, the sample was raked to be representative within state, and included statewide political races (for governor and senator). Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
+
+\subsubsection*{The 2024 Guide}
+2024 guide, pp.~16--17.
+\begin{guidetext}
+\guidehead{Sampling Frame and Matching}
+
+YouGov employed a combination of two frames. The first stage used a sampling frame of U.S. Citizens from the the 2023 American Community Survey (ACS), including data on age, race, gender, education, and Hispanic origin. The frame was constructed by stratified sampling from the full 2023 ACS citizen sample with selection within strata by weighted sampling with replacement (using the person weights on the public use file). Data on voter registration status was matched from the 2020 and 2022 Current Population Survey (CPS).
+
+The sample drawn for the CES were chosen from the YouGov Panel, along with the Dynata, Critical Mix, and Prodege panels using a six-way cross-classification (age $\times$ gender $\times$ race $\times$ education $\times$ region $\times$ sample source). All respondents who completed the pre-election survey were re-invited to the post-election survey. The final set of completed pre-election interviews (numbering 78,247, after quality controls were applied) were then matched to the target frame, using a weighted Euclidean distance metric conditioning on registration status $\times$ age $\times$ race $\times$ gender $\times$ education.
+
+\guidehead{Weighting}
+
+The sample is weighted to adjust for any remaining imbalance that exists among the matched sample. Such imbalance results from the fact that the closest match for a particular individual from the target sample is not necessarily a perfect match across all demographics. The matched cases and the frame were combined and the combined cases were balanced on multiple moment conditions using the 2023 ACS.
+
+Weighting took place in two stages. First, for each team and the common content, the completed cases were weighted to the sampling frame using entropy balancing. The 2023 ACS was used as the frame for weighting the common content and the team samples. The CES sample was weighted to match the distributions of the 2023 ACS on gender, age, race, Hispanic origin, and education level.
+
+The moment conditions included age, gender, education, race, plus their interactions. The resultant weights were then post-stratified by age, gender, education, race, ``born again'' status, voter registration status, 2020 Presidential vote choice, and 2024 Presidential vote choice as needed. Additionally, for the common content, the weights were post-stratified across states and statewide political races (for governor and senator). Weights larger than 15 in the common content were trimmed and the final weights normalized to equal sample size. The team data weights were trimmed at 7.
+\end{guidetext}
 
 \clearpage
 
@@ -555,29 +931,7 @@ The 2014 guide's codebook summary of the common content weight V103 (p.~21) repo
 
 This entry describes the 2012 common content weight, not the 2014 common content weight.
 
-Every statistic in the 2014 guide matches the corresponding 2012 entry (2012 guide, p.~27); only the labels differ (e.g., ``Number of Observations'' vs.\ ``Number of Valid Observations''). This entry also cannot describe 2014 accurately. Its $N$ (54,535) is the 2012 sample size, whereas the 2014 guide states that the 2014 common content sample is 56,200 (pp.~7, 12), and its maximum (20.00044) exceeds the 2014 stated common-content trim threshold of 15 (p.~16). Table~\ref{tab:guide_v103_2012_2014} compares the two entries.
-
-\begin{table}[!htbp]
-\centering
-\footnotesize
-\begin{threeparttable}
-\caption{The V103 codebook entries in the 2012 and 2014 guides.}
-\label{tab:guide_v103_2012_2014}
-\begin{tabular}{lll}
-\toprule
-Statistic & 2012 guide, V103 (p.~27) & 2014 guide, V103 (p.~21) \\
-\midrule
-$N$ & 54,535 & 54,535 \\
-Mean & 1 & 1 \\
-SD & 1.31757 & 1.31757 \\
-Minimum & 0.00001 & 0.00001 \\
-Maximum & 20.00044 & 20.00044 \\
-Stated common content sample & 54,535 (p.~7) & 56,200 (pp.~7, 12) \\
-Stated trimming threshold & 7 (p.~17) & 15 common content; 7 team (p.~16) \\
-\bottomrule
-\end{tabular}
-\end{threeparttable}
-\end{table}
+Every statistic in the 2014 guide matches the corresponding 2012 entry (2012 guide, p.~27); only the labels differ (e.g., ``Number of Observations'' vs.\ ``Number of Valid Observations''). This entry also cannot describe 2014 accurately. Its $N$ (54,535) is the 2012 sample size, whereas the 2014 guide states that the 2014 common content sample is 56,200 (pp.~7, 12), and its maximum (20.00044) exceeds the 2014 stated common-content trim threshold of 15 (p.~16).
 
 \guideevidence{evidence03.png}{5.6in}{Evidence 3. 2014 guide, p. 21. Compare the 2012 entry in Evidence 2.}
 
@@ -677,7 +1031,7 @@ The 2022 guide says YouGov used a politically representative ``modeled frame'' b
 We describe the 2022 frame as based on the 2019 ACS but do not attempt to describe the modeling process.
 
 \paragraph*{14. When cases were selected in 2014 and 2016 (2014, 2016)}
-The 2014 and 2016 guides say that completed pre-election interviews were matched to the target sample. But the printed distance functions include a term for whether the respondent took both waves, with weight 2 in 2014 (2014 guide, p.~15) and 25 in 2016 (2016 guide, [p.~?]). A respondent's completion of the post-election wave is not known until after the election. Either selection occurred after the post-election wave, or the function is misprinted.
+The 2014 and 2016 guides say that completed pre-election interviews were matched to the target sample. But the printed distance functions include a term for whether the respondent took both waves, with weight 2 in 2014 (2014 guide, p.~15) and 25 in 2016 (2016 guide, p.~15). A respondent's completion of the post-election wave is not known until after the election. Either selection occurred after the post-election wave, or the function is misprinted.
 
 \paragraph*{15. CPS registration data in the 2018 and 2020 frames (2018, 2020)}
 The 2018 guide says voter registration on the frame was matched from ``the 2018 CPS'' (p.~13), and the 2020 guide says ``the 2018 and 2020 Current Population Survey (CPS)'' (p.~15; Evidence 12). The November CPS Voting and Registration Supplement for 2018 was released on April 23, 2019, and the one for 2020 on April 29, 2021. Both dates are after the election and after the target sample would have been drawn. Unless ``CPS'' refers to something other than the November supplement, these frames cite data that were not available when the frames were built. The descriptions may instead refer to data attached at a later stage; for example, the 2020 vote-validation weights, which were released later, also cite the 2020 CPS.
@@ -778,15 +1132,13 @@ Congressional district & \texttt{cdid115\_post} & \texttt{cdid116\_post} & \text
 \end{tabular}
 \begin{tablenotes}
 \scriptsize
-\item \textit{Note:} Variable names are as they appear in each year's released Common Content file and were verified against the variable labels in those files; question wording is in the corresponding year's Data Guide. Dashes indicate that the item was not measured, or the office was not on the ballot, that year. Vote-choice items are from the post-election wave. $^a$Age group is derived from year of birth. $^b$The 2006 file has no post-election state variable; the pre-election state is used. The 2016 guide's description of how to aggregate vote choice to the state level gives the wrong variable for US Senate; the CES confirmed that the item is \texttt{CC16\_410b}, which we use. $^c$The first variable is the Hispanic-origin item and the second is the race item; respondents who chose Hispanic on the race item are coded Hispanic, including those not asked the Hispanic-origin item (section G). $^d$The second variable is post-election voter registration; respondents who reported not being registered, and so were not asked the turnout item, are coded as not having voted (section G). The 2006 and 2008 turnout items were asked of all respondents.
+\item \textit{Note:} Variable names are as they appear in each year's released Common Content file and were verified against the variable labels in those files; question wording is in the corresponding year's Data Guide. Dashes indicate that the item was not measured, or the office was not on the ballot, that year. Vote-choice items are from the post-election wave. $^a$Age group is derived from year of birth. $^b$The 2006 file has no post-election state variable; the pre-election state is used. The 2016 guide's description of how to aggregate vote choice to the state level gives the wrong variable for US Senate; the CES confirmed that the item is \texttt{CC16\_410b}, which we use. $^c$The first variable is the Hispanic-origin item and the second is the race item; respondents who chose Hispanic on the race item are coded Hispanic, including those not asked the Hispanic-origin item. $^d$The second variable is post-election voter registration; respondents who reported not being registered, and so were not asked the turnout item, are coded as not having voted. The 2006 and 2008 turnout items were asked of all respondents.
 \end{tablenotes}
 \end{threeparttable}
 \end{table}
 
 \subsubsection*{Processing of CES Responses}
 Respondents who reported being non-citizens were excluded in every year (302 in 2006, 339 in 2008, 543 in 2010, 692 in 2012, 1,003 in 2014, 1,368 in 2016, 1,134 in 2018, 1,010 in 2020, 624 in 2022, and 786 in 2024), so CES estimates, like the CPS benchmarks, refer to citizens; respondents who skipped the item were retained.
-
-Responses of ``don't know,'' ``not sure,'' ``did not vote in this race,'' and ``I did not vote,'' along with skipped, not-asked, and no-race responses, were set to missing and dropped item by item; ``other'' responses were retained in the denominator. Two exceptions apply: respondents who chose Hispanic on the race item, and so were not asked the Hispanic-origin item, are coded Hispanic, and respondents who reported in the post-election wave that they were not registered, and so were not asked the turnout item, are coded as not having voted, because the turnout benchmark counts all adult citizens. No filter on reported turnout was applied to vote-choice items.
 
 The CES asks a race item (``What racial or ethnic group best describes you?'', with ``Hispanic or Latino'' as one option) and a separate Hispanic-origin item (``Are you of Spanish, Latino, or Hispanic origin or descent?''). The CPS asks every respondent about Hispanic origin. In 2010--2020 the CES asked the Hispanic-origin item only of respondents who had not chosen Hispanic on the race item (2010 guide, p.~25, \texttt{V290}: ``Only asked of respondents who did not mark Hispanic or Latino for \texttt{V211}''; 2012 guide, p.~29: ``Question asked if race $\neq$ 3''). The released files treat the respondents who were not asked differently by year: in 2018 they are coded ``No,'' in 2022 about half are missing, and in 2024 all are coded ``Yes.'' The 2024 guide's vote-by-group table likewise counts as Hispanic anyone identified ``either on the race question or on the follow-up question'' (p.~26). We count every respondent who chose Hispanic on the race item as Hispanic in each year from 2010 to 2024; this sets 3,638 to 4,858 respondents a year in 2010--2020 and 2,616 in 2022 to Hispanic, and none in 2024. Hispanic origin is not evaluated in 2006 or 2008, which have no separate item. Similarly, from 2010 on, respondents who said in the post-election wave that they were not registered skipped the turnout item. The turnout benchmark's denominator, the voting-eligible population with ineligible felons added back, counts adult citizens whether or not they are registered, so these respondents (1,403 to 3,872 a year; 1,971 in 2024) are counted as not having voted. The 2006 and 2008 files asked the turnout item of everyone. Respondents who answered ``don't know'' to the registration item are left missing on turnout.
 
@@ -795,14 +1147,14 @@ From 2012, the pre-election questionnaire asked respondents who had already vote
 State-level estimates from 2008 onward use the state recorded in the post-election wave, so respondents who completed only the pre-election wave are excluded from all state-level estimates; the 2006 estimates use the pre-election state variable (\texttt{v1002}). US House estimates exclude respondents without a post-election congressional district; in 2020, a further 774 North Carolina respondents flagged by the CES as assigned to the wrong congressional district were excluded from House estimates. In 2014, the post-election questionnaire listed both candidates in Florida's 23rd district as Republicans, including the winner, Democrat Debbie Wasserman Schultz. It is one of the excluded contests in table~\ref{tab:ces_list_errors} (section C): that district's 90 respondents are excluded from 2014 House estimates, and its votes from the Florida returns used for party-level comparisons. The 2014 guide does not mention this error. In 2018, respondents in eight states (Texas, Pennsylvania, Indiana, South Carolina, Alabama, Kentucky, Oklahoma, and Utah) who reported voting a straight party ticket (\texttt{CC18\_408} $= 2$; $n = 4{,}021$) were not asked about individual statewide and US House contests. Following the procedure described in the 2018 guide, we assigned each of these respondents the candidate of their ticket's party for US Senate, governor, US House, attorney general, and secretary of state; respondents whose ticket party fielded no candidate, who reported a minor-party ticket, or whose ticket party was not recorded were left missing. Their state legislative vote choices were taken directly from \texttt{CC18\_413c} and \texttt{CC18\_413d}. Also in 2018, the post-election questionnaire displayed Kansas's attorney general and secretary of state candidates to Kentucky respondents, where neither office was on the ballot, and displayed no candidates to Kansas respondents, none of whom has a recorded response to either item. The 2018 guide does not mention this error. Kentucky has no benchmark for these offices and Kansas has no responses, so both states are absent from the 2018 estimates for these offices. In 2006, 1,394 respondents who completed the post-election questionnaire have no value on the turnout item, \texttt{v4004}, and are excluded from the 2006 turnout estimates. The CES told us that an alternatively worded turnout item (\texttt{v4004b}) was asked in the UC Davis team module and is released only with that module's data, and that no released file contains the variable identifying which module each respondent completed (\texttt{ccesmodule}, described in the 2006 guide). We therefore cannot determine whether the respondents missing \texttt{v4004} are those who received the alternative wording.
 
 \subsubsection*{CPS Benchmarks}
-Benchmarks come from the CPS basic monthly files, with all 12 months pooled within each year (the March file used is the basic monthly March sample, not the Annual Social and Economic Supplement), obtained through the IPUMS API (IPUMS CPS version 13.0 for 2006--2022 and version 14.0 for 2024). Sex, education, age, Hispanic origin, veteran status, employment status, and family income are from the basic monthly items; union membership is from the earnings (outgoing rotation) items; residence duration and voting method are from the November Voting and Registration Supplement. Questionnaires are documented at the links above.
+Benchmarks come from the CPS basic monthly files, with all 12 months pooled within each year (the March file used is the basic monthly March sample, not the Annual Social and Economic Supplement), obtained through the IPUMS API (IPUMS CPS version 13.0 for 2006--2022 and version 14.0 for 2024). Sex, education, age, Hispanic origin, veteran status, employment status, and family income are from the basic monthly items; union membership is from the earnings (outgoing rotation) items; residence duration and voting method are from the November Voting and Registration Supplement.
 
-The CPS is a monthly probability sample of US households conducted by the US Census Bureau since 1940. Sampled households have been interviewed once a month for four months, then given eight months off, and again once a month for four additional months. Initial interviews were conducted in person, and subsequent interviews were conducted in person or by telephone. Interviewers attempted to collect data from all household members and accepted proxy reports from one household member about another household member when necessary. Data from \FirstYear{} through \LastYear{} were used. Benchmarks are restricted to respondents ages 18 and older who are US citizens (IPUMS \texttt{CITIZEN} codes 1--4).
+Sampled households have been interviewed once a month for four months, then given eight months off, and again once a month for four additional months. Benchmarks are restricted to US citizens ages 18 and older (IPUMS \texttt{CITIZEN} codes 1--4).
 
-Annual sample sizes and household response rates are in table~\ref{tab:cps_sample_description}; sample sizes count person-month records of respondents aged 18 and over, not unique persons. Benchmarks use the CPS weights (\texttt{WTFINL} for basic monthly items, \texttt{EARNWT} for union membership, and \texttt{VOSUPPWT} for Voting and Registration Supplement items), which account for sampling design, nonresponse, and undercoverage using population controls derived from the decennial census and updated annually.
+Benchmarks use the CPS weights \texttt{WTFINL} for basic monthly items, \texttt{EARNWT} for union membership, and \texttt{VOSUPPWT} for Voting and Registration Supplement items.
 
 \subsubsection*{Election Returns and Turnout}
-Turnout is total ballots counted divided by the voting-eligible population (VEP) with ineligible felons added back, from McDonald's 1980--2022 General Election Turnout Rates, version 1.2 \parencite{mcdonald_voter_nodate}. For 2024, the denominator and default numerator are from McDonald's Turnout Rates in the 2024 General Election, version 0.4, released March 2, 2026 \parencite{mcdonald_turnout_2024}, with ineligible felons added back in the same way. This denominator is McDonald's estimate of the citizen voting-age population: it excludes noncitizens but, unlike the standard VEP, retains people disenfranchised by a felony conviction, matching the CES population of adult citizens. In 28 state-years in 2006--2022 for which total ballots are not reported, the numerator is votes cast for the highest office on the ballot: Alabama 2006 and 2012; Connecticut 2008; Delaware 2012; Maine 2006; Mississippi 2006--2016; Missouri 2012; New Mexico 2014; Oklahoma 2006, 2012, and 2016; Pennsylvania 2006, 2012, and 2016; Rhode Island 2012; Texas 2006, 2008, 2012, and 2014; Virginia 2016; West Virginia 2012 and 2016; and Wisconsin 2016. In 2024, the numerator is the state's official count where the state publishes one: total ballots cast in Alabama (2,272,911), total votes cast in Tennessee (3,090,161), and total voters who voted in Oklahoma (1,573,274), which counts voters rather than ballots. For the other states, it is McDonald's version 0.4 estimate of total ballots counted. National turnout is summed ballots divided by the summed denominator across the 50 states and the District of Columbia. State-level turnout benchmarks cover the 50 states and the District of Columbia. Vote shares are each candidate's share of the votes cast for candidates in the contest, including every published write-in vote, certified or not. Blank, under-, over-, and void votes are excluded. Section C describes the coverage of write-in votes and how the returns were checked. Each contest is compared on the candidate who received the most votes, using first-choice counts in ranked-choice contests (for example, Maine's 2nd district in 2018, 2022, and 2024 and Alaska's 2022 and 2024 contests), except in eight contests, listed in Supplementary Material section C, where the second-place major-party nominee is used instead.
+Appendix~A defines the turnout benchmark and gives its sources. The 2024 denominator and default numerator are from the version released on March 2, 2026. The denominator is McDonald's estimate of the citizen voting-age population. In 28 state-years in 2006--2022 for which total ballots are not reported, the numerator is votes cast for the highest office on the ballot: Alabama 2006 and 2012; Connecticut 2008; Delaware 2012; Maine 2006; Mississippi 2006--2016; Missouri 2012; New Mexico 2014; Oklahoma 2006, 2012, and 2016; Pennsylvania 2006, 2012, and 2016; Rhode Island 2012; Texas 2006, 2008, 2012, and 2014; Virginia 2016; West Virginia 2012 and 2016; and Wisconsin 2016. In 2024, the numerator is the state's official count where the state publishes one: total ballots cast in Alabama (2,272,911), total votes cast in Tennessee (3,090,161), and total voters who voted in Oklahoma (1,573,274), which counts voters rather than ballots. For the other states, it is McDonald's version 0.4 estimate of total ballots counted. National turnout is summed ballots divided by the summed denominator across the 50 states and the District of Columbia. State-level turnout benchmarks cover the 50 states and the District of Columbia. Blank, under-, over-, and void votes are excluded from vote shares. Section~C describes the coverage of write-in votes, how the returns were checked, and the benchmark candidate used in ranked-choice contests and in the eight contests compared on a major-party nominee.
 
 \input{output/supplementary/data_sources}
 
