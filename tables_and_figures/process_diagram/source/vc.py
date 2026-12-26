@@ -140,8 +140,9 @@ def build():
     for i in range(6):
         for j in range(4):
             o.append(sampled(tx0 + 7 + i * TSP, frame_mid + (j - 1.5) * TSP, 6))
-    o.append(step_pill(tx0, ty - 36, 2))
-    o.append(text(tx0, ty, "Target sample", "tsb"))
+    t2y = frame_mid - 1.5 * TSP - 6 - 18      # name sits as close to the dots as Step 1's does to its stack
+    o.append(step_pill(tx0, t2y - 36, 2))
+    o.append(text(tx0, t2y, "Target sample", "tsb"))
     # legends, stacked under the box they describe
     for x, y, rows in [
             (ax, acs_b + 30, [(["dot"], "ACS respondents"), (["dot-pick"], "Records sampled into frame")]),
