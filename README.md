@@ -54,7 +54,7 @@ After cloning the repo (instructions below), you will see a top-level directory 
 
 The pipeline has three stages, and the paper is built from their output:
 
-1. **`code/analysisHQ.Rmd`** (R Markdown) does the recoding and analysis. It can be run straight through, and it writes five summary tables to `tables_and_figures/input_tables/`: `metrics_base.xlsx`, `most_specific.xlsx`, `national_errors.xlsx`, `national_sample_size.xlsx`, and `vars_used_by_anesrake.xlsx`.
+1. **`code/analysisHQ.Rmd`** (R Markdown) does the recoding and analysis. It can be run straight through, and it writes four summary tables to `tables_and_figures/input_tables/`: `metrics_base.xlsx`, `most_specific.xlsx`, `national_errors.xlsx`, and `vars_used_by_anesrake.xlsx`.
 2. **`tables_and_figures/figuresHQ.ipynb`** (Python, Jupyter) reads `input_tables/` and builds every table, figure, and in-text number the paper uses. Its cells follow the paper's order, and its headings use the paper's table and figure numbers. Output goes to `tables_and_figures/output/`:
    - `output/main/`: tables and figures loaded by `manuscript.tex`.
    - `output/supplementary/`: tables and figures loaded by `supplementary_material.tex`.

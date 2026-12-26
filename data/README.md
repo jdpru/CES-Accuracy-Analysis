@@ -79,9 +79,9 @@ Auxiliary inputs used for recoding, filtering, or special cases.
 | `NC_responents_incorrect_CD.csv` | North Carolina respondents with incorrect CD (exclusion/flagging) |
 | `2008 CCES Election File (House and Senate).csv` | 2008 CES election file used in the pipeline |
 | `cross_nominee_party.xlsx` | Party assigned to each D+R cross-nominee in kept chamber-years (read by `make_bp_prop_table`) |
-| `ces_weighting_stage_variables.csv` | Stage at which each variable entered the CES sample design and weights, by year (Table 4; read by `analysisHQ.Rmd` and `figuresHQ.ipynb`) |
+| `ces_weighting_stage_variables.csv` | Stage at which each variable entered the CES sample design and weights, by year (Table 3; read by `analysisHQ.Rmd` and `figuresHQ.ipynb`) |
 | `bls_cps_response_rates.xlsx` | BLS CPS household response rates, series LNU09300000 (Table S.2; read by `figuresHQ.ipynb`) |
-| `CES_Reported_Errors.xlsx` | RMSEs reported in the CES guides (Table 13; read by `figuresHQ.ipynb`) |
+| `CES_Reported_Errors.xlsx` | RMSEs reported in the CES guides (Table 12; read by `figuresHQ.ipynb`) |
 | `writein_full_pass/` | Audit record of the state legislative write-in votes added on Dec 6, 2026: every official write-in line used, with its source, the netting against write-ins already in the returns, the special-election review, and the scripts that changed the returns. Not read by the pipeline. See its README. |
 
 Other files in `misc./` may be for reference or side analyses and are not necessarily read by the pipeline.

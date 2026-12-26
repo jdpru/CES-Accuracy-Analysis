@@ -42,7 +42,6 @@ Helper scripts are sourced at the start of **analysisHQ.Rmd**. Paths are relativ
 - `metrics_base.xlsx`
 - `most_specific.xlsx`
 - `national_errors.xlsx`
-- `national_sample_size.xlsx`
 - `vars_used_by_anesrake.xlsx`
 
 The repo includes these files from the final run. They are the inputs for **figuresHQ.ipynb** in `../tables_and_figures/`, which builds every table, figure, and in-text number the paper uses and writes them to `../tables_and_figures/output/` (`main/`, `supplementary/`, and `prose_numbers.tex`). See the [main README](../README.md#overview) for what each part is and how the paper is built.
