@@ -250,14 +250,14 @@ This section collects supplementary tables and figures that support the main tex
 % Table~\ref{tab:us_house_rmse_grid}. Do not add bare \label commands here:
 % after an unnumbered heading they pick up the last section number, which is
 % how the body text came to read "Appendix 4".
-\input{output/supplementary/national_anesrake_variables_accuracy}   % Table S.1: tab:national_anesrake_variables_accuracy
-\input{output/supplementary/cps_sample_description}                 % Table S.2: tab:cps_sample_description
-\input{output/supplementary/rmse_demographic_candidate_choice_weighting_comparison_vertical} % Table S.3
+\input{output/supplementary/TableS1_national_anesrake_variables_accuracy}   % Table S.1: tab:national_anesrake_variables_accuracy
+\input{output/supplementary/TableS2_cps_sample_description}                 % Table S.2: tab:cps_sample_description
+\input{output/supplementary/TableS3_rmse_demographic_candidate_choice_weighting_comparison_vertical} % Table S.3
 
 % ---- Figure S.1 -------------------------------------------------------------
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=\linewidth, height=0.66\textheight, keepaspectratio]{output/supplementary/rmse_demographic_candidate_choice_weighting_comparison_vertical.pdf}
+    \includegraphics[width=\linewidth, height=0.66\textheight, keepaspectratio]{output/supplementary/FigureS1_rmse_demographic_candidate_choice_weighting_comparison_vertical.pdf}
     \caption[Weighting and RMSE by variable type]{Weighting and RMSE by variable type. Bars compare matching-only and weighted RMSE. $\Delta$ is weighted minus matching-only RMSE, so negative values indicate improvement. Panels A and B contain primary demographics (Age Group, Education, and Sex) and secondary demographics (Union Membership and Veteran Status), respectively; Employment Status and Family Income are omitted because they were used in matching in some years. Panels C and D contain Governor and US Senate, which were secondary in 2008--2012 and primary in 2014--\LastYear; blank years indicate the other classification.}
     \par\smallskip
     \noindent\begin{minipage}{\linewidth}\footnotesize\textit{Alt text:} Four panels of paired bars comparing mean error before and after weighting by year, \MatchFirstYear{} to \LastYear{}, for primary demographics, secondary demographics, and Governor and United States Senate in the years they were primary and secondary.\end{minipage}
@@ -268,10 +268,10 @@ This section collects supplementary tables and figures that support the main tex
 
 \begin{figure}[!htbp]
     \centering
-    \includegraphics[width=\linewidth]{output/supplementary/ces_error_sample_size_distribution_variable_width_frequency.pdf}
+    \includegraphics[width=\linewidth]{output/supplementary/FigureS2_ces_error_sample_size_distribution_variable_width_frequency.pdf}
     \caption[Distribution of sample sizes underlying CES error estimates]{Distribution of sample sizes underlying CES error estimates. Sample size is the number of CES respondents contributing to the survey estimate whose error is measured against an external benchmark. For statewide estimates, this is the relevant state--year respondent count; for US House, which is a district-specific estimate, it is the relevant district--year respondent count. Each bar covers one sample-size range and is drawn at equal width, although the ranges differ in size: bar heights report the number of estimate-level observations in each range, and labels report the count and the percentage of all included estimates. The figure includes all \NObsTotal{} unweighted CES estimates.}
     \par\smallskip
-    \noindent\begin{minipage}{\linewidth}\footnotesize\textit{Alt text:} Bar chart of error estimates by sample size, with one equal-width bar for each of 13 sample-size ranges, from 1 to 50 respondents up to 5,001 to 6,000. Each bar is labeled with its count and percentage of all estimates. About two-thirds rest on 500 or fewer respondents, and the 51 to 100 range holds \FigBTwoShareFiftyToHundred{} percent.\end{minipage}
+    \noindent\begin{minipage}{\linewidth}\footnotesize\textit{Alt text:} Bar chart of error estimates by sample size, with one equal-width bar for each of 13 sample-size ranges, from 1 to 50 respondents up to 5,001 to 6,000. Each bar is labeled with its count and percentage of all estimates. About two-thirds rest on 500 or fewer respondents, and the 51 to 100 range holds \FigSTwoShareFiftyToHundred{} percent.\end{minipage}
     \label{fig:app_sample_size_distribution}   % Figure S.2
 \end{figure}
 
@@ -346,7 +346,7 @@ We compared the candidate list in every CES vote-choice item for the US House, U
 
 For 2008--2024 (the 2006 items used different response options), we compared the share of respondents who gave an ``escape'' response (``other,'' ``I did not vote in this race,'' or ``not sure''), as a share of those responses plus respondents who chose a listed candidate. In contests in which the Democratic and Republican candidates each received at least 5 percent of the vote, escape responses were 15.3 percent in the 15 retained list-error contests (2,791 respondents), 29.9 percent in the 3 excluded ones (639 respondents), and 3.9 percent in the 2,507 contests with matching lists (470,196 respondents). In contests in which only one major party received at least 5 percent, they were 11.1 percent in 12 retained list-error contests (1,291 respondents), 52.7 percent in 2 excluded ones (184 respondents), and 16.9 percent in 333 contests with matching lists (46,306 respondents). In a quasi-binomial regression of the escape rate on list status, whether both major parties received at least 5 percent, year, and office, weighted by respondents, the odds ratio relative to contests with matching lists was 2.04 (95 percent confidence interval 1.59--2.61) for retained list-error contests and 10.91 (7.27--16.37) for excluded contests.
 
-\input{output/supplementary/ces_list_errors}                       % Table S.4: tab:ces_list_errors
+\input{output/supplementary/TableS4_ces_list_errors}                       % Table S.4: tab:ces_list_errors
 
 A related case is not counted among the \NListErrors{}. In 35 contests (33 for the US House and two for attorney general), a minor-party or independent candidate who finished second, with 8.6 to 37.3 percent of the vote, was not listed in the CES item; in 33 of them, only one major party had a nominee. In every one, the winner was listed. We retain these contests; they too are among those removed in the sensitivity analysis (section H). Escape responses were 26.8 percent in these contests, compared with 16.9 percent in contests with matching lists in which only one major party received at least 5 percent (odds ratio 2.00, 95 percent confidence interval 1.61--2.48).
 
@@ -374,7 +374,7 @@ Many returns were checked against official sources and corrected where they diff
 
 Table~\ref{tab:us_house_rmse_grid} supplements the main-text section ``Error as a Function of Contest Competitiveness'' by using US House races. House estimates are made by congressional district, and districts vary in how many CES respondents they contain, so these races let us examine sample size and competitiveness together. Columns give ranges of the winner's share of the vote. Rows give a minimum number of respondents per district, and each row keeps only district-years at or above that threshold. The upper panel reports RMSE in percentage points for the district-years in each cell, and the lower panel reports the number of district-years in each cell, both pooled over \FirstYear--\LastYear{} and estimated with matching plus the CES weights.
 
-\input{output/supplementary/us_house_rmse_grid}                     % Table S.5: tab:us_house_rmse_grid
+\input{output/supplementary/TableS5_us_house_rmse_grid}                     % Table S.5: tab:us_house_rmse_grid
 
 % Keep table S.5 inside section D.
 \clearpage
@@ -1164,7 +1164,7 @@ Benchmarks use the CPS weights \texttt{WTFINL} for basic monthly items, \texttt{
 \subsubsection*{Election Returns and Turnout}
 Appendix~A defines the turnout benchmark and gives its sources. The 2024 denominator and default numerator are from the version released on March 2, 2026. The denominator is McDonald's estimate of the citizen voting-age population. In 28 state-years in 2006--2022 for which total ballots are not reported, the numerator is votes cast for the highest office on the ballot: Alabama 2006 and 2012; Connecticut 2008; Delaware 2012; Maine 2006; Mississippi 2006--2016; Missouri 2012; New Mexico 2014; Oklahoma 2006, 2012, and 2016; Pennsylvania 2006, 2012, and 2016; Rhode Island 2012; Texas 2006, 2008, 2012, and 2014; Virginia 2016; West Virginia 2012 and 2016; and Wisconsin 2016. In 2024, the numerator is the state's official count where the state publishes one: total ballots cast in Alabama (2,272,911), total votes cast in Tennessee (3,090,161), and total voters who voted in Oklahoma (1,573,274), which counts voters rather than ballots. For the other states, it is McDonald's version 0.4 estimate of total ballots counted. National turnout is summed ballots divided by the summed denominator across the 50 states and the District of Columbia, which are also the units for the state-level benchmarks. Blank, under-, over-, and void votes are excluded from vote shares. Section~C describes the coverage of write-in votes, how the returns were checked, and the benchmark candidate used in ranked-choice contests and in the eight contests compared on a major-party nominee.
 
-\input{output/supplementary/data_sources}
+\input{output/supplementary/TableS10_data_sources}
 
 % ==========================================================================
 %  SECTION H: SENSITIVITY TO CONTESTED BENCHMARK COMPARISONS
@@ -1187,7 +1187,7 @@ Two further analyses change which variables enter the analysis, not only which c
 
 Five of section C's judgment calls could not be tested. The manual assignment of party to candidates in states whose returns omit party labels is not recorded in the returns, so the affected candidates cannot be identified. The distance-based name matches were not tested separately because all were verified manually. The Louisiana open-ballot contests are not flagged. Candidates nominated by both major parties, or labeled as independents of a major party in Washington, who fell below the threshold and are counted as a party are not flagged either. Finally, the uneven coverage of write-in votes cannot be removed by dropping contests.
 
-\input{output/supplementary/sensitivity_exclusions}
+\input{output/supplementary/TableS11_sensitivity_exclusions}
 
 % ==========================================================================
 %  SECTION I: SAMPLE-SIZE ANALYSIS
@@ -1206,6 +1206,6 @@ Effective sample size is $p(1-p)/\mathrm{MSE}$ for a single estimate, where MSE 
 
 Table~\ref{tab:state_national_rmse_by_variable} gives the state, national subsample, and full national RMSEs summarized in table~\ref{tab:state_national_rmse} for each variable.
 
-\input{output/supplementary/state_national_rmse_by_variable}
+\input{output/supplementary/TableS12_state_national_rmse_by_variable}
 
 \end{document}

@@ -20,7 +20,7 @@ Use the same Python environment as `figuresHQ.ipynb`. `run_variants.py` works in
 | `nonmajor_not_offered.csv` | Input to `build_flags.py`: contests where the CES did not list a minor-party or independent candidate who finished second. |
 | `run_variants.py` | Reruns `figuresHQ.ipynb` once per variant, with the flagged contests dropped right after the data are loaded. The variants are listed in `VARIANTS` at the top of the script. Each variant's outputs go to `results/<variant>/`. |
 | `compare.py` | Collects the prose numbers and changed tables across variants into `results/`. |
-| `make_paper_outputs.py` | Writes Table S.11 (`tables_and_figures/output/supplementary/sensitivity_exclusions.tex`) and the `\Sens*` macros (`tables_and_figures/output/sensitivity_numbers.tex`). It stops with an error if a rerun no longer supports the wording of section H. |
+| `make_paper_outputs.py` | Writes Table S.11 (`tables_and_figures/output/supplementary/TableS11_sensitivity_exclusions.tex`) and the `\Sens*` macros (`tables_and_figures/output/sensitivity_numbers.tex`). It stops with an error if a rerun no longer supports the wording of section H. |
 
 `results/` is generated and not tracked.
 

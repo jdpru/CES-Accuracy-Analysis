@@ -1,6 +1,6 @@
 """Write the paper-facing sensitivity outputs (Supplementary Material section H).
 
-  tables_and_figures/output/supplementary/sensitivity_exclusions.tex   Table S.11
+  tables_and_figures/output/supplementary/TableS11_sensitivity_exclusions.tex   Table S.11
   tables_and_figures/output/sensitivity_numbers.tex                    \\Sens* macros
 
 Both are built from results/<variant>/ written by run_variants.py, so run
@@ -42,7 +42,7 @@ def macros(v):
 def office_rmse(v):
     """Pooled RMSE in the <=100% column of the Table 12 output."""
     out = {}
-    for line in open(RES / v / "main" / "office_rmse_progressive_race_exclusion.tex"):
+    for line in open(RES / v / "main" / "Table12_office_rmse_progressive_race_exclusion.tex"):
         if "&" in line and "\\\\" in line:
             cells = [re.sub(r"\\makebox\[[^\]]*\]\[\w\]\{([^}]*)\}", r"\1", c) for c in line.split("&")]
             vals = re.findall(r"(\d+\.\d)", cells[-1])
@@ -212,6 +212,6 @@ t += [r"\bottomrule", r"\end{tabular}", r"\begin{tablenotes}", r"\footnotesize",
       r"variables are averaged across variables and years, relative to matching alone.",
       r"\end{tablenotes}", r"\end{threeparttable}%", r"}", r"\end{table}"]
 t = align_decimals(t)
-(OUT / "supplementary" / "sensitivity_exclusions.tex").write_text("\n".join(t) + "\n")
+(OUT / "supplementary" / "TableS11_sensitivity_exclusions.tex").write_text("\n".join(t) + "\n")
 print((OUT / "sensitivity_numbers.tex").read_text())
 print("\n".join(t))
