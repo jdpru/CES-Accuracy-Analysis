@@ -142,7 +142,6 @@ def build():
             o.append(sampled(tx0 + 7 + i * TSP, frame_mid + (j - 1.5) * TSP, 6))
     o.append(step_pill(tx0, ty - 36, 2))
     o.append(text(tx0, ty, "Target sample", "tsb"))
-    o.append(text(tx0, ty + 24, "Drawn by stratum", "tn"))
     # legends, stacked under the box they describe
     for x, y, rows in [
             (ax, acs_b + 30, [(["dot"], "ACS respondents"), (["dot-pick"], "Records sampled into frame")]),
