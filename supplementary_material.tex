@@ -904,6 +904,7 @@ Item & Problem & Years affected \\
 17 & How the post-election weights were computed is not described. & 2016--2024 \\
 18 & The 2024 sampling-and-weighting text repeats the 2020 text sentence by sentence with updated numbers, and does not describe the politically representative frame it later cites. & 2024 \\
 19 & The 2008 guide and \textcite{rivers_inference_2009} name different ACS files for the sampling frame. & 2008 \\
+20 & A sample that includes self-reported non-citizens is weighted to a frame that contains only citizens. & 2008--2024 \\
 \bottomrule
 \end{tabular}
 \end{threeparttable}
@@ -1060,6 +1061,13 @@ We classify 2024 by the 2024 text (table~\ref{tab:ces_stages}), so presidential 
 The 2008 guide says YouGov/Polimetrix ``constructed a sampling frame of U.S. Citizens from the 2006 American Community Survey'' (pp.~11--13). \textcite[629]{rivers_inference_2009}, written by YouGov/Polimetrix authors about the 2008 survey, say the target population was drawn as ``a stratified random sample from the 2005--2007 American Community Survey (ACS) public use microfile.'' Neither source explains the difference, so it is unclear which ACS file the 2008 frame was drawn from.
 
 We report the 2006 ACS in section E (table~\ref{tab:frame_sources_by_year}), as the guide states.
+
+\paragraph*{20. A sample that includes non-citizens is weighted to a frame of citizens only (2008--2024)}
+The CES weights a sample that includes non-citizens to a frame that contains only citizens. The guides describe ``a sampling frame of U.S. Citizens'' built from the ACS (e.g., 2020 guide, p.~15), from which the target sample was drawn and to which the matched sample was weighted. Yet every released file from 2008 to 2024 includes self-reported non-citizens, from 339 (2008) to 1,368 (2016) a year, who make up 1.3 percent (2014) to 3.7 percent (2016 and 2024) of the weighted pre-election sample. The questionnaire asked about citizenship, but no guide lists it as a condition of invitation or inclusion, or as a matching or weighting variable.
+
+The guides describe the population differently elsewhere. They state that for general population studies ``the target population is all adults'' (e.g., 2010 guide, p.~11; 2024 guide, p.~14), and the 2018--2024 guides list ``Adults'' as the target population of \texttt{commonweight} and \texttt{commonpostweight} (2018 guide, p.~14; 2020 guide, p.~16; 2022 guide, p.~16; 2024 guide, p.~17). It is therefore unclear why a sample intended to represent all adults is weighted to a frame of only adult citizens.
+
+We exclude self-reported non-citizens (counts in section~G) and use the released weights for the remaining respondents without recomputing them.
 
 % ==========================================================================
 %  SECTION G: CES VARIABLES, RESPONSE PROCESSING, AND BENCHMARK SOURCES
