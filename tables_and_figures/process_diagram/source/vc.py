@@ -39,12 +39,6 @@ def step_pill(x, cy, n, anchor="start"):
             + text(x0 + PILL_W / 2, cy + 6.8, f"Step {n}", "t-badge", "middle"))
 
 
-def ribbon_seg(x0, x1, y, label):
-    return "\n".join([line(x0 + 2, y, x1 - 8, y, "rule"),
-                      line(x0 + 2, y - 7, x0 + 2, y + 7, "rule-ink"),
-                      text(x0 + 12, y - 12, label, "tl")])
-
-
 def flow(b1, b2):
     """Soft band joining two column bounding boxes."""
     x1, y1a, y1b = b1[2] + 14, b1[1], b1[3]

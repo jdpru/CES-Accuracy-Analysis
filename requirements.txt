@@ -6,7 +6,6 @@ numpy==2.3.3
 scipy==1.15.1
 statsmodels==0.14.5
 matplotlib==3.10.8
-seaborn==0.13.2
 openpyxl==3.1.5
 
 # To run the notebook from a Jupyter front end or with nbconvert

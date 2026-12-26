@@ -1567,16 +1567,3 @@ weighted_prop_zero <- function(x, w, levels) {
   props <- w_sums / sum(w_sums)
   setNames(props, levels)
 }
-
-#' Check if state/year/variable combination should be skipped for demovote
-#' @keywords internal
-should_skip_demovote <- function(state, year, var_name) {
-  
-  # DC has only 1 respondent for voting method in 2006
-  if (state == "DISTRICT OF COLUMBIA" && year == 2006 && var_name == "VOTEHOW_rc") {
-    return(TRUE)
-  }
-  
-  return(FALSE)
-}
-

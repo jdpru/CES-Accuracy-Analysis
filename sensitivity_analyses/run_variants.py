@@ -12,7 +12,7 @@ validity schemes, so every table is recomputed on the same reduced set of races.
 
 Usage:  python3 sensitivity_analyses/run_variants.py [variant ...]   (default: all)
 """
-import json, os, shutil, sys, traceback, multiprocessing as mp
+import json, os, shutil, sys, multiprocessing as mp
 from pathlib import Path
 import pandas as pd
 

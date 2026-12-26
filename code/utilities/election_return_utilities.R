@@ -95,22 +95,6 @@ calculate_cand_num_proportions <- function(df) {
   return(combined_df)
 }
 
-calculate_party_proportions <- function(df) {
-  df %>%
-    group_by(year, state, office, district, party_detailed, party_simplified) %>%
-    summarise(
-      candidatevotes = sum(candidatevotes),
-      totalvotes = max(totalvotes),
-      .groups = "drop"
-    ) %>%
-    mutate(
-      proportion = candidatevotes / totalvotes
-    ) %>%
-    arrange(year, state, office, district, desc(proportion))
-}
-
-
-
 ## Recalculate totalvotes
 recalculate_total_votes <- function(data, level) {
   

@@ -156,25 +156,6 @@ fips_to_upper_state_name <- function(fips_codes) {
   toupper(state_names)
 }
 
-# Extract state from full fips code
-extract_state_from_fips <- function(fips_code) {
-  as.numeric(substr(fips_code, 1, 2))
-}
-
-
-process_cd <- function(cd_column) {
-  column_class <- class(cd_column)
-  if (any(grepl("numeric", column_class)) || any(grepl("double", column_class))) {
-    cd_column[cd_column == -1] <- NA
-    return(as.character(cd_column))
-  } else if (column_class == "character") {
-    cd_column[cd_column == ""] <- NA
-    return(cd_column)
-  } else {
-    return(cd_column)
-  }
-}
-
 add_location_vars <- function(ces_rc_datasets, pre_post_location_vars) {
   state_abbreviations <- c(state.abb, "DC")
   # Create a vector of state names including "District of Columbia"

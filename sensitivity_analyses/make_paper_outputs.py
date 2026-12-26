@@ -13,7 +13,6 @@ import re
 import os
 import sys
 from pathlib import Path
-import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
