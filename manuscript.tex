@@ -337,14 +337,18 @@ However, these past evaluations did not separate accuracy of the matched sample 
 % In the early 2000s, prior to its acquisition of Polimetrix, YouGov built its reputation by conducting election polls in the United Kingdom. Twyman (2008) compares the average error of YouGov to other established agencies in predicting the number of seats allocated to each major party across various parliamentary elections. In the 2004 European Parliament election and the 2005 British general election, YouGov performs equivalently to other companies, or marginally better by just about half a percentage point in average error. However, in the 2007 Scottish Parliament election, YouGov's results were slightly less accurate than two other polling agencies by 0.8 and 1.5 percentage points, respectively. Until YouGov, opt-in web surveys were viewed with much skepticism by pollsters and academics. Robert Worcester even called open-access internet surveys "voodoo" polls in \textit{The Independent} in 1985. But these results were viewed favorably, especially given the substantially lower per-respondent cost that YouGov was able to offer. 
 
 \section*{The Cooperative Election Study}
-The CES documentation describes its survey samples as ``representative'' of the US adult population. The pre-election questionnaires measured demographics, political opinions, and vote intentions, and the post-election questionnaires measured turnout and candidate choices in federal and state elections, including for President, US Senate and House, Governor, Attorney General, Secretary of State, State Senator, and State Representative. Table~\ref{tab:states_respondents_by_office} reports, for each office and year, the number of states with CES respondents and the average number of respondents per state.
+The CES documentation describes its survey samples as a ``nationally representative sample of US adults.'' The pre-election questionnaires measured demographics, political opinions, and vote intentions, and the post-election questionnaires measured turnout and candidate choices in federal and state elections, including for President, US Senate and House, Governor, Attorney General, Secretary of State, State Senator, and State Representative. Table~\ref{tab:states_respondents_by_office} reports, for each office and year, the number of states with CES respondents and the average number of respondents per state.
 
 \input{output/main/states_respondents_by_office}
 
 \subsection*{CES Sample Matching and Weighting Procedure}
-CES sample matching selected respondents from a large opt-in panel to resemble a randomly drawn target sample on specified characteristics. For each person in the target sample, the most similar available individual was selected. A sufficiently large, diverse panel can yield a matched sample that closely approximates the target's joint distribution on those characteristics, which \textcite{rivers_sample_2006} has argued constitutes a sample that can be treated as random.
+First, we provide a broad overview of the objective of the procedure. CES sample matching selected respondents from opt-in online panels to resemble a \textit{target sample} drawn from the American Community Survey (ACS) on specified characteristics. For each person in the target sample, the most similar available individual was selected. \textcite[5]{rivers_sample_2006} argued that with a sufficiently large panel, the \textit{matched sample} will have ``similar properties to a true random sample.'' The matched sample was then weighted to the frame from which the target sample was drawn and post-stratified to adjust for remaining differences. Figure~\ref{fig:ces_process} illustrates the procedure, table~\ref{tab:ces_terms} summarizes key terms, and table~\ref{tab:ces_stages} reports the variables used at each step in each year, since they vary.
 
-Before data collection, YouGov constructed a synthetic sampling frame from the American Community Survey (ACS) and drew a stratified target sample from it. It then invited members of its own opt-in panel and of other companies' panels (table~\ref{tab:externalproviders}) to complete the CES questionnaire. After data collection, YouGov selected from the pool of completed pre-election interviews the cases who most closely resembled cases in the target sample, a group called the \textit{matched sample}. The matched sample was then weighted in two steps: first to the sampling frame, by propensity-score weighting (2008--2012) or entropy balancing (2014--\LastYear), and then by post-stratification. The 2006 survey followed a different procedure (Supplementary Material section~E). Table~\ref{tab:ces_terms} defines the terms used below, and table~\ref{tab:ces_stages} reports the variables used at each stage in each year. Figure~\ref{fig:ces_process} illustrates the procedure. Here we attempt to synthesize the annual CES guides into a coherent procedure across years, but the documentation is often inconsistent or incomplete (Supplementary Material section~F). Supplementary Material section~E reproduces each guide's own text.
+Note that we attempt to synthesize the annual CES documentation into a coherent procedure across years, but the documentation is often inconsistent or incomplete (Supplementary Material section~F outlines possible documentation issues; Supplementary Material section~E reproduces the text of each year's documentation verbatim for reference). We describe the steps in logical order, though CES documentation does not say when every step took place. In 2014 and 2016, for example, the matching formula used whether a person had completed the post-election questionnaire, so the matched sample was presumably selected \textit{after} the election in those years, whereas documentation for other years does not say.
+
+In addition, we describe the surveys from \MatchFirstYear{} through \LastYear{}. The 2006 survey, conducted by Polimetrix before YouGov acquired it, followed a different procedure. Its target sample was drawn from commercial consumer databases rather than the ACS, panelists were matched to target cases before data collection rather than selected afterward from completed questionnaires, and the 2006 guide does not list the matching variables or describe how the weights were built (Supplementary Material section~E).
+
+Next, we detail each phase of the sample matching and weighting procedure.
 
 \begin{sidewaysfigure}
     \centering
@@ -354,6 +358,68 @@ Before data collection, YouGov constructed a synthetic sampling frame from the A
     \noindent\begin{minipage}{\linewidth}\footnotesize\textit{Alt text:} Flow diagram: a sampling frame yields a target sample; invited opt-in panelists complete interviews; each target case is matched to its closest respondent; the matched sample is weighted to the frame, then post-stratified.\end{minipage}
     \label{fig:ces_process}
 \end{sidewaysfigure}
+
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\renewcommand{\arraystretch}{1.35}
+\makebox[\textwidth][c]{%
+\begin{threeparttable}
+\caption{CES sample matching terms.}
+\label{tab:ces_terms}
+\begin{tabular}{c p{3.4cm} p{9.6cm}}
+\toprule
+Step & Term & Definition \\
+\midrule
+-- & Population of interest &
+All US adults ages 18 and older. The population about which the CES seeks to draw conclusions. \\[8pt]
+
+1 & Sampling frame &
+A stratified sample of ACS respondents who said they were US citizens, drawn by YouGov from an earlier year's ACS, with political variables (and, in some years, religious variables) imputed from other surveys or modeled. The target sample is drawn from the sampling frame, and the matched sample is weighted to it. \\[8pt]
+
+2 & Target sample &
+A sample of records drawn from the sampling frame, by stratified random sampling in 2008--2016. Serves as the model that the matched sample attempts to replicate. \\[8pt]
+
+3 & Panel reservoir &
+The members of YouGov's opt-in panel and of the other companies' opt-in panels from which invitees were drawn. \\[8pt]
+
+3 & Invited \newline respondents &
+Panelists selected for invitation to complete the pre-election questionnaire, chosen using a cross-classification on demographic variables.  \\[8pt]
+
+4 & Participating \newline respondents &
+People who completed the pre-election questionnaire (or both the pre-election and post-election questionnaires).  \\[8pt]
+
+4 & Matching pool &
+Participating respondents whose pre-election questionnaires passed YouGov's quality controls. The matched sample is selected from the matching pool. \\[8pt]
+
+5 & Matched sample &
+The participating respondents whom YouGov selected from the matching pool as most closely resembling the target sample.  \\[8pt]
+
+6 & Frame-weighted \newline sample &
+The matched sample after weighting to the sampling frame, by propensity score weighting (2008--2012) or entropy balancing (2014--\LastYear). \\[8pt]
+
+7 & Final weighted \newline sample &
+The frame-weighted sample after post-stratification to demographic and political margins, trimming, and normalization. Its weights are the ones released with the CES. \\[8pt]
+\bottomrule
+\end{tabular}
+\end{threeparttable}%
+}
+\end{table}
+
+% In the case of the CES, the matching function relied on overlapping auxiliary information in both the sampling frame and the reservoir, generally demographic variables and sometimes political attitudes and religiosity. Panelists from the reservoir were invited to complete the survey. From the set of respondents who completed the questionnaire, the matching function identified those whose characteristics most closely aligned with the target sample. 
+
+\subsubsection*{Step 1: Building the Sampling Frame from the ACS}
+The \textit{sampling frame} was a stratified sample of ACS respondents\footnote{The ACS is conducted by the US Census Bureau, samples about 3.5 million addresses a year, and response is required by law. It is collected by mail (and, from 2013, internet), with telephone follow-up until 2017 and in-person interviews with a subsample of households that did not respond \parencite{census_acs_accuracy_2013, census_acs_accuracy_2018}. Housing-unit response rates for the ACS files YouGov used ranged from 84.7 percent (2023) to 97.9 percent (2008) \parencite{census_acs_response_rates}.} who said they were US citizens, drawn from the ACS file of an earlier year, with records selected within strata by weighted sampling with replacement. The frame was therefore itself a sample of ACS respondents, and the target sample was a second, smaller sample drawn from the frame in Step~2. CES documentation does not specify the variables defining the strata or report the frame's size.
+
+Because the ACS does not ask about politics or religion, YouGov imputed political variables in all years, and religion variables in some years, to each record in the frame. From 2008 to 2020 and in 2024, CES documentation describes this as matching each frame record to a similar respondent in another survey, such as the Current Population Survey (CPS) or the Pew Religious Landscape Survey, and copying that respondent's values into the frame. In 2022, CES documentation instead describes a ``modeled frame'' whose political variables were modeled from voter files and other surveys, by a method it does not describe. The additional surveys differed by year (see Supplementary Material section~E). For the CPS, the linking was described as using a ``weighted distance metric,'' but no documentation reports the variables or weights used.\footnote{This linking of records from another survey to the frame is distinct from the matching of CES respondents to target sample cases, described in Step~5.}
+
+\subsubsection*{Step 2: Drawing the Target Sample}
+The target sample was a smaller sample of records drawn from the frame, so each person in it was an ACS respondent with the imputed variables attached. From 2008 to 2016, CES documentation says it was drawn by stratification on the variables shown in table~\ref{tab:ces_stages}, with simple random sampling within strata. Later documentation does not describe how it was drawn. The people in the target sample were never contacted---they served as the template that the survey respondents were chosen to resemble in Step~5.
+
+\input{output/main/ces_stage_rows}
+
+\subsubsection*{Step 3: Inviting Opt-In Panel Members}
+Members of opt-in online panels were invited to complete the CES pre-election questionnaire. YouGov has recruited its own panel through advertising and website partnerships, offering points redeemable for rewards \parencite{yougov_methodology}. From 2008 onward, members of opt-in panels recruited by other companies were also invited (table~\ref{tab:externalproviders}).
 
 \begin{table}[!htbp]
   \centering
@@ -382,92 +448,33 @@ Before data collection, YouGov constructed a synthetic sampling frame from the A
   }
 \end{table}
 
-\begin{table}[!htbp]
-\centering
-\footnotesize
-\renewcommand{\arraystretch}{1.35}
-\makebox[\textwidth][c]{%
-\begin{threeparttable}
-\caption{CES sample matching terms.}
-\label{tab:ces_terms}
-\begin{tabular}{p{4cm} p{10cm}}
-\toprule
-Term & Definition \\
-\midrule
-Population of interest &
-All US adults ages 18 and older. The population about which the CES seeks to draw conclusions. \\[8pt]
+Invitees were selected using a cross-classification of variables that differed from year to year and included demographic variables, geography, and sample source. CES documentation does not describe how the panel members eligible for invitation were chosen (Appendix~A, ``Methods Used to Generate and Recruit the Sample'').
 
-Sampling frame &
-A synthetic file of US citizens that YouGov constructed from an earlier year's ACS, with political variables (and, in some years, religious variables) attached from other surveys or modeled. The target sample is drawn from the sampling frame, and the matched sample is weighted to it. \\[8pt]
+\subsubsection*{Step 4: Collecting the Data}
+The invited panel members who took part completed the pre-election questionnaire online before the election. YouGov then removed completed pre-election questionnaires that failed ``quality controls,'' which CES documentation does not describe. The remaining completed pre-election questionnaires form the \textit{matching pool}, from which the matched sample was selected in Step~5. All people who completed the pre-election questionnaire were invited to complete a post-election questionnaire after the election. Field dates appear in table~\ref{tab:sample_description}.
 
-Target sample &
-A stratified random sample drawn from the sampling frame. Serves as the probability sample that the matched sample attempts to replicate. \\[8pt]
-
-Panel reservoir &
-The members of YouGov's opt-in panel and of the other companies' opt-in panels from which invitees were drawn. \\[8pt]
-
-Invited \newline respondents &
-Panelists selected for invitation to complete the pre-election questionnaire, chosen using a cross-classification on demographic variables.  \\[8pt]
-
-Participating \newline respondents &
-People who completed the pre-election questionnaire (or both the pre-election and post-election questionnaires).  \\[8pt]
-
-Matched sample &
-The participating respondents whom YouGov selected from the pool of completed interviews as most closely resembling the target sample.  \\[8pt]
-
-Frame-weighted \newline sample &
-The matched sample after weighting to the sampling frame, by propensity score weighting (2008--2012) or entropy balancing (2014--\LastYear). \\[8pt]
-
-Final weighted \newline sample &
-The frame-weighted sample after post-stratification to demographic and political margins, trimming, and normalization. Its weights are the ones released with the CES. \\[8pt]
-\bottomrule
-\end{tabular}
-\end{threeparttable}%
-}
-\end{table}
-
-\input{output/main/ces_stage_rows}
-
-% In the case of the CES, the matching function relied on overlapping auxiliary information in both the sampling frame and the reservoir, generally demographic variables and sometimes political attitudes and religiosity. Panelists from the reservoir were invited to complete the survey. From the set of respondents who completed the questionnaire, the matching function identified those whose characteristics most closely aligned with the target sample. 
-
-\subsubsection*{The Sampling Frame and Target Sample}
-
-The sampling frame was a stratified sample of people who said they were US citizens, drawn from a previous year's ACS, with records selected within strata by weighted sampling with replacement. The variables defining the strata were not specified in CES documentation. YouGov then attached political variables in all years, and religion variables in some years, to each record in the frame. In most years, the CES guides describe this as matching each frame record to a similar respondent in another survey, such as the Current Population Survey (CPS) or the Pew Religious Landscape Survey, and importing that respondent's values into the frame. The sources differed by year (see Supplementary Material section~E). For the CPS, the linking was described as using a weighted distance metric, but no documentation reports the variables or weights used.\footnote{This linking of records from another survey to the frame is distinct from the matching of CES respondents to target sample cases, described below.}
-
-The target sample was then drawn from the frame by stratification on the variables shown in table~\ref{tab:ces_stages}, with simple random sampling within strata. At this point, YouGov had collected no data; it had only defined the target sample that the selected respondents would later be chosen to resemble.
-
-\subsubsection*{Panels and Invitations}
-Respondents were drawn from opt-in online panels. YouGov has recruited its own panel through advertising and website partnerships, offering points redeemable for rewards \parencite{yougov_methodology}. From 2008 onward, members of panels run by other companies were also invited to complete the CES questionnaires.
-
-Invitees were selected using a cross-classification of variables that differed from year to year and included demographic variables, geography, and sample source. Documentation does not describe how the pool of panelists from which invitees were drawn was determined (Appendix~A, ``Methods Used to Generate and Recruit the Sample'').
-
-\subsubsection*{Data Collection}
-In every federal election year since 2006, potential respondents were invited to complete a questionnaire before the election, and all people who completed that questionnaire were invited to complete another questionnaire after the election. Field dates appear in table~\ref{tab:sample_description}. Completed pre-election interviews were subjected to ``quality controls,'' which the CES guides do not describe, before entering the pool from which the matched sample was selected.
-
-Table~\ref{tab:sample_description} reports completion rates for the pre-election questionnaire \parencite[78]{aapor2023},\footnote{CES documentation calls the pre-election rates ``AAPOR Response Rate 1,'' but because an opt-in panel is not built by systematically selecting people from a population frame, AAPOR RR1 is not applicable.} and the percentage of each released sample that also completed the post-election questionnaire. Pre-election questionnaire completion rates ranged from \CompletionRateMin{} percent in \CompletionRateMinYear{} to \CompletionRateMax{} percent in \CompletionRateMaxYear{}, and post-election questionnaire completion rates (as a percentage of the released sample) ranged from \PostCompletionMin{} percent in \PostCompletionMinYear{} to \PostCompletionMax{} percent in \PostCompletionMaxYear{}. However, we report the pre-election rates cautiously because CES documentation is unclear about exactly how they were computed, and there are inconsistencies in the reporting, which we describe in detail in Supplementary Material section~E.
+Table~\ref{tab:sample_description} reports completion rates for the pre-election questionnaire \parencite[78]{aapor2023},\footnote{CES documentation calls the pre-election rates ``AAPOR Response Rate 1,'' but because an opt-in panel is not built by systematically selecting people from a population frame, AAPOR RR1 is not applicable.} and the percentage of each released sample that also completed the post-election questionnaire. Pre-election questionnaire completion rates ranged from \CompletionRateMin{} percent in \CompletionRateMinYear{} to \CompletionRateMax{} percent in \CompletionRateMaxYear{}, and post-election questionnaire completion rates (as a percentage of the released sample) ranged from \PostCompletionMin{} percent in \PostCompletionMinYear{} to \PostCompletionMax{} percent in \PostCompletionMaxYear{}. However, we report the pre-election rates cautiously because CES documentation is unclear about exactly how they were computed, and there are inconsistencies in the reporting. For example, in 2020 and 2022, the disposition tables count fewer completed questionnaires than entered matching, which leaves it unclear how many panel members, summed across YouGov and the other companies' panels, were actually invited to complete the CES questionnaire. We describe the full set of inconsistencies in Supplementary Material section~E.
 
 \input{output/main/sample_description}
 
-\subsubsection*{Selecting Cases from the Pool of Completed Interviews}
-The pool of completed pre-election questionnaires exceeded the desired final pre-election survey sample size in every year for which the CES guides report a pool size (2008, 2014, 2020, 2022, and 2024). From 2008 onward, YouGov selected the $N$ respondents from the pool of completed pre-election questionnaires who most closely resembled the $N$ cases in the target sample \parencite{rivers_sampling_2007}; the CES guides call this selected set the ``matched sample.''
+\subsubsection*{Step 5: Selecting the Matched Sample}
+In the matching process, YouGov selected a subset of respondents from the matching pool for inclusion in the CES. For each person in the target sample, YouGov selected the respondent in the matching pool who most closely resembled them \parencite{rivers_sampling_2007}. This selected set of respondents is termed the ``matched sample.'' In every year for which CES documentation reports the size of the matching pool (2008, 2014, 2020, 2022, and 2024), the matching pool was larger than the released sample, so between about \PoolNotSelectedMin{} (\PoolNotSelectedMinYear{}) and \PoolNotSelectedMax{} (\PoolNotSelectedMaxYear{}) completed questionnaires were not included in the released sample.
 
-The 2006 survey, conducted by Polimetrix before YouGov acquired it, followed a different procedure. Its target sample was drawn from commercial consumer databases rather than the ACS, panelists were matched to target cases before data collection rather than selected afterward from completed questionnaires, and the 2006 guide does not list the matching variables or describe how the weights were built (Supplementary Material section~E).
-
-Similarity was measured with a weighted distance metric. The distance between a person in the target sample, $t$, and an opt-in panel member who completed the pre-election questionnaire, $i$, was:
+Similarity was measured with a weighted distance metric. The distance between a person in the target sample $t$, and a matching pool respondent $i$, was
 \[
 D(t,i) = \sum_{k=1}^{K} w_{k} \, d_{k}(t_{k}, i_{k}),
 \]
-where $d_{k}$ measures dissimilarity on variable $k$, and $w_{k}$ sets that variable's importance, with larger weights demanding closer agreement. For categorical variables with no natural order, CES documentation from 2008 to 2016 says only that ``matrices of distances were used,'' without reporting the distances. From 2018 on, it does not say how distances on such variables were measured.
+where $d_{k}$ measures dissimilarity on variable $k$, and $w_{k}$ sets that variable's importance, with larger weights demanding closer agreement. For non-ordinal variables, CES documentation from 2008 to 2016 says only that ``matrices of distances were used,'' without reporting the distances. From 2018 on, it does not say how distances on such categorical variables were measured.
 
 Selection brings the joint distribution of these variables in the matched sample close to that of the target sample, but it does not force the percentage in any one category to equal the target sample's.
 
-\subsubsection*{Weighting, Step 1: Weighting to the Frame}
-After data were collected from opt-in panel members, weights were constructed in two steps. In the first step, the matched sample (people who completed the pre-election questionnaire and were each matched to someone in the target sample) was weighted to resemble the sampling frame (the stratified sample of US citizens, drawn from the ACS, from which the target sample was then selected). From 2008 to 2012, this was done by propensity score weighting. The people in the matched sample were combined with the ACS records in the sampling frame, and a logistic regression used age, education, gender, and turnout in the previous election to estimate the probability that each record came from the frame rather than the matched sample, called its propensity score. Decile boundaries were set from the distribution of these scores in the frame, and matched respondents were weighted so that each decile held the same share in the weighted sample as in the frame.
- 
-From 2014 through \LastYear{}, the matched sample was weighted to the frame by entropy balancing (\cite{hainmueller_entropy_2012}; see Supplementary Material section~B). This method assigned each matched respondent a weight such that the weighted sample reproduced specified characteristics of the frame while departing as little as possible from uniform weights. The characteristics on which the weighted sample had to equal the frame, which CES documentation calls ``moment conditions,'' always included age, gender, education, race, and their interactions. In 2014 and 2016 they also included voter registration, ideology, baseline party identification, born-again status, and political interest, and in 2022 they also included presidential vote (see table~\ref{tab:ces_stages} for the variables used at this step in each year, and Supplementary Material section~F for an inconsistency we noted in the documentation about whether Hispanic origin in 2018--2024 and turnout in 2022 were also used as moment conditions).
+\subsubsection*{Step 6: Weighting to the Frame}
+The matched sample was then weighted to resemble the sampling frame (the stratified sample of US citizens, drawn from the ACS, from which the target sample was then selected). From 2008 to 2012, this was done by propensity score weighting. The people in the matched sample were combined with the ACS records in the sampling frame, and a logistic regression used age, education, gender, and turnout in the previous election to estimate the probability that each record came from the frame rather than the matched sample, called its propensity score. Decile boundaries were set from the distribution of these scores in the frame, and matched respondents were weighted so that each decile held the same share in the weighted sample as in the frame.
 
-\subsubsection*{Weighting, Step 2: Post-Stratification}
-The frame-weighted sample was then post-stratified on a set of variables that differed across years (table~\ref{tab:ces_stages}). From 2008 on, these included demographic variables (the 2006 documentation does not specify which variables were used). Voter registration status was added in 2014, and born-again status and presidential vote choice in the previous election were added in 2018. From 2014, CES documentation also states that ``the weights were post-stratified across states and statewide political races,'' meaning they were weighted to outcomes for US Senate and gubernatorial vote. In 2020 and 2024, the outcome of that year's presidential election was also used in weighting. CES documentation does not describe the exact process for weighting to election outcomes, so it is unknown, for example, whether the outcomes were two-party or all-candidate vote shares. Finally, the weights were trimmed and normalized to the sample size (see Appendix~A).
+From 2014 through \LastYear{}, the matched sample was weighted to the frame by entropy balancing (\cite{hainmueller_entropy_2012}; see Supplementary Material section~B for further detail on this technique). This method assigned each matched respondent a weight such that the weighted sample reproduced specified characteristics of the frame while departing as little as possible from uniform weights. The characteristics on which the weighted sample had to equal the frame, which CES documentation calls ``moment conditions,'' always included age, gender, education, race, and their interactions. In 2014 and 2016 they also included voter registration, ideology, baseline party identification, born-again status, and political interest, and in 2022 they also included presidential vote (see table~\ref{tab:ces_stages} for the variables used at this step in each year, and Supplementary Material section~F for a documentation inconsistency we noted regarding Hispanic origin and turnout variables).
+
+\subsubsection*{Step 7: Post-Stratification, Trimming, and Normalization}
+The \textit{frame-weighted sample} was then post-stratified on a set of variables that differed across years (table~\ref{tab:ces_stages}). From 2008 on, these included demographic variables (the 2006 documentation does not specify which variables were used). Voter registration status was added in 2014, and born-again status and presidential vote choice in the previous election were added in 2018. From 2014, CES documentation also states that ``the weights were post-stratified across states and statewide political races,'' meaning they were weighted to outcomes for US Senate and gubernatorial vote. In 2020 and 2024, the outcome of that year's presidential election was also used in weighting. CES documentation does not describe the exact process for weighting to election outcomes, so it is unknown, for example, whether the outcomes were two-party or all-candidate vote shares. Finally, weights larger than 7 (2008--2012) or 15 (from 2014) were trimmed, and the weights were normalized to the sample size (Appendix~A reports the largest weight in each released file).
 
 \section{Benchmarks}
 \subsection{Demographics}
@@ -723,7 +730,7 @@ This distinction also bears on how CES accuracy has been assessed. Prior evaluat
 
 Several limitations qualify these findings. Incomplete documentation required year-specific classifications. Among analyses that sort variables by whether they were used in matching or weighting, we include 2006 only in the anesrake comparison, and only for the four variables that were never used in matching or weighting in any documented year (voting method and vote choice for State Representative, State Senator, and US House), which we assume were also unused in 2006. We exclude 2006 from every other such comparison. Few variables were consistently outside matching and weighting, and many were vote choices. Special elections, fusion voting, ballot changes, and benchmark definitions complicate candidate comparisons (Supplementary Material section C), and some CES items offered generic party options that respondents could select even when that party fielded no candidate (see ``Measuring Error''). In \NListErrors{} contests the CES candidate list did not match the ballot; \NListErrorsExcluded{} were excluded because the winner was not listed, and the \NListErrorsRetained{} retained contests are removed in a sensitivity analysis (Supplementary Material section H). Because RMSE squares errors, a few such contests can dominate an office's error: the \SensAGNGtNinety{} attorney general races won with more than 90 percent of the vote contribute \SensAGShareSSE{} percent of that office's squared error (table~\ref{tab:office_rmse_less_competitive_races}). Excluding these races and every contest flagged in section C leaves the main conclusions unchanged (Supplementary Material section H), although it lowers office-level error for attorney general and secretary of state and narrows the gap with the CES guides. Turnout overstatement also occurs in probability sample surveys \parencite{hammer_experiments_2014, debell_turnout_2020}, so it is not wholly attributable to nonprobability sampling.
 
-We also cannot estimate how much error sample matching removed, because YouGov does not release the completed interviews that were not selected into the matched sample. In the five years for which CES documentation reports a usable pool size, matching discarded roughly 18 to 36 percent of completed pre-election interviews (Supplementary Material section E). Dropping that many cases could have moved estimates by more than the CES weights did, so our results describe the accuracy of the matched sample, not how much matching improved on the pool from which it was selected.
+We also cannot estimate how much error sample matching removed, because YouGov does not release the completed interviews that were not selected into the matched sample. In the five years for which CES documentation reports a usable matching-pool size, matching discarded roughly 18 to 36 percent of completed pre-election interviews (Supplementary Material section E). Dropping that many cases could have moved estimates by more than the CES weights did, so our results describe the accuracy of the matched sample, not how much matching improved on the pool from which it was selected.
 
 The high variance of nonprobability samples implies that single-year evaluations, still common, can mislead; multi-year designs are essential for assessing stability, trends, and the frequency of large errors. Evaluations should report error separately for variables inside and outside the weights, which producers could support by documenting the variables used at each stage in each year. Understanding why national calibration weights fail to improve state- and district-level estimates may shed light on the sources of error. Comparative evaluations across vendors remain rare \mkbibparens{the Pew comparison \parencite{kennedy_evaluating_2016} is one of the few that includes YouGov}, and more would be valuable.
 
@@ -787,7 +794,7 @@ This study analyzes three existing data sources and collected no new data.
 
 \item[Population Under Study:] The CES documentation describes its samples as representative of the US adult population. From 2008, the sampling frames were restricted to US citizens ages 18 and older, but the samples were not, and every year's sample includes respondents who reported being non-citizens. We excluded those respondents in every year (counts by year in Supplementary Material section G), so CES estimates, like the CPS benchmarks, refer to citizens. Respondents who skipped the citizenship item were retained. Estimates are evaluated for the 50 states and the District of Columbia and, for US House, congressional districts.
 
-\item[Methods Used to Generate and Recruit the Sample:] The samples are non-probability samples drawn from opt-in online panels: the Polimetrix/YouGov panel (PollingPoint through 2012) and, from 2008, panels supplied by other companies (table~\ref{tab:externalproviders}). Coverage is limited to people who joined those panels. From 2008, cases were selected from the pool of completed pre-election interviews to resemble a target sample drawn from a sampling frame built from American Community Survey records (a modeled frame in 2022; table~\ref{tab:ces_stages}). In 2006, the survey followed a different procedure. Invitations were allocated by a cross-classification of demographics, geography, and, from 2018, sample source; CES documentation does not describe how the pool of panelists eligible for invitation was determined. All pre-election respondents were re-invited to the post-election wave. Incentives are largely undocumented. Data collection was not in person. The procedure is described in ``CES Sample Matching and Weighting Procedure'' (sampling frame, panels and invitations, data collection, selection of matched cases from completed interviews, and the two weighting steps) and, year by year, in Supplementary Material section E (frame sources, invitation cross-classifications and incentives, and the 2006 procedure).
+\item[Methods Used to Generate and Recruit the Sample:] The samples are non-probability samples drawn from opt-in online panels: the Polimetrix/YouGov panel (PollingPoint through 2012) and, from 2008, panels supplied by other companies (table~\ref{tab:externalproviders}). Coverage is limited to people who joined those panels. From 2008, cases were selected from the matching pool of completed pre-election questionnaires to resemble a target sample drawn from a sampling frame built from American Community Survey records (a modeled frame in 2022; table~\ref{tab:ces_stages}). In 2006, the survey followed a different procedure. Invitations were allocated by a cross-classification of demographics, geography, and, from 2018, sample source; CES documentation does not describe how the panel members eligible for invitation were chosen. All pre-election respondents were re-invited to the post-election wave. Incentives are largely undocumented. Data collection was not in person. The procedure is described in ``CES Sample Matching and Weighting Procedure'' (sampling frame, panels and invitations, data collection, selection of matched cases from completed interviews, and the two weighting steps) and, year by year, in Supplementary Material section E (frame sources, invitation cross-classifications and incentives, and the 2006 procedure).
 
 \item[Method(s) and Mode(s) of Data Collection:] Self-administered web questionnaires published in English.
 
@@ -795,9 +802,9 @@ This study analyzes three existing data sources and collected no new data.
 
 \item[Sample Sizes and Discussion of Precision:] Released sample sizes are in table~\ref{tab:sample_description}; matching-pool and post-election counts are in table~\ref{tab:disclosure_by_year}. Respondents per estimate are in figure~\ref{fig:app_sample_size_distribution}, per state in table~\ref{tab:states_respondents_by_office}, and estimates per variable and year in table~\ref{tab:observation_counts}. Because the samples are not probability samples, we report no margins of sampling error; we measure total error as the RMSE of CES estimates against external benchmarks.
 
-\item[Whether and How the Data Were Weighted:] Estimates are analyzed unweighted (matching only), with the CES weights, and with our anesrake weights (``Weighting Scenarios''; table~\ref{tab:vars_used_by_anesrake}; Supplementary Material section B). The CES weights were computed by weighting the matched sample to the frame (propensity-score subclassification in 2008--2012; entropy balancing from 2014) and then post-stratifying (raking in 2022), using the variables in table~\ref{tab:ces_stages}. The largest value of the weight in each released file was 2.9 (2006), 6.5 (2008), 7.0 (2010), 20.0 (2012), and 15.0 (2014--2020, both weights from 2016). In 2022 and 2024 it was 15.1 and 14.9 for the pre-election weight and 15.5 and 14.7 for the post-election weight. Weights were normalized to the sample size (see ``CES Sample Matching and Weighting Procedure''). The 2006, 2008, 2010, 2012, and 2014 files each contain a single common-content weight, which we use for all items. The 2016--\LastYear{} files contain a pre-election weight for all respondents (\texttt{commonweight}) and a post-election weight for respondents who completed both questionnaires (\texttt{commonweight\_post} in 2016, \texttt{commonpostweight} from 2018). As the CES guides recommend, we use the pre-election weight for items from the pre-election questionnaire and the post-election weight for items from the post-election questionnaire. The weight variables used in each year are listed in table~\ref{tab:disclosure_by_year}.
+\item[Whether and How the Data Were Weighted:] Estimates are analyzed unweighted (matching only), with the CES weights, and with our anesrake weights (``Weighting Scenarios''; table~\ref{tab:vars_used_by_anesrake}; Supplementary Material section B). The CES weights were computed by weighting the matched sample to the frame (propensity-score subclassification in 2008--2012; entropy balancing from 2014) and then post-stratifying (raking in 2022), using the variables in table~\ref{tab:ces_stages}. The largest value of the weight in each released file was 2.9 (2006), 6.5 (2008), 7.0 (2010), 20.0 (2012), and 15.0 (2014--2020, both weights from 2016). In 2022 and 2024 it was 15.1 and 14.9 for the pre-election weight and 15.5 and 14.7 for the post-election weight. Weights were normalized to the sample size. The 2006, 2008, 2010, 2012, and 2014 files each contain a single common-content weight, which we use for all items. The 2016--\LastYear{} files contain a pre-election weight for all respondents (\texttt{commonweight}) and a post-election weight for respondents who completed both questionnaires (\texttt{commonweight\_post} in 2016, \texttt{commonpostweight} from 2018). As the CES guides recommend, we use the pre-election weight for items from the pre-election questionnaire and the post-election weight for items from the post-election questionnaire. The weight variables used in each year are listed in table~\ref{tab:disclosure_by_year}.
 
-\item[How the Data Were Processed and Procedures to Ensure Data Quality:] CES documentation states that pre-election interviews entered the pool from which cases were selected ``after quality controls were applied'' but does not describe those controls. Recoding is described in ``Measuring Error.'' Responses of ``don't know,'' ``not sure,'' ``did not vote in this race,'' and ``I did not vote,'' along with skipped, not-asked, and no-race responses, were set to missing and dropped item by item; ``other'' responses were retained in the denominator. Two exceptions apply: respondents who chose Hispanic on the race item, and so were not asked the Hispanic-origin item, are coded Hispanic, and respondents who reported in the post-election wave that they were not registered, and so were not asked the turnout item, are coded as not having voted, because the turnout benchmark counts all adult citizens (Supplementary Material section G). No turnout filter was applied to vote-choice items. State and district assignment and the 2018 straight-ticket assignment and display error are in Supplementary Material section G; candidate-name matching and party assignment are in Supplementary Material section C.
+\item[How the Data Were Processed and Procedures to Ensure Data Quality:] CES documentation states that pre-election interviews entered the matching pool, from which cases were selected ``after quality controls were applied'' but does not describe those controls. Recoding is described in ``Measuring Error.'' Responses of ``don't know,'' ``not sure,'' ``did not vote in this race,'' and ``I did not vote,'' along with skipped, not-asked, and no-race responses, were set to missing and dropped item by item; ``other'' responses were retained in the denominator. Two exceptions apply: respondents who chose Hispanic on the race item, and so were not asked the Hispanic-origin item, are coded Hispanic, and respondents who reported in the post-election wave that they were not registered, and so were not asked the turnout item, are coded as not having voted, because the turnout benchmark counts all adult citizens (Supplementary Material section G). No turnout filter was applied to vote-choice items. State and district assignment and the 2018 straight-ticket assignment and display error are in Supplementary Material section G; candidate-name matching and party assignment are in Supplementary Material section C.
 
 \item[Panel Description:] Panel recruitment is described in ``Panels and Invitations'' in the main text. Procedures for managing panel membership, participation, and attrition are not described in the CES guides.
 

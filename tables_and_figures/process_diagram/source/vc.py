@@ -305,7 +305,7 @@ def build():
             o.append(text(gc, MID - 32, lab[0], "tn-ink", "middle"))
         o.append(text(gc, MID - 8, lab[1], "tn-ink", "middle"))
     o.append(f'<path class="ref" d="M{stack_r - 12},{back_top - 4} L{stack_r - 12},{ry + 26} L{gcs[0]},{ry + 26} L{gcs[0]},{MID - 56}" marker-end="url(#ahm)"/>')
-    o.append(text(gcs[0] - 8, ry + 50, "weighting step 1 makes the matched sample resemble the sampling frame", "tn", "end"))
+    o.append(text(gcs[0] - 8, ry + 50, "Step 6 makes the matched sample resemble the sampling frame", "tn", "end"))
 
     # Election Day between pre-election completes and selection
     ed = 748 if STYLE == "cube" else 860
@@ -332,8 +332,8 @@ def build():
     col_label(b1, [("Invited", "tsb")])
     col_label(b2, [("Completed", "tsb")])
     col_label(b3, [("Matched", "tsb"), ("Closest respondent", "tn"), ("to each target case", "tn")])
-    col_label(b4, [("Weighting step 1:", "tsb"), ("Frame weighting", "tsb"), ("Via propensity scores", "tn"), ("or entropy balancing", "tn")])
-    col_label(b5, [("Weighting step 2:", "tsb"), ("Post-stratification", "tsb"), ("To demographic and", "tn"), ("political margins", "tn")])
+    col_label(b4, [("Step 6:", "tsb"), ("Frame weighting", "tsb"), ("Via propensity scores", "tn"), ("or entropy balancing", "tn")])
+    col_label(b5, [("Step 7:", "tsb"), ("Post-stratification", "tsb"), ("To demographic and", "tn"), ("political margins", "tn")])
 
     # estimates the paper compares
     l2 = py0 - (37 if LEGEND_BG else 30)          # second line; labels sit above the columns they mark
