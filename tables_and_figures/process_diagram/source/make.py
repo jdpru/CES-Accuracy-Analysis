@@ -78,7 +78,7 @@ section {{ margin:0 0 56px; scroll-margin-top:24px; }}
 
 
 NOTES = {
-    "c": "One set of people, followed from the panel to the released file. Each column is a stage, with the same icons getting fewer and then heavier or lighter (icon size shows the weight). The frame\u2019s ACS columns and the columns attached from other surveys are bracketed separately.",
+    "c": "One set of people, followed from the panel to the released file. Each column is a stage, with the same icons getting fewer and then heavier or lighter (icon size shows the weight). In the ACS sampling frame, the imputed variables are colored and the ACS variables are gray.",
 }
 
 if __name__ == "__main__":

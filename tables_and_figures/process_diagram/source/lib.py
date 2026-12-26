@@ -174,6 +174,7 @@ CSS = f"""
 .full .dot-att2 {{ fill:var(--att2); }}
 .full .dot-att3 {{ fill:var(--att3); }}
 .full .ring {{ fill:var(--plate); stroke:var(--ink); stroke-width:2; }}
+.full .ring-done {{ stroke:var(--pp-done); }}
 .full .dot-sel {{ fill:var(--plate); stroke:var(--ink); stroke-width:1.6; }}
 .full .pp {{ fill:var(--pp); }}
 .full .pp-inv {{ fill:var(--pp-inv); }}

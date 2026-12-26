@@ -3,7 +3,9 @@ from lib import *
 
 LEGEND_BG = True              # estimate colors on the panel background instead of the people
 STYLE = "cube"               # matching section: cube | pairs | threads | slots | distance
-BAND_Y = (410, 890)          # vertical extent of the respondent stream
+SAMPLED = "fill"             # sampled records, target sample and cube target cases: fill (dark dots) | ring (dark outlines)
+PILLS = "top"                # step pills for the respondent stream: top (one row above the columns) | bottom (above each name)
+BAND_Y = (370, 850)          # vertical extent of the respondent stream
 MID = sum(BAND_Y) / 2
 
 
@@ -18,6 +20,23 @@ def grid(x, cy, cols, rows, sx, sy, icon, cls_fn):
             o.append(person(x + i * sx, y0 + j * sy, icon, cls_fn(k)))
             k += 1
     return "\n".join(o), (x, y0, x + (cols - 1) * sx + icon, y0 + h)
+
+
+def sampled(cx, cy, r, sw=2):
+    """A sampled record: the same mark in the ACS and frame boxes, the target sample and the matching cube."""
+    if SAMPLED == "fill":
+        return f'<circle class="dot-pick" cx="{cx:.1f}" cy="{cy:.1f}" r="{r}"/>'
+    return f'<circle class="ring" cx="{cx:.1f}" cy="{cy:.1f}" r="{r - sw / 2:.1f}" style="stroke-width:{sw}"/>'
+
+
+PILL_W, PILL_H = 80, 26
+
+
+def step_pill(x, cy, n, anchor="start"):
+    """"Step n" in white on a dark pill; x is its left edge, or its centre when anchor is "middle"."""
+    x0 = x - PILL_W / 2 if anchor == "middle" else x
+    return (rect(x0, cy - PILL_H / 2, PILL_W, PILL_H, "badge", rx=PILL_H / 2)
+            + text(x0 + PILL_W / 2, cy + 6.8, f"Step {n}", "t-badge", "middle"))
 
 
 def ribbon_seg(x0, x1, y, label):
@@ -49,56 +68,91 @@ W8 = [min(1.45, max(0.62, 1 + (w - 1) * 1.35)) for w in W8]
 
 
 def build():
-    o = [svg_open("Schematic that follows one set of people through the CES procedure: many panelists, fewer invited, "
-                  "fewer completing the pre-election interview, then a matched sample paired one to one with the "
-                  "target cases drawn from the frame, then the same people reweighted to the frame and post-stratified.", h=980)]
+    o = [svg_open("Schematic of the CES procedure. Citizens are sampled from the full ACS and variables are imputed to make "
+                  "the ACS sampling frame, and a target sample is drawn from the frame. Many panelists, fewer invited, fewer "
+                  "completing the pre-election questionnaire, then a matched sample paired one to one with the target cases, "
+                  "then the same people weighted to the frame and post-stratified.", h=912)]
     r = rng(11)
 
     # ---- chronology ribbon -------------------------------------------
-    ry = 24
+    ry = -20                                 # the frame-to-Step-6 line runs along the top edge, at ry + 26
 
     # ---- target track (top) ------------------------------------------
-    # The frame as a stack of layers: each layer is one variable, each dot
-    # position one record. ACS variables in front, attached variables behind.
-    fx, fy = 22, 140                         # fy - 40 is the title baseline
-    COLS, ROWS, SP, MG = 10, 6, 14, 7
-    CW, CH = 2 * MG + (COLS - 1) * SP, 2 * MG + (ROWS - 1) * SP
-    LAYERS = ["dot"] * 4 + ["dot-att1", "dot-att2", "dot-att3"]
-    LDX, LDY = 13, -11
-    x0, y0 = fx, fy + 50                      # front card top-left
-    rs = rng(5)
-    picked = set(rs.sample(range(COLS * ROWS), 24))
-    for k in reversed(range(len(LAYERS))):
-        cx0, cy0 = x0 + k * LDX, y0 + k * LDY
-        o.append(rect(cx0, cy0, CW, CH, "card", rx=4))
-        for r_ in range(ROWS):
-            for c_ in range(COLS):
-                cls = LAYERS[k]
-                if k == 0 and r_ * COLS + c_ in picked:
-                    cls = "dot-pick"
-                o.append(f'<circle class="{cls}" cx="{cx0 + MG + c_ * SP}" cy="{cy0 + MG + r_ * SP}" r="3.6"/>')
-    nL = len(LAYERS) - 1
-    stack_r = x0 + CW + nL * LDX
-    back_top = y0 + nL * LDY
-    frame_r = stack_r
-    frame_mid = y0 + CH / 2
-    o.append(text(fx, fy - 40, "Sampling frame", "tsb"))
-    # legend
-    lg = y0 + CH + 30
-    o.append(f'<circle class="dot" cx="{fx + 6}" cy="{lg - 6}" r="4.4"/>')
-    o.append(text(fx + 48, lg, "ACS variables", "tn"))
-    for q, c in enumerate(["dot-att1", "dot-att2", "dot-att3"]):
-        o.append(f'<circle class="{c}" cx="{fx + 6 + q * 13}" cy="{lg + 18}" r="4.4"/>')
-    o.append(text(fx + 48, lg + 24, "Variables attached from other surveys", "tn"))
-    o.append(f'<circle class="dot-pick" cx="{fx + 6}" cy="{lg + 42}" r="4.4"/>')
-    o.append(text(fx + 48, lg + 48, "Records sampled into the target sample", "tn"))
-    tx0 = stack_r + 66
+    # Full ACS -> ACS sampling frame -> target sample. Each source is a stack of
+    # layers: each layer is one variable, each dot position one record. ACS
+    # variables in front, imputed variables behind. Dark dots are the records
+    # sampled into the next part, so their count equals that part's size
+    # (60 of the ACS records make the 10 x 6 frame; 24 of those make the target sample).
+    ty = 67                                 # baseline of the part names; the step pill sits above
+    frame_mid = 198                          # shared vertical centre of the front cards and the target cases
+    SP, MG = 14, 7
+    LDX, LDY = 13, -12
+
+    def stack(x, cols_, rows_, layers, n_pick, seed, bracket=False):
+        """Stack of variable layers; returns (right edge, top of back card, bottom of front card)."""
+        cw, ch = 2 * MG + (cols_ - 1) * SP, 2 * MG + (rows_ - 1) * SP
+        y0 = frame_mid - ch / 2
+        picked = set(rng(seed).sample(range(cols_ * rows_), n_pick))
+        for k in reversed(range(len(layers))):
+            cx0, cy0 = x + k * LDX, y0 + k * LDY
+            o.append(rect(cx0, cy0, cw, ch, "card", rx=4))
+            for r_ in range(rows_):
+                for c_ in range(cols_):
+                    px_, py_ = cx0 + MG + c_ * SP, cy0 + MG + r_ * SP
+                    # dark dots mark sampled records on the front layer only; outlines go around
+                    # the dots in the same positions on every layer
+                    pick = r_ * cols_ + c_ in picked
+                    if pick and SAMPLED == "ring":
+                        o.append(f'<circle class="{layers[k]}" cx="{px_}" cy="{py_}" r="3.75" style="stroke:var(--ink);stroke-width:1.7"/>')
+                    else:
+                        o.append(f'<circle class="{"dot-pick" if pick and k == 0 else layers[k]}" cx="{px_}" cy="{py_}" r="3.6"/>')
+        n = len(layers) - 1
+        if bracket:
+            # bracket along the stepped lower-right corners: each layer is a variable
+            off, tick = 10, 6
+            dlen = (LDX ** 2 + LDY ** 2) ** 0.5
+            nx, ny = -LDY / dlen, LDX / dlen          # unit normal, pointing away from the stack
+            ax_, ay_ = x + cw + off * nx, y0 + ch + off * ny
+            bx_, by_ = ax_ + n * LDX, ay_ + n * LDY
+            o.append(f'<path class="edge-soft" d="M{ax_ - tick * nx:.1f},{ay_ - tick * ny:.1f} L{ax_:.1f},{ay_:.1f} '
+                     f'L{bx_:.1f},{by_:.1f} L{bx_ - tick * nx:.1f},{by_ - tick * ny:.1f}"/>')
+            o.append(text((ax_ + bx_) / 2 + 9, (ay_ + by_) / 2 + 16, "Variables", "tn"))
+        return x + cw + n * LDX, y0 + n * LDY, y0 + ch
+
+    ACS = ["dot"] * 4
+    IMPUTED = ["dot-att1", "dot-att2", "dot-att3"]
+    # full ACS
+    ax = 22
+    acs_r, _, acs_b = stack(ax, 14, 10, ACS, 60, 8, bracket=True)
+    o.append(text(ax, ty, "Full ACS", "tsb"))
+    # step 1: the frame, a sample of ACS citizens with imputed variables added
+    fx = acs_r + 186
+    stack_r, back_top, frame_b = stack(fx, 10, 6, ACS + IMPUTED, 24, 5)
+    o.append(step_pill(fx, ty - 36, 1))
+    o.append(text(fx, ty, "ACS sampling frame", "tsb"))
+    o.append(line(acs_r + 10, frame_mid, fx - 10, frame_mid, "edge", arrow=True))
+    o.append(text((acs_r + fx) / 2, frame_mid - 38, "Citizens sampled,", "tn-ink", "middle"))
+    o.append(text((acs_r + fx) / 2, frame_mid - 14, "variables imputed", "tn-ink", "middle"))
+    # step 2: the target sample
+    tx0 = stack_r + 72
     o.append(line(stack_r + 10, frame_mid, tx0 - 10, frame_mid, "edge", arrow=True))
+    TSP = 21                                 # spacing of the target cases
     for i in range(6):
         for j in range(4):
-            o.append(ring(tx0 + 10 + i * 26, frame_mid - 37.5 + j * 25, 8))
-    o.append(text(tx0, fy - 40, "Target sample", "tsb"))
-    o.append(text(tx0, fy - 16, "Drawn by stratum", "tn"))
+            o.append(sampled(tx0 + 7 + i * TSP, frame_mid + (j - 1.5) * TSP, 6))
+    o.append(step_pill(tx0, ty - 36, 2))
+    o.append(text(tx0, ty, "Target sample", "tsb"))
+    o.append(text(tx0, ty + 24, "Drawn by stratum", "tn"))
+    # legends, stacked under the box they describe
+    for x, y, rows in [
+            (ax, acs_b + 30, [(["dot"], "ACS respondents"), (["dot-pick"], "Records sampled into frame")]),
+            (fx, frame_b + 30, [(IMPUTED, "Imputed variables"), (["dot-pick"], "Records sampled into target sample")])]:
+        ind = 16 + 13 * max(len(dots) for dots, _ in rows) - 7      # text indent clears the widest dot group
+        for i, (dots, lab) in enumerate(rows):
+            for q, c in enumerate(dots):
+                o.append(sampled(x + 6, y + i * 24 - 6, 4.8, 1.8) if c == "dot-pick" else
+                         f'<circle class="{c}" cx="{x + 6 + q * 13}" cy="{y + i * 24 - 6}" r="4.4"/>')
+            o.append(text(x + ind, y + i * 24, lab, "tn"))
 
     # ---- respondent stream -------------------------------------------
     cols = []
@@ -234,15 +288,18 @@ def build():
             (x1, y1), (x2, y2) = P(*t), P(*q)
             halos.append(((x1 + x2) / 2, (y1 + y2) / 2))
             pairs.append(f'<circle class="halo" cx="{(x1 + x2) / 2:.1f}" cy="{(y1 + y2) / 2:.1f}" r="19"/>')
+        # no other point may appear inside a matched pair's circle, or it would look like the closer match
+        pts = [p_ for p_ in pts if p_[1] in hi or p_[1] in hi_resp
+               or all((P(*p_[1])[0] - hx) ** 2 + (P(*p_[1])[1] - hy) ** 2 > 20 ** 2 for hx, hy in halos)]
+        for t, q in zip(hi, hi_resp):
+            (x1, y1), (x2, y2) = P(*t), P(*q)
+            pairs.append(line(x1, y1, x2, y2, "pair-strong"))      # drawn first, so it runs edge to edge
         for kind, (u, v, w) in sorted(pts, key=lambda t: -t[1][2]):
             x, y = P(u, v, w)
             if kind == "tgt":
-                pairs.append(ring(x, y, round(7.6 - 1.8 * w, 1)))
+                pairs.append(sampled(x, y, round((6.6 if SAMPLED == "fill" else 8.0) - 1.6 * w, 1)))
             else:
-                pairs.append(f'<circle class="{"dot-mo" if kind == "hit" else "dot-done"}" cx="{x:.1f}" cy="{y:.1f}" r="{6.2 - 1.6 * w:.1f}"/>')
-        for t, q in zip(hi, hi_resp):
-            (x1, y1), (x2, y2) = P(*t), P(*q)
-            pairs.append(line(x1, y1, x2, y2, "pair-strong"))
+                pairs.append(ring(x, y, round(6.2 - 1.6 * w, 1), "ring ring-done"))
         # direct label for the closest pairs
         # the held target sample lands on one target case in the cube
         tgt_x, tgt_y = P(*hi[2])
@@ -255,13 +312,18 @@ def build():
             ox, oy = lab_x + 62, lab_y + 6
             d = math.hypot(hx - ox, hy - oy)
             pairs.append(line(ox, oy, hx - (hx - ox) * 19 / d, hy - (hy - oy) * 19 / d, "leader"))
-        # key
+        # what the cube shows, then the key
         ky = py0 + 7 * 44 + 30 + 30          # below the gray band, with breathing room
-        kx = x0c
-        pairs.append(ring(kx + 6, ky - 6, 5))
+        kx = x0c if PILLS == "top" else x0c - 22      # the longer "Step 5:" wording needs the room
+        cap = (["Distance metric selects the", "most similar respondent"] if PILLS == "top" else
+               ["Step 5: distance metric selects", "the most similar respondent"])
+        pairs.append(text(kx, ky, cap[0], "tn-ink"))
+        pairs.append(text(kx, ky + 24, cap[1], "tn-ink"))
+        ky += 58
+        pairs.append(sampled(kx + 6, ky - 6, 6))
         pairs.append(text(kx + 20, ky, "Target case", "tn"))
-        pairs.append(f'<circle class="dot-done" cx="{kx + 6}" cy="{ky + 22}" r="6"/>')
-        pairs.append(text(kx + 20, ky + 28, "Completed interview", "tn"))
+        pairs.append(ring(kx + 6, ky + 22, 5.4, "ring ring-done"))
+        pairs.append(text(kx + 20, ky + 28, "Completed questionnaire", "tn"))
         b3 = (mx, py0 - 4, mx + CWD, py0 + 7 * 44 + 30)
     cols.append(b3)
     # step 1: same people, sized by weight
@@ -291,8 +353,7 @@ def build():
     o.append(svg1); o.append(svg2); o.extend(pairs); o.extend(s1); o.extend(s2)
 
     # target cases drop into the matched column
-    o.append(f'<path class="ref" d="M{tx0 + 6 * 26 + 6},{frame_mid} L{drop_x},{frame_mid} L{drop_x},{drop_end}" marker-end="url(#ahm)"/>')
-    o.append(text((tx0 + 6 * 26 + drop_x) / 2 + 40, frame_mid - 12, "held until fieldwork ends, then matched", "tn", "middle"))
+    o.append(f'<path class="ref" d="M{tx0 + 7 + 5 * TSP + 20},{frame_mid} L{drop_x},{frame_mid} L{drop_x},{drop_end}" marker-end="url(#ahm)"/>')
     # frame supplies targets for step 1
     # labelled arrows across the two weighting gaps
     gaps = [((b3[2], b4[0]), ["Frame", "weighting"]), ((b4[2], b5[0]), [None, "Post-strat."])]
@@ -304,8 +365,9 @@ def build():
         if lab[0]:
             o.append(text(gc, MID - 32, lab[0], "tn-ink", "middle"))
         o.append(text(gc, MID - 8, lab[1], "tn-ink", "middle"))
-    o.append(f'<path class="ref" d="M{stack_r - 12},{back_top - 4} L{stack_r - 12},{ry + 26} L{gcs[0]},{ry + 26} L{gcs[0]},{MID - 56}" marker-end="url(#ahm)"/>')
-    o.append(text(gcs[0] - 8, ry + 50, "Step 6 makes the matched sample resemble the sampling frame", "tn", "end"))
+    o.append(f'<path class="ref" d="M{stack_r + 4},{back_top + 14} L{stack_r + 22},{back_top + 14} L{stack_r + 22},{ry + 26} L{gcs[0]},{ry + 26} L{gcs[0]},{MID - 56}" marker-end="url(#ahm)"/>')
+    o.append(text(gcs[0] - 10, ry + 50, "Step 6 makes the matched sample", "tn", "end"))
+    o.append(text(gcs[0] - 10, ry + 74, "resemble the sampling frame", "tn", "end"))
 
     # Election Day between pre-election completes and selection
     ed = 748 if STYLE == "cube" else 860
@@ -319,21 +381,27 @@ def build():
         # titles (bold) centred under the column; the subtext is a left-aligned block centred under it
         cx = (b[0] + b[2]) / 2
         y = b[3] + G
-        subs = [t for t, cls in rows if cls != "tsb"]
+        subs = [t for t, cls in rows if cls not in ("tsb", "step")]
         sx = cx - max((text_width(t, "tn") for t in subs), default=0) / 2
         for t, cls in rows:
-            if cls == "tsb":
+            if cls == "step" and PILLS == "top":
+                # Step 5 starts at the cube, so its pill sits there rather than over the matched sample
+                o.append(step_pill(lab_x + 62 if t == 5 else cx, py0 - 41, t, "middle"))
+            elif cls == "step":
+                o.append(step_pill(cx, y - 5, t, "middle"))
+                y += 31
+            elif cls == "tsb":
                 o.append(text(cx, y, t, cls, "middle"))
                 y += 26
             else:
                 o.append(text(cx, y, t, cls, "middle"))   # one alignment for the whole label
                 y += 24
     col_label(b0, [("Panel reservoir", "tsb"), ("Opt-in online panels", "tn")])
-    col_label(b1, [("Invited", "tsb")])
-    col_label(b2, [("Completed", "tsb")])
-    col_label(b3, [("Matched", "tsb"), ("Closest respondent", "tn"), ("to each target case", "tn")])
-    col_label(b4, [("Step 6:", "tsb"), ("Frame weighting", "tsb"), ("Via propensity scores", "tn"), ("or entropy balancing", "tn")])
-    col_label(b5, [("Step 7:", "tsb"), ("Post-stratification", "tsb"), ("To demographic and", "tn"), ("political margins", "tn")])
+    col_label(b1, [(3, "step"), ("Invited respondents", "tsb")])
+    col_label(b2, [(4, "step"), ("Matching pool", "tsb"), ("Completed", "tn"), ("questionnaires", "tn")])
+    col_label(b3, [(5, "step"), ("Matched sample", "tsb")])
+    col_label(b4, [(6, "step"), ("Frame weighting", "tsb"), ("Via propensity scores", "tn"), ("or entropy balancing", "tn")])
+    col_label(b5, [(7, "step"), ("Post-stratification", "tsb"), ("To demographic and", "tn"), ("political margins", "tn")])
 
     # estimates the paper compares
     l2 = py0 - (37 if LEGEND_BG else 30)          # second line; labels sit above the columns they mark
@@ -343,9 +411,10 @@ def build():
         cls = "tsb " + ("t-mo" if sw == "sw-mo" else "t-mw")
         if LEGEND_BG:                  # the panel itself carries the color, so no swatch; lines centred on the panel
             cxp = (b[0] + b[2]) / 2
+            up = 30 if PILLS == "top" and b is b5 else 0      # clears the Step 7 pill
             if t1:
-                o.append(text(cxp, l1, t1, cls, "middle"))
-            o.append(text(cxp, l2, t2, cls, "middle"))
+                o.append(text(cxp, l1 - up, t1, cls, "middle"))
+            o.append(text(cxp, l2 - up, t2, cls, "middle"))
             continue
         else:
             x = (b[0] + b[2]) / 2 - (30 + tw) / 2
