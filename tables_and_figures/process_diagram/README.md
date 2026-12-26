@@ -1,7 +1,7 @@
 # Process diagram (Figure 1, fig:ces_process)
 
-`process_diagram.pdf` is the paper figure (9 in wide, full landscape page via `sidewaysfigure`).
-`manuscript.tex` includes it as `process_diagram/process_diagram.pdf`.
+`Figure1_process_diagram.pdf` is the paper figure (9 in wide, full landscape page via `sidewaysfigure`).
+`manuscript.tex` includes it as `process_diagram/Figure1_process_diagram.pdf`.
 
 ## Rebuild
 
@@ -10,7 +10,7 @@
     python3 source/make.py            # writes source/export_*.html and source/ces-process-full.html
     CHROME="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" node source/render.js c
 
-`node source/render.js c` writes `process_diagram.pdf` here.
+`node source/render.js c` writes `Figure1_process_diagram.pdf` here.
 
 ## Layout
 

@@ -16,8 +16,8 @@ const fs = require('fs');
     await page.goto('file://' + f);
     await page.evaluate(() => document.fonts.ready);
     const box = await page.locator('svg').boundingBox();
-    // Version C is the paper figure: written straight to ../process_diagram.pdf
-    const out = k === 'c' ? path.join(dir, '..', 'process_diagram.pdf') : path.join(dir, `ces_process_full_${k}.pdf`);
+    // Version C is the paper figure: written straight to ../Figure1_process_diagram.pdf
+    const out = k === 'c' ? path.join(dir, '..', 'Figure1_process_diagram.pdf') : path.join(dir, `ces_process_full_${k}.pdf`);
     await page.pdf({ path: out, width: box.width + 'px',
       height: Math.ceil(box.height) + 'px', printBackground: true, pageRanges: '1' });
     await page.locator('svg').screenshot({ path: path.join(dir, `prev_${k}.png`) });

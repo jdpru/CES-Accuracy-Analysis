@@ -65,7 +65,7 @@ Every hand correction to the election-return and skip files is listed cell by ce
 
 `tables_and_figures/` also holds `table_align.py`, which lines up the decimal points in the numeric columns of the LaTeX tables. `figuresHQ.ipynb` and `sensitivity_analyses/make_paper_outputs.py` import it, so it must stay in that folder. It also holds two folders:
 
-- **`process_diagram/`** holds `process_diagram.pdf` (Figure 1, the CES sampling and weighting schematic) and the source to rebuild it. It has its own README.
+- **`process_diagram/`** holds `Figure1_process_diagram.pdf` (Figure 1, the CES sampling and weighting schematic) and the source to rebuild it. It has its own README.
 - **`guide_evidence/`** holds `evidence01.png` through `evidence12.png`, screenshots from CES guides used in the Supplementary Material.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
@@ -128,7 +128,7 @@ To compile (for example on Overleaf), the project root needs:
 - `output/sensitivity_numbers.tex`
 - `output/main/`
 - `output/supplementary/`
-- `process_diagram/process_diagram.pdf`
+- `process_diagram/Figure1_process_diagram.pdf`
 - `guide_evidence/`
 
 In the repo, `output/`, `process_diagram/`, and `guide_evidence/` live under `tables_and_figures/`. Copy them to the root of the compile directory.
