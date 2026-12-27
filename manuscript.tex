@@ -522,11 +522,11 @@ For all variables other than vote choices, accuracy assessments focused on the b
 
 Second, a contest was included only if its winner was among the candidates named in the CES vote-choice question. The CES candidate list differed from the candidates on the ballot in \NListErrors{} contests, and \NListErrorsExcluded{} of them were excluded because the winner was not listed (Supplementary Material section~C).
 
-When CES respondents were asked which candidate they voted for, we compared the proportion of CES respondents who reported voting for the winning candidate with that candidate's share of the vote in official returns.
+We note here an important difference between how we did comparisons between the CES and election returns and how past studies have done it. Prior evaluations of CES vote-choice error have used the Democratic candidate's share of the vote as the basis for comparison. We instead used candidate-level comparisons where possible. This means that when the CES questionnaire displayed candidate names to each respondent, we compared the proportion of CES respondents who reported voting for the winning candidate with that candidate's share of the vote in official returns.
 
-When CES respondents were asked which party they voted for (without naming candidates), we compared the proportion of CES respondents who said they voted for the party whose candidate received the most votes in official returns with that party's share of the votes (Supplementary Material section~C shows which applies to each office and year).
+We opted for this as opposed to the previous measure of using Democratic vote share because, in our review of election returns, some races had no Democratic candidate and because party totals often could not be mapped cleanly to survey responses, such as when several candidates shared a party label or one candidate ran on more than one party line.
 
-Because the party version listed all three options even when a party fielded no candidate (``CES Measures''), some respondents chose a party with no candidate in the race. For example, in North Carolina's uncontested 2012 attorney general race, 500 of the 1,069 respondents who reported a choice selected someone other than the unopposed Democrat. We retain these responses, because they are errors a CES user would encounter. Prior evaluations of the CES measured vote-choice accuracy using the Democratic candidate's share of the vote. Where possible, we instead used candidate-level comparisons, because some races had no Democratic candidate and because party totals often could not be mapped cleanly to survey responses, as when several candidates shared a party label or one candidate ran on more than one party line.
+For some years and offices, the CES did not list candidates' names on the questionnaire and only provided a party, or recorded only the party respondents chose. In these cases, we took the party that received the most votes in official returns and compared its vote share with the proportion of CES respondents who reported voting for that party (a party-level comparison; Supplementary Material section~C shows which comparison type applies to each office and year).
 
 We report the root mean squared error (RMSE) for each variable, across states or districts within a year or pooled across years:
 
@@ -680,7 +680,7 @@ CES documentation reported accuracy metrics for selected offices and years, thou
 
 \input{output/main/Table12_ces_comparison}
 
-Our RMSEs are generally higher than the values in the CES guides, by \GuideGapOverall{} percentage points when averaged across offices and years. Table~\ref{tab:ces_comparison} reports the difference for each office and year. CES documentation does not describe how these values were computed, so the source of the difference cannot be known for certain. One possible source is that we include races in which CES respondents selected a party that fielded no candidate.
+Our RMSEs are generally higher than the values in the CES guides, by \GuideGapOverall{} percentage points when averaged across offices and years (table~\ref{tab:ces_comparison}). CES documentation does not fully describe how its RMSEs were computed, so the source of the difference cannot be known for certain. One possible source is that we include races in which CES respondents selected a party that fielded no candidate (Supplementary Material section~C). CES documentation also does not say how it handled races between two candidates of the same party, nor how it dealt with candidates who received votes under multiple parties.
 
 % \begin{sidewaystable}[p]
 % \centering
