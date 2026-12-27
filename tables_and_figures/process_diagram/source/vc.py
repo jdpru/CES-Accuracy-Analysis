@@ -391,7 +391,7 @@ def build():
                 o.append(text(cx, y, t, cls, "middle"))   # one alignment for the whole label
                 y += 24
     col_label(b0, [("Opt-in online panels", "tsb")])
-    col_label(b1, [(3, "step"), ("Invited respondents", "tsb")])
+    col_label(b1, [(3, "step"), ("Invited panelists", "tsb")])
     col_label(b2, [(4, "step"), ("Matching pool", "tsb"), ("Completed", "tn"), ("questionnaires", "tn")])
     col_label(b3, [(5, "step"), ("Matched sample", "tsb")])
     col_label(b4, [(6, "step"), ("Frame weighting", "tsb"), ("Via propensity scores", "tn"), ("or entropy balancing", "tn")])
