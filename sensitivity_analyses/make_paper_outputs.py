@@ -160,7 +160,7 @@ def neg(x):  # Table 13 reports reductions as positive numbers; show as signed c
     return "$-$" + x
 
 rows = [
-    ("Candidate-choice estimates", lambda v: M[v]["NObsCandidate"]),
+    ("Candidate-choice comparisons", lambda v: M[v]["NObsCandidate"]),
     (None, "Mean RMSE, variables used in neither matching nor weighting (table~\\ref{tab:neither_by_year_paired})"),
     ("\\quad Matching only", lambda v: M[v]["NeitherMeanBefore"]),
     ("\\quad Matching + CES weights", lambda v: M[v]["NeitherMeanAfter"]),

@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 RES = HERE / "results"
 
 HEADLINE = [
-    ("NObsCandidate", "Candidate-choice estimates (N)"),
+    ("NObsCandidate", "Candidate-choice comparisons (N)"),
     ("NeitherMeanBefore", "Neither matching nor weighting: matching-only mean RMSE (Table 8)"),
     ("NeitherMeanAfter", "Neither: CES-weighted mean RMSE (Table 8)"),
     ("NeitherCellsImproved", "Neither: cell pairs improved by weights"),
