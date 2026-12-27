@@ -150,6 +150,66 @@ calculate_age_groups <- function(age_column) {
   return(age_groups)
 }
 
+#' Sort the 2006 residence-duration answers into the CPS categories.
+#'
+#' In 2006 respondents typed years (v2040) and months (v2041) at their current
+#' address instead of choosing a category. Plain numbers are added together
+#' (years + months / 12; a blank box counts as zero if the other is filled).
+#' Every other answer takes its category from
+#' data/misc./ces_2006_residence_answers.xlsx, which lists each one as typed.
+#' A calendar year (such as 1967) is read as the year they moved in, also from
+#' the table. Answers of more years than the respondent had been alive are missing.
+#'
+#' Street addresses are missing too. The table hides them, so an answer that is
+#' not in the table must look like an address; anything else stops the run.
+#' @return Factor with the four categories the CPS has used since 2014.
+code_residence_2006 <- function(years_typed, months_typed, birth_year, answers) {
+  categories <- c("Less than 1 year", "1-2 years", "3-4 years", "5 years or longer")
+  clean <- function(x) {
+    x <- trimws(enc2utf8(as.character(x)))
+    x[is.na(x) | x == "__NA__"] <- ""
+    x
+  }
+  is_number  <- function(x) grepl("^([0-9]+\\.?[0-9]*|\\.[0-9]+)$", x)
+  is_address <- function(x) {
+    grepl("[0-9]+ .*[A-Za-z]{3}", x) &
+      !grepl("\\b(y|yrs?|years?|mos?|months?|weeks?|days?)\\b", x, ignore.case = TRUE)
+  }
+  to_number  <- function(x) ifelse(is_number(x), suppressWarnings(as.numeric(x)), 0)
+
+  y <- clean(years_typed)
+  m <- clean(months_typed)
+  blank   <- y == "" & m == ""
+  calendar <- is_number(y) & to_number(y) >= 1900 & to_number(y) <= 2006
+  numeric <- !blank & !calendar & (y == "" | is_number(y)) & (m == "" | is_number(m))
+
+  duration <- to_number(y) + to_number(m) / 12
+  out <- rep(NA_character_, length(y))
+  out[numeric] <- as.character(cut(duration[numeric], c(0, 1, 3, 5, Inf), categories, right = FALSE))
+
+  # Answers that are not plain numbers, and calendar years: look up the pair as typed
+  hidden <- "[street address]"
+  text   <- which(!blank & !numeric)
+  key    <- paste(y, m, sep = "|")
+  answer_key <- paste(clean(answers$years_typed), clean(answers$months_typed), sep = "|")
+  row <- match(key[text], answer_key)
+  address_years  <- is.na(row) & is_address(y[text])
+  address_months <- is.na(row) & !address_years & is_address(m[text])
+  row[address_years]  <- match(paste0(hidden, "|"), answer_key)
+  row[address_months] <- match(paste(y[text][address_months], hidden, sep = "|"), answer_key)
+  if (anyNA(row)) {
+    stop("2006 residence answers missing from ces_2006_residence_answers.xlsx: ",
+         paste(unique(key[text][is.na(row)]), collapse = "; "))
+  }
+  coded <- answers$coded_as[row]
+  stopifnot(all(coded %in% c(categories, "Missing")))
+  out[text] <- ifelse(coded == "Missing", NA_character_, coded)
+
+  # Longer than the respondent had been alive
+  out[is_number(y) & !calendar & to_number(y) > 2006 - as.numeric(birth_year)] <- NA_character_
+  factor(out, levels = categories)
+}
+
 # Fips to upper case state name
 fips_to_upper_state_name <- function(fips_codes) {
   state_names <- fips(fips_codes, to='Name')
