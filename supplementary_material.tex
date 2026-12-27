@@ -1155,6 +1155,51 @@ Congressional district & \texttt{cdid115\_post} & \texttt{cdid116\_post} & \text
 \end{threeparttable}
 \end{table}
 
+\subsubsection*{CES Variables with CPS Counterparts That Were Not Used}
+We used only CES variables with nearly identical CPS question wording and comparable response categories as demographic benchmarks and to compute the CPS-based weights. Other CES variables had a CPS counterpart but differed in ways that prevented a direct comparison. Table~\ref{tab:excluded_variables} lists these variables, the years in which the CES asked about them, and the differences.
+
+Residence duration is not evaluated in 2006, when respondents typed the number of years and months at their current address instead of choosing a category. It is also not evaluated in 2018, when the CES asked only about the current city.
+
+\begin{table}[p]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{threeparttable}
+\caption{CES variables with a CPS counterpart that were not used, and why.}
+\label{tab:excluded_variables}
+\begin{tabular}{>{\raggedright\arraybackslash}p{1.35in}>{\raggedright\arraybackslash}p{1.05in}>{\raggedright\arraybackslash}p{3.8in}}
+\toprule
+CES variable & Years asked & Difference from the CPS \\
+\midrule
+Race & All & The CPS allows several races and asks about Hispanic origin separately. The CES asks respondents to choose one group, with Hispanic as an option. \\[3pt]
+Detailed Hispanic origin & 2016--2024 & The CES allows several answers and offers ``United States.'' The CPS records one group per person. \\[3pt]
+Detailed Asian origin & 2016--2024 & The CES allows several answers and offers ``United States.'' The CPS asks only people who report no race other than Asian. \\[3pt]
+Marital status & All & The CES offers a domestic partnership option in every year, but the CPS has no such category. A CES respondent who chose this option could belong to any of the CPS categories for unmarried people. The CES option for married respondents also changed, from ``Married, living with spouse'' in 2006, 2008, and 2010 to ``Married'' from 2018 on. \\[3pt]
+Naturalized citizenship & All & The CPS separately identifies citizens born abroad to an American parent or parents, who are 0.9 to 1.0 percent of adult citizens in each year. No CES response option describes them, and we cannot tell which option they chose. \\[3pt]
+Children & All & The CES asks whether respondents are the parent or guardian of children under 18 (under 21 in 2006). The CPS counts a person's own children of any age living at home. \\[3pt]
+Industry & 2006, 2012--2024 & CES respondents typed an answer in 2006 and chose from a list in later years, and the list changed in 2022. CPS answers are coded by Census Bureau staff. \\[3pt]
+Occupation & 2006, 2012 & CES respondents typed an answer in 2006 and chose from a list in 2012 that mixes occupation with type of employment, such as ``Business Owner.'' CPS answers are coded by Census Bureau staff. \\[3pt]
+Type of employer & 2006, 2012 & The CES asked this in only two years, with different response options in each. \\[3pt]
+Active-duty military & All & The CES asks whether respondents are currently serving. The CPS covers the civilian population. \\[3pt]
+Home ownership & All & The CPS measures home ownership by household and, from 2018, only in the March supplement. \\[3pt]
+Voter registration & All & The CES asks all respondents. The CPS asks only people who did not vote and assumes that voters were registered. \\[3pt]
+Reason for not voting & 2008--2024 & The two surveys offer different response options, and the CPS asks only registered nonvoters. \\[3pt]
+Health insurance & 2006, 2010--2024 & The 2006 CES item asks whether the respondent's job provides coverage. In later years, the CES categories for government programs differ from those in the CPS. \\[3pt]
+Phone service & 2006--2016, 2020--2022 & The CES asks whether respondents have a landline or a cell phone. The CPS asks whether the household has access to a telephone. \\[3pt]
+Home internet & 2006, 2010--2022 & We found a matching CPS item only in 2010. \\[3pt]
+Student status & 2020--2024 & The CES asked only some respondents, 2,531 to 3,073 a year. The CPS asks only people ages 16 to 54. \\[3pt]
+Pandemic work status & 2020, 2022 & The CES asks how work status changed during the year. The CPS asks about the previous four weeks. \\[3pt]
+Smoking & 2012 & The CES asked this in only one year. \\[3pt]
+Second job & 2006 & The CES asked this in only one year. \\[3pt]
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+\scriptsize
+\item \textit{Note:} ``All'' means every even-numbered year from 2006 to \LastYear{}.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
 \subsubsection*{Processing of CES Responses}
 Respondents who reported being non-citizens were excluded in every year (302 in 2006, 339 in 2008, 543 in 2010, 692 in 2012, 1,003 in 2014, 1,368 in 2016, 1,134 in 2018, 1,010 in 2020, 624 in 2022, and 786 in 2024), so CES estimates, like the CPS benchmarks, refer to citizens; respondents who skipped the item were retained. Appendix~A gives the rules for ``don't know,'' skipped, and ``other'' responses.
 
