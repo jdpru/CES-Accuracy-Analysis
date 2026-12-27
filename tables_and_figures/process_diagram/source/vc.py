@@ -150,7 +150,7 @@ def build():
 
     # ---- respondent stream -------------------------------------------
     cols = []
-    # reservoir
+    # opt-in panels
     inv_fn = lambda k: "pp-inv" if r.random() < 0.46 else "pp"
     svg0a, b0a = grid(22, MID, 5, 12, 25, 39, 16, inv_fn)
     ox = b0a[2] + 30
@@ -390,7 +390,7 @@ def build():
             else:
                 o.append(text(cx, y, t, cls, "middle"))   # one alignment for the whole label
                 y += 24
-    col_label(b0, [("Panel reservoir", "tsb"), ("Opt-in online panels", "tn")])
+    col_label(b0, [("Opt-in online panels", "tsb")])
     col_label(b1, [(3, "step"), ("Invited respondents", "tsb")])
     col_label(b2, [(4, "step"), ("Matching pool", "tsb"), ("Completed", "tn"), ("questionnaires", "tn")])
     col_label(b3, [(5, "step"), ("Matched sample", "tsb")])
