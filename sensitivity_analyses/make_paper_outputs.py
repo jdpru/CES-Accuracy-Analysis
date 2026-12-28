@@ -177,7 +177,7 @@ rows = [
     ("\\quad Attorney general", lambda v: f1(OFF[v]["Attorney general"])),
     ("\\quad Secretary of state", lambda v: f1(OFF[v]["Secretary of state"])),
     ("\\quad State senator", lambda v: f1(OFF[v]["State senator"])),
-    ("Difference from CES guides (table~\\ref{tab:ces_comparison})", lambda v: M[v]["GuideGapOverall"]),
+    ("Difference from CES Guides (table~\\ref{tab:ces_comparison})", lambda v: M[v]["GuideGapOverall"]),
 ]
 
 t = [r"\begin{table}[!htbp]", r"\centering", r"\footnotesize", r"\setlength{\tabcolsep}{3.5pt}",
