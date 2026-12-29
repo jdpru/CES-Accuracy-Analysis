@@ -874,7 +874,7 @@ The moment conditions included age, gender, education, race, plus their interact
 \addcontentsline{toc}{subsection}{Section F. Problems in the CES Guides' Sampling and Weighting Documentation}
 \label{app:guide_documentation_problems}
 
-This section describes instances in which the CES Guides' sampling-and-weighting documentation appears to be incorrect or incomplete, across the \NumMatchYears{} years from \MatchFirstYear{} to \LastYear{}. For each item, we offer the evidence of a possible problem. Table~\ref{tab:guide_problems_summary} summarizes the items.
+This section describes instances in which the CES Guides' sampling-and-weighting documentation appears to be incorrect or incomplete, across the years from \FirstYear{} to \LastYear{}. For each item, we offer the evidence of a possible problem. Table~\ref{tab:guide_problems_summary} summarizes the items.
 
 Page numbers refer to the PDF pages of each CES Guide.
 
@@ -908,6 +908,7 @@ Item & Problem & Years affected \\
 18 & The 2024 sampling-and-weighting text repeats the 2020 text sentence by sentence with updated numbers, and does not describe the politically representative frame it later cites. & 2024 \\
 19 & The 2008 Guide and \textcite{rivers_inference_2009} name different ACS files for the sampling frame. & 2008 \\
 20 & A sample that includes self-reported non-citizens is weighted to a frame that contains only citizens. & 2008--2024 \\
+21 & Some questionnaires, including most pre-election questionnaires in 2006, were started outside the dates the Guides give. & 2006--2014 \\
 \bottomrule
 \end{tabular}
 \end{threeparttable}
@@ -1071,6 +1072,11 @@ The CES weights a sample that includes non-citizens to a frame that contains onl
 The Guides describe the population differently elsewhere. They state that for general population studies ``the target population is all adults'' (e.g., 2010 Guide, p.~11; 2024 Guide, p.~14), and the 2018--2024 Guides list ``Adults'' as the target population of \texttt{commonweight} and \texttt{commonpostweight} (2018 Guide, p.~14; 2020 Guide, p.~16; 2022 Guide, p.~16; 2024 Guide, p.~17). It is therefore unclear why a sample intended to represent all adults is weighted to a frame of only adult citizens.
 
 We exclude self-reported non-citizens (counts in section~G) and use the released weights for the remaining respondents without recomputing them.
+
+\paragraph*{21. The field dates differ from the start times in the data files (2006--2014)}
+The 2006 Guide says that the pre-election questionnaire was conducted in October, ``with the heaviest concentration of responses in the first two weeks of the month'' (p.~5). In the released file, 9 percent of respondents had started it by October 14, and 59 percent (21,494 of 36,421) started it in November. The Guides for 2008 through 2014 also say that the pre-election questionnaire was conducted in October, but from 0.2 percent (2008) to 1.8 percent (2012) of respondents started it in November. The same Guides say that the post-election questionnaire was conducted in the two weeks following Election Day, but from 2.1 percent (2008) to 25.6 percent (2014) of post-election respondents started it later than that. From 2016 on, the Guides give exact dates, and the start times in the files fall within them.
+
+We report the Guides' dates in table~\ref{tab:sample_description} and note the 2006 difference there.
 
 % ==========================================================================
 %  SECTION G: CES VARIABLES, RESPONSE PROCESSING, AND BENCHMARK SOURCES
