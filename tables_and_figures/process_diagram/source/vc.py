@@ -113,7 +113,7 @@ def build():
             bx_, by_ = ax_ + n * LDX, ay_ + n * LDY
             o.append(f'<path class="edge-soft" d="M{ax_ - tick * nx:.1f},{ay_ - tick * ny:.1f} L{ax_:.1f},{ay_:.1f} '
                      f'L{bx_:.1f},{by_:.1f} L{bx_ - tick * nx:.1f},{by_ - tick * ny:.1f}"/>')
-            o.append(text((ax_ + bx_) / 2 + 9, (ay_ + by_) / 2 + 16, "CES variables", "tn"))
+            o.append(text((ax_ + bx_) / 2 + 9, (ay_ + by_) / 2 + 16, "ACS variables", "tn"))
         return x + cw + n * LDX, y0 + n * LDY, y0 + ch
 
     ACS = ["dot"] * 4
@@ -148,6 +148,7 @@ def build():
                  f'style="stroke:var(--att{k + 1});stroke-width:1.6;fill:none"/>')
         o.append(f'<marker id="ahi{k}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto" '
                  f'markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,5 L0,9.2 z" style="fill:var(--att{k + 1})"/></marker>')
+    o.append(text(cxs[0] - 23, cy - 10, "e.g.,", "tn-ink", "end"))      # the surveys are examples; CPS stays centred on its card
     o.append(text(cxs[1], cy - 40, "Variables imputed from other surveys", "tsb", "middle"))
     o.append(line(acs_r + 10, frame_mid, fx - 10, frame_mid, "edge", arrow=True))
     o.append(text((acs_r + fx) / 2, frame_mid - 14, "Citizens sampled", "tn-ink", "middle"))
