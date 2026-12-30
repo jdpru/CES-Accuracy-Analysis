@@ -162,6 +162,8 @@ Thank you Jon Krosnick for advising on this project.
 
 Ballotpedia provided a large portion of the state-level election data. 
 
+Voter registration counts are from the U.S. Election Assistance Commission's EAVS Time Series, version 2 (2026). https://www.eac.gov/sites/default/files/2026-09/EAVS_Time_Series_2004_2024_Appended_Labels.xlsx
+
 IPUMS harmonized CPS datasets were used. 
 Sarah Flood, Miriam King, Renae Rodgers, Steven Ruggles, J. Robert Warren, Daniel Backman, Etienne Breton, Grace Cooper, Julia A. Rivera Drew, Stephanie Richards, David Van Riper, and Kari C.W. Williams. IPUMS CPS: Version 14.0 [dataset]. Minneapolis, MN: IPUMS, 2026. https://doi.org/10.18128/D030.V14.0
 

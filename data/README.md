@@ -59,6 +59,7 @@ Loaded in `analysisHQ.Rmd` from `data/Benchmarks/Election Returns/` (one `return
 | File | Description |
 |------|-------------|
 | `VEP_including_ineligible_felons.xlsx` | Turnout benchmark read by `analysisHQ.Rmd`: ballots counted divided by McDonald's voting-eligible population with ineligible felons added back (UF Election Lab v1.2 for 2006–2022, v0.4 for 2024; official AL, OK and TN numerators for 2024). Sheets `Statewide`, `National`, `Felon Add-Back`, `Sources & Notes`. |
+| `Voter Registration/` | Registration benchmark read by `analysisHQ.Rmd`: active registrations (EAC Election Administration and Voting Survey) divided by the same adult-citizen denominator as turnout. Holds the rates, the county and town counts behind them, the script that builds both, and a README with sources and exclusion rules. |
 | `VEP_Turnout_Rates.xlsx` | VEP turnout rates for 2006–2022 without the felon add-back; not read by the current pipeline. |
 | `VAP_Turnout_Rates.xlsx` | VAP turnout rates (national and statewide); not read by the current pipeline. |
 | `Historical_State_Population_by_Year.xlsx` | State population by year for benchmarking. |

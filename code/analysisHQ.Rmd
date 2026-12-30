@@ -194,6 +194,20 @@ stopifnot(nrow(turnout_statewide) == 51, tail(turnout_statewide$State, 1) == "WY
           setequal(turnout_statewide$State, toupper(c(state.name, "District of Columbia"))))
 ```
 
+### Voter Registration
+Active registrations (EAC Election Administration and Voting Survey) divided by the adult citizens used for turnout. `Registration_Rate` is missing for North Dakota, which has no voter registration, and for the state-years in `Exclusion_Reason`. Sources and rules are in `data/Benchmarks/Voter Registration/README.md`.
+```{r}
+registration_statewide <- read_csv(
+  "data/Benchmarks/Voter Registration/registration_rates_by_state.csv",
+  show_col_types = FALSE
+)
+stopifnot(setequal(registration_statewide$State, turnout_statewide$State),
+          setequal(registration_statewide$Year, YEARS),
+          nrow(registration_statewide) == 51 * length(YEARS),
+          !anyDuplicated(registration_statewide[c("State", "Year")]),
+          identical(is.na(registration_statewide$Registration_Rate), !is.na(registration_statewide$Exclusion_Reason)))
+```
+
 ### State Populations
 ```{r}
 state_populations <- read_excel("data/Benchmarks/Historical_State_Population_by_Year.xlsx")
@@ -1878,6 +1892,9 @@ candidate_errors_modal <- calculate_candidate_errors(
 ```{r}
 # Automatically extracts all comparison variables from all_targets
 # VOTED_rc (turnout) uses actual state turnout rates as benchmark
+# VOTEREG_rc (registration) uses active registrations / adult citizens as benchmark; it is
+# never a weighting target, so the function adds it to the variables in all_targets.
+# The national errors below leave it out: they only feed the table of variables used in anesrake.
 # POST_STATE_rc (state residence) uses actual state populations as benchmark
 # All other variables use CPS as benchmark
 
@@ -1887,6 +1904,7 @@ demovote_errors <- calculate_demovote_errors(
   cps_wtvar_dict = cps_wtvar_dict,
   config = config,
   turnout_statewide = turnout_statewide,  # For accurate turnout benchmarks
+  registration_statewide = registration_statewide,
   state_populations = state_populations    # For accurate state sampling benchmarks
 ) %>%
   standardize_variable_names() %>%

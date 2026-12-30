@@ -518,6 +518,9 @@ calculate_candidate_errors <- function(year_data_list,
 #' Special handling for specific variables:
 #' - VOTED_rc (turnout): Uses actual state turnout rates instead of CPS (REQUIRED).
 #'   Covers all 50 states and the District of Columbia; stops if a state has no benchmark.
+#' - VOTEREG_rc (registration): Uses active registrations divided by adult citizens instead of
+#'   CPS (REQUIRED). Never a weighting target, so it is added to comparison_vars here. State-years
+#'   without a benchmark (Registration_Rate is NA) are skipped.
 #' - POST_STATE_rc (state): Uses actual state population shares instead of CPS (REQUIRED).
 #'   Measures CES state sampling accuracy by comparing CES state shares to true population shares.
 #' - All other variables: Use CPS as benchmark.
@@ -529,6 +532,7 @@ calculate_candidate_errors <- function(year_data_list,
 #' @param cps_wtvar_dict Named vector of the CPS weight to use for variables that do not use WTFINL
 #' @param config Configuration object from create_accuracy_config()
 #' @param turnout_statewide Data frame with actual state turnout rates by year (REQUIRED if VOTED_rc in targets)
+#' @param registration_statewide Data frame with one Registration_Rate per State and Year (REQUIRED)
 #' @param state_populations Data frame with actual state population shares by year (REQUIRED if POST_STATE_rc in targets)
 #'
 #' @return Tibble with demovote errors in standardized format
@@ -537,11 +541,12 @@ calculate_demovote_errors <- function(year_data_list,
                                       cps_wtvar_dict,
                                       config,
                                       turnout_statewide,
+                                      registration_statewide,
                                       state_populations) {
   
   library(progress)
   
-  comparison_vars <- extract_comparison_vars(all_targets)
+  comparison_vars <- union(extract_comparison_vars(all_targets), "VOTEREG_rc")
   message("Auto-extracted ", length(comparison_vars), " comparison variables from all_targets:")
   message(paste(" -", comparison_vars, collapse = "\n"))
   
@@ -660,22 +665,35 @@ calculate_demovote_errors <- function(year_data_list,
         if (year == 2006 && state == "DISTRICT OF COLUMBIA" && demo_var == "VOTEHOW_rc") next
         
         # ============================================================
-        # Turnout: VOTED_rc
+        # Turnout (VOTED_rc) and registration (VOTEREG_rc)
         # ============================================================
-        if (demo_var == "VOTED_rc") {
+        if (demo_var %in% c("VOTED_rc", "VOTEREG_rc")) {
           
-          if (is.null(turnout_statewide)) stop("turnout_statewide required.")
-          
-          state_turnout_prop <- turnout_statewide %>%
-            filter(State == state) %>%
-            pull(as.character(year)) %>%
-            as.numeric()
-          if (length(state_turnout_prop) != 1 || is.na(state_turnout_prop)) {
-            stop("No turnout benchmark for ", state, " ", year,
-                 " (check state labels in the turnout file).")
+          if (demo_var == "VOTED_rc") {
+            if (is.null(turnout_statewide)) stop("turnout_statewide required.")
+            
+            state_benchmark_prop <- turnout_statewide %>%
+              filter(State == state) %>%
+              pull(as.character(year)) %>%
+              as.numeric()
+            if (length(state_benchmark_prop) != 1 || is.na(state_benchmark_prop)) {
+              stop("No turnout benchmark for ", state, " ", year,
+                   " (check state labels in the turnout file).")
+            }
+            categories <- c("Voted", "Did not vote")
+            
+          } else {
+            state_benchmark_prop <- registration_statewide %>%
+              filter(State == state, Year == year) %>%
+              pull(Registration_Rate)
+            if (length(state_benchmark_prop) != 1) {
+              stop("Expected one registration row for ", state, " ", year,
+                   " (check state labels in the registration file).")
+            }
+            # No voter registration (North Dakota) or unusable counts
+            if (is.na(state_benchmark_prop)) next
+            categories <- c("Registered", "Not registered")
           }
-          
-          categories <- c("Voted", "Did not vote")
           
           ces_unwt <- prop.table(table(factor(ces_state[[demo_var]], levels = categories)))
           ces_wt   <- weighted_prop_zero(ces_state[[demo_var]], ces_state[[wt_col]], categories)
@@ -685,7 +703,7 @@ calculate_demovote_errors <- function(year_data_list,
           var_metadata <- determine_variable_metadata(demo_var, year, config)
           
           for (cat in categories) {
-            benchmark <- if (cat == "Voted") state_turnout_prop else (1 - state_turnout_prop)
+            benchmark <- if (cat == categories[1]) state_benchmark_prop else (1 - state_benchmark_prop)
             
             all_results[[length(all_results) + 1]] <- tibble(
               Year     = year,

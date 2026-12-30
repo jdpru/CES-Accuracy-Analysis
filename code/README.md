@@ -23,7 +23,7 @@ Helper scripts are sourced at the start of **analysisHQ.Rmd**. Paths are relativ
 | **recoding_utilities.R** | Codebook-driven recoding: `read.codebook()`, `apply_codebook_and_recode()`, `recode_the_vals()`, and helpers to align CES and CPS variables using **CODEBOOK.xlsm**. |
 | **data_structures.R** | Year-specific variable names and structures: state/district variables by year, CES House/Senate/Governor candidate name variables, and other lookup lists used across recoding and accuracy steps. |
 | **election_return_utilities.R** | Election-return processing: state-level party proportions, candidate-level proportions, and functions that shape and merge benchmark returns (President, Governor, Senate, House, state offices) for comparison with CES. |
-| **accuracy_utilities.R** | Accuracy pipeline: `create_accuracy_config()`, extraction of comparison variables, skip logic, and RMSE/error calculations comparing CES (unweighted, CES weights, ANESRake full/restricted) to benchmarks. |
+| **accuracy_utilities.R** | Accuracy pipeline: `create_accuracy_config()`, extraction of comparison variables, skip logic, and RMSE/error calculations comparing CES (unweighted, CES weights, ANESRake full/restricted) to benchmarks. Turnout and voter registration use administrative benchmarks; other demographics and voting method use the CPS. |
 
 ---
 
