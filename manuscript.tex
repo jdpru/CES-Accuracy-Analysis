@@ -520,7 +520,11 @@ Because the nation's demographics change little within a calendar year, we maxim
 
 \subsection*{Election Returns and Turnout}
 
-State and federal election returns and voter turnout data were compiled for all 50 states and the District of Columbia from \FirstYear{} to \LastYear{} (sources are listed in Appendix~A).
+State and federal election returns for all 50 states and the District of Columbia from \FirstYear{} to \LastYear{} were compiled from state election offices and published collections of official results. Voter turnout data came from \textcite{mcdonald_voter_nodate,mcdonald_turnout_2024}, with a small adjustment to add back citizens disenfranchised because of a felony conviction, who are not excluded by the CES. Appendix~A lists all sources and describes the turnout adjustment and corrections to the election returns.
+
+\subsection*{Voter Registration}
+
+The voter registration benchmark is the number of active registrations reported by each state in each year divided by the number of adult citizens in that state and year. The registration counts come from the US Election Assistance Commission's (EAC) survey of election offices \parencite{eac_eavs_time_series_2026}. We excluded inactive registrations, as the EAC recommends \parencite{eac_eavs_2024}.\footnote{\textcite{ansolabehere_report_2013} estimated that 66.2 percent of the registrations that states reported as inactive were likely outdated, meaning the person had either moved or died, whereas only 3.0 percent of active records were estimated to be outdated. Excluding inactive registrations should thus remove mostly stale records, although we acknowledge that it may also remove a smaller number of people who were genuinely registered.}
 
 % \indent Comprehensive election returns at both the state and federal levels were compiled from a variety of reputable sources for all 50 states and the District of Columbia for the years 2006 to 2022. Returns for Presidential elections were obtained from open source datasets compiled by the \textcite{mit_election_data_and_science_lab_us_2017-1}. Returns for the U.S. Senate and House of Representatives were sourced from the Federal Election Commission.\footnote{Available at\\ \href{https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/}{https://www.fec.gov/introduction-campaign-finance/election-results-and-voting-information/}} Gubernatorial returns were acquired from CQ Press.\footnote{Available with subscription at \href{https://library.cqpress.com/elections/advsearch/election-results.php}{https://library.cqpress.com/elections/advsearch/election-results.php}} Returns for state senate, state representative, secretary of state, and attorney general elections were purchased from Ballotpedia. Voter turnout was compiled by the University of Florida Election Lab \parencite{uf_electionlab_turnout}. Any remaining election results were collected manually from official state websites or the by calling the relevant secretary of state offices.
 
@@ -849,9 +853,21 @@ This study analyzes three existing data sources and collected no new data.
 
 \item[Measurement:] Turnout is total ballots counted divided by the voting-eligible population (VEP) with ineligible felons added back, from McDonald's 1980--2022 General Election Turnout Rates, version 1.2 \parencite{mcdonald_voter_nodate}, and, for 2024, from McDonald's Turnout Rates in the 2024 General Election, version 0.4 \parencite{mcdonald_turnout_2024}. This denominator excludes non-citizens but retains people disenfranchised by a felony conviction, matching our CES analysis sample, which excludes self-reported non-citizens. In 2006--2022, where total ballots are not reported, the numerator is votes cast for the highest office on the ballot (state-years listed in Supplementary Material section G). In 2024, the numerator is the state's official count where the state publishes one (Alabama, Oklahoma, and Tennessee) and McDonald's estimate of total ballots counted elsewhere. Vote shares are each candidate's share of the votes cast for candidates, including published write-in votes. Contests decided by ranked-choice voting are compared on first-choice counts (Supplementary Material section C). Contests are compared on the top vote-getter, except eight where the second-place major-party nominee is used (Supplementary Material section C).
 
-\item[Processing:] Matching of candidates and parties to CES responses, the handling of multi-party endorsements and special elections, and the exclusion of chamber-years in which candidates' party could not be established and of contests whose CES candidate list omitted the winner, are described in Supplementary Material section C.
+\item[Processing:] Matching of candidates and parties to CES responses, the handling of multi-party endorsements and special elections, and the exclusion of chamber-years in which candidates' party could not be established and of contests whose CES candidate list omitted the winner, are described in Supplementary Material section C. We checked many returns against official sources and corrected those that differed, as Supplementary Material section C describes.
 
 \item[Limitations:] The benchmark is only as accurate as the offices and compilers that produced the returns, so measured candidate-choice error can include errors in the official or compiled returns. Because some returns are compiled or entered by hand, transcription errors in the benchmark would appear as CES error. Supplementary Material section C describes which returns were checked against official sources and which were not.
+\end{description}
+
+\subsection*{Data Source 4: Voter Registration}
+
+\begin{description}[style=unboxed, leftmargin=0pt, font=\normalfont\bfseries]
+\item[Data Source:] Government records. State and local election offices report registration counts to the US Election Assistance Commission (EAC) in its Election Administration and Voting Survey (EAVS). We used version 2 of the EAVS Time Series \parencite{eac_eavs_time_series_2026}.
+
+\item[Measurement:] We divide active registrations (item A1b) by the number of adult citizens used for turnout. Inactive registrations are excluded.
+
+\item[Processing:] We sum counts from counties and towns to states. We exclude North Dakota, which has no voter registration, and \RegNExcluded{} state-years without usable counts (Supplementary Material section G).
+
+\item[Limitations:] The benchmark is only as accurate as the counts that election offices report. Active lists can include people who have moved or died.
 \end{description}
 
 \clearpage

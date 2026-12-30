@@ -1114,6 +1114,7 @@ Marital status & \texttt{v2019} & \texttt{V214} & \texttt{V214} & \texttt{marsta
 Veteran status & \texttt{v3083} & \texttt{CC328\_3} & \texttt{V254} & \texttt{milstat\_3} & \texttt{milstat\_3} \\
 Naturalized citizenship$^e$ & \texttt{v3086} & \texttt{CC332} & \texttt{V263} & \texttt{immstat} & \texttt{immstat} \\
 Residence duration & \texttt{v2040}, \texttt{v2041} & \texttt{CC334} & \texttt{CC351} & \texttt{CC351} & \texttt{CC351} \\
+Voter registration & \texttt{v3004} & \texttt{V203} & \texttt{V203} & \texttt{votereg} & \texttt{votereg} \\
 Voting turnout$^d$ & \texttt{v4004} & \texttt{CC403} & \texttt{CC401}, \texttt{V203\_post} & \stk{\texttt{CC401},}{\texttt{votereg\_post}} & \stk{\texttt{CC401},}{\texttt{votereg\_post}} \\
 Voting method & \texttt{v4006} & \texttt{CC405} & \texttt{CC403} & \texttt{CC403} & \texttt{CC403} \\
 President & -- & \texttt{CC410} & -- & \texttt{CC410a} & -- \\
@@ -1141,6 +1142,7 @@ Marital status & \texttt{marstat} & \texttt{marstat} & \texttt{marstat} & \textt
 Veteran status & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} & \texttt{milstat\_3} \\
 Naturalized citizenship$^e$ & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} & \texttt{immstat} \\
 Residence duration & \texttt{CC16\_361} & -- & \texttt{CC20\_361} & \texttt{CC22\_361} & \texttt{CC24\_368} \\
+Voter registration & \texttt{votereg} & \texttt{votereg} & \texttt{votereg} & \texttt{votereg} & \texttt{votereg} \\
 Voting turnout$^d$ & \stk{\texttt{CC16\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC18\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC20\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC22\_401},}{\texttt{votereg\_post}} & \stk{\texttt{CC24\_401},}{\texttt{votereg\_post}} \\
 Voting method & \texttt{CC16\_403} & \texttt{CC18\_403} & \texttt{CC20\_403} & \texttt{CC22\_403} & \texttt{CC24\_403} \\
 President & \texttt{CC16\_410a} & -- & \texttt{CC20\_410} & -- & \texttt{CC24\_410} \\
@@ -1190,7 +1192,6 @@ Occupation & 2006, 2012 & CES respondents typed an answer in 2006 and chose from
 Type of employer & 2006, 2012 & The CES asked this in only two years, with different response options in each. \\[3pt]
 Active-duty military & All & The CES asks whether respondents are currently serving. The CPS covers the civilian population. \\[3pt]
 Home ownership & All & The CPS measures home ownership by household and, from 2018, only in the March supplement. \\[3pt]
-Voter registration & All & The CES asks all respondents. The CPS asks only people who did not vote and assumes that voters were registered. \\[3pt]
 Reason for not voting & 2008--2024 & The two surveys offer different response options, and the CPS asks only registered nonvoters. \\[3pt]
 Health insurance & 2006, 2010--2024 & The 2006 CES item asks whether the respondent's job provides coverage. In later years, the CES categories for government programs differ from those in the CPS. \\[3pt]
 Phone service & 2006--2016, 2020--2022 & The CES asks whether respondents have a landline or a cell phone. The CPS asks whether the household has access to a telephone. \\[3pt]
@@ -1236,6 +1237,13 @@ Benchmarks use the CPS weights \texttt{WTFINL} for basic monthly items and \text
 
 \subsubsection*{Election Returns and Turnout}
 Appendix~A defines the turnout benchmark and gives its sources. The 2024 denominator and default numerator are from the version released on March 2, 2026. The denominator is McDonald's estimate of the citizen voting-age population. In 28 state-years in 2006--2022 for which total ballots are not reported, the numerator is votes cast for the highest office on the ballot: Alabama 2006 and 2012; Connecticut 2008; Delaware 2012; Maine 2006; Mississippi 2006--2016; Missouri 2012; New Mexico 2014; Oklahoma 2006, 2012, and 2016; Pennsylvania 2006, 2012, and 2016; Rhode Island 2012; Texas 2006, 2008, 2012, and 2014; Virginia 2016; West Virginia 2012 and 2016; and Wisconsin 2016. In 2024, the numerator is the state's official count where the state publishes one: total ballots cast in Alabama (2,272,911), total votes cast in Tennessee (3,090,161), and total voters who voted in Oklahoma (1,573,274), which counts voters rather than ballots. For the other states, it is McDonald's version 0.4 estimate of total ballots counted. National turnout is summed ballots divided by the summed denominator across the 50 states and the District of Columbia, which are also the units for the state-level benchmarks. Blank, under-, over-, and void votes are excluded from vote shares. Section~C describes the coverage of write-in votes, how the returns were checked, and the benchmark candidate used in ranked-choice contests and in the eight contests compared on a major-party nominee.
+
+\subsubsection*{Voter Registration}
+The CES asks about registration in the pre-election questionnaire, so we use the pre-election weight and state. We treat ``don't know'' as missing. We do not use the CPS as the benchmark because it asks about registration only of people who did not report voting and counts voters as registered. The registration counts are item A1b of the US Election Assistance Commission's (EAC) Election Administration and Voting Survey (EAVS) Time Series, version 2, summed from counties and towns to states \parencite{eac_eavs_time_series_2026}. The number of adult citizens is the one used for turnout (see Appendix~A). States usually list a registration as inactive because a mailed notice went unanswered or came back undeliverable.
+
+North Dakota has no voter registration, so we exclude it. We use \RegNUsed{} of the other \RegNPossible{} state-years. Six had no active counts (New Hampshire 2006; New York 2006; Wyoming 2008; West Virginia 2010; Kansas 2012; Pennsylvania 2016). In 15, active counts covered less than 98 percent of the state's registrations or, where totals were also incomplete, less than 95 percent of its jurisdictions (California 2006; Mississippi 2006--2014; Hawaii 2008; New Mexico 2008 and 2012; Ohio 2008; Vermont 2010 and 2012; South Dakota 2012; Texas 2016 and 2018). In three, active registrations were fewer than ballots cast (New York 2012; Wyoming 2012; New Mexico 2018). We also exclude New York 2016, where New York City counties reported about twice their 2014 and 2018 counts.
+
+The benchmark can be too high where active lists contain outdated records. Active registrations exceed the number of adult citizens in \RegNAboveCitizens{} state-years, reaching \RegMaxRate{} percent in Alaska in 2022. We keep these. In \RegNNoInactive{} state-years, the state reported no inactive registrations, so the active count is the whole list. The counts also include overseas and military voters, whom the EAC data report separately only from 2014 on. Across \MatchFirstYear{}--\LastYear{}, RMSE against this benchmark is \RegRmseMatch{} percentage points for matching-only estimates and \RegRmseWtd{} with the CES weights. When inactive registrations are also counted, it is \RegAllRmseMatch{} and \RegAllRmseWtd{}. The CES weights thus lower the error under one definition and raise it under the other.
 
 \input{output/supplementary/TableS11_data_sources}
 
