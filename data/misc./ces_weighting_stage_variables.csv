@@ -9,6 +9,26 @@ Year,Variable,Guide_Variable,Used_in_Target_Strata,Used_in_Matching,Used_in_Stag
 2020,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Age row.
 2022,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,Direct mapping to the guide's Age row.
 2024,Age Group,Age,FALSE,TRUE,TRUE,Entropy balancing,TRUE,"Direct mapping to the guide's Age row. Named in the matching list (p. 16), the frame distributions and moment conditions (p. 17) and the post-stratification list (p. 17). Target strata are not documented in the 2024 guide (pp. 14-16 describe frame construction 'by stratified sampling' with unnamed strata, but not the draw of the target sample), so Used_in_Target_Strata is FALSE as for 2018-2022; add (2024, 'Target strata') to undocumented_stage_years."
+2006,Marital Status,Marital status,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. Direct mapping to the guide's Marital status row.
+2008,Marital Status,Marital status,FALSE,TRUE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Marital status row.
+2010,Marital Status,Marital status,FALSE,TRUE,FALSE,Propensity-score weighting,FALSE,Direct mapping to the guide's Marital status row.
+2012,Marital Status,Marital status,FALSE,TRUE,FALSE,Propensity-score weighting,FALSE,The 2012 guide repeats the 2010 description verbatim; the procedure is not independently documented. Direct mapping to the guide's Marital status row.
+2014,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row.
+2016,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row.
+2018,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row.
+2020,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row.
+2022,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row.
+2024,Marital Status,Marital status,FALSE,FALSE,FALSE,Entropy balancing,FALSE,Direct mapping to the guide's Marital status row. No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
+2006,Naturalized Citizenship,,FALSE,,,Not documented,,Matching and weighting stages are not documented for 2006. No corresponding variable is named at any stage in the supplied table.
+2008,Naturalized Citizenship,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
+2010,Naturalized Citizenship,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,No corresponding variable is named at any stage in the supplied table.
+2012,Naturalized Citizenship,,FALSE,FALSE,FALSE,Propensity-score weighting,FALSE,The 2012 guide repeats the 2010 description verbatim; the procedure is not independently documented. No corresponding variable is named at any stage in the supplied table.
+2014,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2016,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2018,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2020,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2022,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage in the supplied table.
+2024,Naturalized Citizenship,,FALSE,FALSE,FALSE,Entropy balancing,FALSE,No corresponding variable is named at any stage of the 2024 guide (pp. 14-17).
 2006,Sex,Gender,TRUE,,,Not documented,,Matching and weighting stages are not documented for 2006. Sex maps to the guide's Gender row.
 2008,Sex,Gender,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Sex maps to the guide's Gender row.
 2010,Sex,Gender,TRUE,TRUE,TRUE,Propensity-score weighting,TRUE,Sex maps to the guide's Gender row.

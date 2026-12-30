@@ -282,7 +282,7 @@ store it as a secret where the code runs. Do not paste the key into this file.
 This is necessary to use the IPUMS API to download CPS data.
 ```{r}
 # All
-cps_vars_all <- c("WTFINL", "EARNWT", "VOSUPPWT", "STATEFIP", "SEX", "EDUC", "AGE", "CITIZEN", "HISPAN", "OCC", "VETSTAT", "REGION", "EMPSTAT", "CLASSWKR", "UNION", "FAMINC", "VOTERES", "VOREG", "VOTED", "VOWHYNOT", "VOTEHOW")
+cps_vars_all <- c("WTFINL", "EARNWT", "VOSUPPWT", "STATEFIP", "SEX", "EDUC", "AGE", "CITIZEN", "HISPAN", "OCC", "VETSTAT", "REGION", "EMPSTAT", "CLASSWKR", "UNION", "FAMINC", "VOTERES", "VOREG", "VOTED", "VOWHYNOT", "VOTEHOW", "MARST")
 
 # 2006
 cps_sample_2006 = c('cps2006_01s', 'cps2006_02b', 'cps2006_03b', 'cps2006_04b', 'cps2006_05s', 'cps2006_06s', 'cps2006_07b', 'cps2006_08s', 'cps2006_09s', 'cps2006_10s', 'cps2006_11s', 'cps2006_12s')
@@ -452,11 +452,19 @@ ces_post_reg_var <- c(
   "18" = "votereg_post", "20" = "votereg_post", "22" = "votereg_post",
   "24" = "votereg_post"
 )
-stopifnot(identical(names(ces_race_var), unname(YY)), identical(names(ces_post_reg_var), unname(YY)))
+# Marital status item, read by "Code marital status and naturalized citizenship".
+ces_marital_var <- c(
+  "06" = "v2019", "08" = "V214", "10" = "V214",
+  "12" = "marstat", "14" = "marstat", "16" = "marstat",
+  "18" = "marstat", "20" = "marstat", "22" = "marstat",
+  "24" = "marstat"
+)
+stopifnot(identical(names(ces_race_var), unname(YY)), identical(names(ces_post_reg_var), unname(YY)),
+          identical(names(ces_marital_var), unname(YY)))
 
 for (yy in YY) {
   subset_vars <- unique(c(get(paste0("CES_", yy, "_subset_vars")),
-                          na.omit(c(ces_race_var[[yy]], ces_post_reg_var[[yy]]))))
+                          na.omit(c(ces_race_var[[yy]], ces_post_reg_var[[yy]], ces_marital_var[[yy]]))))
   assign(paste0("CES_", yy, "_raw_subset"),
          get(paste0("CES_", yy, "_raw"))[, subset_vars])
 }
@@ -654,6 +662,60 @@ CPS_06_rc$VOTERES_rc <- factor(dplyr::case_when(
 
 table(CES_06_rc$VOTERES_rc, useNA = "ifany")
 table(CPS_06_rc$VOTERES_rc, useNA = "ifany")
+```
+
+### Code marital status and naturalized citizenship
+Both items have the same answers in every year, so they are coded here rather than in the codebook (JD, Dec 29, 2026).
+
+- Marital status. Married, separated, divorced, widowed or never married. The CPS married group combines people whose spouse is in the household with people whose spouse is not. The CES also offers domestic partnership, which the CPS does not; those respondents are counted as never married.
+- Naturalized citizenship. Naturalized citizens against citizens from birth. Noncitizens were dropped above. The CPS separately identifies citizens born abroad to American parents (CITIZEN 3), who did not naturalize and are counted as citizens from birth; no CES answer describes them.
+```{r}
+marital_levels <- c("Married", "Separated", "Divorced", "Widowed", "Never married")
+citizen_levels <- c("Naturalized citizen", "Citizen from birth")
+
+code_marital_ces <- function(x) factor(dplyr::case_when(
+  x %in% 1      ~ "Married",
+  x %in% 2      ~ "Separated",
+  x %in% 3      ~ "Divorced",
+  x %in% 4      ~ "Widowed",
+  x %in% c(5, 6) ~ "Never married"   # 6 = domestic partnership
+), levels = marital_levels)
+code_marital_cps <- function(x) factor(dplyr::case_when(
+  x %in% c(1, 2) ~ "Married",         # spouse present, spouse absent
+  x %in% 3      ~ "Separated",
+  x %in% 4      ~ "Divorced",
+  x %in% 5      ~ "Widowed",
+  x %in% 6      ~ "Never married"
+), levels = marital_levels)
+
+marital_citizen_counts <- tibble()
+for (yy in YY) {
+  ces_name <- paste0("CES_", yy, "_rc"); ces <- get(ces_name)
+  cps_name <- paste0("CPS_", yy, "_rc"); cps <- get(cps_name)
+
+  mar_ces <- as.numeric(ces[[ces_marital_var[[yy]]]])
+  mar_cps <- as.numeric(cps$MARST)
+  cit_ces <- as.numeric(ces[[ces_citizenship_var[[yy]]]])
+  cit_cps <- as.numeric(cps$CITIZEN)
+  # Any other code would become missing without notice (8, 9, 98, 99 = skipped or not asked)
+  stopifnot(all(mar_ces %in% c(1:6, 8, 9, 98, 99, NA)), all(mar_cps %in% 1:6),
+            all(cit_ces %in% c(1, 3:5, 8, 9, NA)), all(cit_cps %in% 1:4))
+
+  ces$MARST_rc <- code_marital_ces(mar_ces)
+  cps$MARST_rc <- code_marital_cps(mar_cps)
+  ces$NATURALIZED_rc <- factor(dplyr::case_when(
+    cit_ces %in% 1 ~ "Naturalized citizen", cit_ces %in% 3:5 ~ "Citizen from birth"), levels = citizen_levels)
+  cps$NATURALIZED_rc <- factor(dplyr::case_when(
+    cit_cps %in% 4 ~ "Naturalized citizen", cit_cps %in% 1:3 ~ "Citizen from birth"), levels = citizen_levels)
+  stopifnot(!anyNA(cps$MARST_rc), !anyNA(cps$NATURALIZED_rc))
+
+  assign(ces_name, ces); assign(cps_name, cps)
+  marital_citizen_counts <- bind_rows(marital_citizen_counts, tibble(
+    year = 2000 + as.integer(yy), n_ces = nrow(ces), marital_missing = sum(is.na(ces$MARST_rc)),
+    domestic_partners = sum(mar_ces %in% 6), citizenship_missing = sum(is.na(ces$NATURALIZED_rc))))
+}
+marital_citizen_counts
+rm(ces, cps)
 ```
 
 ### Adjust Hispanic origin and turnout
@@ -1388,7 +1450,6 @@ ANESRake requires that "targets" are created for each variable, which specify th
 The CPS uses special weighting for a few variables.
 ```{r}
   cps_wtvar_dict <- c(
-  "UNION_rc" = "EARNWT",
   "VOTEHOW_rc" = "VOSUPPWT",
   "VOTERES_rc" = "VOSUPPWT",
   "VOTEREG_rc" = "VOSUPPWT"
@@ -1412,8 +1473,10 @@ create_targets <- function(year_data_list, cps_wtvar_dict) {
     
     # Create a list of all recoded variables for CES data
     variables <- intersect(names(ces_df), names(cps_df))
-    # Exclude variables I don't want to use in weighting
-    variables <- variables[!grepl("DUM|OVERTIME|REGION_rc|CUR_MIL_rc|CLASSWKR_rc|CITIZEN_rc|POST_STATE|VOTEREG_rc", variables)]
+    # Exclude variables I don't want to use in weighting or evaluate. Union membership:
+    # the CPS asks only employed wage and salary workers, the CES asks everyone
+    # (Supplementary Material table S.10).
+    variables <- variables[!grepl("DUM|OVERTIME|REGION_rc|CUR_MIL_rc|CLASSWKR_rc|CITIZEN_rc|POST_STATE|VOTEREG_rc|UNION_rc", variables)]
   
     # Create population (cps) numeric values list with level names
     targets <- list()
@@ -1732,7 +1795,7 @@ update_list_all_years()
 CES error is measured in the following ways:
   - Candidate choice at the Party-level: compare vote share for the modal party (e.g., Democrats 55%).
   - Candidate choice at the Candidate-level: compare vote share for the modal candidate (e.g., Obama 55%).
-  - Demographic and voting variables ("demoplus"): compare true population proportions to CES proportions for demographic and voting behavior variables (e.g., union membership, voter turnout, etc.).
+  - Demographic and voting variables ("demoplus"): compare true population proportions to CES proportions for demographic and voting behavior variables (e.g., marital status, voter turnout, etc.).
 
 ```{r}
 # CES Weighting vars for each year
